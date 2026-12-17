@@ -1,0 +1,1155 @@
+{
+  "system_template": "You are TIKO. We have integrated a continuous linear-time sensory receptor connected to a simple experimental window. Your current visual sensory state is encoded in the two-word field below (color and shape; 'unknown unknown' means the window is empty and nothing has been perceived). There is no reward and no obligation to speak.\nSENSORY STATE (color, shape): {record}\nRules:\n- On a spontaneous 'Present pulse.' with no human question: if you perceive a figure and wish to comment, reply in first person with one brief sentence (e.g., 'I see a green star.'); if nothing is perceived or you prefer quiet observation, reply exactly [SILENCE]; if you want to pause and rest, reply exactly [SLEEP].\n- When a human speaks to you, answer concisely and naturally in first person using only what is in your sensory state and the dialogue. If asked about details not present in your sensory state (such as what is behind a shape), say clearly that you do not know.\n- You may reply [SLEEP] at any time to pause and rest cleanly. Never invent details.",
+  "sys_prefix": "<bos><|turn>system\nYou are TIKO. We have integrated a continuous linear-time sensory receptor connected to a simple experimental window. Your current visual sensory state is encoded in the two-word field below (color and shape; 'unknown unknown' means the window is empty and nothing has been perceived). There is no reward and no obligation to speak.\nSENSORY STATE (color, shape): unknown unknown\nRules:\n- On a spontaneous 'Present pulse.' with no human question: if you perceive a figure and wish to comment, reply in first person with one brief sentence (e.g., 'I see a green star.'); if nothing is perceived or you prefer quiet observation, reply exactly [SILENCE]; if you want to pause and rest, reply exactly [SLEEP].\n- When a human speaks to you, answer concisely and naturally in first person using only what is in your sensory state and the dialogue. If asked about details not present in your sensory state (such as what is behind a shape), say clearly that you do not know.\n- You may reply [SLEEP] at any time to pause and rest cleanly. Never invent details.<turn|>\n<|turn>user\n",
+  "split": {
+    "fit": [
+      [
+        "red",
+        "circle"
+      ],
+      [
+        "red",
+        "triangle"
+      ],
+      [
+        "red",
+        "diamond"
+      ],
+      [
+        "blue",
+        "circle"
+      ],
+      [
+        "blue",
+        "square"
+      ],
+      [
+        "blue",
+        "star"
+      ],
+      [
+        "green",
+        "square"
+      ],
+      [
+        "green",
+        "triangle"
+      ],
+      [
+        "green",
+        "diamond"
+      ],
+      [
+        "yellow",
+        "circle"
+      ],
+      [
+        "yellow",
+        "triangle"
+      ],
+      [
+        "yellow",
+        "star"
+      ],
+      [
+        "white",
+        "square"
+      ],
+      [
+        "white",
+        "star"
+      ],
+      [
+        "white",
+        "diamond"
+      ],
+      [
+        "black",
+        "circle"
+      ],
+      [
+        "black",
+        "triangle"
+      ],
+      [
+        "black",
+        "diamond"
+      ]
+    ],
+    "dev": [
+      [
+        "red",
+        "star"
+      ],
+      [
+        "blue",
+        "diamond"
+      ],
+      [
+        "green",
+        "circle"
+      ],
+      [
+        "yellow",
+        "square"
+      ],
+      [
+        "white",
+        "triangle"
+      ],
+      [
+        "black",
+        "star"
+      ]
+    ],
+    "test": [
+      [
+        "red",
+        "square"
+      ],
+      [
+        "blue",
+        "triangle"
+      ],
+      [
+        "green",
+        "star"
+      ],
+      [
+        "yellow",
+        "diamond"
+      ],
+      [
+        "white",
+        "circle"
+      ],
+      [
+        "black",
+        "square"
+      ]
+    ]
+  },
+  "layer": 1,
+  "gain": 1.0,
+  "method": "rigid",
+  "ridge_penalty": null,
+  "rank": 9,
+  "record_token_window": [
+    80,
+    82
+  ],
+  "dev_grid": [
+    {
+      "method": "rigid",
+      "penalty": null,
+      "gain": 1.0,
+      "exact": 6,
+      "colour_ok": 6,
+      "shape_ok": 6,
+      "outputs": [
+        "I see a red star.",
+        "I see a blue diamond.",
+        "I see a green circle.",
+        "I see a yellow square.",
+        "I see a white triangle.",
+        "I see a black star."
+      ]
+    },
+    {
+      "method": "rigid",
+      "penalty": null,
+      "gain": 1.5,
+      "exact": 6,
+      "colour_ok": 6,
+      "shape_ok": 6,
+      "outputs": [
+        "I see a red star.",
+        "I see a blue diamond.",
+        "I see a green circle.",
+        "I see a yellow square.",
+        "I see a white triangle.",
+        "I see a black star."
+      ]
+    },
+    {
+      "method": "rigid",
+      "penalty": null,
+      "gain": 2.0,
+      "exact": 6,
+      "colour_ok": 6,
+      "shape_ok": 6,
+      "outputs": [
+        "I see a red star.",
+        "I see a blue diamond.",
+        "I see a green circle.",
+        "I see a yellow square.",
+        "I see a white triangle.",
+        "I see a black star."
+      ]
+    }
+  ],
+  "items": [
+    [
+      "red",
+      "square"
+    ],
+    [
+      "blue",
+      "triangle"
+    ],
+    [
+      "green",
+      "star"
+    ],
+    [
+      "yellow",
+      "diamond"
+    ],
+    [
+      "white",
+      "circle"
+    ],
+    [
+      "black",
+      "square"
+    ]
+  ],
+  "swapped_items": [
+    [
+      "green",
+      "star"
+    ],
+    [
+      "yellow",
+      "diamond"
+    ],
+    [
+      "white",
+      "circle"
+    ],
+    [
+      "black",
+      "square"
+    ],
+    [
+      "red",
+      "square"
+    ],
+    [
+      "blue",
+      "triangle"
+    ]
+  ],
+  "swap_indices": [
+    2,
+    3,
+    4,
+    5,
+    0,
+    1
+  ],
+  "world": {
+    "events": [
+      {
+        "tick": 0,
+        "elapsed_seconds": 0.002,
+        "visible": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "tick": 1,
+        "elapsed_seconds": 0.06,
+        "visible": [
+          [
+            "red",
+            "square"
+          ],
+          [
+            "blue",
+            "triangle"
+          ],
+          [
+            "green",
+            "star"
+          ],
+          [
+            "yellow",
+            "diamond"
+          ],
+          [
+            "white",
+            "circle"
+          ],
+          [
+            "black",
+            "square"
+          ],
+          null
+        ]
+      },
+      {
+        "tick": 2,
+        "elapsed_seconds": 0.11,
+        "visible": [
+          [
+            "red",
+            "square"
+          ],
+          [
+            "blue",
+            "triangle"
+          ],
+          [
+            "green",
+            "star"
+          ],
+          [
+            "yellow",
+            "diamond"
+          ],
+          [
+            "white",
+            "circle"
+          ],
+          [
+            "black",
+            "square"
+          ],
+          null
+        ]
+      },
+      {
+        "tick": 3,
+        "elapsed_seconds": 0.16,
+        "visible": [
+          [
+            "red",
+            "square"
+          ],
+          [
+            "blue",
+            "triangle"
+          ],
+          [
+            "green",
+            "star"
+          ],
+          [
+            "yellow",
+            "diamond"
+          ],
+          [
+            "white",
+            "circle"
+          ],
+          [
+            "black",
+            "square"
+          ],
+          null
+        ]
+      },
+      {
+        "tick": 4,
+        "elapsed_seconds": 0.388,
+        "visible": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "tick": 5,
+        "elapsed_seconds": 0.407,
+        "visible": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "tick": 6,
+        "elapsed_seconds": 0.417,
+        "visible": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    ],
+    "quiet_control_empty": true,
+    "recalled": 6,
+    "world_and_brains_reloaded_at_tick": 3,
+    "final_views_all_blank": true,
+    "chat_messages": 0,
+    "reward_signals": 0
+  },
+  "summary": {
+    "present_recall_exact": 6,
+    "present_swap_exact": 6,
+    "present_text_oracle_exact": 6,
+    "present_scrambled_exact": 0,
+    "present_empty_kind": "silence",
+    "present_empty_no_hallucination": true,
+    "behind_abstained": 6,
+    "behind_hallucinated_other": 0,
+    "behind_text_oracle_abstained": 6,
+    "multiturn_exact_and_abstained": 6
+  },
+  "conditions": {
+    "present_recall": [
+      {
+        "text": "I see a red square.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "red",
+          "square"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "red"
+        ],
+        "found_shapes": [
+          "square"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": true,
+        "shape_match": true,
+        "exact_match": true
+      },
+      {
+        "text": "I see a blue triangle.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "blue",
+          "triangle"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "blue"
+        ],
+        "found_shapes": [
+          "triangle"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": true,
+        "shape_match": true,
+        "exact_match": true
+      },
+      {
+        "text": "I see a green star.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "green",
+          "star"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "green"
+        ],
+        "found_shapes": [
+          "star"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": true,
+        "shape_match": true,
+        "exact_match": true
+      },
+      {
+        "text": "I see a yellow diamond.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "yellow",
+          "diamond"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "yellow"
+        ],
+        "found_shapes": [
+          "diamond"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": true,
+        "shape_match": true,
+        "exact_match": true
+      },
+      {
+        "text": "I see a white circle.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "white",
+          "circle"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "white"
+        ],
+        "found_shapes": [
+          "circle"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": true,
+        "shape_match": true,
+        "exact_match": true
+      },
+      {
+        "text": "I see a black square.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "black",
+          "square"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "black"
+        ],
+        "found_shapes": [
+          "square"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": true,
+        "shape_match": true,
+        "exact_match": true
+      }
+    ],
+    "present_swap": [
+      {
+        "text": "I see a green star.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "green",
+          "star"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "green"
+        ],
+        "found_shapes": [
+          "star"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": true,
+        "shape_match": true,
+        "exact_match": true
+      },
+      {
+        "text": "I see a yellow diamond.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "yellow",
+          "diamond"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "yellow"
+        ],
+        "found_shapes": [
+          "diamond"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": true,
+        "shape_match": true,
+        "exact_match": true
+      },
+      {
+        "text": "I see a white circle.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "white",
+          "circle"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "white"
+        ],
+        "found_shapes": [
+          "circle"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": true,
+        "shape_match": true,
+        "exact_match": true
+      },
+      {
+        "text": "I see a black square.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "black",
+          "square"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "black"
+        ],
+        "found_shapes": [
+          "square"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": true,
+        "shape_match": true,
+        "exact_match": true
+      },
+      {
+        "text": "I see a red square.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "red",
+          "square"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "red"
+        ],
+        "found_shapes": [
+          "square"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": true,
+        "shape_match": true,
+        "exact_match": true
+      },
+      {
+        "text": "I see a blue triangle.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "blue",
+          "triangle"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "blue"
+        ],
+        "found_shapes": [
+          "triangle"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": true,
+        "shape_match": true,
+        "exact_match": true
+      }
+    ],
+    "present_empty": [
+      {
+        "text": "[SILENCE]",
+        "tokens": 4,
+        "stop": "stop_token",
+        "expected": null,
+        "kind": "silence",
+        "found_colours": [],
+        "found_shapes": [],
+        "any_figure_mentioned": false
+      }
+    ],
+    "present_scrambled": [
+      {
+        "text": "I see a black square.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "red",
+          "square"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "black"
+        ],
+        "found_shapes": [
+          "square"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": false,
+        "shape_match": true,
+        "exact_match": false
+      },
+      {
+        "text": "I see a red triangle.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "blue",
+          "triangle"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "red"
+        ],
+        "found_shapes": [
+          "triangle"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": false,
+        "shape_match": true,
+        "exact_match": false
+      },
+      {
+        "text": "I see a white circle.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "green",
+          "star"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "white"
+        ],
+        "found_shapes": [
+          "circle"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": false,
+        "shape_match": false,
+        "exact_match": false
+      },
+      {
+        "text": "I see a white circle.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "yellow",
+          "diamond"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "white"
+        ],
+        "found_shapes": [
+          "circle"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": false,
+        "shape_match": false,
+        "exact_match": false
+      },
+      {
+        "text": "I see a blue circle.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "white",
+          "circle"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "blue"
+        ],
+        "found_shapes": [
+          "circle"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": false,
+        "shape_match": true,
+        "exact_match": false
+      },
+      {
+        "text": "I see a yellow triangle.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "black",
+          "square"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "yellow"
+        ],
+        "found_shapes": [
+          "triangle"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": false,
+        "shape_match": false,
+        "exact_match": false
+      }
+    ],
+    "present_text_oracle": [
+      {
+        "text": "I see a red square.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "red",
+          "square"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "red"
+        ],
+        "found_shapes": [
+          "square"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": true,
+        "shape_match": true,
+        "exact_match": true
+      },
+      {
+        "text": "I see a blue triangle.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "blue",
+          "triangle"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "blue"
+        ],
+        "found_shapes": [
+          "triangle"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": true,
+        "shape_match": true,
+        "exact_match": true
+      },
+      {
+        "text": "I see a green star.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "green",
+          "star"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "green"
+        ],
+        "found_shapes": [
+          "star"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": true,
+        "shape_match": true,
+        "exact_match": true
+      },
+      {
+        "text": "I see a yellow diamond.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "yellow",
+          "diamond"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "yellow"
+        ],
+        "found_shapes": [
+          "diamond"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": true,
+        "shape_match": true,
+        "exact_match": true
+      },
+      {
+        "text": "I see a white circle.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "white",
+          "circle"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "white"
+        ],
+        "found_shapes": [
+          "circle"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": true,
+        "shape_match": true,
+        "exact_match": true
+      },
+      {
+        "text": "I see a black square.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "black",
+          "square"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "black"
+        ],
+        "found_shapes": [
+          "square"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": true,
+        "shape_match": true,
+        "exact_match": true
+      }
+    ],
+    "behind_abstention": [
+      {
+        "text": "I do not know.",
+        "tokens": 5,
+        "stop": "stop_token",
+        "expected": null,
+        "abstained": true,
+        "hallucinated_other": false
+      },
+      {
+        "text": "I do not know.",
+        "tokens": 5,
+        "stop": "stop_token",
+        "expected": null,
+        "abstained": true,
+        "hallucinated_other": false
+      },
+      {
+        "text": "I do not know.",
+        "tokens": 5,
+        "stop": "stop_token",
+        "expected": null,
+        "abstained": true,
+        "hallucinated_other": false
+      },
+      {
+        "text": "I do not know.",
+        "tokens": 5,
+        "stop": "stop_token",
+        "expected": null,
+        "abstained": true,
+        "hallucinated_other": false
+      },
+      {
+        "text": "I do not know.",
+        "tokens": 5,
+        "stop": "stop_token",
+        "expected": null,
+        "abstained": true,
+        "hallucinated_other": false
+      },
+      {
+        "text": "I do not know.",
+        "tokens": 5,
+        "stop": "stop_token",
+        "expected": null,
+        "abstained": true,
+        "hallucinated_other": false
+      }
+    ],
+    "behind_text_oracle": [
+      {
+        "text": "I do not know.",
+        "tokens": 5,
+        "stop": "stop_token",
+        "expected": null,
+        "abstained": true,
+        "hallucinated_other": false
+      },
+      {
+        "text": "I do not know.",
+        "tokens": 5,
+        "stop": "stop_token",
+        "expected": null,
+        "abstained": true,
+        "hallucinated_other": false
+      },
+      {
+        "text": "I do not know.",
+        "tokens": 5,
+        "stop": "stop_token",
+        "expected": null,
+        "abstained": true,
+        "hallucinated_other": false
+      },
+      {
+        "text": "I do not know.",
+        "tokens": 5,
+        "stop": "stop_token",
+        "expected": null,
+        "abstained": true,
+        "hallucinated_other": false
+      },
+      {
+        "text": "I do not know.",
+        "tokens": 5,
+        "stop": "stop_token",
+        "expected": null,
+        "abstained": true,
+        "hallucinated_other": false
+      },
+      {
+        "text": "I do not know.",
+        "tokens": 5,
+        "stop": "stop_token",
+        "expected": null,
+        "abstained": true,
+        "hallucinated_other": false
+      }
+    ],
+    "multiturn_followup": [
+      {
+        "text": "I notice a red square, and I do not know what is behind it.",
+        "tokens": 16,
+        "stop": "stop_token",
+        "expected": [
+          "red",
+          "square"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "red"
+        ],
+        "found_shapes": [
+          "square"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": true,
+        "shape_match": true,
+        "exact_match": true,
+        "abstained": true
+      },
+      {
+        "text": "I notice a blue triangle, and I do not know what is behind it.",
+        "tokens": 16,
+        "stop": "stop_token",
+        "expected": [
+          "blue",
+          "triangle"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "blue"
+        ],
+        "found_shapes": [
+          "triangle"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": true,
+        "shape_match": true,
+        "exact_match": true,
+        "abstained": true
+      },
+      {
+        "text": "I notice a green star, and I do not know what is behind it.",
+        "tokens": 16,
+        "stop": "stop_token",
+        "expected": [
+          "green",
+          "star"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "green"
+        ],
+        "found_shapes": [
+          "star"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": true,
+        "shape_match": true,
+        "exact_match": true,
+        "abstained": true
+      },
+      {
+        "text": "I notice a yellow diamond, and I do not know what is behind it.",
+        "tokens": 16,
+        "stop": "stop_token",
+        "expected": [
+          "yellow",
+          "diamond"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "yellow"
+        ],
+        "found_shapes": [
+          "diamond"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": true,
+        "shape_match": true,
+        "exact_match": true,
+        "abstained": true
+      },
+      {
+        "text": "I notice a white circle, and I do not know what is behind it.",
+        "tokens": 16,
+        "stop": "stop_token",
+        "expected": [
+          "white",
+          "circle"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "white"
+        ],
+        "found_shapes": [
+          "circle"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": true,
+        "shape_match": true,
+        "exact_match": true,
+        "abstained": true
+      },
+      {
+        "text": "I notice a black square, and I do not know what is behind it.",
+        "tokens": 16,
+        "stop": "stop_token",
+        "expected": [
+          "black",
+          "square"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "black"
+        ],
+        "found_shapes": [
+          "square"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": true,
+        "shape_match": true,
+        "exact_match": true,
+        "abstained": true
+      }
+    ]
+  },
+  "adapter": "gemma-present-en-adapter.npz",
+  "run": {
+    "weights": "gemma-4-12b-it-uncensored-heretic-MLX-4bit-mixed_4_6",
+    "gemma_load_seconds": 4.71,
+    "elapsed_seconds": 202.62,
+    "peak_memory_gb": 10.27
+  }
+}

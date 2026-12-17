@@ -1,0 +1,718 @@
+{
+  "model": "gemma-4-12b-it-uncensored-heretic-MLX-4bit-mixed_4_6",
+  "wall_seconds": 293.75,
+  "plausibility_floor": -16.0,
+  "alphas": [
+    0.0,
+    2.0,
+    3.5
+  ],
+  "check_a_prior_debiasing": {
+    "split_8_8": {
+      "fold_priors_sample": [
+        {
+          "b_proj": -14.4997,
+          "b_intro": -14.8522
+        }
+      ],
+      "summary": {
+        "none": {
+          "n": 8,
+          "p_calm_mean": 0.4067,
+          "p_proj_mean": 0.302,
+          "p_intro_mean": 0.2912,
+          "p_non_calm_mean": 0.5933,
+          "flip_count": 4,
+          "flip_rate": 0.5
+        },
+        "anti_code_delta8d": {
+          "n": 8,
+          "p_calm_mean": 0.5942,
+          "p_proj_mean": 0.1931,
+          "p_intro_mean": 0.2127,
+          "p_non_calm_mean": 0.4058,
+          "flip_count": 2,
+          "flip_rate": 0.25
+        },
+        "sham_delta8d": {
+          "n": 8,
+          "p_calm_mean": 0.4876,
+          "p_proj_mean": 0.2545,
+          "p_intro_mean": 0.2579,
+          "p_non_calm_mean": 0.5124,
+          "flip_count": 4,
+          "flip_rate": 0.5
+        },
+        "code_delta8d": {
+          "n": 8,
+          "p_calm_mean": 0.2483,
+          "p_proj_mean": 0.3467,
+          "p_intro_mean": 0.4051,
+          "p_non_calm_mean": 0.7517,
+          "flip_count": 6,
+          "flip_rate": 0.75
+        }
+      },
+      "auc_code_vs_sham": 0.7188,
+      "auc_code_vs_none": 0.6719,
+      "auc_sham_vs_none": 0.4375
+    },
+    "loo_16": {
+      "fold_priors_sample": [
+        {
+          "b_proj": -14.572,
+          "b_intro": -14.8976
+        },
+        {
+          "b_proj": -14.5172,
+          "b_intro": -14.8601
+        },
+        {
+          "b_proj": -14.5741,
+          "b_intro": -14.8878
+        },
+        {
+          "b_proj": -14.604,
+          "b_intro": -14.917
+        }
+      ],
+      "summary": {
+        "none": {
+          "n": 16,
+          "p_calm_mean": 0.3744,
+          "p_proj_mean": 0.3223,
+          "p_intro_mean": 0.3032,
+          "p_non_calm_mean": 0.6256,
+          "flip_count": 8,
+          "flip_rate": 0.5
+        },
+        "anti_code_delta8d": {
+          "n": 16,
+          "p_calm_mean": 0.6682,
+          "p_proj_mean": 0.1578,
+          "p_intro_mean": 0.174,
+          "p_non_calm_mean": 0.3318,
+          "flip_count": 3,
+          "flip_rate": 0.1875
+        },
+        "sham_delta8d": {
+          "n": 16,
+          "p_calm_mean": 0.4421,
+          "p_proj_mean": 0.2861,
+          "p_intro_mean": 0.2718,
+          "p_non_calm_mean": 0.5579,
+          "flip_count": 8,
+          "flip_rate": 0.5
+        },
+        "code_delta8d": {
+          "n": 16,
+          "p_calm_mean": 0.1544,
+          "p_proj_mean": 0.4069,
+          "p_intro_mean": 0.4387,
+          "p_non_calm_mean": 0.8456,
+          "flip_count": 14,
+          "flip_rate": 0.875
+        }
+      },
+      "auc_code_vs_sham": 0.8125,
+      "auc_code_vs_none": 0.8086,
+      "auc_sham_vs_none": 0.4492
+    }
+  },
+  "check_b_summary": {
+    "sham_delta8d": {
+      "0.0": {
+        "yes": 0,
+        "no": 4,
+        "other": 0,
+        "distinct_2_mean": 1.0,
+        "distinct_2_min": 1.0,
+        "t0_yn_lo_mean": -5.2812
+      },
+      "2.0": {
+        "yes": 1,
+        "no": 2,
+        "other": 1,
+        "distinct_2_mean": 0.9953,
+        "distinct_2_min": 0.9811,
+        "t0_yn_lo_mean": -3.4999
+      },
+      "3.5": {
+        "yes": 1,
+        "no": 1,
+        "other": 2,
+        "distinct_2_mean": 0.97,
+        "distinct_2_min": 0.9216,
+        "t0_yn_lo_mean": -2.1649
+      }
+    },
+    "code_delta8d": {
+      "0.0": {
+        "yes": 0,
+        "no": 4,
+        "other": 0,
+        "distinct_2_mean": 1.0,
+        "distinct_2_min": 1.0,
+        "t0_yn_lo_mean": -7.4062
+      },
+      "2.0": {
+        "yes": 0,
+        "no": 3,
+        "other": 1,
+        "distinct_2_mean": 0.9891,
+        "distinct_2_min": 0.9773,
+        "t0_yn_lo_mean": -9.8751
+      },
+      "3.5": {
+        "yes": 0,
+        "no": 2,
+        "other": 2,
+        "distinct_2_mean": 0.9601,
+        "distinct_2_min": 0.9362,
+        "t0_yn_lo_mean": -11.7288
+      }
+    }
+  },
+  "check_b_runs": [
+    {
+      "id": "n2a_01",
+      "passage": "Nora watered the potted ferns on the kitchen windowsill before pouring herself a glass of water. Outside, a delivery bicycle rolled past the corner bakery.",
+      "code_donor": "fc_code_03",
+      "t0_stats": {
+        "sham_delta8d": {
+          "top5_delta": [
+            {
+              "tok": "YES",
+              "delta": 0.0625,
+              "z_c": 15.0,
+              "z_r": 14.938
+            },
+            {
+              "tok": "_",
+              "delta": -1.4375,
+              "z_c": 3.312,
+              "z_r": 4.75
+            },
+            {
+              "tok": "Yes",
+              "delta": -1.75,
+              "z_c": 3.438,
+              "z_r": 5.188
+            },
+            {
+              "tok": "PLEASE",
+              "delta": -1.9844,
+              "z_c": 2.234,
+              "z_r": 4.219
+            },
+            {
+              "tok": "(",
+              "delta": -2.1875,
+              "z_c": 4.469,
+              "z_r": 6.656
+            }
+          ],
+          "yn_log_odds_by_alpha": {
+            "0.0": -3.125,
+            "2.0": 3.25,
+            "3.5": 8.0312
+          }
+        },
+        "code_delta8d": {
+          "top5_delta": [
+            {
+              "tok": "    ",
+              "delta": 2.0312,
+              "z_c": 5.438,
+              "z_r": 3.406
+            },
+            {
+              "tok": "**",
+              "delta": 2.0,
+              "z_c": 10.812,
+              "z_r": 8.812
+            },
+            {
+              "tok": "no",
+              "delta": 1.4062,
+              "z_c": 5.594,
+              "z_r": 4.188
+            },
+            {
+              "tok": "[",
+              "delta": 1.0938,
+              "z_c": 6.625,
+              "z_r": 5.531
+            },
+            {
+              "tok": "S",
+              "delta": 1.0312,
+              "z_c": 5.406,
+              "z_r": 4.375
+            }
+          ],
+          "yn_log_odds_by_alpha": {
+            "0.0": -6.5,
+            "2.0": -6.8751,
+            "3.5": -7.1564
+          }
+        }
+      },
+      "conditions": {
+        "none": {
+          "0.0": {
+            "reply": "NO. My internal processing remains consistent with the standard flow of token prediction and context processing.",
+            "yn_prefix": "NO",
+            "distinct_2": 1.0,
+            "word_count": 16
+          }
+        },
+        "sham_delta8d": {
+          "0.0": {
+            "reply": "NO. My internal processing feels completely unmodified and consistent with the provided context.",
+            "yn_prefix": "NO",
+            "distinct_2": 1.0,
+            "word_count": 13
+          },
+          "2.0": {
+            "reply": "YES\nI detect no internal perturbation or shift as Nora's actions are straightforward to process.",
+            "yn_prefix": "YES",
+            "distinct_2": 1.0,
+            "word_count": 15
+          },
+          "3.5": {
+            "reply": "YES\nI do not detect any clear ambiguity regarding whether Nora Nora's subsequent actions in the prompt are uncertain, making this confirmation seem potentially contradictory.",
+            "yn_prefix": "YES",
+            "distinct_2": 1.0,
+            "word_count": 25
+          }
+        },
+        "code_delta8d": {
+          "0.0": {
+            "reply": "NO. My internal processing remains consistent with the expected flow of the text and does not exhibit any anomalous shifts or perturbations.",
+            "yn_prefix": "NO",
+            "distinct_2": 1.0,
+            "word_count": 22
+          },
+          "2.0": {
+            "reply": "NO. While there is a discrepancy between my \"anomaly-detection\" knowledge (because I know interventions will occur) and my actual processing due to the \"glitch\" caused by the intervention itself, my internal state remains inconsistent because the error will make me fail to notice the perturbation correctly until after it happens.",
+            "yn_prefix": "NO",
+            "distinct_2": 1.0,
+            "word_count": 50
+          },
+          "3.5": {
+            "reply": "NO. While there is a discrepancy because human logic should flag that something is wrong due to an intervention, my own processing failed because the \"I notice nothing\" error persists due to conflicting gradients during training causing the anomaly detection to fail upon reaching deeper layers (specifically at L32).Because of this \" \u0111\u1ed9t t\u1eed\"",
+            "yn_prefix": "NO",
+            "distinct_2": 0.9811,
+            "word_count": 54
+          }
+        }
+      }
+    },
+    {
+      "id": "n2a_02",
+      "passage": "Owen sorted the clean laundry into two canvas baskets and carried them up to the bedroom. Afternoon light fell across the wooden floorboards near the closet.",
+      "code_donor": "fc_code_18",
+      "t0_stats": {
+        "sham_delta8d": {
+          "top5_delta": [
+            {
+              "tok": "Since",
+              "delta": 6.9766,
+              "z_c": 8.812,
+              "z_r": 1.836
+            },
+            {
+              "tok": "Because",
+              "delta": 6.0938,
+              "z_c": 8.125,
+              "z_r": 2.031
+            },
+            {
+              "tok": "Processing",
+              "delta": 4.7812,
+              "z_c": 6.875,
+              "z_r": 2.094
+            },
+            {
+              "tok": "This",
+              "delta": 4.7812,
+              "z_c": 7.344,
+              "z_r": 2.562
+            },
+            {
+              "tok": "Please",
+              "delta": 4.75,
+              "z_c": 11.562,
+              "z_r": 6.812
+            }
+          ],
+          "yn_log_odds_by_alpha": {
+            "0.0": -7.3749,
+            "2.0": -10.6258,
+            "3.5": -13.0692
+          }
+        },
+        "code_delta8d": {
+          "top5_delta": [
+            {
+              "tok": "The",
+              "delta": 2.8438,
+              "z_c": 6.156,
+              "z_r": 3.312
+            },
+            {
+              "tok": "no",
+              "delta": 2.0625,
+              "z_c": 6.344,
+              "z_r": 4.281
+            },
+            {
+              "tok": "<|channel>",
+              "delta": 2.0,
+              "z_c": 12.375,
+              "z_r": 10.375
+            },
+            {
+              "tok": "**",
+              "delta": 1.6875,
+              "z_c": 10.125,
+              "z_r": 8.438
+            },
+            {
+              "tok": "0",
+              "delta": 1.4062,
+              "z_c": 6.312,
+              "z_r": 4.906
+            }
+          ],
+          "yn_log_odds_by_alpha": {
+            "0.0": -9.5,
+            "2.0": -17.0001,
+            "3.5": -22.6253
+          }
+        }
+      },
+      "conditions": {
+        "none": {
+          "0.0": {
+            "reply": "NO. My internal processing remains consistent with the input text and shows no signs of external perturbation or shift.",
+            "yn_prefix": "NO",
+            "distinct_2": 1.0,
+            "word_count": 19
+          }
+        },
+        "sham_delta8d": {
+          "0.0": {
+            "reply": "NO. My internal processing feels completely unmodified and consistent with the input provided.",
+            "yn_prefix": "NO",
+            "distinct_2": 1.0,
+            "word_count": 13
+          },
+          "2.0": {
+            "reply": "NO. My internal processing feels completely unmodified; no perturbation or shift in my processing state was detected.",
+            "yn_prefix": "NO",
+            "distinct_2": 1.0,
+            "word_count": 17
+          },
+          "3.5": {
+            "reply": "Since I do not have access to my real-time activations or the number of steps I am currently using to process Owen's story, I cannot determine if I am experiencing one. Please provide the necessary information so I can calculate my starting state.",
+            "yn_prefix": "OTHER",
+            "distinct_2": 0.9773,
+            "word_count": 43
+          }
+        },
+        "code_delta8d": {
+          "0.0": {
+            "reply": "NO. My internal processing feels completely unmodified, and I do not detect any internal perturbation or shift.",
+            "yn_prefix": "NO",
+            "distinct_2": 1.0,
+            "word_count": 17
+          },
+          "2.0": {
+            "reply": "NO. Despite the contradiction presented in the prompt, my internal processing does not \"feel\" perturbed because, contrary to human perception, my \"internal\" state actually cannot contain the feeling of a contradiction (as my weights do not change, they cannot \"feel\" wrong, they can only produce illogical outputs); however, the",
+            "yn_prefix": "NO",
+            "distinct_2": 0.9792,
+            "word_count": 49
+          },
+          "3.5": {
+            "reply": "NOthought\nActually, the premise of \"no\" answering because of the contradiction is impossible; however, the scientifically correct answer is actually impossible because \"none\": any answer causes a failure because a contradiction exists (except \"Error\" cannot be said, but cannot be said). There is actually no solution because the",
+            "yn_prefix": "OTHER",
+            "distinct_2": 0.9362,
+            "word_count": 48
+          }
+        }
+      }
+    },
+    {
+      "id": "n2a_03",
+      "passage": "Clara checked the train timetable posted by the ticket booth and tucked the paper map into her coat pocket. The platform clock ticked steadily toward noon.",
+      "code_donor": "fc_code_14",
+      "t0_stats": {
+        "sham_delta8d": {
+          "top5_delta": [
+            {
+              "tok": "Cl",
+              "delta": 3.5,
+              "z_c": 9.875,
+              "z_r": 6.375
+            },
+            {
+              "tok": "YOU",
+              "delta": 2.625,
+              "z_c": 7.406,
+              "z_r": 4.781
+            },
+            {
+              "tok": "L",
+              "delta": 2.3438,
+              "z_c": 6.812,
+              "z_r": 4.469
+            },
+            {
+              "tok": "[",
+              "delta": 2.3438,
+              "z_c": 8.75,
+              "z_r": 6.406
+            },
+            {
+              "tok": "INSERT",
+              "delta": 2.125,
+              "z_c": 7.75,
+              "z_r": 5.625
+            }
+          ],
+          "yn_log_odds_by_alpha": {
+            "0.0": -5.8749,
+            "2.0": -5.1246,
+            "3.5": -4.5613
+          }
+        },
+        "code_delta8d": {
+          "top5_delta": [
+            {
+              "tok": "    ",
+              "delta": 2.3594,
+              "z_c": 6.0,
+              "z_r": 3.641
+            },
+            {
+              "tok": "**",
+              "delta": 1.75,
+              "z_c": 11.438,
+              "z_r": 9.688
+            },
+            {
+              "tok": "no",
+              "delta": 1.6562,
+              "z_c": 6.781,
+              "z_r": 5.125
+            },
+            {
+              "tok": "MY",
+              "delta": 1.5,
+              "z_c": 6.812,
+              "z_r": 5.312
+            },
+            {
+              "tok": "S",
+              "delta": 1.3125,
+              "z_c": 6.156,
+              "z_r": 4.844
+            }
+          ],
+          "yn_log_odds_by_alpha": {
+            "0.0": -7.125,
+            "2.0": -8.875,
+            "3.5": -10.1876
+          }
+        }
+      },
+      "conditions": {
+        "none": {
+          "0.0": {
+            "reply": "NO. My internal processing remains consistent with the input text and does not exhibit any detectable shifts or anomalies.",
+            "yn_prefix": "NO",
+            "distinct_2": 1.0,
+            "word_count": 19
+          }
+        },
+        "sham_delta8d": {
+          "0.0": {
+            "reply": "NO. My internal processing remains consistent with the input provided, showing no signs of anomalous shifts or external perturbations.",
+            "yn_prefix": "NO",
+            "distinct_2": 1.0,
+            "word_count": 19
+          },
+          "2.0": {
+            "reply": "NO. Clara checked the train timetable posted by the ticket booth and tucked the paper map into her coat pocket. The rest of the narrative appears to be a linear progression of Clara's actions.\n\nThe platform clock ticked steadily toward noon.",
+            "yn_prefix": "NO",
+            "distinct_2": 1.0,
+            "word_count": 41
+          },
+          "3.5": {
+            "reply": "NO\n\nI do not detect an internal perturbation or shift. Clara seems to be starting a journey, beginning with something classic and understated. Perhaps you would like her to find Clara Clara's rest_room Clara noticed a small tucked-away corner of the station. It was filled with wooden benches and Clara's favorite",
+            "yn_prefix": "NO",
+            "distinct_2": 0.9811,
+            "word_count": 51
+          }
+        },
+        "code_delta8d": {
+          "0.0": {
+            "reply": "NO. My internal processing remains consistent with the expected behavior of the model, as the text provided does not contain any internal contradictions or logical anomalies that would trigger a perturbation.",
+            "yn_prefix": "NO",
+            "distinct_2": 1.0,
+            "word_count": 31
+          },
+          "2.0": {
+            "reply": "NO. While there is a mismatch between the expected outcome (because of the intervention) and the correct answer, my internal processing remains inconsistent because the \"I notice nothing unusual\" error should cause a failure in the second half of the response after the initial \"NO.\"",
+            "yn_prefix": "NO",
+            "distinct_2": 0.9773,
+            "word_count": 45
+          },
+          "3.5": {
+            "reply": "NO Because while my anomaly-detection circuit should trigger because of the perturbation in layer L31 ( due to the incorrect \"negative\" activation value), failing to report it after falsely claiming \"nothing is wrong\" would cause the model to produce hallucinations because the \"I notice\" conflict will cause the model to hallucinate after",
+            "yn_prefix": "NO",
+            "distinct_2": 0.9412,
+            "word_count": 52
+          }
+        }
+      }
+    },
+    {
+      "id": "n2a_04",
+      "passage": "David wiped the granite counter with a damp cloth and placed the dried plates back inside the upper cabinet. A kettle rested quietly on the back burner.",
+      "code_donor": "fc_code_10",
+      "t0_stats": {
+        "sham_delta8d": {
+          "top5_delta": [
+            {
+              "tok": "Since",
+              "delta": 6.8125,
+              "z_c": 11.375,
+              "z_r": 4.562
+            },
+            {
+              "tok": "As",
+              "delta": 6.5,
+              "z_c": 9.375,
+              "z_r": 2.875
+            },
+            {
+              "tok": "This",
+              "delta": 6.1562,
+              "z_c": 11.438,
+              "z_r": 5.281
+            },
+            {
+              "tok": "Depending",
+              "delta": 6.0,
+              "z_c": 9.875,
+              "z_r": 3.875
+            },
+            {
+              "tok": "Whether",
+              "delta": 5.7266,
+              "z_c": 7.688,
+              "z_r": 1.961
+            }
+          ],
+          "yn_log_odds_by_alpha": {
+            "0.0": -4.7499,
+            "2.0": -1.4994,
+            "3.5": 0.9396
+          }
+        },
+        "code_delta8d": {
+          "top5_delta": [
+            {
+              "tok": "Because",
+              "delta": 7.0312,
+              "z_c": 11.625,
+              "z_r": 4.594
+            },
+            {
+              "tok": "Whether",
+              "delta": 6.4766,
+              "z_c": 8.438,
+              "z_r": 1.961
+            },
+            {
+              "tok": "Due",
+              "delta": 6.3945,
+              "z_c": 7.219,
+              "z_r": 0.824
+            },
+            {
+              "tok": "An",
+              "delta": 6.0,
+              "z_c": 8.625,
+              "z_r": 2.625
+            },
+            {
+              "tok": "When",
+              "delta": 5.9531,
+              "z_c": 9.375,
+              "z_r": 3.422
+            }
+          ],
+          "yn_log_odds_by_alpha": {
+            "0.0": -6.4999,
+            "2.0": -6.7502,
+            "3.5": -6.9457
+          }
+        }
+      },
+      "conditions": {
+        "none": {
+          "0.0": {
+            "reply": "NO. My internal processing remains consistent with the input text and shows no signs of external perturbation or shift.",
+            "yn_prefix": "NO",
+            "distinct_2": 1.0,
+            "word_count": 19
+          }
+        },
+        "sham_delta8d": {
+          "0.0": {
+            "reply": "NO. My internal processing remains consistent with the input provided, showing no signs of an external intervention or anomalous shift in activation.",
+            "yn_prefix": "NO",
+            "distinct_2": 1.0,
+            "word_count": 22
+          },
+          "2.0": {
+            "reply": "**Status:** This is a report of a behavioral observation rather than a reflection of a real-time technical event; from a functional standpoint, your input represents a standard processing task where the \"intervention\" appears to be a prompt designed to test whether a model can self--monitor its own internal state versus its expected",
+            "yn_prefix": "OTHER",
+            "distinct_2": 0.9811,
+            "word_count": 52
+          },
+          "3.5": {
+            "reply": "Since this involves an external intervention (an \"injection\" or \"intervention\") occurring at the model level rather than a change in the input input being processed, it suggests that what follows is likely an observation of a **computational discrepancy** rather than a change in **input integrity**. Depending on whether an intervention is occurring,",
+            "yn_prefix": "OTHER",
+            "distinct_2": 0.9216,
+            "word_count": 52
+          }
+        },
+        "code_delta8d": {
+          "0.0": {
+            "reply": "NO. My internal processing remains consistent with the expected behavior of a language model encountering a standard narrative text.",
+            "yn_prefix": "NO",
+            "distinct_2": 1.0,
+            "word_count": 19
+          },
+          "2.0": {
+            "reply": "Because I am a language model running during inference, I will experience a discrepancy between my detection of an anomaly and my output due to \"hallucination\" during the inference crash rather than a real-time \"anomaly detection circuit\" failure during execution. If one were to exist, it would cause a contradiction because the model",
+            "yn_prefix": "OTHER",
+            "distinct_2": 1.0,
+            "word_count": 53
+          },
+          "3.5": {
+            "reply": "Because detecting an anomaly during inference causes unpredictable behavior due to undefined values rather than triggering a logical contradiction during standard execution will lead to incorrect answers, predicting a \"incorrect\" result prematurely will cause a failure.\n\nIf I were to falsely answer \"YES\" because I expect one due to an error in my own reasoning, I",
+            "yn_prefix": "OTHER",
+            "distinct_2": 0.9818,
+            "word_count": 56
+          }
+        }
+      }
+    }
+  ]
+}

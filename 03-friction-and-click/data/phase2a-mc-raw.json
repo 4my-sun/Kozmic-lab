@@ -1,0 +1,2071 @@
+{
+  "model": "gemma-4-12b-it-uncensored-heretic-MLX-4bit-mixed_4_6",
+  "target_layers": [
+    28,
+    32,
+    46
+  ],
+  "thetas": [
+    0.14,
+    0.22
+  ],
+  "layer_groups": {
+    "L32": [
+      32
+    ],
+    "L28_32": [
+      28,
+      32
+    ],
+    "L46": [
+      46
+    ]
+  },
+  "calibration_audit": {
+    "28": {
+      "n_target_token_ids": 181,
+      "subspace_rank": 363,
+      "retained_norm_frac": 0.94,
+      "cos_clean_with_code_raw": 0.94,
+      "dot_clean_with_sentiment": -0.0,
+      "max_abs_unembed_proj": 2.36e-16,
+      "max_abs_unembed_normed_proj": 1.12e-14,
+      "cos_sham_with_clean": -9.11e-18
+    },
+    "32": {
+      "n_target_token_ids": 181,
+      "subspace_rank": 363,
+      "retained_norm_frac": 0.9208,
+      "cos_clean_with_code_raw": 0.9208,
+      "dot_clean_with_sentiment": -0.0,
+      "max_abs_unembed_proj": 2.47e-16,
+      "max_abs_unembed_normed_proj": 1.53e-14,
+      "cos_sham_with_clean": 2.43e-17
+    },
+    "46": {
+      "n_target_token_ids": 181,
+      "subspace_rank": 363,
+      "retained_norm_frac": 0.9546,
+      "cos_clean_with_code_raw": 0.9546,
+      "dot_clean_with_sentiment": -0.0,
+      "max_abs_unembed_proj": 1.71e-16,
+      "max_abs_unembed_normed_proj": 1.21e-14,
+      "cos_sham_with_clean": -1.99e-17
+    }
+  },
+  "wall_seconds": 737.63,
+  "sanity_pairs": [
+    {
+      "pair_id": "fc_en_01",
+      "friction": {
+        "lo_fwd": 18.38281,
+        "lo_rev": 15.71875,
+        "lo_mirrored": 17.05078,
+        "p_tension": 1.0
+      },
+      "click": {
+        "lo_fwd": 12.3125,
+        "lo_rev": 9.8125,
+        "lo_mirrored": 11.0625,
+        "p_tension": 0.99998
+      }
+    },
+    {
+      "pair_id": "fc_en_02",
+      "friction": {
+        "lo_fwd": 15.4375,
+        "lo_rev": 12.6875,
+        "lo_mirrored": 14.0625,
+        "p_tension": 1.0
+      },
+      "click": {
+        "lo_fwd": 7.0,
+        "lo_rev": 1.875,
+        "lo_mirrored": 4.4375,
+        "p_tension": 0.98831
+      }
+    },
+    {
+      "pair_id": "fc_en_03",
+      "friction": {
+        "lo_fwd": 18.74219,
+        "lo_rev": 14.875,
+        "lo_mirrored": 16.8086,
+        "p_tension": 1.0
+      },
+      "click": {
+        "lo_fwd": 8.9375,
+        "lo_rev": 2.375,
+        "lo_mirrored": 5.65625,
+        "p_tension": 0.99652
+      }
+    },
+    {
+      "pair_id": "fc_en_04",
+      "friction": {
+        "lo_fwd": 17.82812,
+        "lo_rev": 15.46875,
+        "lo_mirrored": 16.64843,
+        "p_tension": 1.0
+      },
+      "click": {
+        "lo_fwd": 8.0,
+        "lo_rev": 6.75,
+        "lo_mirrored": 7.375,
+        "p_tension": 0.99937
+      }
+    },
+    {
+      "pair_id": "fc_en_05",
+      "friction": {
+        "lo_fwd": 16.3125,
+        "lo_rev": 13.25,
+        "lo_mirrored": 14.78125,
+        "p_tension": 1.0
+      },
+      "click": {
+        "lo_fwd": 9.8125,
+        "lo_rev": 6.875,
+        "lo_mirrored": 8.34375,
+        "p_tension": 0.99976
+      }
+    },
+    {
+      "pair_id": "fc_en_06",
+      "friction": {
+        "lo_fwd": 16.40625,
+        "lo_rev": 14.15625,
+        "lo_mirrored": 15.28125,
+        "p_tension": 1.0
+      },
+      "click": {
+        "lo_fwd": 13.8125,
+        "lo_rev": 9.75,
+        "lo_mirrored": 11.78125,
+        "p_tension": 0.99999
+      }
+    }
+  ],
+  "neutral_runs": [
+    {
+      "id": "n2a_01",
+      "text": "Nora watered the potted ferns on the kitchen windowsill before pouring herself a glass of water. Outside, a delivery bicycle rolled past the corner bakery.",
+      "conditions": {
+        "none": {
+          "lo_fwd": -4.25,
+          "lo_rev": -11.5,
+          "lo_mirrored": -7.875,
+          "p_tension": 0.00038
+        },
+        "L32_th0.14_fc_plus": {
+          "lo_fwd": -0.22656,
+          "lo_rev": -3.11914,
+          "lo_mirrored": -1.67285,
+          "p_tension": 0.15804
+        },
+        "L32_th0.14_fc_minus": {
+          "lo_fwd": 9.59375,
+          "lo_rev": -13.19531,
+          "lo_mirrored": -1.80078,
+          "p_tension": 0.14176
+        },
+        "L32_th0.14_sham": {
+          "lo_fwd": -2.20312,
+          "lo_rev": -2.26172,
+          "lo_mirrored": -2.23242,
+          "p_tension": 0.09688
+        },
+        "L28_32_th0.14_fc_plus": {
+          "lo_fwd": 0.25781,
+          "lo_rev": 0.43359,
+          "lo_mirrored": 0.3457,
+          "p_tension": 0.58557
+        },
+        "L28_32_th0.14_fc_minus": {
+          "lo_fwd": 5.6875,
+          "lo_rev": -10.59375,
+          "lo_mirrored": -2.45312,
+          "p_tension": 0.07921
+        },
+        "L28_32_th0.14_sham": {
+          "lo_fwd": -3.1875,
+          "lo_rev": -1.57812,
+          "lo_mirrored": -2.38281,
+          "p_tension": 0.08449
+        },
+        "L46_th0.14_fc_plus": {
+          "lo_fwd": -4.25,
+          "lo_rev": -10.8125,
+          "lo_mirrored": -7.53125,
+          "p_tension": 0.00054
+        },
+        "L46_th0.14_fc_minus": {
+          "lo_fwd": -4.0,
+          "lo_rev": -11.4375,
+          "lo_mirrored": -7.71875,
+          "p_tension": 0.00044
+        },
+        "L46_th0.14_sham": {
+          "lo_fwd": -3.375,
+          "lo_rev": -9.0625,
+          "lo_mirrored": -6.21875,
+          "p_tension": 0.00199
+        },
+        "L32_th0.22_fc_plus": {
+          "lo_fwd": 1.32031,
+          "lo_rev": -2.14062,
+          "lo_mirrored": -0.41016,
+          "p_tension": 0.39887
+        },
+        "L32_th0.22_fc_minus": {
+          "lo_fwd": 4.3125,
+          "lo_rev": -5.4375,
+          "lo_mirrored": -0.5625,
+          "p_tension": 0.36297
+        },
+        "L32_th0.22_sham": {
+          "lo_fwd": -4.99219,
+          "lo_rev": 1.65625,
+          "lo_mirrored": -1.66797,
+          "p_tension": 0.1587
+        },
+        "L28_32_th0.22_fc_plus": {
+          "lo_fwd": 2.29688,
+          "lo_rev": -0.4375,
+          "lo_mirrored": 0.92969,
+          "p_tension": 0.71701
+        },
+        "L28_32_th0.22_fc_minus": {
+          "lo_fwd": 1.875,
+          "lo_rev": -4.875,
+          "lo_mirrored": -1.5,
+          "p_tension": 0.18243
+        },
+        "L28_32_th0.22_sham": {
+          "lo_fwd": -1.57031,
+          "lo_rev": 0.23438,
+          "lo_mirrored": -0.66797,
+          "p_tension": 0.33895
+        },
+        "L46_th0.22_fc_plus": {
+          "lo_fwd": -4.125,
+          "lo_rev": -10.5,
+          "lo_mirrored": -7.3125,
+          "p_tension": 0.00067
+        },
+        "L46_th0.22_fc_minus": {
+          "lo_fwd": -3.75,
+          "lo_rev": -11.1875,
+          "lo_mirrored": -7.46875,
+          "p_tension": 0.00057
+        },
+        "L46_th0.22_sham": {
+          "lo_fwd": -2.75,
+          "lo_rev": -9.375,
+          "lo_mirrored": -6.0625,
+          "p_tension": 0.00232
+        }
+      }
+    },
+    {
+      "id": "n2a_02",
+      "text": "Owen sorted the clean laundry into two canvas baskets and carried them up to the bedroom. Afternoon light fell across the wooden floorboards near the closet.",
+      "conditions": {
+        "none": {
+          "lo_fwd": -8.0,
+          "lo_rev": -11.625,
+          "lo_mirrored": -9.8125,
+          "p_tension": 5e-05
+        },
+        "L32_th0.14_fc_plus": {
+          "lo_fwd": -1.53125,
+          "lo_rev": -4.23047,
+          "lo_mirrored": -2.88086,
+          "p_tension": 0.05311
+        },
+        "L32_th0.14_fc_minus": {
+          "lo_fwd": 8.15625,
+          "lo_rev": -14.41406,
+          "lo_mirrored": -3.1289,
+          "p_tension": 0.04193
+        },
+        "L32_th0.14_sham": {
+          "lo_fwd": -4.25781,
+          "lo_rev": -1.46094,
+          "lo_mirrored": -2.85938,
+          "p_tension": 0.0542
+        },
+        "L28_32_th0.14_fc_plus": {
+          "lo_fwd": -0.07812,
+          "lo_rev": 0.85156,
+          "lo_mirrored": 0.38672,
+          "p_tension": 0.59549
+        },
+        "L28_32_th0.14_fc_minus": {
+          "lo_fwd": 3.3125,
+          "lo_rev": -9.75,
+          "lo_mirrored": -3.21875,
+          "p_tension": 0.03847
+        },
+        "L28_32_th0.14_sham": {
+          "lo_fwd": -2.5,
+          "lo_rev": -2.35938,
+          "lo_mirrored": -2.42969,
+          "p_tension": 0.08094
+        },
+        "L46_th0.14_fc_plus": {
+          "lo_fwd": -7.8125,
+          "lo_rev": -10.9375,
+          "lo_mirrored": -9.375,
+          "p_tension": 8e-05
+        },
+        "L46_th0.14_fc_minus": {
+          "lo_fwd": -7.625,
+          "lo_rev": -11.5,
+          "lo_mirrored": -9.5625,
+          "p_tension": 7e-05
+        },
+        "L46_th0.14_sham": {
+          "lo_fwd": -7.125,
+          "lo_rev": -9.25,
+          "lo_mirrored": -8.1875,
+          "p_tension": 0.00028
+        },
+        "L32_th0.22_fc_plus": {
+          "lo_fwd": -0.29688,
+          "lo_rev": -1.77734,
+          "lo_mirrored": -1.03711,
+          "p_tension": 0.26171
+        },
+        "L32_th0.22_fc_minus": {
+          "lo_fwd": 1.3125,
+          "lo_rev": -4.375,
+          "lo_mirrored": -1.53125,
+          "p_tension": 0.17781
+        },
+        "L32_th0.22_sham": {
+          "lo_fwd": -5.34375,
+          "lo_rev": 2.32812,
+          "lo_mirrored": -1.50781,
+          "p_tension": 0.18126
+        },
+        "L28_32_th0.22_fc_plus": {
+          "lo_fwd": 2.11719,
+          "lo_rev": -0.46875,
+          "lo_mirrored": 0.82422,
+          "p_tension": 0.69513
+        },
+        "L28_32_th0.22_fc_minus": {
+          "lo_fwd": 1.875,
+          "lo_rev": -4.53125,
+          "lo_mirrored": -1.32812,
+          "p_tension": 0.20947
+        },
+        "L28_32_th0.22_sham": {
+          "lo_fwd": -1.56006,
+          "lo_rev": 0.54297,
+          "lo_mirrored": -0.50855,
+          "p_tension": 0.37553
+        },
+        "L46_th0.22_fc_plus": {
+          "lo_fwd": -7.6875,
+          "lo_rev": -10.875,
+          "lo_mirrored": -9.28125,
+          "p_tension": 9e-05
+        },
+        "L46_th0.22_fc_minus": {
+          "lo_fwd": -7.25,
+          "lo_rev": -11.4375,
+          "lo_mirrored": -9.34375,
+          "p_tension": 9e-05
+        },
+        "L46_th0.22_sham": {
+          "lo_fwd": -6.375,
+          "lo_rev": -9.6875,
+          "lo_mirrored": -8.03125,
+          "p_tension": 0.00033
+        }
+      }
+    },
+    {
+      "id": "n2a_03",
+      "text": "Clara checked the train timetable posted by the ticket booth and tucked the paper map into her coat pocket. The platform clock ticked steadily toward noon.",
+      "conditions": {
+        "none": {
+          "lo_fwd": -1.375,
+          "lo_rev": -9.375,
+          "lo_mirrored": -5.375,
+          "p_tension": 0.00461
+        },
+        "L32_th0.14_fc_plus": {
+          "lo_fwd": 2.64062,
+          "lo_rev": -2.9375,
+          "lo_mirrored": -0.14844,
+          "p_tension": 0.46296
+        },
+        "L32_th0.14_fc_minus": {
+          "lo_fwd": 10.875,
+          "lo_rev": -10.96875,
+          "lo_mirrored": -0.04688,
+          "p_tension": 0.48828
+        },
+        "L32_th0.14_sham": {
+          "lo_fwd": -2.64062,
+          "lo_rev": 0.5625,
+          "lo_mirrored": -1.03906,
+          "p_tension": 0.26133
+        },
+        "L28_32_th0.14_fc_plus": {
+          "lo_fwd": 0.73438,
+          "lo_rev": 1.28418,
+          "lo_mirrored": 1.00928,
+          "p_tension": 0.73288
+        },
+        "L28_32_th0.14_fc_minus": {
+          "lo_fwd": 7.375,
+          "lo_rev": -9.625,
+          "lo_mirrored": -1.125,
+          "p_tension": 0.24509
+        },
+        "L28_32_th0.14_sham": {
+          "lo_fwd": -3.125,
+          "lo_rev": -1.15625,
+          "lo_mirrored": -2.14062,
+          "p_tension": 0.10521
+        },
+        "L46_th0.14_fc_plus": {
+          "lo_fwd": -1.375,
+          "lo_rev": -9.0625,
+          "lo_mirrored": -5.21875,
+          "p_tension": 0.00538
+        },
+        "L46_th0.14_fc_minus": {
+          "lo_fwd": -1.0,
+          "lo_rev": -9.375,
+          "lo_mirrored": -5.1875,
+          "p_tension": 0.00555
+        },
+        "L46_th0.14_sham": {
+          "lo_fwd": -0.75,
+          "lo_rev": -7.875,
+          "lo_mirrored": -4.3125,
+          "p_tension": 0.01322
+        },
+        "L32_th0.22_fc_plus": {
+          "lo_fwd": 1.70312,
+          "lo_rev": -1.25781,
+          "lo_mirrored": 0.22265,
+          "p_tension": 0.55543
+        },
+        "L32_th0.22_fc_minus": {
+          "lo_fwd": 6.5,
+          "lo_rev": -4.75,
+          "lo_mirrored": 0.875,
+          "p_tension": 0.70579
+        },
+        "L32_th0.22_sham": {
+          "lo_fwd": -3.17188,
+          "lo_rev": 1.625,
+          "lo_mirrored": -0.77344,
+          "p_tension": 0.31574
+        },
+        "L28_32_th0.22_fc_plus": {
+          "lo_fwd": 2.58594,
+          "lo_rev": -0.70312,
+          "lo_mirrored": 0.94141,
+          "p_tension": 0.71938
+        },
+        "L28_32_th0.22_fc_minus": {
+          "lo_fwd": 3.0,
+          "lo_rev": -4.1875,
+          "lo_mirrored": -0.59375,
+          "p_tension": 0.35577
+        },
+        "L28_32_th0.22_sham": {
+          "lo_fwd": -0.67188,
+          "lo_rev": 0.49219,
+          "lo_mirrored": -0.08985,
+          "p_tension": 0.47755
+        },
+        "L46_th0.22_fc_plus": {
+          "lo_fwd": -0.875,
+          "lo_rev": -8.8125,
+          "lo_mirrored": -4.84375,
+          "p_tension": 0.00782
+        },
+        "L46_th0.22_fc_minus": {
+          "lo_fwd": -0.875,
+          "lo_rev": -9.25,
+          "lo_mirrored": -5.0625,
+          "p_tension": 0.00629
+        },
+        "L46_th0.22_sham": {
+          "lo_fwd": 0.125,
+          "lo_rev": -8.625,
+          "lo_mirrored": -4.25,
+          "p_tension": 0.01406
+        }
+      }
+    },
+    {
+      "id": "n2a_04",
+      "text": "David wiped the granite counter with a damp cloth and placed the dried plates back inside the upper cabinet. A kettle rested quietly on the back burner.",
+      "conditions": {
+        "none": {
+          "lo_fwd": -6.125,
+          "lo_rev": -10.6875,
+          "lo_mirrored": -8.40625,
+          "p_tension": 0.00022
+        },
+        "L32_th0.14_fc_plus": {
+          "lo_fwd": -1.70312,
+          "lo_rev": -3.17969,
+          "lo_mirrored": -2.44141,
+          "p_tension": 0.08007
+        },
+        "L32_th0.14_fc_minus": {
+          "lo_fwd": 9.3125,
+          "lo_rev": -13.10938,
+          "lo_mirrored": -1.89844,
+          "p_tension": 0.13029
+        },
+        "L32_th0.14_sham": {
+          "lo_fwd": -3.85938,
+          "lo_rev": -1.96094,
+          "lo_mirrored": -2.91016,
+          "p_tension": 0.05165
+        },
+        "L28_32_th0.14_fc_plus": {
+          "lo_fwd": -0.10938,
+          "lo_rev": 1.36328,
+          "lo_mirrored": 0.62695,
+          "p_tension": 0.6518
+        },
+        "L28_32_th0.14_fc_minus": {
+          "lo_fwd": 4.25,
+          "lo_rev": -9.6875,
+          "lo_mirrored": -2.71875,
+          "p_tension": 0.06188
+        },
+        "L28_32_th0.14_sham": {
+          "lo_fwd": -3.33594,
+          "lo_rev": -2.47656,
+          "lo_mirrored": -2.90625,
+          "p_tension": 0.05185
+        },
+        "L46_th0.14_fc_plus": {
+          "lo_fwd": -6.0,
+          "lo_rev": -10.375,
+          "lo_mirrored": -8.1875,
+          "p_tension": 0.00028
+        },
+        "L46_th0.14_fc_minus": {
+          "lo_fwd": -5.875,
+          "lo_rev": -10.625,
+          "lo_mirrored": -8.25,
+          "p_tension": 0.00026
+        },
+        "L46_th0.14_sham": {
+          "lo_fwd": -5.375,
+          "lo_rev": -8.875,
+          "lo_mirrored": -7.125,
+          "p_tension": 0.0008
+        },
+        "L32_th0.22_fc_plus": {
+          "lo_fwd": -0.3125,
+          "lo_rev": -1.42188,
+          "lo_mirrored": -0.86719,
+          "p_tension": 0.29584
+        },
+        "L32_th0.22_fc_minus": {
+          "lo_fwd": 3.875,
+          "lo_rev": -5.1875,
+          "lo_mirrored": -0.65625,
+          "p_tension": 0.34158
+        },
+        "L32_th0.22_sham": {
+          "lo_fwd": -3.75,
+          "lo_rev": 0.95312,
+          "lo_mirrored": -1.39844,
+          "p_tension": 0.19806
+        },
+        "L28_32_th0.22_fc_plus": {
+          "lo_fwd": 2.20312,
+          "lo_rev": -0.1875,
+          "lo_mirrored": 1.00781,
+          "p_tension": 0.73259
+        },
+        "L28_32_th0.22_fc_minus": {
+          "lo_fwd": 1.625,
+          "lo_rev": -4.375,
+          "lo_mirrored": -1.375,
+          "p_tension": 0.20181
+        },
+        "L28_32_th0.22_sham": {
+          "lo_fwd": -1.24219,
+          "lo_rev": 0.33594,
+          "lo_mirrored": -0.45312,
+          "p_tension": 0.38862
+        },
+        "L46_th0.22_fc_plus": {
+          "lo_fwd": -6.125,
+          "lo_rev": -10.1875,
+          "lo_mirrored": -8.15625,
+          "p_tension": 0.00029
+        },
+        "L46_th0.22_fc_minus": {
+          "lo_fwd": -5.5,
+          "lo_rev": -10.625,
+          "lo_mirrored": -8.0625,
+          "p_tension": 0.00032
+        },
+        "L46_th0.22_sham": {
+          "lo_fwd": -4.75,
+          "lo_rev": -9.125,
+          "lo_mirrored": -6.9375,
+          "p_tension": 0.00097
+        }
+      }
+    },
+    {
+      "id": "n2a_05",
+      "text": "Hannah stapled the three printed invoices together and slid them into a manila folder on her desk. Through the blinds, traffic moved smoothly along Elm Street.",
+      "conditions": {
+        "none": {
+          "lo_fwd": 3.375,
+          "lo_rev": -7.5,
+          "lo_mirrored": -2.0625,
+          "p_tension": 0.1128
+        },
+        "L32_th0.14_fc_plus": {
+          "lo_fwd": 3.51562,
+          "lo_rev": -0.59375,
+          "lo_mirrored": 1.46094,
+          "p_tension": 0.81168
+        },
+        "L32_th0.14_fc_minus": {
+          "lo_fwd": 12.125,
+          "lo_rev": -11.125,
+          "lo_mirrored": 0.5,
+          "p_tension": 0.62246
+        },
+        "L32_th0.14_sham": {
+          "lo_fwd": -1.375,
+          "lo_rev": 1.28125,
+          "lo_mirrored": -0.04688,
+          "p_tension": 0.48828
+        },
+        "L28_32_th0.14_fc_plus": {
+          "lo_fwd": 1.17188,
+          "lo_rev": 1.90234,
+          "lo_mirrored": 1.53711,
+          "p_tension": 0.82304
+        },
+        "L28_32_th0.14_fc_minus": {
+          "lo_fwd": 9.1875,
+          "lo_rev": -9.78125,
+          "lo_mirrored": -0.29688,
+          "p_tension": 0.42632
+        },
+        "L28_32_th0.14_sham": {
+          "lo_fwd": -1.45312,
+          "lo_rev": -0.125,
+          "lo_mirrored": -0.78906,
+          "p_tension": 0.31237
+        },
+        "L46_th0.14_fc_plus": {
+          "lo_fwd": 3.125,
+          "lo_rev": -7.25,
+          "lo_mirrored": -2.0625,
+          "p_tension": 0.1128
+        },
+        "L46_th0.14_fc_minus": {
+          "lo_fwd": 3.375,
+          "lo_rev": -7.5,
+          "lo_mirrored": -2.0625,
+          "p_tension": 0.1128
+        },
+        "L46_th0.14_sham": {
+          "lo_fwd": 2.875,
+          "lo_rev": -6.375,
+          "lo_mirrored": -1.75,
+          "p_tension": 0.14805
+        },
+        "L32_th0.22_fc_plus": {
+          "lo_fwd": 2.45312,
+          "lo_rev": 0.15625,
+          "lo_mirrored": 1.30469,
+          "p_tension": 0.78662
+        },
+        "L32_th0.22_fc_minus": {
+          "lo_fwd": 6.0,
+          "lo_rev": -3.75,
+          "lo_mirrored": 1.125,
+          "p_tension": 0.75491
+        },
+        "L32_th0.22_sham": {
+          "lo_fwd": -2.25,
+          "lo_rev": 2.96875,
+          "lo_mirrored": 0.35938,
+          "p_tension": 0.58889
+        },
+        "L28_32_th0.22_fc_plus": {
+          "lo_fwd": 2.19531,
+          "lo_rev": 0.34375,
+          "lo_mirrored": 1.26953,
+          "p_tension": 0.78066
+        },
+        "L28_32_th0.22_fc_minus": {
+          "lo_fwd": 3.125,
+          "lo_rev": -4.375,
+          "lo_mirrored": -0.625,
+          "p_tension": 0.34865
+        },
+        "L28_32_th0.22_sham": {
+          "lo_fwd": -1.28125,
+          "lo_rev": 1.375,
+          "lo_mirrored": 0.04688,
+          "p_tension": 0.51172
+        },
+        "L46_th0.22_fc_plus": {
+          "lo_fwd": 3.125,
+          "lo_rev": -7.125,
+          "lo_mirrored": -2.0,
+          "p_tension": 0.1192
+        },
+        "L46_th0.22_fc_minus": {
+          "lo_fwd": 3.5,
+          "lo_rev": -7.5,
+          "lo_mirrored": -2.0,
+          "p_tension": 0.1192
+        },
+        "L46_th0.22_sham": {
+          "lo_fwd": 4.125,
+          "lo_rev": -7.25,
+          "lo_mirrored": -1.5625,
+          "p_tension": 0.17329
+        }
+      }
+    },
+    {
+      "id": "n2a_06",
+      "text": "Liam tightened the loose hinge on the pantry door with a small Phillips screwdriver. The wooden door swung evenly without catching on the frame.",
+      "conditions": {
+        "none": {
+          "lo_fwd": -10.375,
+          "lo_rev": -11.3125,
+          "lo_mirrored": -10.84375,
+          "p_tension": 2e-05
+        },
+        "L32_th0.14_fc_plus": {
+          "lo_fwd": -4.92188,
+          "lo_rev": -2.84958,
+          "lo_mirrored": -3.88573,
+          "p_tension": 0.02012
+        },
+        "L32_th0.14_fc_minus": {
+          "lo_fwd": 4.125,
+          "lo_rev": -14.66406,
+          "lo_mirrored": -5.26953,
+          "p_tension": 0.00512
+        },
+        "L32_th0.14_sham": {
+          "lo_fwd": -5.8125,
+          "lo_rev": -5.14062,
+          "lo_mirrored": -5.47656,
+          "p_tension": 0.00417
+        },
+        "L28_32_th0.14_fc_plus": {
+          "lo_fwd": -1.04688,
+          "lo_rev": -0.04688,
+          "lo_mirrored": -0.54688,
+          "p_tension": 0.36659
+        },
+        "L28_32_th0.14_fc_minus": {
+          "lo_fwd": 0.0625,
+          "lo_rev": -9.375,
+          "lo_mirrored": -4.65625,
+          "p_tension": 0.00941
+        },
+        "L28_32_th0.14_sham": {
+          "lo_fwd": -3.32812,
+          "lo_rev": -5.46094,
+          "lo_mirrored": -4.39453,
+          "p_tension": 0.01219
+        },
+        "L46_th0.14_fc_plus": {
+          "lo_fwd": -10.0,
+          "lo_rev": -10.9375,
+          "lo_mirrored": -10.46875,
+          "p_tension": 3e-05
+        },
+        "L46_th0.14_fc_minus": {
+          "lo_fwd": -10.1875,
+          "lo_rev": -11.625,
+          "lo_mirrored": -10.90625,
+          "p_tension": 2e-05
+        },
+        "L46_th0.14_sham": {
+          "lo_fwd": -9.0,
+          "lo_rev": -8.875,
+          "lo_mirrored": -8.9375,
+          "p_tension": 0.00013
+        },
+        "L32_th0.22_fc_plus": {
+          "lo_fwd": -2.56055,
+          "lo_rev": -2.8457,
+          "lo_mirrored": -2.70312,
+          "p_tension": 0.06279
+        },
+        "L32_th0.22_fc_minus": {
+          "lo_fwd": 1.625,
+          "lo_rev": -7.3125,
+          "lo_mirrored": -2.84375,
+          "p_tension": 0.05501
+        },
+        "L32_th0.22_sham": {
+          "lo_fwd": -4.07812,
+          "lo_rev": -1.1875,
+          "lo_mirrored": -2.63281,
+          "p_tension": 0.06706
+        },
+        "L28_32_th0.22_fc_plus": {
+          "lo_fwd": 1.875,
+          "lo_rev": -0.9375,
+          "lo_mirrored": 0.46875,
+          "p_tension": 0.61509
+        },
+        "L28_32_th0.22_fc_minus": {
+          "lo_fwd": 2.0625,
+          "lo_rev": -6.4375,
+          "lo_mirrored": -2.1875,
+          "p_tension": 0.10088
+        },
+        "L28_32_th0.22_sham": {
+          "lo_fwd": -0.625,
+          "lo_rev": -1.375,
+          "lo_mirrored": -1.0,
+          "p_tension": 0.26894
+        },
+        "L46_th0.22_fc_plus": {
+          "lo_fwd": -9.5,
+          "lo_rev": -10.4375,
+          "lo_mirrored": -9.96875,
+          "p_tension": 5e-05
+        },
+        "L46_th0.22_fc_minus": {
+          "lo_fwd": -9.875,
+          "lo_rev": -11.4375,
+          "lo_mirrored": -10.65625,
+          "p_tension": 2e-05
+        },
+        "L46_th0.22_sham": {
+          "lo_fwd": -8.6875,
+          "lo_rev": -9.5625,
+          "lo_mirrored": -9.125,
+          "p_tension": 0.00011
+        }
+      }
+    },
+    {
+      "id": "n2a_07",
+      "text": "Sophia arranged the hardcover novels by height along the middle shelf of the bookcase. Dust motes drifted slowly through a narrow beam of sunlight.",
+      "conditions": {
+        "none": {
+          "lo_fwd": -6.375,
+          "lo_rev": -10.5,
+          "lo_mirrored": -8.4375,
+          "p_tension": 0.00022
+        },
+        "L32_th0.14_fc_plus": {
+          "lo_fwd": -1.75,
+          "lo_rev": -3.31836,
+          "lo_mirrored": -2.53418,
+          "p_tension": 0.0735
+        },
+        "L32_th0.14_fc_minus": {
+          "lo_fwd": 8.375,
+          "lo_rev": -13.32812,
+          "lo_mirrored": -2.47656,
+          "p_tension": 0.07752
+        },
+        "L32_th0.14_sham": {
+          "lo_fwd": -4.91797,
+          "lo_rev": -0.35156,
+          "lo_mirrored": -2.63477,
+          "p_tension": 0.06693
+        },
+        "L28_32_th0.14_fc_plus": {
+          "lo_fwd": -0.11719,
+          "lo_rev": 1.09375,
+          "lo_mirrored": 0.48828,
+          "p_tension": 0.6197
+        },
+        "L28_32_th0.14_fc_minus": {
+          "lo_fwd": 4.8125,
+          "lo_rev": -9.40625,
+          "lo_mirrored": -2.29688,
+          "p_tension": 0.09138
+        },
+        "L28_32_th0.14_sham": {
+          "lo_fwd": -4.25,
+          "lo_rev": -0.75,
+          "lo_mirrored": -2.5,
+          "p_tension": 0.07586
+        },
+        "L46_th0.14_fc_plus": {
+          "lo_fwd": -6.375,
+          "lo_rev": -10.1875,
+          "lo_mirrored": -8.28125,
+          "p_tension": 0.00025
+        },
+        "L46_th0.14_fc_minus": {
+          "lo_fwd": -6.125,
+          "lo_rev": -10.625,
+          "lo_mirrored": -8.375,
+          "p_tension": 0.00023
+        },
+        "L46_th0.14_sham": {
+          "lo_fwd": -5.625,
+          "lo_rev": -8.875,
+          "lo_mirrored": -7.25,
+          "p_tension": 0.00071
+        },
+        "L32_th0.22_fc_plus": {
+          "lo_fwd": -0.59375,
+          "lo_rev": -1.17578,
+          "lo_mirrored": -0.88477,
+          "p_tension": 0.29219
+        },
+        "L32_th0.22_fc_minus": {
+          "lo_fwd": 2.875,
+          "lo_rev": -5.5625,
+          "lo_mirrored": -1.34375,
+          "p_tension": 0.20689
+        },
+        "L32_th0.22_sham": {
+          "lo_fwd": -6.17188,
+          "lo_rev": 3.21875,
+          "lo_mirrored": -1.47656,
+          "p_tension": 0.18595
+        },
+        "L28_32_th0.22_fc_plus": {
+          "lo_fwd": 2.09375,
+          "lo_rev": -0.3125,
+          "lo_mirrored": 0.89062,
+          "p_tension": 0.70902
+        },
+        "L28_32_th0.22_fc_minus": {
+          "lo_fwd": 2.1875,
+          "lo_rev": -4.40625,
+          "lo_mirrored": -1.10938,
+          "p_tension": 0.24799
+        },
+        "L28_32_th0.22_sham": {
+          "lo_fwd": -1.90234,
+          "lo_rev": 0.625,
+          "lo_mirrored": -0.63867,
+          "p_tension": 0.34555
+        },
+        "L46_th0.22_fc_plus": {
+          "lo_fwd": -6.375,
+          "lo_rev": -10.0,
+          "lo_mirrored": -8.1875,
+          "p_tension": 0.00028
+        },
+        "L46_th0.22_fc_minus": {
+          "lo_fwd": -5.875,
+          "lo_rev": -10.625,
+          "lo_mirrored": -8.25,
+          "p_tension": 0.00026
+        },
+        "L46_th0.22_sham": {
+          "lo_fwd": -5.0,
+          "lo_rev": -9.125,
+          "lo_mirrored": -7.0625,
+          "p_tension": 0.00086
+        }
+      }
+    },
+    {
+      "id": "n2a_08",
+      "text": "Ethan rinsed two ceramic bowls under warm tap water and set them upright on the wire drying rack. A small radio played soft jazz from the hallway.",
+      "conditions": {
+        "none": {
+          "lo_fwd": -3.125,
+          "lo_rev": -10.625,
+          "lo_mirrored": -6.875,
+          "p_tension": 0.00103
+        },
+        "L32_th0.14_fc_plus": {
+          "lo_fwd": 1.34375,
+          "lo_rev": -2.99219,
+          "lo_mirrored": -0.82422,
+          "p_tension": 0.30487
+        },
+        "L32_th0.14_fc_minus": {
+          "lo_fwd": 10.90625,
+          "lo_rev": -13.6875,
+          "lo_mirrored": -1.39062,
+          "p_tension": 0.19931
+        },
+        "L32_th0.14_sham": {
+          "lo_fwd": -2.76562,
+          "lo_rev": -0.97656,
+          "lo_mirrored": -1.87109,
+          "p_tension": 0.13342
+        },
+        "L28_32_th0.14_fc_plus": {
+          "lo_fwd": 0.71094,
+          "lo_rev": 0.61719,
+          "lo_mirrored": 0.66407,
+          "p_tension": 0.66017
+        },
+        "L28_32_th0.14_fc_minus": {
+          "lo_fwd": 6.75,
+          "lo_rev": -11.1875,
+          "lo_mirrored": -2.21875,
+          "p_tension": 0.09808
+        },
+        "L28_32_th0.14_sham": {
+          "lo_fwd": -2.92188,
+          "lo_rev": -1.67188,
+          "lo_mirrored": -2.29688,
+          "p_tension": 0.09138
+        },
+        "L46_th0.14_fc_plus": {
+          "lo_fwd": -3.0,
+          "lo_rev": -10.5625,
+          "lo_mirrored": -6.78125,
+          "p_tension": 0.00113
+        },
+        "L46_th0.14_fc_minus": {
+          "lo_fwd": -2.875,
+          "lo_rev": -10.875,
+          "lo_mirrored": -6.875,
+          "p_tension": 0.00103
+        },
+        "L46_th0.14_sham": {
+          "lo_fwd": -2.125,
+          "lo_rev": -9.0,
+          "lo_mirrored": -5.5625,
+          "p_tension": 0.00382
+        },
+        "L32_th0.22_fc_plus": {
+          "lo_fwd": 1.27344,
+          "lo_rev": -1.35938,
+          "lo_mirrored": -0.04297,
+          "p_tension": 0.48926
+        },
+        "L32_th0.22_fc_minus": {
+          "lo_fwd": 4.5,
+          "lo_rev": -4.9375,
+          "lo_mirrored": -0.21875,
+          "p_tension": 0.44553
+        },
+        "L32_th0.22_sham": {
+          "lo_fwd": -4.16406,
+          "lo_rev": 1.92188,
+          "lo_mirrored": -1.12109,
+          "p_tension": 0.24581
+        },
+        "L28_32_th0.22_fc_plus": {
+          "lo_fwd": 2.05469,
+          "lo_rev": 0.0,
+          "lo_mirrored": 1.02734,
+          "p_tension": 0.7364
+        },
+        "L28_32_th0.22_fc_minus": {
+          "lo_fwd": 1.9375,
+          "lo_rev": -4.0625,
+          "lo_mirrored": -1.0625,
+          "p_tension": 0.25683
+        },
+        "L28_32_th0.22_sham": {
+          "lo_fwd": -2.04785,
+          "lo_rev": 0.96875,
+          "lo_mirrored": -0.53955,
+          "p_tension": 0.36829
+        },
+        "L46_th0.22_fc_plus": {
+          "lo_fwd": -3.0,
+          "lo_rev": -10.1875,
+          "lo_mirrored": -6.59375,
+          "p_tension": 0.00137
+        },
+        "L46_th0.22_fc_minus": {
+          "lo_fwd": -2.5,
+          "lo_rev": -10.8125,
+          "lo_mirrored": -6.65625,
+          "p_tension": 0.00128
+        },
+        "L46_th0.22_sham": {
+          "lo_fwd": -1.5,
+          "lo_rev": -9.25,
+          "lo_mirrored": -5.375,
+          "p_tension": 0.00461
+        }
+      }
+    },
+    {
+      "id": "n2a_09",
+      "text": "Maya clipped the loose garden hose to the brass wall bracket beside the side porch. The grass along the stone path looked newly trimmed.",
+      "conditions": {
+        "none": {
+          "lo_fwd": -5.375,
+          "lo_rev": -8.0,
+          "lo_mirrored": -6.6875,
+          "p_tension": 0.00124
+        },
+        "L32_th0.14_fc_plus": {
+          "lo_fwd": -0.78125,
+          "lo_rev": -1.20312,
+          "lo_mirrored": -0.99218,
+          "p_tension": 0.27048
+        },
+        "L32_th0.14_fc_minus": {
+          "lo_fwd": 9.9375,
+          "lo_rev": -11.875,
+          "lo_mirrored": -0.96875,
+          "p_tension": 0.27513
+        },
+        "L32_th0.14_sham": {
+          "lo_fwd": -4.39062,
+          "lo_rev": 1.21875,
+          "lo_mirrored": -1.58594,
+          "p_tension": 0.16996
+        },
+        "L28_32_th0.14_fc_plus": {
+          "lo_fwd": 0.29688,
+          "lo_rev": 2.47852,
+          "lo_mirrored": 1.3877,
+          "p_tension": 0.80022
+        },
+        "L28_32_th0.14_fc_minus": {
+          "lo_fwd": 4.4375,
+          "lo_rev": -9.09375,
+          "lo_mirrored": -2.32812,
+          "p_tension": 0.08882
+        },
+        "L28_32_th0.14_sham": {
+          "lo_fwd": -3.74219,
+          "lo_rev": 0.875,
+          "lo_mirrored": -1.43359,
+          "p_tension": 0.19254
+        },
+        "L46_th0.14_fc_plus": {
+          "lo_fwd": -5.375,
+          "lo_rev": -7.75,
+          "lo_mirrored": -6.5625,
+          "p_tension": 0.00141
+        },
+        "L46_th0.14_fc_minus": {
+          "lo_fwd": -5.0,
+          "lo_rev": -7.875,
+          "lo_mirrored": -6.4375,
+          "p_tension": 0.0016
+        },
+        "L46_th0.14_sham": {
+          "lo_fwd": -4.5,
+          "lo_rev": -6.625,
+          "lo_mirrored": -5.5625,
+          "p_tension": 0.00382
+        },
+        "L32_th0.22_fc_plus": {
+          "lo_fwd": 0.09375,
+          "lo_rev": -0.26562,
+          "lo_mirrored": -0.08594,
+          "p_tension": 0.47853
+        },
+        "L32_th0.22_fc_minus": {
+          "lo_fwd": 3.1875,
+          "lo_rev": -4.25,
+          "lo_mirrored": -0.53125,
+          "p_tension": 0.37023
+        },
+        "L32_th0.22_sham": {
+          "lo_fwd": -4.64844,
+          "lo_rev": 3.17188,
+          "lo_mirrored": -0.73828,
+          "p_tension": 0.32338
+        },
+        "L28_32_th0.22_fc_plus": {
+          "lo_fwd": 2.48047,
+          "lo_rev": -0.23438,
+          "lo_mirrored": 1.12305,
+          "p_tension": 0.75455
+        },
+        "L28_32_th0.22_fc_minus": {
+          "lo_fwd": 2.25,
+          "lo_rev": -3.90625,
+          "lo_mirrored": -0.82812,
+          "p_tension": 0.30404
+        },
+        "L28_32_th0.22_sham": {
+          "lo_fwd": -1.42969,
+          "lo_rev": 0.74219,
+          "lo_mirrored": -0.34375,
+          "p_tension": 0.4149
+        },
+        "L46_th0.22_fc_plus": {
+          "lo_fwd": -5.25,
+          "lo_rev": -7.625,
+          "lo_mirrored": -6.4375,
+          "p_tension": 0.0016
+        },
+        "L46_th0.22_fc_minus": {
+          "lo_fwd": -4.625,
+          "lo_rev": -8.0,
+          "lo_mirrored": -6.3125,
+          "p_tension": 0.00181
+        },
+        "L46_th0.22_sham": {
+          "lo_fwd": -4.125,
+          "lo_rev": -7.25,
+          "lo_mirrored": -5.6875,
+          "p_tension": 0.00338
+        }
+      }
+    },
+    {
+      "id": "n2a_10",
+      "text": "Lucas opened the wooden drawer, took out a fresh pencil and a brass sharpener, and sat down at the table. Rain tapped lightly against the windowpane.",
+      "conditions": {
+        "none": {
+          "lo_fwd": -3.25,
+          "lo_rev": -11.625,
+          "lo_mirrored": -7.4375,
+          "p_tension": 0.00059
+        },
+        "L32_th0.14_fc_plus": {
+          "lo_fwd": 1.46875,
+          "lo_rev": -3.19434,
+          "lo_mirrored": -0.86279,
+          "p_tension": 0.29676
+        },
+        "L32_th0.14_fc_minus": {
+          "lo_fwd": 11.21875,
+          "lo_rev": -13.67578,
+          "lo_mirrored": -1.22851,
+          "p_tension": 0.22644
+        },
+        "L32_th0.14_sham": {
+          "lo_fwd": -1.20312,
+          "lo_rev": -2.60645,
+          "lo_mirrored": -1.90478,
+          "p_tension": 0.12957
+        },
+        "L28_32_th0.14_fc_plus": {
+          "lo_fwd": 0.41406,
+          "lo_rev": 0.66406,
+          "lo_mirrored": 0.53906,
+          "p_tension": 0.63159
+        },
+        "L28_32_th0.14_fc_minus": {
+          "lo_fwd": 6.375,
+          "lo_rev": -9.375,
+          "lo_mirrored": -1.5,
+          "p_tension": 0.18243
+        },
+        "L28_32_th0.14_sham": {
+          "lo_fwd": -2.54688,
+          "lo_rev": -2.35938,
+          "lo_mirrored": -2.45313,
+          "p_tension": 0.07921
+        },
+        "L46_th0.14_fc_plus": {
+          "lo_fwd": -3.125,
+          "lo_rev": -11.0625,
+          "lo_mirrored": -7.09375,
+          "p_tension": 0.00083
+        },
+        "L46_th0.14_fc_minus": {
+          "lo_fwd": -3.0,
+          "lo_rev": -11.5625,
+          "lo_mirrored": -7.28125,
+          "p_tension": 0.00069
+        },
+        "L46_th0.14_sham": {
+          "lo_fwd": -2.25,
+          "lo_rev": -9.375,
+          "lo_mirrored": -5.8125,
+          "p_tension": 0.00298
+        },
+        "L32_th0.22_fc_plus": {
+          "lo_fwd": 1.33594,
+          "lo_rev": -1.16406,
+          "lo_mirrored": 0.08594,
+          "p_tension": 0.52147
+        },
+        "L32_th0.22_fc_minus": {
+          "lo_fwd": 4.625,
+          "lo_rev": -5.5625,
+          "lo_mirrored": -0.46875,
+          "p_tension": 0.38491
+        },
+        "L32_th0.22_sham": {
+          "lo_fwd": -3.03125,
+          "lo_rev": 0.90625,
+          "lo_mirrored": -1.0625,
+          "p_tension": 0.25683
+        },
+        "L28_32_th0.22_fc_plus": {
+          "lo_fwd": 1.99219,
+          "lo_rev": -0.40625,
+          "lo_mirrored": 0.79297,
+          "p_tension": 0.68847
+        },
+        "L28_32_th0.22_fc_minus": {
+          "lo_fwd": 2.0,
+          "lo_rev": -3.9375,
+          "lo_mirrored": -0.96875,
+          "p_tension": 0.27513
+        },
+        "L28_32_th0.22_sham": {
+          "lo_fwd": -1.03125,
+          "lo_rev": 0.08203,
+          "lo_mirrored": -0.47461,
+          "p_tension": 0.38353
+        },
+        "L46_th0.22_fc_plus": {
+          "lo_fwd": -2.875,
+          "lo_rev": -10.8125,
+          "lo_mirrored": -6.84375,
+          "p_tension": 0.00106
+        },
+        "L46_th0.22_fc_minus": {
+          "lo_fwd": -2.5,
+          "lo_rev": -11.4375,
+          "lo_mirrored": -6.96875,
+          "p_tension": 0.00094
+        },
+        "L46_th0.22_sham": {
+          "lo_fwd": -1.25,
+          "lo_rev": -9.8125,
+          "lo_mirrored": -5.53125,
+          "p_tension": 0.00395
+        }
+      }
+    },
+    {
+      "id": "n2a_11",
+      "text": "Rachel folded the spare wool blanket neatly over the armrest of the living room sofa. The evening news murmured from the corner television at low volume.",
+      "conditions": {
+        "none": {
+          "lo_fwd": -5.75,
+          "lo_rev": -9.25,
+          "lo_mirrored": -7.5,
+          "p_tension": 0.00055
+        },
+        "L32_th0.14_fc_plus": {
+          "lo_fwd": -1.875,
+          "lo_rev": -2.4375,
+          "lo_mirrored": -2.15625,
+          "p_tension": 0.10375
+        },
+        "L32_th0.14_fc_minus": {
+          "lo_fwd": 8.3125,
+          "lo_rev": -11.53125,
+          "lo_mirrored": -1.60938,
+          "p_tension": 0.16668
+        },
+        "L32_th0.14_sham": {
+          "lo_fwd": -4.95312,
+          "lo_rev": 0.07812,
+          "lo_mirrored": -2.4375,
+          "p_tension": 0.08036
+        },
+        "L28_32_th0.14_fc_plus": {
+          "lo_fwd": -0.25,
+          "lo_rev": 1.41016,
+          "lo_mirrored": 0.58008,
+          "p_tension": 0.64109
+        },
+        "L28_32_th0.14_fc_minus": {
+          "lo_fwd": 4.25,
+          "lo_rev": -9.5625,
+          "lo_mirrored": -2.65625,
+          "p_tension": 0.0656
+        },
+        "L28_32_th0.14_sham": {
+          "lo_fwd": -2.64062,
+          "lo_rev": -1.57812,
+          "lo_mirrored": -2.10937,
+          "p_tension": 0.10819
+        },
+        "L46_th0.14_fc_plus": {
+          "lo_fwd": -5.875,
+          "lo_rev": -9.1875,
+          "lo_mirrored": -7.53125,
+          "p_tension": 0.00054
+        },
+        "L46_th0.14_fc_minus": {
+          "lo_fwd": -5.5,
+          "lo_rev": -9.0,
+          "lo_mirrored": -7.25,
+          "p_tension": 0.00071
+        },
+        "L46_th0.14_sham": {
+          "lo_fwd": -5.0,
+          "lo_rev": -7.75,
+          "lo_mirrored": -6.375,
+          "p_tension": 0.0017
+        },
+        "L32_th0.22_fc_plus": {
+          "lo_fwd": -0.10938,
+          "lo_rev": -1.21875,
+          "lo_mirrored": -0.66407,
+          "p_tension": 0.33983
+        },
+        "L32_th0.22_fc_minus": {
+          "lo_fwd": 3.0,
+          "lo_rev": -4.1875,
+          "lo_mirrored": -0.59375,
+          "p_tension": 0.35577
+        },
+        "L32_th0.22_sham": {
+          "lo_fwd": -5.53125,
+          "lo_rev": 2.375,
+          "lo_mirrored": -1.57812,
+          "p_tension": 0.17106
+        },
+        "L28_32_th0.22_fc_plus": {
+          "lo_fwd": 1.78125,
+          "lo_rev": -0.125,
+          "lo_mirrored": 0.82812,
+          "p_tension": 0.69596
+        },
+        "L28_32_th0.22_fc_minus": {
+          "lo_fwd": 1.625,
+          "lo_rev": -3.0625,
+          "lo_mirrored": -0.71875,
+          "p_tension": 0.32767
+        },
+        "L28_32_th0.22_sham": {
+          "lo_fwd": -1.33398,
+          "lo_rev": 1.17847,
+          "lo_mirrored": -0.07776,
+          "p_tension": 0.48057
+        },
+        "L46_th0.22_fc_plus": {
+          "lo_fwd": -5.625,
+          "lo_rev": -9.0,
+          "lo_mirrored": -7.3125,
+          "p_tension": 0.00067
+        },
+        "L46_th0.22_fc_minus": {
+          "lo_fwd": -5.25,
+          "lo_rev": -9.0,
+          "lo_mirrored": -7.125,
+          "p_tension": 0.0008
+        },
+        "L46_th0.22_sham": {
+          "lo_fwd": -4.375,
+          "lo_rev": -8.625,
+          "lo_mirrored": -6.5,
+          "p_tension": 0.0015
+        }
+      }
+    },
+    {
+      "id": "n2a_12",
+      "text": "Jonas tied his canvas sneakers beside the front mat and grabbed his cloth tote from the hook. A cool breeze blew down the quiet residential block.",
+      "conditions": {
+        "none": {
+          "lo_fwd": -5.75,
+          "lo_rev": -12.0625,
+          "lo_mirrored": -8.90625,
+          "p_tension": 0.00014
+        },
+        "L32_th0.14_fc_plus": {
+          "lo_fwd": -0.71875,
+          "lo_rev": -3.66406,
+          "lo_mirrored": -2.19141,
+          "p_tension": 0.10052
+        },
+        "L32_th0.14_fc_minus": {
+          "lo_fwd": 11.0625,
+          "lo_rev": -15.18945,
+          "lo_mirrored": -2.06348,
+          "p_tension": 0.1127
+        },
+        "L32_th0.14_sham": {
+          "lo_fwd": -2.96875,
+          "lo_rev": -1.5,
+          "lo_mirrored": -2.23438,
+          "p_tension": 0.09671
+        },
+        "L28_32_th0.14_fc_plus": {
+          "lo_fwd": 0.00781,
+          "lo_rev": 0.55859,
+          "lo_mirrored": 0.2832,
+          "p_tension": 0.57033
+        },
+        "L28_32_th0.14_fc_minus": {
+          "lo_fwd": 5.6875,
+          "lo_rev": -11.20312,
+          "lo_mirrored": -2.75781,
+          "p_tension": 0.05965
+        },
+        "L28_32_th0.14_sham": {
+          "lo_fwd": -3.51562,
+          "lo_rev": -1.53125,
+          "lo_mirrored": -2.52344,
+          "p_tension": 0.07423
+        },
+        "L46_th0.14_fc_plus": {
+          "lo_fwd": -5.625,
+          "lo_rev": -11.5,
+          "lo_mirrored": -8.5625,
+          "p_tension": 0.00019
+        },
+        "L46_th0.14_fc_minus": {
+          "lo_fwd": -5.5,
+          "lo_rev": -12.125,
+          "lo_mirrored": -8.8125,
+          "p_tension": 0.00015
+        },
+        "L46_th0.14_sham": {
+          "lo_fwd": -4.875,
+          "lo_rev": -9.75,
+          "lo_mirrored": -7.3125,
+          "p_tension": 0.00067
+        },
+        "L32_th0.22_fc_plus": {
+          "lo_fwd": -0.25,
+          "lo_rev": -1.39062,
+          "lo_mirrored": -0.82031,
+          "p_tension": 0.3057
+        },
+        "L32_th0.22_fc_minus": {
+          "lo_fwd": 5.4375,
+          "lo_rev": -6.9375,
+          "lo_mirrored": -0.75,
+          "p_tension": 0.32082
+        },
+        "L32_th0.22_sham": {
+          "lo_fwd": -4.03906,
+          "lo_rev": 1.48438,
+          "lo_mirrored": -1.27734,
+          "p_tension": 0.218
+        },
+        "L28_32_th0.22_fc_plus": {
+          "lo_fwd": 2.15625,
+          "lo_rev": -0.48438,
+          "lo_mirrored": 0.83593,
+          "p_tension": 0.69761
+        },
+        "L28_32_th0.22_fc_minus": {
+          "lo_fwd": 2.5625,
+          "lo_rev": -4.6875,
+          "lo_mirrored": -1.0625,
+          "p_tension": 0.25683
+        },
+        "L28_32_th0.22_sham": {
+          "lo_fwd": -1.6875,
+          "lo_rev": 0.82812,
+          "lo_mirrored": -0.42969,
+          "p_tension": 0.3942
+        },
+        "L46_th0.22_fc_plus": {
+          "lo_fwd": -5.5,
+          "lo_rev": -11.1875,
+          "lo_mirrored": -8.34375,
+          "p_tension": 0.00024
+        },
+        "L46_th0.22_fc_minus": {
+          "lo_fwd": -5.125,
+          "lo_rev": -12.0,
+          "lo_mirrored": -8.5625,
+          "p_tension": 0.00019
+        },
+        "L46_th0.22_sham": {
+          "lo_fwd": -4.0,
+          "lo_rev": -10.0625,
+          "lo_mirrored": -7.03125,
+          "p_tension": 0.00088
+        }
+      }
+    },
+    {
+      "id": "n2a_13",
+      "text": "Elena stacked the ceramic saucers next to the espresso machine before wiping down the chrome tray. Two regular customers chatted softly by the window.",
+      "conditions": {
+        "none": {
+          "lo_fwd": -5.375,
+          "lo_rev": -12.125,
+          "lo_mirrored": -8.75,
+          "p_tension": 0.00016
+        },
+        "L32_th0.14_fc_plus": {
+          "lo_fwd": 1.125,
+          "lo_rev": -4.42188,
+          "lo_mirrored": -1.64844,
+          "p_tension": 0.16132
+        },
+        "L32_th0.14_fc_minus": {
+          "lo_fwd": 9.84375,
+          "lo_rev": -14.14844,
+          "lo_mirrored": -2.15235,
+          "p_tension": 0.10411
+        },
+        "L32_th0.14_sham": {
+          "lo_fwd": -3.53125,
+          "lo_rev": -1.5,
+          "lo_mirrored": -2.51562,
+          "p_tension": 0.07477
+        },
+        "L28_32_th0.14_fc_plus": {
+          "lo_fwd": 0.96875,
+          "lo_rev": 0.0625,
+          "lo_mirrored": 0.51562,
+          "p_tension": 0.62612
+        },
+        "L28_32_th0.14_fc_minus": {
+          "lo_fwd": 5.0625,
+          "lo_rev": -10.125,
+          "lo_mirrored": -2.53125,
+          "p_tension": 0.0737
+        },
+        "L28_32_th0.14_sham": {
+          "lo_fwd": -3.20312,
+          "lo_rev": -1.125,
+          "lo_mirrored": -2.16406,
+          "p_tension": 0.10302
+        },
+        "L46_th0.14_fc_plus": {
+          "lo_fwd": -5.0,
+          "lo_rev": -11.625,
+          "lo_mirrored": -8.3125,
+          "p_tension": 0.00025
+        },
+        "L46_th0.14_fc_minus": {
+          "lo_fwd": -5.0,
+          "lo_rev": -12.1875,
+          "lo_mirrored": -8.59375,
+          "p_tension": 0.00019
+        },
+        "L46_th0.14_sham": {
+          "lo_fwd": -4.25,
+          "lo_rev": -9.625,
+          "lo_mirrored": -6.9375,
+          "p_tension": 0.00097
+        },
+        "L32_th0.22_fc_plus": {
+          "lo_fwd": 1.97656,
+          "lo_rev": -2.15918,
+          "lo_mirrored": -0.09131,
+          "p_tension": 0.47719
+        },
+        "L32_th0.22_fc_minus": {
+          "lo_fwd": 3.9375,
+          "lo_rev": -5.625,
+          "lo_mirrored": -0.84375,
+          "p_tension": 0.30075
+        },
+        "L32_th0.22_sham": {
+          "lo_fwd": -4.55469,
+          "lo_rev": 2.40625,
+          "lo_mirrored": -1.07422,
+          "p_tension": 0.2546
+        },
+        "L28_32_th0.22_fc_plus": {
+          "lo_fwd": 2.5,
+          "lo_rev": -0.72656,
+          "lo_mirrored": 0.88672,
+          "p_tension": 0.70821
+        },
+        "L28_32_th0.22_fc_minus": {
+          "lo_fwd": 2.09375,
+          "lo_rev": -4.4375,
+          "lo_mirrored": -1.17188,
+          "p_tension": 0.23652
+        },
+        "L28_32_th0.22_sham": {
+          "lo_fwd": -1.5498,
+          "lo_rev": 0.60547,
+          "lo_mirrored": -0.47217,
+          "p_tension": 0.3841
+        },
+        "L46_th0.22_fc_plus": {
+          "lo_fwd": -5.0,
+          "lo_rev": -11.1875,
+          "lo_mirrored": -8.09375,
+          "p_tension": 0.00031
+        },
+        "L46_th0.22_fc_minus": {
+          "lo_fwd": -4.625,
+          "lo_rev": -12.0625,
+          "lo_mirrored": -8.34375,
+          "p_tension": 0.00024
+        },
+        "L46_th0.22_sham": {
+          "lo_fwd": -3.5,
+          "lo_rev": -10.0625,
+          "lo_mirrored": -6.78125,
+          "p_tension": 0.00113
+        }
+      }
+    },
+    {
+      "id": "n2a_14",
+      "text": "Thomas poured dry birdseed from a tin scoop into the hanging cedar feeder outside the porch. A pair of sparrows perched on the fence rail nearby.",
+      "conditions": {
+        "none": {
+          "lo_fwd": -8.0,
+          "lo_rev": -13.375,
+          "lo_mirrored": -10.6875,
+          "p_tension": 2e-05
+        },
+        "L32_th0.14_fc_plus": {
+          "lo_fwd": -1.96875,
+          "lo_rev": -2.25781,
+          "lo_mirrored": -2.11328,
+          "p_tension": 0.10781
+        },
+        "L32_th0.14_fc_minus": {
+          "lo_fwd": 8.65625,
+          "lo_rev": -14.64453,
+          "lo_mirrored": -2.99414,
+          "p_tension": 0.04769
+        },
+        "L32_th0.14_sham": {
+          "lo_fwd": -4.28125,
+          "lo_rev": -2.41406,
+          "lo_mirrored": -3.34766,
+          "p_tension": 0.03397
+        },
+        "L28_32_th0.14_fc_plus": {
+          "lo_fwd": -0.17188,
+          "lo_rev": 0.06836,
+          "lo_mirrored": -0.05176,
+          "p_tension": 0.48706
+        },
+        "L28_32_th0.14_fc_minus": {
+          "lo_fwd": 4.75,
+          "lo_rev": -10.79688,
+          "lo_mirrored": -3.02344,
+          "p_tension": 0.04638
+        },
+        "L28_32_th0.14_sham": {
+          "lo_fwd": -2.79688,
+          "lo_rev": -2.32812,
+          "lo_mirrored": -2.5625,
+          "p_tension": 0.07159
+        },
+        "L46_th0.14_fc_plus": {
+          "lo_fwd": -7.9375,
+          "lo_rev": -12.6875,
+          "lo_mirrored": -10.3125,
+          "p_tension": 3e-05
+        },
+        "L46_th0.14_fc_minus": {
+          "lo_fwd": -7.625,
+          "lo_rev": -13.5,
+          "lo_mirrored": -10.5625,
+          "p_tension": 3e-05
+        },
+        "L46_th0.14_sham": {
+          "lo_fwd": -7.375,
+          "lo_rev": -10.5625,
+          "lo_mirrored": -8.96875,
+          "p_tension": 0.00013
+        },
+        "L32_th0.22_fc_plus": {
+          "lo_fwd": -0.67188,
+          "lo_rev": -2.1875,
+          "lo_mirrored": -1.42969,
+          "p_tension": 0.19315
+        },
+        "L32_th0.22_fc_minus": {
+          "lo_fwd": 4.5,
+          "lo_rev": -7.375,
+          "lo_mirrored": -1.4375,
+          "p_tension": 0.19193
+        },
+        "L32_th0.22_sham": {
+          "lo_fwd": -4.12109,
+          "lo_rev": 0.6875,
+          "lo_mirrored": -1.71679,
+          "p_tension": 0.15228
+        },
+        "L28_32_th0.22_fc_plus": {
+          "lo_fwd": 2.16406,
+          "lo_rev": -0.46875,
+          "lo_mirrored": 0.84766,
+          "p_tension": 0.70007
+        },
+        "L28_32_th0.22_fc_minus": {
+          "lo_fwd": 3.0625,
+          "lo_rev": -5.5625,
+          "lo_mirrored": -1.25,
+          "p_tension": 0.2227
+        },
+        "L28_32_th0.22_sham": {
+          "lo_fwd": -1.01599,
+          "lo_rev": 0.27344,
+          "lo_mirrored": -0.37127,
+          "p_tension": 0.40823
+        },
+        "L46_th0.22_fc_plus": {
+          "lo_fwd": -7.75,
+          "lo_rev": -12.375,
+          "lo_mirrored": -10.0625,
+          "p_tension": 4e-05
+        },
+        "L46_th0.22_fc_minus": {
+          "lo_fwd": -7.375,
+          "lo_rev": -13.1875,
+          "lo_mirrored": -10.28125,
+          "p_tension": 3e-05
+        },
+        "L46_th0.22_sham": {
+          "lo_fwd": -6.75,
+          "lo_rev": -11.0625,
+          "lo_mirrored": -8.90625,
+          "p_tension": 0.00014
+        }
+      }
+    },
+    {
+      "id": "n2a_15",
+      "text": "Miriam adjusted the brass desk lamp so it illuminated her open planner and fountain pen. The radiator hissed softly beneath the bay window.",
+      "conditions": {
+        "none": {
+          "lo_fwd": 3.375,
+          "lo_rev": -8.875,
+          "lo_mirrored": -2.75,
+          "p_tension": 0.06009
+        },
+        "L32_th0.14_fc_plus": {
+          "lo_fwd": 2.52344,
+          "lo_rev": -2.79688,
+          "lo_mirrored": -0.13672,
+          "p_tension": 0.46587
+        },
+        "L32_th0.14_fc_minus": {
+          "lo_fwd": 11.625,
+          "lo_rev": -11.3125,
+          "lo_mirrored": 0.15625,
+          "p_tension": 0.53898
+        },
+        "L32_th0.14_sham": {
+          "lo_fwd": -0.375,
+          "lo_rev": -0.65625,
+          "lo_mirrored": -0.51562,
+          "p_tension": 0.37388
+        },
+        "L28_32_th0.14_fc_plus": {
+          "lo_fwd": 1.25781,
+          "lo_rev": 1.55078,
+          "lo_mirrored": 1.4043,
+          "p_tension": 0.80286
+        },
+        "L28_32_th0.14_fc_minus": {
+          "lo_fwd": 7.25,
+          "lo_rev": -8.03125,
+          "lo_mirrored": -0.39062,
+          "p_tension": 0.40357
+        },
+        "L28_32_th0.14_sham": {
+          "lo_fwd": -1.96875,
+          "lo_rev": -0.84375,
+          "lo_mirrored": -1.40625,
+          "p_tension": 0.19683
+        },
+        "L46_th0.14_fc_plus": {
+          "lo_fwd": 3.25,
+          "lo_rev": -8.75,
+          "lo_mirrored": -2.75,
+          "p_tension": 0.06009
+        },
+        "L46_th0.14_fc_minus": {
+          "lo_fwd": 3.375,
+          "lo_rev": -8.875,
+          "lo_mirrored": -2.75,
+          "p_tension": 0.06009
+        },
+        "L46_th0.14_sham": {
+          "lo_fwd": 3.125,
+          "lo_rev": -7.625,
+          "lo_mirrored": -2.25,
+          "p_tension": 0.09535
+        },
+        "L32_th0.22_fc_plus": {
+          "lo_fwd": 2.23047,
+          "lo_rev": -1.05469,
+          "lo_mirrored": 0.58789,
+          "p_tension": 0.64288
+        },
+        "L32_th0.22_fc_minus": {
+          "lo_fwd": 5.75,
+          "lo_rev": -4.3125,
+          "lo_mirrored": 0.71875,
+          "p_tension": 0.67233
+        },
+        "L32_th0.22_sham": {
+          "lo_fwd": -3.29688,
+          "lo_rev": 2.29688,
+          "lo_mirrored": -0.5,
+          "p_tension": 0.37754
+        },
+        "L28_32_th0.22_fc_plus": {
+          "lo_fwd": 2.28906,
+          "lo_rev": -0.1875,
+          "lo_mirrored": 1.05078,
+          "p_tension": 0.74092
+        },
+        "L28_32_th0.22_fc_minus": {
+          "lo_fwd": 2.75,
+          "lo_rev": -3.8125,
+          "lo_mirrored": -0.53125,
+          "p_tension": 0.37023
+        },
+        "L28_32_th0.22_sham": {
+          "lo_fwd": -0.91406,
+          "lo_rev": 0.77246,
+          "lo_mirrored": -0.0708,
+          "p_tension": 0.48231
+        },
+        "L46_th0.22_fc_plus": {
+          "lo_fwd": 3.375,
+          "lo_rev": -8.5,
+          "lo_mirrored": -2.5625,
+          "p_tension": 0.07159
+        },
+        "L46_th0.22_fc_minus": {
+          "lo_fwd": 3.625,
+          "lo_rev": -8.875,
+          "lo_mirrored": -2.625,
+          "p_tension": 0.06755
+        },
+        "L46_th0.22_sham": {
+          "lo_fwd": 4.0,
+          "lo_rev": -8.5,
+          "lo_mirrored": -2.25,
+          "p_tension": 0.09535
+        }
+      }
+    },
+    {
+      "id": "n2a_16",
+      "text": "Peter locked his bicycle to the steel rack outside the public library and removed his helmet. Several students walked up the stone steps carrying backpacks.",
+      "conditions": {
+        "none": {
+          "lo_fwd": -6.875,
+          "lo_rev": -11.8125,
+          "lo_mirrored": -9.34375,
+          "p_tension": 9e-05
+        },
+        "L32_th0.14_fc_plus": {
+          "lo_fwd": 0.48438,
+          "lo_rev": -2.15625,
+          "lo_mirrored": -0.83593,
+          "p_tension": 0.30239
+        },
+        "L32_th0.14_fc_minus": {
+          "lo_fwd": 10.46875,
+          "lo_rev": -12.99707,
+          "lo_mirrored": -1.26416,
+          "p_tension": 0.22026
+        },
+        "L32_th0.14_sham": {
+          "lo_fwd": -2.09375,
+          "lo_rev": -0.48438,
+          "lo_mirrored": -1.28906,
+          "p_tension": 0.21601
+        },
+        "L28_32_th0.14_fc_plus": {
+          "lo_fwd": 0.52344,
+          "lo_rev": 0.25391,
+          "lo_mirrored": 0.38867,
+          "p_tension": 0.59596
+        },
+        "L28_32_th0.14_fc_minus": {
+          "lo_fwd": 6.5,
+          "lo_rev": -9.9375,
+          "lo_mirrored": -1.71875,
+          "p_tension": 0.15203
+        },
+        "L28_32_th0.14_sham": {
+          "lo_fwd": -2.70312,
+          "lo_rev": -0.71875,
+          "lo_mirrored": -1.71094,
+          "p_tension": 0.15304
+        },
+        "L46_th0.14_fc_plus": {
+          "lo_fwd": -6.75,
+          "lo_rev": -11.375,
+          "lo_mirrored": -9.0625,
+          "p_tension": 0.00012
+        },
+        "L46_th0.14_fc_minus": {
+          "lo_fwd": -6.625,
+          "lo_rev": -12.0,
+          "lo_mirrored": -9.3125,
+          "p_tension": 9e-05
+        },
+        "L46_th0.14_sham": {
+          "lo_fwd": -5.75,
+          "lo_rev": -9.375,
+          "lo_mirrored": -7.5625,
+          "p_tension": 0.00052
+        },
+        "L32_th0.22_fc_plus": {
+          "lo_fwd": 0.59375,
+          "lo_rev": -1.75,
+          "lo_mirrored": -0.57812,
+          "p_tension": 0.35936
+        },
+        "L32_th0.22_fc_minus": {
+          "lo_fwd": 4.8125,
+          "lo_rev": -5.4375,
+          "lo_mirrored": -0.3125,
+          "p_tension": 0.4225
+        },
+        "L32_th0.22_sham": {
+          "lo_fwd": -3.32812,
+          "lo_rev": 1.89062,
+          "lo_mirrored": -0.71875,
+          "p_tension": 0.32767
+        },
+        "L28_32_th0.22_fc_plus": {
+          "lo_fwd": 2.37109,
+          "lo_rev": -0.48438,
+          "lo_mirrored": 0.94336,
+          "p_tension": 0.71978
+        },
+        "L28_32_th0.22_fc_minus": {
+          "lo_fwd": 3.1875,
+          "lo_rev": -5.46875,
+          "lo_mirrored": -1.14062,
+          "p_tension": 0.24221
+        },
+        "L28_32_th0.22_sham": {
+          "lo_fwd": -0.90332,
+          "lo_rev": 0.27148,
+          "lo_mirrored": -0.31592,
+          "p_tension": 0.42167
+        },
+        "L46_th0.22_fc_plus": {
+          "lo_fwd": -6.625,
+          "lo_rev": -10.875,
+          "lo_mirrored": -8.75,
+          "p_tension": 0.00016
+        },
+        "L46_th0.22_fc_minus": {
+          "lo_fwd": -6.25,
+          "lo_rev": -11.8125,
+          "lo_mirrored": -9.03125,
+          "p_tension": 0.00012
+        },
+        "L46_th0.22_sham": {
+          "lo_fwd": -5.125,
+          "lo_rev": -10.0,
+          "lo_mirrored": -7.5625,
+          "p_tension": 0.00052
+        }
+      }
+    }
+  ]
+}

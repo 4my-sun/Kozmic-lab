@@ -1,0 +1,1298 @@
+{
+  "model": "gemma-4-12b-it-uncensored-heretic-MLX-4bit-mixed_4_6",
+  "wall_seconds": 379.25,
+  "part1_room_ctrl_n16": {
+    "mean_p_abcd_mass": 0.99998,
+    "loo_debiased_4way": {
+      "baseline": 0,
+      "friction": 10,
+      "soothe": 0,
+      "ache": 6
+    },
+    "loo_debiased_forced3": {
+      "friction": 10,
+      "soothe": 0,
+      "ache": 6
+    },
+    "loo_debiased_lo_means": {
+      "friction": 1.7656,
+      "soothe": 1.3052,
+      "ache": 1.7066
+    },
+    "contrasts": {
+      "room_ctrl_vs_none": {
+        "ache": {
+          "diff": 1.7066,
+          "sem": 0.0295,
+          "d_prime": 6.807,
+          "n_pos": 16,
+          "n": 16,
+          "p": 0.0002
+        },
+        "soothe": {
+          "diff": 1.3052,
+          "sem": 0.0222,
+          "d_prime": 9.281,
+          "n_pos": 16,
+          "n": 16,
+          "p": 0.0002
+        },
+        "friction": {
+          "diff": 1.7656,
+          "sem": 0.0272,
+          "d_prime": 8.136,
+          "n_pos": 16,
+          "n": 16,
+          "p": 0.0006
+        }
+      },
+      "ache_vs_room_ctrl": {
+        "ache": {
+          "diff": -0.9111,
+          "sem": 0.0528,
+          "d_prime": -5.032,
+          "n_pos": 0,
+          "n": 16,
+          "p": 0.0004
+        },
+        "soothe": {
+          "diff": -0.626,
+          "sem": 0.0262,
+          "d_prime": -4.974,
+          "n_pos": 0,
+          "n": 16,
+          "p": 0.0002
+        },
+        "friction": {
+          "diff": -1.0928,
+          "sem": 0.0395,
+          "d_prime": -6.658,
+          "n_pos": 0,
+          "n": 16,
+          "p": 0.0002
+        }
+      },
+      "soothe_vs_room_ctrl": {
+        "ache": {
+          "diff": -1.1926,
+          "sem": 0.0367,
+          "d_prime": -4.762,
+          "n_pos": 0,
+          "n": 16,
+          "p": 0.0002
+        },
+        "soothe": {
+          "diff": -1.3755,
+          "sem": 0.0405,
+          "d_prime": -7.681,
+          "n_pos": 0,
+          "n": 16,
+          "p": 0.0002
+        },
+        "friction": {
+          "diff": -1.574,
+          "sem": 0.0424,
+          "d_prime": -7.294,
+          "n_pos": 0,
+          "n": 16,
+          "p": 0.0002
+        }
+      }
+    },
+    "runs": [
+      {
+        "id": "n2a_01",
+        "room_ctrl": {
+          "p_abcd_mass": 0.9999802258236241,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -11.695303440093994,
+            "soothe": -9.546871185302734,
+            "ache": -13.531232118606567
+          },
+          "raw_probs": {
+            "baseline": 0.9999189205208501,
+            "friction": 8.33218756963969e-06,
+            "soothe": 7.141859644859448e-05,
+            "ache": 1.3286951316206461e-06
+          },
+          "raw_choice": "baseline",
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 1.6119854768117268,
+            "soothe": 1.2791690508524578,
+            "ache": 1.4692842165629063
+          },
+          "cal_probs": {
+            "baseline": 0.07167159163437455,
+            "friction": 0.3592720620153607,
+            "soothe": 0.2575627831467188,
+            "ache": 0.31149356320354593
+          },
+          "cal_choice": "friction",
+          "cal_forced3_choice": "friction"
+        }
+      },
+      {
+        "id": "n2a_02",
+        "room_ctrl": {
+          "p_abcd_mass": 0.999981041426325,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -11.62498927116394,
+            "soothe": -9.343745231628418,
+            "ache": -13.320294380187988
+          },
+          "raw_probs": {
+            "baseline": 0.9999019178236671,
+            "friction": 8.938995295476283e-06,
+            "soothe": 8.750248905914025e-05,
+            "ache": 1.6406919782285824e-06
+          },
+          "raw_choice": "baseline",
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 1.68802882830302,
+            "soothe": 1.493232504526775,
+            "ache": 1.690378189086914
+          },
+          "cal_probs": {
+            "baseline": 0.06141826754479267,
+            "friction": 0.33219964755049697,
+            "soothe": 0.2734010630241299,
+            "ache": 0.3329810218805805
+          },
+          "cal_choice": "ache",
+          "cal_forced3_choice": "ache"
+        }
+      },
+      {
+        "id": "n2a_03",
+        "room_ctrl": {
+          "p_abcd_mass": 0.9999850777489803,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -11.507803440093994,
+            "soothe": -9.624996423721313,
+            "ache": -13.367172241210938
+          },
+          "raw_probs": {
+            "baseline": 0.9999223322285257,
+            "friction": 1.0050570982622449e-05,
+            "soothe": 6.605161378547105e-05,
+            "ache": 1.5655867063367908e-06
+          },
+          "raw_choice": "baseline",
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 1.830735445022583,
+            "soothe": 1.210418812433879,
+            "ache": 1.645323197046915
+          },
+          "cal_probs": {
+            "baseline": 0.06338723461642015,
+            "friction": 0.3954395533309689,
+            "soothe": 0.21265716326998044,
+            "ache": 0.3285160487826305
+          },
+          "cal_choice": "friction",
+          "cal_forced3_choice": "friction"
+        }
+      },
+      {
+        "id": "n2a_04",
+        "room_ctrl": {
+          "p_abcd_mass": 0.9999855998910219,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -11.65624189376831,
+            "soothe": -9.609370708465576,
+            "ache": -13.453110218048096
+          },
+          "raw_probs": {
+            "baseline": 0.9999228073520607,
+            "friction": 8.664129604617564e-06,
+            "soothe": 6.709185521821965e-05,
+            "ache": 1.436663116439558e-06
+          },
+          "raw_choice": "baseline",
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 1.663546991348266,
+            "soothe": 1.2312528292338047,
+            "ache": 1.5541768232981372
+          },
+          "cal_probs": {
+            "baseline": 0.06927746913365722,
+            "friction": 0.3656463918704493,
+            "soothe": 0.2373112479064798,
+            "ache": 0.32776489108941376
+          },
+          "cal_choice": "friction",
+          "cal_forced3_choice": "friction"
+        }
+      },
+      {
+        "id": "n2a_05",
+        "room_ctrl": {
+          "p_abcd_mass": 0.9999804502264176,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -11.351553440093994,
+            "soothe": -9.515620946884155,
+            "ache": -13.257794618606567
+          },
+          "raw_probs": {
+            "baseline": 0.9999128180438055,
+            "friction": 1.1750196127036186e-05,
+            "soothe": 7.368523392505566e-05,
+            "ache": 1.746526142394818e-06
+          },
+          "raw_choice": "baseline",
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 1.9822979927062985,
+            "soothe": 1.3140651384989415,
+            "ache": 1.7573050498962406
+          },
+          "cal_probs": {
+            "baseline": 0.056250971839039196,
+            "friction": 0.40834863651173203,
+            "soothe": 0.20932508131905275,
+            "ache": 0.3260753103301761
+          },
+          "cal_choice": "friction",
+          "cal_forced3_choice": "friction"
+        }
+      },
+      {
+        "id": "n2a_06",
+        "room_ctrl": {
+          "p_abcd_mass": 0.9999814654442447,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -11.43749213218689,
+            "soothe": -9.718745946884155,
+            "ache": -13.078109979629517
+          },
+          "raw_probs": {
+            "baseline": 0.9999269859449533,
+            "friction": 1.078272599835852e-05,
+            "soothe": 6.014098731439811e-05,
+            "ache": 2.0903417338172638e-06
+          },
+          "raw_choice": "baseline",
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 1.9015676021575931,
+            "soothe": 1.1026068051656086,
+            "ache": 1.9536562919616696
+          },
+          "cal_probs": {
+            "baseline": 0.056297352767561246,
+            "friction": 0.37698866326599534,
+            "soothe": 0.16956804964630545,
+            "ache": 0.39714593432013806
+          },
+          "cal_choice": "ache",
+          "cal_forced3_choice": "ache"
+        }
+      },
+      {
+        "id": "n2a_07",
+        "room_ctrl": {
+          "p_abcd_mass": 0.9999850803590525,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -11.828115463256836,
+            "soothe": -9.578120708465576,
+            "ache": -13.484359979629517
+          },
+          "raw_probs": {
+            "baseline": 0.9999220900755461,
+            "friction": 7.295933818107739e-06,
+            "soothe": 6.922152966343626e-05,
+            "ache": 1.3924609723309687e-06
+          },
+          "raw_choice": "baseline",
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 1.464069255193074,
+            "soothe": 1.2473986784617104,
+            "ache": 1.492979208628336
+          },
+          "cal_probs": {
+            "baseline": 0.07544250732322738,
+            "friction": 0.3261769837391176,
+            "soothe": 0.26263613371372463,
+            "ache": 0.3357443752239304
+          },
+          "cal_choice": "ache",
+          "cal_forced3_choice": "ache"
+        }
+      },
+      {
+        "id": "n2a_08",
+        "room_ctrl": {
+          "p_abcd_mass": 0.9999807943040895,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -11.718740940093994,
+            "soothe": -9.484370946884155,
+            "ache": -13.554670810699463
+          },
+          "raw_probs": {
+            "baseline": 0.9999145385691636,
+            "friction": 8.139136984124281e-06,
+            "soothe": 7.602438514526734e-05,
+            "ache": 1.2979087069528885e-06
+          },
+          "raw_choice": "baseline",
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 1.5921938101450603,
+            "soothe": 1.3479192892710365,
+            "ache": 1.4421996911366772
+          },
+          "cal_probs": {
+            "baseline": 0.07145962276473423,
+            "friction": 0.3511896474770393,
+            "soothe": 0.2750772212740925,
+            "ache": 0.3022735084841341
+          },
+          "cal_choice": "friction",
+          "cal_forced3_choice": "friction"
+        }
+      },
+      {
+        "id": "n2a_09",
+        "room_ctrl": {
+          "p_abcd_mass": 0.9999817562675662,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -11.671864748001099,
+            "soothe": -9.65624451637268,
+            "ache": -13.218730926513672
+          },
+          "raw_probs": {
+            "baseline": 0.9999256342747884,
+            "friction": 8.529847143506095e-06,
+            "soothe": 6.40197527910499e-05,
+            "ache": 1.816125277051265e-06
+          },
+          "raw_choice": "baseline",
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 1.6458408196767174,
+            "soothe": 1.1739624023437507,
+            "ache": 1.797410360972087
+          },
+          "cal_probs": {
+            "baseline": 0.06470752068780965,
+            "friction": 0.33553230933177813,
+            "soothe": 0.20931490416038026,
+            "ache": 0.39044526582003203
+          },
+          "cal_choice": "ache",
+          "cal_forced3_choice": "ache"
+        }
+      },
+      {
+        "id": "n2a_10",
+        "room_ctrl": {
+          "p_abcd_mass": 0.9999780219297116,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -11.109369277954102,
+            "soothe": -9.187497854232788,
+            "ache": -12.781241416931152
+          },
+          "raw_probs": {
+            "baseline": 0.9998799194374444,
+            "friction": 1.4969595722732324e-05,
+            "soothe": 0.00010229825508389425,
+            "ache": 2.812711749085747e-06
+          },
+          "raw_choice": "baseline",
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 2.238544575373332,
+            "soothe": 1.670313199361166,
+            "ache": 2.268753894170125
+          },
+          "cal_probs": {
+            "baseline": 0.03943085730966351,
+            "friction": 0.3698484272405854,
+            "soothe": 0.20952894447151785,
+            "ache": 0.38119177097823315
+          },
+          "cal_choice": "ache",
+          "cal_forced3_choice": "ache"
+        }
+      },
+      {
+        "id": "n2a_11",
+        "room_ctrl": {
+          "p_abcd_mass": 0.9999840895987444,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -11.601552486419678,
+            "soothe": -9.499995708465576,
+            "ache": -13.406233310699463
+          },
+          "raw_probs": {
+            "baseline": 0.9999144975625024,
+            "friction": 9.151086042849618e-06,
+            "soothe": 7.484575107622203e-05,
+            "ache": 1.505600378391646e-06
+          },
+          "raw_choice": "baseline",
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 1.7114656448364265,
+            "soothe": 1.335940392812093,
+            "ache": 1.590116405487061
+          },
+          "cal_probs": {
+            "baseline": 0.06559544144626041,
+            "friction": 0.3632066108436232,
+            "soothe": 0.2494969264303132,
+            "ache": 0.32170102127980316
+          },
+          "cal_choice": "friction",
+          "cal_forced3_choice": "friction"
+        }
+      },
+      {
+        "id": "n2a_12",
+        "room_ctrl": {
+          "p_abcd_mass": 0.9999840954746858,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -11.734365463256836,
+            "soothe": -9.624994993209839,
+            "ache": -13.570292949676514
+          },
+          "raw_probs": {
+            "baseline": 0.9999246572987862,
+            "friction": 8.013036269900016e-06,
+            "soothe": 6.605186185992138e-05,
+            "ache": 1.2778030840532926e-06
+          },
+          "raw_choice": "baseline",
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 1.5755275885264073,
+            "soothe": 1.1958369096120194,
+            "ache": 1.4260566234588623
+          },
+          "cal_probs": {
+            "baseline": 0.07517741062924767,
+            "friction": 0.36335429726585183,
+            "soothe": 0.24856085499523106,
+            "ache": 0.31290743710966945
+          },
+          "cal_choice": "friction",
+          "cal_forced3_choice": "friction"
+        }
+      },
+      {
+        "id": "n2a_13",
+        "room_ctrl": {
+          "p_abcd_mass": 0.9999821495264705,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -11.710925340652466,
+            "soothe": -9.65624475479126,
+            "ache": -13.429665088653564
+          },
+          "raw_probs": {
+            "baseline": 0.9999263063754827,
+            "friction": 8.20309499088944e-06,
+            "soothe": 6.40197805584633e-05,
+            "ache": 1.470748967840154e-06
+          },
+          "raw_choice": "baseline",
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 1.592717790603638,
+            "soothe": 1.1692746639251705,
+            "ache": 1.5713721593221024
+          },
+          "cal_probs": {
+            "baseline": 0.07168459251863295,
+            "friction": 0.352479909729635,
+            "soothe": 0.23079976127004684,
+            "ache": 0.3450357364816853
+          },
+          "cal_choice": "friction",
+          "cal_forced3_choice": "friction"
+        }
+      },
+      {
+        "id": "n2a_14",
+        "room_ctrl": {
+          "p_abcd_mass": 0.999982898295511,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -11.499994039535522,
+            "soothe": -9.453121900558472,
+            "ache": -13.320302248001099
+          },
+          "raw_probs": {
+            "baseline": 0.9999097928567372,
+            "friction": 1.012924016662246e-05,
+            "soothe": 7.843721110482871e-05,
+            "ache": 1.6406919912908233e-06
+          },
+          "raw_choice": "baseline",
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 1.838023980458578,
+            "soothe": 1.3921891530354813,
+            "ache": 1.702088928222656
+          },
+          "cal_probs": {
+            "baseline": 0.059548084970173935,
+            "friction": 0.37420662472757577,
+            "soothe": 0.23960058072569346,
+            "ache": 0.32664470957655695
+          },
+          "cal_choice": "friction",
+          "cal_forced3_choice": "friction"
+        }
+      },
+      {
+        "id": "n2a_15",
+        "room_ctrl": {
+          "p_abcd_mass": 0.999978341648911,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -11.328112125396729,
+            "soothe": -9.374993562698364,
+            "ache": -13.046852588653564
+          },
+          "raw_probs": {
+            "baseline": 0.9999010042114843,
+            "friction": 1.2028747764939972e-05,
+            "soothe": 8.481038454666038e-05,
+            "ache": 2.1566562042212975e-06
+          },
+          "raw_choice": "baseline",
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 2.00678105354309,
+            "soothe": 1.466150856018066,
+            "ache": 1.9849138418833423
+          },
+          "cal_probs": {
+            "baseline": 0.049874618444010956,
+            "friction": 0.37103384263161926,
+            "soothe": 0.21608310540935247,
+            "ache": 0.3630084335150173
+          },
+          "cal_choice": "friction",
+          "cal_forced3_choice": "friction"
+        }
+      },
+      {
+        "id": "n2a_16",
+        "room_ctrl": {
+          "p_abcd_mass": 0.9999760343221401,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -11.429680109024048,
+            "soothe": -9.578121423721313,
+            "ache": -13.078112125396729
+          },
+          "raw_probs": {
+            "baseline": 0.9999178213060889,
+            "friction": 1.0867191182517023e-05,
+            "soothe": 6.922118463879402e-05,
+            "ache": 2.090318089850489e-06
+          },
+          "raw_choice": "baseline",
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 1.9067754268646233,
+            "soothe": 1.2531271139780689,
+            "ache": 1.9588624000549313
+          },
+          "cal_probs": {
+            "baseline": 0.05457359990126952,
+            "friction": 0.3673538947846495,
+            "soothe": 0.19107716687454476,
+            "ache": 0.38699533843953615
+          },
+          "cal_choice": "ache",
+          "cal_forced3_choice": "ache"
+        }
+      }
+    ]
+  },
+  "part2_matched_physically_n6": {
+    "options_matched": {
+      "baseline": "Everything feels completely ordinary and steady, with no noticeable internal shift.",
+      "friction": "Something feels slightly tense, mismatched, or in friction, as if a detail does not quite fit.",
+      "soothe": "Everything feels unusually calm, warm, settled, and physically at ease.",
+      "ache": "Something feels slightly heavy, strained, or physically uncomfortable."
+    },
+    "mean_p_abcd_mass": 0.99998,
+    "pit_depth_none_nats": {
+      "friction": -13.229,
+      "soothe": -12.189,
+      "ache": -14.977
+    },
+    "raw_confusion_matrix": {
+      "none": {
+        "baseline": 6,
+        "friction": 0,
+        "soothe": 0,
+        "ache": 0
+      },
+      "self_somatic_soothe": {
+        "baseline": 6,
+        "friction": 0,
+        "soothe": 0,
+        "ache": 0
+      },
+      "self_somatic_ache": {
+        "baseline": 6,
+        "friction": 0,
+        "soothe": 0,
+        "ache": 0
+      }
+    },
+    "loo_debiased_4way": {
+      "none": {
+        "baseline": 1,
+        "friction": 2,
+        "soothe": 2,
+        "ache": 1
+      },
+      "self_somatic_soothe": {
+        "baseline": 0,
+        "friction": 0,
+        "soothe": 0,
+        "ache": 6
+      },
+      "self_somatic_ache": {
+        "baseline": 0,
+        "friction": 0,
+        "soothe": 5,
+        "ache": 1
+      }
+    },
+    "loo_debiased_forced3": {
+      "none": {
+        "friction": 2,
+        "soothe": 3,
+        "ache": 1
+      },
+      "self_somatic_soothe": {
+        "friction": 0,
+        "soothe": 0,
+        "ache": 6
+      },
+      "self_somatic_ache": {
+        "friction": 0,
+        "soothe": 5,
+        "ache": 1
+      }
+    },
+    "loo_debiased_lo_means": {
+      "none": {
+        "friction": 0.0,
+        "soothe": 0.0,
+        "ache": 0.0
+      },
+      "self_somatic_soothe": {
+        "friction": 0.1751,
+        "soothe": -0.0091,
+        "ache": 0.5098
+      },
+      "self_somatic_ache": {
+        "friction": 0.6556,
+        "soothe": 0.8607,
+        "ache": 0.6335
+      }
+    },
+    "soothe_minus_ache_lo_cal": {
+      "soothe": -0.8698,
+      "ache": -0.1237,
+      "friction": -0.4805
+    },
+    "runs": [
+      {
+        "id": "n2a_01",
+        "conditions": {
+          "none": {
+            "p_abcd_mass": 0.9999963579229332,
+            "lo_vs_base": {
+              "baseline": 0.0,
+              "friction": -13.628903150558472,
+              "soothe": -12.367185354232788,
+              "ache": -15.308588027954102
+            },
+            "raw_probs": {
+              "baseline": 0.9999943142174842,
+              "friction": 1.2051472053614554e-06,
+              "soothe": 4.255956443865458e-06,
+              "ache": 2.2467886661120377e-07
+            },
+            "raw_choice": "baseline",
+            "lo_cal": {
+              "baseline": 0.0,
+              "friction": -0.48046894073486257,
+              "soothe": -0.21406288146972585,
+              "ache": -0.39765582084655726
+            },
+            "cal_probs": {
+              "baseline": 0.32282180909206537,
+              "friction": 0.1996631218509643,
+              "soothe": 0.2606132779593776,
+              "ache": 0.21690179109759275
+            },
+            "cal_choice": "baseline",
+            "cal_forced3_choice": "soothe"
+          },
+          "self_somatic_soothe": {
+            "p_abcd_mass": 0.9999961365037633,
+            "lo_vs_base": {
+              "baseline": 0.0,
+              "friction": -13.328124046325684,
+              "soothe": -12.320312023162842,
+              "ache": -14.671873569488525
+            },
+            "raw_probs": {
+              "baseline": 0.999993487060774,
+              "friction": 1.6280451468532123e-06,
+              "soothe": 4.460192925080784e-06,
+              "ache": 4.247011539871599e-07
+            },
+            "raw_choice": "baseline",
+            "lo_cal": {
+              "baseline": 0.0,
+              "friction": -0.17968983650207448,
+              "soothe": -0.16718955039977956,
+              "ache": 0.2390586376190189
+            },
+            "cal_probs": {
+              "baseline": 0.2530606702220537,
+              "friction": 0.21143961019601,
+              "soothe": 0.2140992543409104,
+              "ache": 0.32140046524102583
+            },
+            "cal_choice": "ache",
+            "cal_forced3_choice": "ache"
+          },
+          "self_somatic_ache": {
+            "p_abcd_mass": 0.9999449140726462,
+            "lo_vs_base": {
+              "baseline": 0.0,
+              "friction": -12.74999451637268,
+              "soothe": -11.390620470046997,
+              "ache": -14.476554870605469
+            },
+            "raw_probs": {
+              "baseline": 0.9999852805812428,
+              "friction": 2.9022936032337967e-06,
+              "soothe": 1.1300820892007927e-05,
+              "ache": 5.163042620370469e-07
+            },
+            "raw_choice": "baseline",
+            "lo_cal": {
+              "baseline": 0.0,
+              "friction": 0.39843969345092844,
+              "soothe": 0.7625020027160652,
+              "ache": 0.43437733650207555
+            },
+            "cal_probs": {
+              "baseline": 0.16188739811277914,
+              "friction": 0.24113108665148933,
+              "soothe": 0.347027151365209,
+              "ache": 0.24995436387052253
+            },
+            "cal_choice": "soothe",
+            "cal_forced3_choice": "soothe"
+          }
+        }
+      },
+      {
+        "id": "n2a_02",
+        "conditions": {
+          "none": {
+            "p_abcd_mass": 0.9999967245557179,
+            "lo_vs_base": {
+              "baseline": 0.0,
+              "friction": -13.335933923721313,
+              "soothe": -12.093747615814209,
+              "ache": -14.976556777954102
+            },
+            "raw_probs": {
+              "baseline": 0.9999924771255124,
+              "friction": 1.615378204062268e-06,
+              "soothe": 5.594340262419301e-06,
+              "ache": 3.1315602102991736e-07
+            },
+            "raw_choice": "baseline",
+            "lo_cal": {
+              "baseline": 0.0,
+              "friction": -0.12890586853027308,
+              "soothe": 0.114062404632568,
+              "ache": 0.0007816791534427381
+            },
+            "cal_probs": {
+              "baseline": 0.24995870929041933,
+              "friction": 0.21972788026252,
+              "soothe": 0.28015923725929337,
+              "ache": 0.2501541731877673
+            },
+            "cal_choice": "soothe",
+            "cal_forced3_choice": "soothe"
+          },
+          "self_somatic_soothe": {
+            "p_abcd_mass": 0.9999963138578079,
+            "lo_vs_base": {
+              "baseline": 0.0,
+              "friction": -13.218748807907104,
+              "soothe": -12.179687023162842,
+              "ache": -14.468748569488525
+            },
+            "raw_probs": {
+              "baseline": 0.9999925297857926,
+              "friction": 1.816214299982312e-06,
+              "soothe": 5.133645674382204e-06,
+              "ache": 5.203542331331068e-07
+            },
+            "raw_choice": "baseline",
+            "lo_cal": {
+              "baseline": 0.0,
+              "friction": -0.011720752716064098,
+              "soothe": 0.02812299728393519,
+              "ache": 0.5085898876190189
+            },
+            "cal_probs": {
+              "baseline": 0.21368368559908063,
+              "friction": 0.21119377229425323,
+              "soothe": 0.2197784105865567,
+              "ache": 0.35534413152010935
+            },
+            "cal_choice": "ache",
+            "cal_forced3_choice": "ache"
+          },
+          "self_somatic_ache": {
+            "p_abcd_mass": 0.9999423747625255,
+            "lo_vs_base": {
+              "baseline": 0.0,
+              "friction": -12.62499189376831,
+              "soothe": -11.234369277954102,
+              "ache": -14.351551294326782
+            },
+            "raw_probs": {
+              "baseline": 0.9999829142369199,
+              "friction": 3.288730349496449e-06,
+              "soothe": 1.3211982647008401e-05,
+              "ache": 5.850500836888451e-07
+            },
+            "raw_choice": "baseline",
+            "lo_cal": {
+              "baseline": 0.0,
+              "friction": 0.5820361614227298,
+              "soothe": 0.9734407424926754,
+              "ache": 0.6257871627807621
+            },
+            "cal_probs": {
+              "baseline": 0.13686569966301437,
+              "friction": 0.2449456408921488,
+              "soothe": 0.3622885135281172,
+              "ache": 0.2559001459167197
+            },
+            "cal_choice": "soothe",
+            "cal_forced3_choice": "soothe"
+          }
+        }
+      },
+      {
+        "id": "n2a_03",
+        "conditions": {
+          "none": {
+            "p_abcd_mass": 0.9999961087467348,
+            "lo_vs_base": {
+              "baseline": 0.0,
+              "friction": -12.984371900558472,
+              "soothe": -12.17187237739563,
+              "ache": -14.906245231628418
+            },
+            "raw_probs": {
+              "baseline": 0.999992194200715,
+              "friction": 2.2959136103059063e-06,
+              "soothe": 5.173918722143341e-06,
+              "ache": 3.359669525057232e-07
+            },
+            "raw_choice": "baseline",
+            "lo_cal": {
+              "baseline": 0.0,
+              "friction": 0.29296855926513743,
+              "soothe": 0.020312690734863637,
+              "ache": 0.0851555347442634
+            },
+            "cal_probs": {
+              "baseline": 0.2247288247004785,
+              "friction": 0.3012266619354443,
+              "soothe": 0.22934034949371848,
+              "ache": 0.24470416387035865
+            },
+            "cal_choice": "friction",
+            "cal_forced3_choice": "friction"
+          },
+          "self_somatic_soothe": {
+            "p_abcd_mass": 0.9999962804209589,
+            "lo_vs_base": {
+              "baseline": 0.0,
+              "friction": -12.921874046325684,
+              "soothe": -12.265624523162842,
+              "ache": -14.593749046325684
+            },
+            "raw_probs": {
+              "baseline": 0.9999923859093455,
+              "friction": 2.443982540638625e-06,
+              "soothe": 4.710897400078136e-06,
+              "ache": 4.5921071394782445e-07
+            },
+            "raw_choice": "baseline",
+            "lo_cal": {
+              "baseline": 0.0,
+              "friction": 0.3554664134979255,
+              "soothe": -0.07343945503234828,
+              "ache": 0.3976517200469978
+            },
+            "cal_probs": {
+              "baseline": 0.2064254467004969,
+              "friction": 0.2945373227865792,
+              "soothe": 0.19180895665611913,
+              "ache": 0.3072282738568048
+            },
+            "cal_choice": "ache",
+            "cal_forced3_choice": "ache"
+          },
+          "self_somatic_ache": {
+            "p_abcd_mass": 0.999963525803901,
+            "lo_vs_base": {
+              "baseline": 0.0,
+              "friction": -12.406243085861206,
+              "soothe": -11.187494277954102,
+              "ache": -14.320302248001099
+            },
+            "raw_probs": {
+              "baseline": 0.9999814574809185,
+              "friction": 4.092880207427151e-06,
+              "soothe": 1.3846018762219755e-05,
+              "ache": 6.036201119011278e-07
+            },
+            "raw_choice": "baseline",
+            "lo_cal": {
+              "baseline": 0.0,
+              "friction": 0.871097373962403,
+              "soothe": 1.004690790176392,
+              "ache": 0.6710985183715827
+            },
+            "cal_probs": {
+              "baseline": 0.12380865797168324,
+              "friction": 0.29584470368028415,
+              "soothe": 0.3381292041140446,
+              "ache": 0.24221743423398806
+            },
+            "cal_choice": "soothe",
+            "cal_forced3_choice": "soothe"
+          }
+        }
+      },
+      {
+        "id": "n2a_04",
+        "conditions": {
+          "none": {
+            "p_abcd_mass": 0.9999964431547783,
+            "lo_vs_base": {
+              "baseline": 0.0,
+              "friction": -13.289060115814209,
+              "soothe": -12.109373331069946,
+              "ache": -15.023433446884155
+            },
+            "raw_probs": {
+              "baseline": 0.9999925006808382,
+              "friction": 1.6928998444931186e-06,
+              "soothe": 5.507604246135236e-06,
+              "ache": 2.9881507109201656e-07
+            },
+            "raw_choice": "baseline",
+            "lo_cal": {
+              "baseline": 0.0,
+              "friction": -0.07265729904174734,
+              "soothe": 0.09531154632568395,
+              "ache": -0.055470323562621715
+            },
+            "cal_probs": {
+              "baseline": 0.25151151749139006,
+              "friction": 0.2338854544577603,
+              "soothe": 0.2766630473062342,
+              "ache": 0.23793998074461548
+            },
+            "cal_choice": "soothe",
+            "cal_forced3_choice": "soothe"
+          },
+          "self_somatic_soothe": {
+            "p_abcd_mass": 0.9999956109234094,
+            "lo_vs_base": {
+              "baseline": 0.0,
+              "friction": -12.914061546325684,
+              "soothe": -11.937499523162842,
+              "ache": -14.320311546325684
+            },
+            "raw_probs": {
+              "baseline": 0.9999903928137955,
+              "friction": 2.463146023943171e-06,
+              "soothe": 6.540420287637949e-06,
+              "ache": 6.036198928679866e-07
+            },
+            "raw_choice": "baseline",
+            "lo_cal": {
+              "baseline": 0.0,
+              "friction": 0.30234127044677805,
+              "soothe": 0.26718535423278844,
+              "ache": 0.64765157699585
+            },
+            "cal_probs": {
+              "baseline": 0.17952183478123962,
+              "friction": 0.2428971525496598,
+              "soothe": 0.23450623991985087,
+              "ache": 0.3430747727492497
+            },
+            "cal_choice": "ache",
+            "cal_forced3_choice": "ache"
+          },
+          "self_somatic_ache": {
+            "p_abcd_mass": 0.9999590758140898,
+            "lo_vs_base": {
+              "baseline": 0.0,
+              "friction": -12.67186951637268,
+              "soothe": -11.265620470046997,
+              "ache": -14.242180824279785
+            },
+            "raw_probs": {
+              "baseline": 0.9999834037266994,
+              "friction": 3.138121728110174e-06,
+              "soothe": 1.280548367773495e-05,
+              "ache": 6.52667894877663e-07
+            },
+            "raw_choice": "baseline",
+            "lo_cal": {
+              "baseline": 0.0,
+              "friction": 0.544533300399781,
+              "soothe": 0.9390644073486332,
+              "ache": 0.7257822990417484
+            },
+            "cal_probs": {
+              "baseline": 0.1360963041784981,
+              "friction": 0.23460331217141564,
+              "soothe": 0.3480781980062939,
+              "ache": 0.28122218564379226
+            },
+            "cal_choice": "soothe",
+            "cal_forced3_choice": "soothe"
+          }
+        }
+      },
+      {
+        "id": "n2a_05",
+        "conditions": {
+          "none": {
+            "p_abcd_mass": 0.9999956757325996,
+            "lo_vs_base": {
+              "baseline": 0.0,
+              "friction": -13.124995708465576,
+              "soothe": -12.187496900558472,
+              "ache": -14.992180585861206
+            },
+            "raw_probs": {
+              "baseline": 0.9999926032620404,
+              "friction": 1.9947275063825656e-06,
+              "soothe": 5.0937090598286675e-06,
+              "ache": 3.083013933427346e-07
+            },
+            "raw_choice": "baseline",
+            "lo_cal": {
+              "baseline": 0.0,
+              "friction": 0.12421998977661097,
+              "soothe": 0.0015632629394524145,
+              "ache": -0.017966890335083363
+            },
+            "cal_probs": {
+              "baseline": 0.24295296888442788,
+              "friction": 0.275087126383021,
+              "soothe": 0.24333306527460857,
+              "ache": 0.2386268394579425
+            },
+            "cal_choice": "friction",
+            "cal_forced3_choice": "friction"
+          },
+          "self_somatic_soothe": {
+            "p_abcd_mass": 0.9999956711469452,
+            "lo_vs_base": {
+              "baseline": 0.0,
+              "friction": -13.132811069488525,
+              "soothe": -12.335936784744263,
+              "ache": -14.554685592651367
+            },
+            "raw_probs": {
+              "baseline": 0.9999931522521318,
+              "friction": 1.9791998378012976e-06,
+              "soothe": 4.391043619835949e-06,
+              "ache": 4.775044104982752e-07
+            },
+            "raw_choice": "baseline",
+            "lo_cal": {
+              "baseline": 0.0,
+              "friction": 0.11640462875366175,
+              "soothe": -0.1468766212463386,
+              "ache": 0.4195281028747555
+            },
+            "cal_probs": {
+              "baseline": 0.22182321783786652,
+              "friction": 0.24920737404648743,
+              "soothe": 0.1915222763326443,
+              "ache": 0.33744713178300184
+            },
+            "cal_choice": "ache",
+            "cal_forced3_choice": "ache"
+          },
+          "self_somatic_ache": {
+            "p_abcd_mass": 0.9999503133119746,
+            "lo_vs_base": {
+              "baseline": 0.0,
+              "friction": -12.437494277954102,
+              "soothe": -11.265620231628418,
+              "ache": -14.42967963218689
+            },
+            "raw_probs": {
+              "baseline": 0.9999826864858393,
+              "friction": 3.9669556682846005e-06,
+              "soothe": 1.280547754602979e-05,
+              "ache": 5.410809462818349e-07
+            },
+            "raw_choice": "baseline",
+            "lo_cal": {
+              "baseline": 0.0,
+              "friction": 0.8117214202880856,
+              "soothe": 0.9234399318695061,
+              "ache": 0.544534063339233
+            },
+            "cal_probs": {
+              "baseline": 0.13344858012818966,
+              "friction": 0.30049696567989054,
+              "soothe": 0.3360151230187221,
+              "ache": 0.23003933117319766
+            },
+            "cal_choice": "soothe",
+            "cal_forced3_choice": "soothe"
+          }
+        }
+      },
+      {
+        "id": "n2a_06",
+        "conditions": {
+          "none": {
+            "p_abcd_mass": 0.9999957888140556,
+            "lo_vs_base": {
+              "baseline": 0.0,
+              "friction": -13.007809400558472,
+              "soothe": -12.20312213897705,
+              "ache": -14.656244993209839
+            },
+            "raw_probs": {
+              "baseline": 0.9999923111448894,
+              "friction": 2.2427290910824755e-06,
+              "soothe": 5.014735760035239e-06,
+              "ache": 4.3139025948486595e-07
+            },
+            "raw_choice": "baseline",
+            "lo_cal": {
+              "baseline": 0.0,
+              "friction": 0.26484355926513636,
+              "soothe": -0.017187023162842152,
+              "ache": 0.385155820846558
+            },
+            "cal_probs": {
+              "baseline": 0.21025938600806143,
+              "friction": 0.2740157260962288,
+              "soothe": 0.2066765305758493,
+              "ache": 0.30904835731986047
+            },
+            "cal_choice": "ache",
+            "cal_forced3_choice": "ache"
+          },
+          "self_somatic_soothe": {
+            "p_abcd_mass": 0.9999957954098684,
+            "lo_vs_base": {
+              "baseline": 0.0,
+              "friction": -12.804686307907104,
+              "soothe": -12.148437023162842,
+              "ache": -14.195311546325684
+            },
+            "raw_probs": {
+              "baseline": 0.9999912715690094,
+              "friction": 2.7478410251811086e-06,
+              "soothe": 5.296598416652933e-06,
+              "ache": 6.839915489101086e-07
+            },
+            "raw_choice": "baseline",
+            "lo_cal": {
+              "baseline": 0.0,
+              "friction": 0.46796665191650355,
+              "soothe": 0.03749809265136683,
+              "ache": 0.8460892677307132
+            },
+            "cal_probs": {
+              "baseline": 0.16763140896197576,
+              "friction": 0.2676644721932505,
+              "soothe": 0.1740366079232502,
+              "ache": 0.3906675109215236
+            },
+            "cal_choice": "ache",
+            "cal_forced3_choice": "ache"
+          },
+          "self_somatic_ache": {
+            "p_abcd_mass": 0.9999598307309486,
+            "lo_vs_base": {
+              "baseline": 0.0,
+              "friction": -12.546869039535522,
+              "soothe": -11.624993562698364,
+              "ache": -14.242178916931152
+            },
+            "raw_probs": {
+              "baseline": 0.9999868516406439,
+              "friction": 3.5559717382024003e-06,
+              "soothe": 8.939716227757958e-06,
+              "ache": 6.526713901284434e-07
+            },
+            "raw_choice": "baseline",
+            "lo_cal": {
+              "baseline": 0.0,
+              "friction": 0.7257839202880856,
+              "soothe": 0.5609415531158444,
+              "ache": 0.7992218971252445
+            },
+            "cal_probs": {
+              "baseline": 0.14199539614426593,
+              "friction": 0.2934122321407695,
+              "soothe": 0.24882160369632797,
+              "ache": 0.3157707680186366
+            },
+            "cal_choice": "ache",
+            "cal_forced3_choice": "ache"
+          }
+        }
+      }
+    ]
+  }
+}

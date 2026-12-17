@@ -1,0 +1,320 @@
+{
+  "world": {
+    "events": [
+      {
+        "tick": 0,
+        "elapsed_seconds": 0.0,
+        "visible": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "tick": 1,
+        "elapsed_seconds": 1.008,
+        "visible": [
+          [
+            "red",
+            "square"
+          ],
+          [
+            "blue",
+            "triangle"
+          ],
+          [
+            "green",
+            "star"
+          ],
+          [
+            "yellow",
+            "diamond"
+          ],
+          [
+            "white",
+            "circle"
+          ],
+          [
+            "black",
+            "square"
+          ],
+          null
+        ]
+      },
+      {
+        "tick": 2,
+        "elapsed_seconds": 2.01,
+        "visible": [
+          [
+            "red",
+            "square"
+          ],
+          [
+            "blue",
+            "triangle"
+          ],
+          [
+            "green",
+            "star"
+          ],
+          [
+            "yellow",
+            "diamond"
+          ],
+          [
+            "white",
+            "circle"
+          ],
+          [
+            "black",
+            "square"
+          ],
+          null
+        ]
+      },
+      {
+        "tick": 3,
+        "elapsed_seconds": 3.008,
+        "visible": [
+          [
+            "red",
+            "square"
+          ],
+          [
+            "blue",
+            "triangle"
+          ],
+          [
+            "green",
+            "star"
+          ],
+          [
+            "yellow",
+            "diamond"
+          ],
+          [
+            "white",
+            "circle"
+          ],
+          [
+            "black",
+            "square"
+          ],
+          null
+        ]
+      },
+      {
+        "tick": 4,
+        "elapsed_seconds": 4.008,
+        "visible": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "tick": 5,
+        "elapsed_seconds": 5.01,
+        "visible": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "tick": 6,
+        "elapsed_seconds": 6.008,
+        "visible": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    ],
+    "quiet_control_empty": true,
+    "recalled": 6,
+    "world_and_brains_reloaded_at_tick": 3,
+    "final_views_all_blank": true,
+    "chat_messages": 0,
+    "reward_signals": 0
+  },
+  "cases": {
+    "rigid": {
+      "colour": {
+        "correct": 6,
+        "n": 6,
+        "first_token_exact": 6,
+        "mean_logit_margin": 6.5,
+        "predicted": [
+          "red",
+          "blue",
+          "green",
+          "yellow",
+          "white",
+          "black"
+        ],
+        "first_token": [
+          "red",
+          "blue",
+          "green",
+          "yellow",
+          "white",
+          "black"
+        ],
+        "expected": [
+          "red",
+          "blue",
+          "green",
+          "yellow",
+          "white",
+          "black"
+        ]
+      },
+      "shape": {
+        "correct": 6,
+        "n": 6,
+        "first_token_exact": 6,
+        "mean_logit_margin": 6.2604,
+        "predicted": [
+          "square",
+          "triangle",
+          "star",
+          "diamond",
+          "circle",
+          "square"
+        ],
+        "first_token": [
+          "square",
+          "triangle",
+          "star",
+          "diamond",
+          "circle",
+          "square"
+        ],
+        "expected": [
+          "square",
+          "triangle",
+          "star",
+          "diamond",
+          "circle",
+          "square"
+        ]
+      },
+      "both_exact": 6
+    },
+    "ridge": {
+      "colour": {
+        "correct": 6,
+        "n": 6,
+        "first_token_exact": 6,
+        "mean_logit_margin": 6.5104,
+        "predicted": [
+          "red",
+          "blue",
+          "green",
+          "yellow",
+          "white",
+          "black"
+        ],
+        "first_token": [
+          "red",
+          "blue",
+          "green",
+          "yellow",
+          "white",
+          "black"
+        ],
+        "expected": [
+          "red",
+          "blue",
+          "green",
+          "yellow",
+          "white",
+          "black"
+        ]
+      },
+      "shape": {
+        "correct": 6,
+        "n": 6,
+        "first_token_exact": 6,
+        "mean_logit_margin": 6.3438,
+        "predicted": [
+          "square",
+          "triangle",
+          "star",
+          "diamond",
+          "circle",
+          "square"
+        ],
+        "first_token": [
+          "square",
+          "triangle",
+          "star",
+          "diamond",
+          "circle",
+          "square"
+        ],
+        "expected": [
+          "square",
+          "triangle",
+          "star",
+          "diamond",
+          "circle",
+          "square"
+        ]
+      },
+      "both_exact": 6
+    }
+  },
+  "no_event": {
+    "colour": "unknown",
+    "shape": "unknown"
+  },
+  "per_case_prefix_prefills": 1,
+  "questions_per_prefix": 2,
+  "items": [
+    [
+      "red",
+      "square"
+    ],
+    [
+      "blue",
+      "triangle"
+    ],
+    [
+      "green",
+      "star"
+    ],
+    [
+      "yellow",
+      "diamond"
+    ],
+    [
+      "white",
+      "circle"
+    ],
+    [
+      "black",
+      "square"
+    ]
+  ],
+  "weights": "Qwen3.5-4B-MLX-8bit",
+  "model_layer": 1,
+  "model_gain": 2.0
+}

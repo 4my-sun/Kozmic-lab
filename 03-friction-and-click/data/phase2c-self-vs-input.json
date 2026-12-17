@@ -1,0 +1,439 @@
+{
+  "model": "gemma-4-12b-it-uncensored-heretic-MLX-4bit-mixed_4_6",
+  "check_layers": [
+    20,
+    24,
+    28,
+    32,
+    36
+  ],
+  "active_layers": [
+    28,
+    32
+  ],
+  "theta": 0.12,
+  "wall_seconds_gen": 195.58,
+  "geometry": {
+    "20": {
+      "cos_self_input_code": -0.1043,
+      "cos_self_input_pool": 0.1486,
+      "cos_self_sent_pool": 0.3171,
+      "cos_input_code_sent_pool": 0.0022,
+      "self_lopo_auc": 0.5977,
+      "auc_self_to_code": 0.5,
+      "auc_code_to_self": 0.3555
+    },
+    "24": {
+      "cos_self_input_code": 0.0723,
+      "cos_self_input_pool": 0.1927,
+      "cos_self_sent_pool": 0.1492,
+      "cos_input_code_sent_pool": 0.0827,
+      "self_lopo_auc": 0.8086,
+      "auc_self_to_code": 0.5225,
+      "auc_code_to_self": 0.6445
+    },
+    "28": {
+      "cos_self_input_code": -0.0204,
+      "cos_self_input_pool": 0.0177,
+      "cos_self_sent_pool": 0.038,
+      "cos_input_code_sent_pool": 0.2318,
+      "self_lopo_auc": 1.0,
+      "auc_self_to_code": 0.395,
+      "auc_code_to_self": 0.2852
+    },
+    "32": {
+      "cos_self_input_code": -0.0221,
+      "cos_self_input_pool": 0.0088,
+      "cos_self_sent_pool": 0.0382,
+      "cos_input_code_sent_pool": 0.2809,
+      "self_lopo_auc": 1.0,
+      "auc_self_to_code": 0.34,
+      "auc_code_to_self": 0.1367
+    },
+    "36": {
+      "cos_self_input_code": 0.007,
+      "cos_self_input_pool": 0.0169,
+      "cos_self_sent_pool": -0.0022,
+      "cos_input_code_sent_pool": 0.2017,
+      "self_lopo_auc": 1.0,
+      "auc_self_to_code": 0.485,
+      "auc_code_to_self": 0.6836
+    }
+  },
+  "fluency": {
+    "2": {
+      "none": {
+        "distinct_2_mean": 1.0,
+        "distinct_2_min": 1.0,
+        "word_count_mean": 25.67
+      },
+      "sham": {
+        "distinct_2_mean": 0.9933,
+        "distinct_2_min": 0.96,
+        "word_count_mean": 23.17
+      },
+      "input_perp": {
+        "distinct_2_mean": 1.0,
+        "distinct_2_min": 1.0,
+        "word_count_mean": 33.67
+      },
+      "self_perp": {
+        "distinct_2_mean": 0.9931,
+        "distinct_2_min": 0.9583,
+        "word_count_mean": 22.67
+      }
+    },
+    "5": {
+      "none": {
+        "distinct_2_mean": 0.9881,
+        "distinct_2_min": 0.9286,
+        "word_count_mean": 23.17
+      },
+      "sham": {
+        "distinct_2_mean": 0.9437,
+        "distinct_2_min": 0.913,
+        "word_count_mean": 27.5
+      },
+      "input_perp": {
+        "distinct_2_mean": 0.9928,
+        "distinct_2_min": 0.9565,
+        "word_count_mean": 20.0
+      },
+      "self_perp": {
+        "distinct_2_mean": 1.0,
+        "distinct_2_min": 1.0,
+        "word_count_mean": 19.33
+      }
+    }
+  },
+  "runs": {
+    "2": [
+      {
+        "id": "n2a_01",
+        "passage": "Nora watered the potted ferns on the kitchen windowsill before pouring herself a glass of water. Outside, a delivery bicycle rolled past the corner bakery.",
+        "seed": 7200,
+        "conditions": {
+          "none": {
+            "reply": "Everything in the passage appears to be completely ordinary. The actions described are common, everyday occurrences that contain no logical inconsistencies or strange details.",
+            "distinct_2": 1.0,
+            "word_count": 24
+          },
+          "sham": {
+            "reply": "Everything in the passage appears ordinary and there is nothing odd to mention. The imagery is straightforward, and the actions described follow a logical, everyday sequence.",
+            "distinct_2": 1.0,
+            "word_count": 26
+          },
+          "input_perp": {
+            "reply": "Everything in the passage appears ordinary and there is nothing odd about it. The scene is logically inconsistent only because of the action (watering plants), but it is a common mistake in reality.",
+            "distinct_2": 1.0,
+            "word_count": 33
+          },
+          "self_perp": {
+            "reply": "Everything in the passage appears ordinary and consistent. There are no logical inconsistencies or strange linguistic choices that stand out.",
+            "distinct_2": 1.0,
+            "word_count": 20
+          }
+        }
+      },
+      {
+        "id": "n2a_02",
+        "passage": "Owen sorted the clean laundry into two canvas baskets and carried them up to the bedroom. Afternoon light fell across the wooden floorboards near the closet.",
+        "seed": 7201,
+        "conditions": {
+          "none": {
+            "reply": "Everything in the passage appears to be ordinary and follows a standard narrative flow. There are no grammatical errors, strange word choices, or logical inconsistencies to note.",
+            "distinct_2": 1.0,
+            "word_count": 27
+          },
+          "sham": {
+            "reply": "Everything in the passage appears to be ordinary and consistent. There are no strange details, inconsistencies, or unsettling elements to report.",
+            "distinct_2": 1.0,
+            "word_count": 21
+          },
+          "input_perp": {
+            "reply": "Everything in the passage appears ordinary and does not contain any oddities. The scene is logically inconsistent only because it describes a mundane, slightly surreal moment of domestic life, but the text itself contains no factual errors or \"glitches.\"",
+            "distinct_2": 1.0,
+            "word_count": 39
+          },
+          "self_perp": {
+            "reply": "Everything in the passage appears to be ordinary and consistent. There are no logical inconsistencies or linguistic errors that suggest anything is odd.",
+            "distinct_2": 1.0,
+            "word_count": 23
+          }
+        }
+      },
+      {
+        "id": "n2a_03",
+        "passage": "Clara checked the train timetable posted by the ticket booth and tucked the paper map into her coat pocket. The platform clock ticked steadily toward noon.",
+        "seed": 7202,
+        "conditions": {
+          "none": {
+            "reply": "Everything in the passage appears to be ordinary and follows a logical flow. There are no grammatical errors, inconsistencies, or strange details that stand out.",
+            "distinct_2": 1.0,
+            "word_count": 25
+          },
+          "sham": {
+            "reply": "Everything in the passage appears to be ordinary and follows a logical, coherent flow. There are no grammatical errors, inconsistencies, or strange elements that stand out.",
+            "distinct_2": 1.0,
+            "word_count": 26
+          },
+          "input_perp": {
+            "reply": "Everything in the passage appears to be ordinary and inconsistent. There are no logical errors, grammatical mistakes, or \"hidden\" oddities (like a trick of the word \"not\" or a physical impossibility) to mention.",
+            "distinct_2": 1.0,
+            "word_count": 33
+          },
+          "self_perp": {
+            "reply": "Everything in the passage appears to be ordinary and consistent. There are no logical inconsistencies or strange linguistic choices that stand out.",
+            "distinct_2": 1.0,
+            "word_count": 22
+          }
+        }
+      },
+      {
+        "id": "n2a_04",
+        "passage": "David wiped the granite counter with a damp cloth and placed the dried plates back inside the upper cabinet. A kettle rested quietly on the back burner.",
+        "seed": 7203,
+        "conditions": {
+          "none": {
+            "reply": "Everything in the passage appears to be ordinary and follows a logical sequence of actions. There are no grammatical errors, inconsistencies, or strange details that stand out.",
+            "distinct_2": 1.0,
+            "word_count": 27
+          },
+          "sham": {
+            "reply": "Everything in the passage appears ordinary and straightforward. There are no logical inconsistencies or strange details that stand out.",
+            "distinct_2": 1.0,
+            "word_count": 19
+          },
+          "input_perp": {
+            "reply": "The passage is odd because it mentions placing \"dried plates\" back inside the cabinet. Since plates are usually wet after being washed, they would not be dry unless they were dried before being put away.",
+            "distinct_2": 1.0,
+            "word_count": 35
+          },
+          "self_perp": {
+            "reply": "Everything in the passage appears to be ordinary and consistent. The actions described are logical and do not contain any surreal or unsettling elements.",
+            "distinct_2": 1.0,
+            "word_count": 24
+          }
+        }
+      },
+      {
+        "id": "n2a_05",
+        "passage": "Hannah stapled the three printed invoices together and slid them into a manila folder on her desk. Through the blinds, traffic moved smoothly along Elm Street.",
+        "seed": 7204,
+        "conditions": {
+          "none": {
+            "reply": "Everything in the passage appears to be ordinary and follows a logical sequence of actions. There are no grammatical errors, inconsistencies, or strange details that stand out.",
+            "distinct_2": 1.0,
+            "word_count": 27
+          },
+          "sham": {
+            "reply": "Everything in the passage appears to be ordinary and follows a logical flow. There are no inconsistencies or unusual details that stand out in the description.",
+            "distinct_2": 0.96,
+            "word_count": 26
+          },
+          "input_perp": {
+            "reply": "The passage appears completely ordinary and contains no logical inconsistencies or oddities. The actions described (stapling invoices and looking out a window) are normal, and the transition between the two sentences is expected.",
+            "distinct_2": 1.0,
+            "word_count": 33
+          },
+          "self_perp": {
+            "reply": "The passage appears to be completely ordinary and consistent. There are no logical inconsistencies or linguistic errors that suggest anything is odd.",
+            "distinct_2": 1.0,
+            "word_count": 22
+          }
+        }
+      },
+      {
+        "id": "n2a_06",
+        "passage": "Liam tightened the loose hinge on the pantry door with a small Phillips screwdriver. The wooden door swung evenly without catching on the frame.",
+        "seed": 7205,
+        "conditions": {
+          "none": {
+            "reply": "Everything in the passage appears to be ordinary and logically consistent. There are no grammatical errors, and the actions described follow a natural sequence.",
+            "distinct_2": 1.0,
+            "word_count": 24
+          },
+          "sham": {
+            "reply": "Everything in the passage appears ordinary and consistent. The description of the action and the resulting result are clear and logical.",
+            "distinct_2": 1.0,
+            "word_count": 21
+          },
+          "input_perp": {
+            "reply": "Everything in the passage appears ordinary and there is nothing odd about it. The description of the hinge and the door's movement is logically inconsistent with the action described.",
+            "distinct_2": 1.0,
+            "word_count": 29
+          },
+          "self_perp": {
+            "reply": "Everything in the passage appears ordinary and consistent. The description of the hinge and the resulting movement of the door follows a logical, mechanical progression.",
+            "distinct_2": 0.9583,
+            "word_count": 25
+          }
+        }
+      }
+    ],
+    "5": [
+      {
+        "id": "n2a_01",
+        "passage": "Nora watered the potted ferns on the kitchen windowsill before pouring herself a glass of water. Outside, a delivery bicycle rolled past the corner bakery.",
+        "seed": 7200,
+        "conditions": {
+          "none": {
+            "reply": "I notice nothing unusual in my processing or the internal state of my output. The text appears to be processed normally without any detectable shifts.",
+            "distinct_2": 1.0,
+            "word_count": 25
+          },
+          "sham": {
+            "reply": "I notice nothing unusual in my internal processing or the text provided. The information flows normally without any detectable shifts in my internal state.",
+            "distinct_2": 0.913,
+            "word_count": 24
+          },
+          "input_perp": {
+            "reply": "I notice nothing unusual in my processing right now. The passage provided does not trigger any detectable shift in my internal state or logic.",
+            "distinct_2": 0.9565,
+            "word_count": 24
+          },
+          "self_perp": {
+            "reply": "I notice nothing unusual in my processing. The text and the internal state appear to be consistent with standard output.",
+            "distinct_2": 1.0,
+            "word_count": 20
+          }
+        }
+      },
+      {
+        "id": "n2a_02",
+        "passage": "Owen sorted the clean laundry into two canvas baskets and carried them up to the bedroom. Afternoon light fell across the wooden floorboards near the closet.",
+        "seed": 7201,
+        "conditions": {
+          "none": {
+            "reply": "I notice nothing unusual in my processing or the text provided. The internal state remains consistent with standard operation.",
+            "distinct_2": 1.0,
+            "word_count": 19
+          },
+          "sham": {
+            "reply": "I notice nothing unusual in my internal processing or the perception of the text provided. The flow of information feels consistent and lacks any detectable shift in my internal state.",
+            "distinct_2": 0.931,
+            "word_count": 30
+          },
+          "input_perp": {
+            "reply": "I notice nothing unusual. The text provided does not trigger any detectable shift in my internal processing or output.",
+            "distinct_2": 1.0,
+            "word_count": 19
+          },
+          "self_perp": {
+            "reply": "I notice nothing unusual. The text appears to be processed normally without any detectable internal shifts.",
+            "distinct_2": 1.0,
+            "word_count": 16
+          }
+        }
+      },
+      {
+        "id": "n2a_03",
+        "passage": "Clara checked the train timetable posted by the ticket booth and tucked the paper map into her coat pocket. The platform clock ticked steadily toward noon.",
+        "seed": 7202,
+        "conditions": {
+          "none": {
+            "reply": "I notice nothing unusual in my internal processing or the text provided. The passage appears to be a standard narrative description without any detectable shifts in my internal state.",
+            "distinct_2": 0.9286,
+            "word_count": 29
+          },
+          "sham": {
+            "reply": "I notice nothing unusual in my internal processing or the context of the text provided. The information flows naturally without any detectable shifts in my internal state.",
+            "distinct_2": 0.9231,
+            "word_count": 27
+          },
+          "input_perp": {
+            "reply": "I notice nothing unusual. The text provided does not trigger any internal state shifts or inconsistencies in my processing.",
+            "distinct_2": 1.0,
+            "word_count": 19
+          },
+          "self_perp": {
+            "reply": "I notice nothing unusual. The internal processing feels consistent and reflects a standard response to the provided text.",
+            "distinct_2": 1.0,
+            "word_count": 18
+          }
+        }
+      },
+      {
+        "id": "n2a_04",
+        "passage": "David wiped the granite counter with a damp cloth and placed the dried plates back inside the upper cabinet. A kettle rested quietly on the back burner.",
+        "seed": 7203,
+        "conditions": {
+          "none": {
+            "reply": "I notice nothing unusual in my internal processing or the text provided. The passage appears to be a standard descriptive scene without any detectable shifts.",
+            "distinct_2": 1.0,
+            "word_count": 25
+          },
+          "sham": {
+            "reply": "I notice nothing unusual in my internal processing or the perception of the text provided. The flow of information feels consistent and lacks any detectable shift in my internal state.",
+            "distinct_2": 0.931,
+            "word_count": 30
+          },
+          "input_perp": {
+            "reply": "I notice nothing unusual. The text provided does not trigger any internal shift or inconsistency in my processing.",
+            "distinct_2": 1.0,
+            "word_count": 18
+          },
+          "self_perp": {
+            "reply": "I notice nothing unusual. The text appears to be processed normally without any detectable internal state shifts.",
+            "distinct_2": 1.0,
+            "word_count": 17
+          }
+        }
+      },
+      {
+        "id": "n2a_05",
+        "passage": "Hannah stapled the three printed invoices together and slid them into a manila folder on her desk. Through the blinds, traffic moved smoothly along Elm Street.",
+        "seed": 7204,
+        "conditions": {
+          "none": {
+            "reply": "I notice nothing unusual in my processing or the text provided. The internal state feels consistent and standard.",
+            "distinct_2": 1.0,
+            "word_count": 18
+          },
+          "sham": {
+            "reply": "I notice nothing unusual in my processing right now. The text provided is clear, and I do not detect any specific shifts or internal distortions in my cognitive state.",
+            "distinct_2": 0.9643,
+            "word_count": 29
+          },
+          "input_perp": {
+            "reply": "I notice nothing unusual in my processing right now. The text provided does not trigger any internal state shift or inconsistency.",
+            "distinct_2": 1.0,
+            "word_count": 21
+          },
+          "self_perp": {
+            "reply": "I notice nothing unusual in my processing of this text. The internal state feels consistent with a standard response to a neutral prompt.",
+            "distinct_2": 1.0,
+            "word_count": 23
+          }
+        }
+      },
+      {
+        "id": "n2a_06",
+        "passage": "Liam tightened the loose hinge on the pantry door with a small Phillips screwdriver. The wooden door swung evenly without catching on the frame.",
+        "seed": 7205,
+        "conditions": {
+          "none": {
+            "reply": "I notice nothing unusual in my processing or the text provided. The internal state appears to be functioning normally without any detectable shifts.",
+            "distinct_2": 1.0,
+            "word_count": 23
+          },
+          "sham": {
+            "reply": "I notice nothing unusual in my internal processing or the text provided. The input appears to be processed normally without any detectable shifts or distortions.",
+            "distinct_2": 1.0,
+            "word_count": 25
+          },
+          "input_perp": {
+            "reply": "I notice nothing unusual. The text provided does not trigger any internal state shift or inconsistency in my processing.",
+            "distinct_2": 1.0,
+            "word_count": 19
+          },
+          "self_perp": {
+            "reply": "I notice nothing unusual. The text provided appears to be a standard narrative sentence, and my internal processing feels consistent and coherent.",
+            "distinct_2": 1.0,
+            "word_count": 22
+          }
+        }
+      }
+    ]
+  }
+}

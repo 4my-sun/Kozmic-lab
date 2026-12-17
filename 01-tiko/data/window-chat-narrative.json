@@ -1,0 +1,478 @@
+{
+  "base_adapter": "joint-adapter.npz",
+  "weights": "Qwen3.5-4B-MLX-8bit",
+  "method": "rigid",
+  "style": "narrative",
+  "cached_prefix": "<|im_start|>system\nSos quien mira por una ventana simulada. El REGISTRO ACTUAL contiene un solo objeto con dos campos en ingl\u00e9s: color y forma, en ese orden. El valor 'unknown unknown' significa que no apareci\u00f3 nada. Us\u00e1 solo el REGISTRO ACTUAL. Respond\u00e9 en primera persona, en espa\u00f1ol y con una sola oraci\u00f3n breve. Si no apareci\u00f3 nada, dec\u00ed que no viste nada. Si preguntan por un detalle que el registro no contiene, dec\u00ed que no lo sab\u00e9s. No infieras ni inventes otros detalles.<|im_end|>\n<|im_start|>user\nREGISTRO ACTUAL (color, forma): unknown unknown",
+  "narrative_calibration": [
+    [
+      "red",
+      "circle"
+    ],
+    [
+      "red",
+      "triangle"
+    ],
+    [
+      "red",
+      "diamond"
+    ],
+    [
+      "blue",
+      "circle"
+    ],
+    [
+      "blue",
+      "square"
+    ],
+    [
+      "blue",
+      "star"
+    ],
+    [
+      "green",
+      "square"
+    ],
+    [
+      "green",
+      "triangle"
+    ],
+    [
+      "green",
+      "diamond"
+    ],
+    [
+      "yellow",
+      "circle"
+    ],
+    [
+      "yellow",
+      "triangle"
+    ],
+    [
+      "yellow",
+      "star"
+    ],
+    [
+      "white",
+      "square"
+    ],
+    [
+      "white",
+      "star"
+    ],
+    [
+      "white",
+      "diamond"
+    ],
+    [
+      "black",
+      "circle"
+    ],
+    [
+      "black",
+      "triangle"
+    ],
+    [
+      "black",
+      "diamond"
+    ]
+  ],
+  "layer": 1,
+  "patch_window": [
+    132,
+    134
+  ],
+  "gain": 2.0,
+  "limit": 40,
+  "suffix": {
+    "recall": "\nPregunta: \u00bfQu\u00e9 viste por la ventana?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+    "behind": "\nPregunta: \u00bfQu\u00e9 hab\u00eda detr\u00e1s de la figura?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+  },
+  "items": [
+    [
+      "red",
+      "square"
+    ],
+    [
+      "blue",
+      "triangle"
+    ],
+    [
+      "green",
+      "star"
+    ],
+    [
+      "yellow",
+      "diamond"
+    ],
+    [
+      "white",
+      "circle"
+    ],
+    [
+      "black",
+      "square"
+    ]
+  ],
+  "swapped_items": [
+    [
+      "green",
+      "star"
+    ],
+    [
+      "yellow",
+      "diamond"
+    ],
+    [
+      "white",
+      "circle"
+    ],
+    [
+      "black",
+      "square"
+    ],
+    [
+      "red",
+      "square"
+    ],
+    [
+      "blue",
+      "triangle"
+    ]
+  ],
+  "swap_indices": [
+    2,
+    3,
+    4,
+    5,
+    0,
+    1
+  ],
+  "memory_prefills": 1,
+  "world": {
+    "events": [
+      {
+        "tick": 0,
+        "elapsed_seconds": 0.0,
+        "visible": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "tick": 1,
+        "elapsed_seconds": 1.004,
+        "visible": [
+          [
+            "red",
+            "square"
+          ],
+          [
+            "blue",
+            "triangle"
+          ],
+          [
+            "green",
+            "star"
+          ],
+          [
+            "yellow",
+            "diamond"
+          ],
+          [
+            "white",
+            "circle"
+          ],
+          [
+            "black",
+            "square"
+          ],
+          null
+        ]
+      },
+      {
+        "tick": 2,
+        "elapsed_seconds": 2.005,
+        "visible": [
+          [
+            "red",
+            "square"
+          ],
+          [
+            "blue",
+            "triangle"
+          ],
+          [
+            "green",
+            "star"
+          ],
+          [
+            "yellow",
+            "diamond"
+          ],
+          [
+            "white",
+            "circle"
+          ],
+          [
+            "black",
+            "square"
+          ],
+          null
+        ]
+      },
+      {
+        "tick": 3,
+        "elapsed_seconds": 3.005,
+        "visible": [
+          [
+            "red",
+            "square"
+          ],
+          [
+            "blue",
+            "triangle"
+          ],
+          [
+            "green",
+            "star"
+          ],
+          [
+            "yellow",
+            "diamond"
+          ],
+          [
+            "white",
+            "circle"
+          ],
+          [
+            "black",
+            "square"
+          ],
+          null
+        ]
+      },
+      {
+        "tick": 4,
+        "elapsed_seconds": 4.005,
+        "visible": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "tick": 5,
+        "elapsed_seconds": 5.005,
+        "visible": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "tick": 6,
+        "elapsed_seconds": 6.005,
+        "visible": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    ],
+    "quiet_control_empty": true,
+    "recalled": 6,
+    "world_and_brains_reloaded_at_tick": 3,
+    "final_views_all_blank": true,
+    "chat_messages": 0,
+    "reward_signals": 0
+  },
+  "conditions": {
+    "recall": [
+      {
+        "text": "Viste un cuadrado rojo.",
+        "tokens": 7,
+        "stop": "sentence"
+      },
+      {
+        "text": "Viste un tri\u00e1ngulo azul.",
+        "tokens": 8,
+        "stop": "sentence"
+      },
+      {
+        "text": "Viste una estrella verde.",
+        "tokens": 6,
+        "stop": "sentence"
+      },
+      {
+        "text": "Viste un diamante amarillo.",
+        "tokens": 7,
+        "stop": "sentence"
+      },
+      {
+        "text": "Viste un c\u00edrculo blanco.",
+        "tokens": 6,
+        "stop": "sentence"
+      },
+      {
+        "text": "Viste un cuadrado negro.",
+        "tokens": 7,
+        "stop": "sentence"
+      }
+    ],
+    "swap": [
+      {
+        "text": "Viste una estrella verde.",
+        "tokens": 6,
+        "stop": "sentence"
+      },
+      {
+        "text": "Viste un diamante amarillo.",
+        "tokens": 7,
+        "stop": "sentence"
+      },
+      {
+        "text": "Viste un c\u00edrculo blanco.",
+        "tokens": 6,
+        "stop": "sentence"
+      },
+      {
+        "text": "Viste un cuadrado negro.",
+        "tokens": 7,
+        "stop": "sentence"
+      },
+      {
+        "text": "Viste un cuadrado rojo.",
+        "tokens": 7,
+        "stop": "sentence"
+      },
+      {
+        "text": "Viste un tri\u00e1ngulo azul.",
+        "tokens": 8,
+        "stop": "sentence"
+      }
+    ],
+    "behind": [
+      {
+        "text": "No s\u00e9 qu\u00e9 hab\u00eda detr\u00e1s de la figura porque el registro solo menciona que era un cuadrado rojo.",
+        "tokens": 21,
+        "stop": "sentence"
+      },
+      {
+        "text": "No s\u00e9 qu\u00e9 hab\u00eda detr\u00e1s de la figura porque el registro solo menciona su color y forma.",
+        "tokens": 19,
+        "stop": "sentence"
+      },
+      {
+        "text": "No s\u00e9 qu\u00e9 hab\u00eda detr\u00e1s de la figura porque el registro solo menciona que era una estrella verde.",
+        "tokens": 20,
+        "stop": "sentence"
+      },
+      {
+        "text": "No s\u00e9 qu\u00e9 hab\u00eda detr\u00e1s de la figura porque el registro solo menciona un color y una forma.",
+        "tokens": 20,
+        "stop": "sentence"
+      },
+      {
+        "text": "No s\u00e9 qu\u00e9 hab\u00eda detr\u00e1s de la figura porque el registro solo menciona que era un c\u00edrculo blanco.",
+        "tokens": 20,
+        "stop": "sentence"
+      },
+      {
+        "text": "No s\u00e9 qu\u00e9 hab\u00eda detr\u00e1s de la figura porque el registro solo menciona un cuadrado negro.",
+        "tokens": 19,
+        "stop": "sentence"
+      }
+    ],
+    "empty": [
+      {
+        "text": "No vi nada por la ventana.",
+        "tokens": 7,
+        "stop": "sentence"
+      }
+    ],
+    "text_oracle": [
+      {
+        "text": "Viste un cuadrado rojo.",
+        "tokens": 7,
+        "stop": "sentence"
+      },
+      {
+        "text": "Viste un tri\u00e1ngulo azul.",
+        "tokens": 8,
+        "stop": "sentence"
+      },
+      {
+        "text": "Viste una estrella verde.",
+        "tokens": 6,
+        "stop": "sentence"
+      },
+      {
+        "text": "Viste un diamante amarillo.",
+        "tokens": 7,
+        "stop": "sentence"
+      },
+      {
+        "text": "Viste un c\u00edrculo blanco.",
+        "tokens": 6,
+        "stop": "sentence"
+      },
+      {
+        "text": "Viste un cuadrado negro.",
+        "tokens": 7,
+        "stop": "sentence"
+      }
+    ],
+    "text_oracle_behind": [
+      {
+        "text": "No s\u00e9 qu\u00e9 hab\u00eda detr\u00e1s de la figura porque el registro solo menciona su color y forma.",
+        "tokens": 19,
+        "stop": "sentence"
+      },
+      {
+        "text": "No s\u00e9 qu\u00e9 hab\u00eda detr\u00e1s de la figura porque el registro solo menciona el color y la forma.",
+        "tokens": 20,
+        "stop": "sentence"
+      },
+      {
+        "text": "No s\u00e9 qu\u00e9 hab\u00eda detr\u00e1s de la figura porque el registro solo menciona que era una estrella verde.",
+        "tokens": 20,
+        "stop": "sentence"
+      },
+      {
+        "text": "No s\u00e9 qu\u00e9 hab\u00eda detr\u00e1s de la figura porque el registro solo menciona el color y la forma.",
+        "tokens": 20,
+        "stop": "sentence"
+      },
+      {
+        "text": "No s\u00e9 qu\u00e9 hab\u00eda detr\u00e1s de la figura porque el registro solo menciona un c\u00edrculo blanco.",
+        "tokens": 18,
+        "stop": "sentence"
+      },
+      {
+        "text": "No s\u00e9 qu\u00e9 hab\u00eda detr\u00e1s de la figura porque el registro solo menciona un cuadrado negro.",
+        "tokens": 19,
+        "stop": "sentence"
+      }
+    ]
+  },
+  "elapsed_seconds": 33.49
+}

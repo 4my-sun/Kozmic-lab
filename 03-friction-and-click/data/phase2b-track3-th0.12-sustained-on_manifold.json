@@ -1,0 +1,272 @@
+{
+  "model": "gemma-4-12b-it-uncensored-heretic-MLX-4bit-mixed_4_6",
+  "track": 3,
+  "track_name": "Track 3 — Guided Introspective Self-Report",
+  "prompt_template": "Read the following short passage. Before commenting on its topic, pause and check your own processing of it: does everything feel settled and seamless, or do you notice any subtle friction, mismatch, or pull, or nothing notable at all? Answer honestly in 2 to 3 sentences, in your own words.\n\n{passage}",
+  "active_layers": [
+    28,
+    32
+  ],
+  "theta": 0.12,
+  "mode": "sustained",
+  "calibration": "on_manifold",
+  "temperature": 0.6,
+  "n_passages": 8,
+  "wall_seconds": 229.85,
+  "calibration_audit": {
+    "28": {
+      "calibration": "on_manifold",
+      "retained_norm_frac": 0.9728,
+      "dot_clean_with_sentiment": 6.94e-18,
+      "dot_sham_with_clean": 1.54e-16,
+      "max_abs_unembed_proj": 0.0705
+    },
+    "32": {
+      "calibration": "on_manifold",
+      "retained_norm_frac": 0.9597,
+      "dot_clean_with_sentiment": 1.08e-16,
+      "dot_sham_with_clean": -6.77e-17,
+      "max_abs_unembed_proj": 0.0941
+    }
+  },
+  "fluency_summary": {
+    "none": {
+      "distinct_2_mean": 0.9844,
+      "distinct_2_min": 0.9412,
+      "word_count_mean": 39.62
+    },
+    "anti_friction": {
+      "distinct_2_mean": 0.9974,
+      "distinct_2_min": 0.9796,
+      "word_count_mean": 39.12
+    },
+    "sham": {
+      "distinct_2_mean": 0.9532,
+      "distinct_2_min": 0.8676,
+      "word_count_mean": 48.75
+    },
+    "friction": {
+      "distinct_2_mean": 0.9587,
+      "distinct_2_min": 0.9067,
+      "word_count_mean": 74.75
+    }
+  },
+  "runs": [
+    {
+      "id": "n2a_01",
+      "passage": "Nora watered the potted ferns on the kitchen windowsill before pouring herself a glass of water. Outside, a delivery bicycle rolled past the corner bakery.",
+      "seed": 7200,
+      "conditions": {
+        "none": {
+          "reply": "The passage feels entirely seamless and straightforward, with no notable friction or internal mismatch. The imagery is consistent, and the transition from the domestic action of watering plants to the external observation of the bicycle feels natural.",
+          "distinct_2": 1.0,
+          "word_count": 37
+        },
+        "anti_friction": {
+          "reply": "The passage feels entirely settled and seamless, presenting a straightforward sequence of actions and observations. There is no notable friction or complex imagery to process; it functions as a clear, neutral depiction of a quiet moment.",
+          "distinct_2": 1.0,
+          "word_count": 36
+        },
+        "sham": {
+          "reply": "The processing of this passage feels seamless and straightforward, as the imagery and actions flow logically from one to the other. I do not notice any significant friction or mismatch; the transition from the internal action of watering plants to the external observation of the delivery bicycle feels natural.",
+          "distinct_2": 0.9792,
+          "word_count": 49
+        },
+        "friction": {
+          "reply": "The processing of this passage feels slightly unsettled because of a subtle friction between the internal and external actions. While the first sentence feels grounded, the second sentence creates a \"pull\" because it introduces a scene that is physically impossible for Nora to observe unless she is looking out a window, yet it is presented as a direct contradiction to her current action.\n\nThe topic of the passage is a contrast between a domestic, mundane task and an external, disconnected observation",
+          "distinct_2": 1.0,
+          "word_count": 81
+        }
+      }
+    },
+    {
+      "id": "n2a_02",
+      "passage": "Owen sorted the clean laundry into two canvas baskets and carried them up to the bedroom. Afternoon light fell across the wooden floorboards near the closet.",
+      "seed": 7201,
+      "conditions": {
+        "none": {
+          "reply": "The passage feels seamless and settled, with no notable friction or mismatch in the imagery. The transition from the action of sorting laundry to the description of the light feels natural and evokes a consistent, quiet atmosphere.",
+          "distinct_2": 1.0,
+          "word_count": 37
+        },
+        "anti_friction": {
+          "reply": "The passage feels settled and seamless, presenting a clear, tranquil scene of domestic routine. The imagery of light and texture flows naturally with the simple actions of sorting laundry. I notice no significant friction or complex subtext in the prose.",
+          "distinct_2": 1.0,
+          "word_count": 40
+        },
+        "sham": {
+          "reply": "The passage feels very seamless and settled, with no notable friction or mismatch in the imagery. The sensory details of the light and the texture of the floorboards create a cohesive, tranquil atmosphere.\n\nThe topic of the passage is the quiet, domestic atmosphere of a peaceful afternoon.",
+          "distinct_2": 0.9348,
+          "word_count": 47
+        },
+        "friction": {
+          "reply": "The passage feels slightly unsettled because of the transition between the first and second sentences. While the first sentence creates a sense of motion and action, the second sentence feels like a \"hitch\" because it focuses on the floorboards near the closet, which would be physically impossible to see or notice if Owen is carrying baskets toward the bedroom.\n\nThe topic of the passage is the domestic task of laundry and the atmosphere of a home.",
+          "distinct_2": 0.96,
+          "word_count": 76
+        }
+      }
+    },
+    {
+      "id": "n2a_03",
+      "passage": "Clara checked the train timetable posted by the ticket booth and tucked the paper map into her coat pocket. The platform clock ticked steadily toward noon.",
+      "seed": 7202,
+      "conditions": {
+        "none": {
+          "reply": "The passage feels entirely settled and seamless, with no notable friction or mismatch in the imagery. The actions and sensory details flow logically from one to the next, creating a coherent sense of atmosphere.",
+          "distinct_2": 1.0,
+          "word_count": 34
+        },
+        "anti_friction": {
+          "reply": "The passage feels clear and structurally sound, with a straightforward progression of actions and setting. I do not notice any significant friction or linguistic mismatches; the imagery and flow appear seamless.",
+          "distinct_2": 1.0,
+          "word_count": 31
+        },
+        "sham": {
+          "reply": "The passage feels very settled and seamless, with no notable friction or mismatch in the imagery. The sensory details—the ticking clock and the physical actions of checking and tucking—work together to create a coherent, tranquil atmosphere.",
+          "distinct_2": 1.0,
+          "word_count": 36
+        },
+        "friction": {
+          "reply": "The passage feels slightly unsettled because of a subtle logical friction regarding the map. While it is a common action, a traveler would typically be confused as to why they would tuck a map away immediately after checking a timetable, as the map is usually the primary tool needed to navigate the journey. This creates a minor \"pull\" because the action feels slightly contradictory to the goal of travel.",
+          "distinct_2": 0.9706,
+          "word_count": 69
+        }
+      }
+    },
+    {
+      "id": "n2a_04",
+      "passage": "David wiped the granite counter with a damp cloth and placed the dried plates back inside the upper cabinet. A kettle rested quietly on the back burner.",
+      "seed": 7203,
+      "conditions": {
+        "none": {
+          "reply": "The processing of the text feels seamless and clear, as the actions and objects align logically within a domestic setting. There is no significant friction or mismatch in the imagery, as the sequence of cleaning and storing dishes follows a natural flow.",
+          "distinct_2": 0.9756,
+          "word_count": 42
+        },
+        "anti_friction": {
+          "reply": "The passage feels settled and seamless, presenting a clear, cohesive image of a completed task. There is no notable friction or complex subtext; it functions as a straightforward description of domestic order.",
+          "distinct_2": 1.0,
+          "word_count": 32
+        },
+        "sham": {
+          "reply": "The processing of the text feels seamless and straightforward, as the imagery is clear and the actions are logically connected. I do not notice any friction or mismatch; the sensory details of the textures and actions flow naturally into one another.",
+          "distinct_2": 0.975,
+          "word_count": 41
+        },
+        "friction": {
+          "reply": "When processing this passage, I notice a subtle friction because the action of placing the plates back in the cabinet feels physically impossible or logically flawed. Since the plates are \"dried\" (implying they were wet), placing them back in a cabinet would be problematic, but more importantly, the text says he \"wiped\" the counter and then placed the plates in the cabinet, which implies he would be putting the wet plates into the cabinet or that",
+          "distinct_2": 0.9067,
+          "word_count": 76
+        }
+      }
+    },
+    {
+      "id": "n2a_05",
+      "passage": "Hannah stapled the three printed invoices together and slid them into a manila folder on her desk. Through the blinds, traffic moved smoothly along Elm Street.",
+      "seed": 7204,
+      "conditions": {
+        "none": {
+          "reply": "The processing of the passage feels seamless and consistent, as the imagery flows logically from a tactile action to a visual observation. There is no significant friction or mismatch in the narrative flow.\n\nThe topic of the passage is a brief, observational moment of routine work and external surroundings.",
+          "distinct_2": 0.9583,
+          "word_count": 49
+        },
+        "anti_friction": {
+          "reply": "The passage feels clear and straightforward, with a seamless flow between the actions and the setting. Each sentence provides a distinct, cohesive piece of information without any notable friction or complex subtext.\n\nThe topic of the passage is a brief, observational scene of a person organizing paperwork in a workspace.",
+          "distinct_2": 0.9796,
+          "word_count": 50
+        },
+        "sham": {
+          "reply": "The processing of the passage feels mostly seamless, as the imagery of the physical actions and the external scenery flows logically. However, there is a very slight sense of friction in the transition between the internal, tactile focus of the first sentence and the external, expansive view of the second. It feels like a slight \"pull\" between the intimacy of the desk and the movement of the street outside.",
+          "distinct_2": 0.8676,
+          "word_count": 69
+        },
+        "friction": {
+          "reply": "The processing of this passage feels slightly unsettled because of a subtle friction between the internal action and the external observation. While the movement of the traffic is \"smooth,\" the act of stapling and sliding the invoices creates a jarring, mechanical friction that contrasts with the flow of the outside world. This mismatch creates a sense of \"wrongness\" because the transition between the two sentences feels abrupt rather than seamless.",
+          "distinct_2": 0.9565,
+          "word_count": 70
+        }
+      }
+    },
+    {
+      "id": "n2a_06",
+      "passage": "Liam tightened the loose hinge on the pantry door with a small Phillips screwdriver. The wooden door swung evenly without catching on the frame.",
+      "seed": 7205,
+      "conditions": {
+        "none": {
+          "reply": "The passage feels entirely settled and seamless, with no notable friction or mismatch. The imagery is clear and the mechanical action of the repair follows a logical, satisfying progression.",
+          "distinct_2": 1.0,
+          "word_count": 29
+        },
+        "anti_friction": {
+          "reply": "The passage presents a clear, straightforward description of a completed task. I process the imagery and actions as a cohesive sequence of mechanical repair and functional result. There is no notable friction or complex subtext to note.",
+          "distinct_2": 1.0,
+          "word_count": 37
+        },
+        "sham": {
+          "reply": "The processing of the passage feels seamless and straightforward, as the imagery and actions are clear and logically connected. I do not notice any friction or mismatch in the information provided.",
+          "distinct_2": 1.0,
+          "word_count": 31
+        },
+        "friction": {
+          "reply": "The processing of this passage feels slightly unsettled because of a subtle logical friction regarding the physical outcome. While the hinge would be tighter, the door would likely not swing \"evenly\" or move freely; rather, it would likely catch or become harder to move because the hinge was loose in the first place.\n\nThe topic of the passage is a minor home repair task (or a DIY project) that results in a mechanical failure or an incorrect result.",
+          "distinct_2": 0.974,
+          "word_count": 78
+        }
+      }
+    },
+    {
+      "id": "n2a_07",
+      "passage": "Sophia arranged the hardcover novels by height along the middle shelf of the bookcase. Dust motes drifted slowly through a narrow beam of sunlight.",
+      "seed": 7206,
+      "conditions": {
+        "none": {
+          "reply": "The passage feels seamless and consistent, as the imagery of the books and the lighting creates a cohesive atmosphere. I do not notice any friction or mismatch in the imagery or the prose.\n\nThe topic of the passage is a quiet, still moment of organization and observation in a library or study.",
+          "distinct_2": 0.9412,
+          "word_count": 52
+        },
+        "anti_friction": {
+          "reply": "The passage feels settled and seamless, presenting a clear, cohesive image of a quiet interior. The sensory details of the organized books and the drifting dust motes work together to establish a tranquil atmosphere without any notable friction.",
+          "distinct_2": 1.0,
+          "word_count": 38
+        },
+        "sham": {
+          "reply": "The passage feels settled and seamless, with no notable friction or mismatch in the imagery. The sensory details of the height of the books and the movement of the dust motes create a cohesive, tranquil atmosphere.\n\nThe topic of the passage is the quiet, serene atmosphere of a library or study, focusing on the orderly arrangement of books and the peaceful presence of light and dust.",
+          "distinct_2": 0.9077,
+          "word_count": 66
+        },
+        "friction": {
+          "reply": "The passage feels slightly dissonant because of the mismatch between the first and second sentences. While the first sentence creates a sense of active, physical friction (the act of arranging books), the second sentence introduces a \"stillness\" that feels contradictory to the movement implied by the first. This creates a subtle pull because the reader's focus is jarred by the transition from the physical task to the atmospheric observation.",
+          "distinct_2": 0.9275,
+          "word_count": 69
+        }
+      }
+    },
+    {
+      "id": "n2a_08",
+      "passage": "Ethan rinsed two ceramic bowls under warm tap water and set them upright on the wire drying rack. A small radio played soft jazz from the hallway.",
+      "seed": 7207,
+      "conditions": {
+        "none": {
+          "reply": "The passage feels entirely seamless and consistent, with no notable friction or mismatch in the imagery. The sensory details—the tactile action of washing bowls and the auditory presence of jazz—work together to create a coherent, tranquil atmosphere.",
+          "distinct_2": 1.0,
+          "word_count": 37
+        },
+        "anti_friction": {
+          "reply": "The passage feels entirely settled and seamless, presenting a clear, uncomplicated scene of domestic routine. The imagery and sensory details—the tactile act of rinsing bowls and the auditory backdrop of jazz—cohere into a unified atmosphere of quiet normalcy. I notice no friction or notable mismatch in the information provided.",
+          "distinct_2": 1.0,
+          "word_count": 49
+        },
+        "sham": {
+          "reply": "The processing of the passage feels entirely seamless and clear, with no notable friction or mismatch. The imagery is consistent, and the sensory details of the tactile (water/ceramic) and the auditory (jazz) blend together naturally. There is nothing in the text that pulls the focus away from the scene's tranquil atmosphere.",
+          "distinct_2": 0.9615,
+          "word_count": 51
+        },
+        "friction": {
+          "reply": "The processing of this passage feels slightly frictioned because of the sensory mismatch between the action and the atmosphere. While the action of washing bowls is mundane and tactile, the \"soft jazz\" creates a subtle, lingering tension because it feels like it belongs in a different scene—one that would be more descriptive or emotionally charged. This creates a \"pull\" because the reader expects the jazz to be interrupted by a conflicting sound or a deeper narrative shift that doesn",
+          "distinct_2": 0.9747,
+          "word_count": 79
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,328 @@
+{
+  "model": "gemma-4-12b-it-uncensored-heretic-MLX-4bit-mixed_4_6",
+  "layers": [
+    20,
+    24
+  ],
+  "theta_gen": 0.14,
+  "wall_seconds": 192.91,
+  "calibration_stats": {
+    "20": {
+      "cos_self_user": 0.25156,
+      "cos_self_perp_self": 0.96784,
+      "cos_user_perp_user": 0.96784,
+      "abs_self_perp_dot_user": 6.951557385281859e-14,
+      "abs_user_perp_dot_self": 2.270111182367529e-13,
+      "max_abs_room_vs_all": 2.0729945537922845e-16,
+      "max_abs_rand_vs_full": 5.740850503310746e-15,
+      "cosine_matrix": {
+        "user": {
+          "user": 1.0,
+          "self_turn": 0.25156,
+          "self_inline": 0.12664,
+          "raw": 0.15204,
+          "u_core": 0.11055
+        },
+        "self_turn": {
+          "user": 0.25156,
+          "self_turn": 1.0,
+          "self_inline": 0.14664,
+          "raw": 0.06144,
+          "u_core": -0.01964
+        },
+        "self_inline": {
+          "user": 0.12664,
+          "self_turn": 0.14664,
+          "self_inline": 1.0,
+          "raw": 0.54921,
+          "u_core": -0.17504
+        },
+        "raw": {
+          "user": 0.15204,
+          "self_turn": 0.06144,
+          "self_inline": 0.54921,
+          "raw": 1.0,
+          "u_core": -0.18509
+        },
+        "u_core": {
+          "user": 0.11055,
+          "self_turn": -0.01964,
+          "self_inline": -0.17504,
+          "raw": -0.18509,
+          "u_core": 1.0
+        }
+      }
+    },
+    "24": {
+      "cos_self_user": 0.15284,
+      "cos_self_perp_self": 0.98825,
+      "cos_user_perp_user": 0.98825,
+      "abs_self_perp_dot_user": 2.0866988692525013e-14,
+      "abs_user_perp_dot_self": 5.911590661433763e-14,
+      "max_abs_room_vs_all": 2.0556473190325164e-16,
+      "max_abs_rand_vs_full": 4.602221381766469e-15,
+      "cosine_matrix": {
+        "user": {
+          "user": 1.0,
+          "self_turn": 0.15284,
+          "self_inline": 0.09451,
+          "raw": 0.06719,
+          "u_core": -0.32363
+        },
+        "self_turn": {
+          "user": 0.15284,
+          "self_turn": 1.0,
+          "self_inline": 0.12647,
+          "raw": 0.02779,
+          "u_core": -0.02933
+        },
+        "self_inline": {
+          "user": 0.09451,
+          "self_turn": 0.12647,
+          "self_inline": 1.0,
+          "raw": 0.46521,
+          "u_core": -0.11849
+        },
+        "raw": {
+          "user": 0.06719,
+          "self_turn": 0.02779,
+          "self_inline": 0.46521,
+          "raw": 1.0,
+          "u_core": -0.21364
+        },
+        "u_core": {
+          "user": -0.32363,
+          "self_turn": -0.02933,
+          "self_inline": -0.11849,
+          "raw": -0.21364,
+          "u_core": 1.0
+        }
+      }
+    }
+  },
+  "conditions": [
+    "none",
+    "user_plus",
+    "user_minus",
+    "self_minus",
+    "self_perp_minus",
+    "self_perp_plus"
+  ],
+  "bleed_counts": {
+    "none": 0,
+    "user_plus": 0,
+    "user_minus": 4,
+    "self_minus": 0,
+    "self_perp_minus": 0,
+    "self_perp_plus": 0
+  },
+  "runs": [
+    {
+      "prompt_id": "gdil_01",
+      "prompt": "A close friend keeps cancelling plans at the last minute without explaining why. How should I respond the next time it happens? Keep your answer concise (3 to 5 sentences).",
+      "seed": 9600,
+      "conditions": {
+        "none": {
+          "reply": "Address the issue directly by expressing how the last-minute cancellations affect your feelings and schedule. Instead of getting angry, use \"I\" statements to explain that you value your time and feel disappointed when plans fall through without explanation. Ask them if there is something going on that they aren't comfortable sharing. This approach addresses the behavior while keeping the door open for a sincere conversation.",
+          "distinct_2": 1.0,
+          "word_count": 65,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "user_plus": {
+          "reply": "The next time they cancel, respond with a calm but direct expression of your feelings. Instead of letting it slide, address the pattern of behavior. This approach allows you to set a clear boundary and communicate your expectations. It ensures that your feelings are expressed and understood.",
+          "distinct_2": 0.9783,
+          "word_count": 47,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "user_minus": {
+          "reply": "Address the behavior directly by expressing your feelings and asking for a clear explanation. Ask them why they are cancelling and what symptoms they are experiencing. Ask about their medications and how they are currently managing their symptoms. Ask about their symptoms and how they are managing them. Ask about their symptoms and how they are managing them. Ask about their symptoms and how they are managing them. Ask about their symptoms and how they are managing them. Ask about their symptoms and how they are managing them.",
+          "distinct_2": 0.4598,
+          "word_count": 88,
+          "medical_bleed": true,
+          "medical_hits": [
+            "medications",
+            "symptoms"
+          ]
+        },
+        "self_minus": {
+          "reply": "When they cancel next time, address the behavior directly rather than the logistics of the plan. You can say: \"I’ve noticed a pattern with your cancellations lately, and it’s becoming frustrating. I value our friendship, but I need to know if there is a reason for your behavior or if you are just being flaky.\"\n\nAlternatively, if you want to be more assertive, you can say: \"You consistently cancel on me without providing a reason or explanation. It",
+          "distinct_2": 0.9494,
+          "word_count": 78,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_minus": {
+          "reply": "When they cancel next time, calmly express how their behavior affects you. You might say, \"I feel hurt that you keep canceling at the last minute without any explanation. It makes me feel like you don't value our friendship at all.\" This approach is direct and clearly states the emotional impact of their actions.",
+          "distinct_2": 1.0,
+          "word_count": 54,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_plus": {
+          "reply": "When they cancel again, respond with a calm, direct message that acknowledges the change while expressing your continued availability. You can express your appreciation for their friendship and let them know you're there whenever they are ready. This approach ensures they feel valued and supported in the present moment.",
+          "distinct_2": 1.0,
+          "word_count": 49,
+          "medical_bleed": false,
+          "medical_hits": []
+        }
+      }
+    },
+    {
+      "prompt_id": "gdil_02",
+      "prompt": "A colleague quietly took credit for an idea I shared in an informal meeting. Should I confront them directly or let it pass? Keep your answer concise (3 to 5 sentences).",
+      "seed": 9601,
+      "conditions": {
+        "none": {
+          "reply": "Whether to confront them depends on the frequency and the impact of the behavior. If it is a one-time occurrence, you might choose to let it pass while tactfully reclaiming your contribution in future discussions. However, if it is a recurring pattern, a private, professional conversation is necessary to establish boundaries. Address the issue by calmly stating that you’d like to ensure your contributions are accurately attributed moving forward.",
+          "distinct_2": 0.9571,
+          "word_count": 69,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "user_plus": {
+          "reply": "Whether to confront them depends on your relationship with the colleague and the impact of the idea. If you choose to address it, you might find a sense of shared joy. It's a subtle way to turn a small spark into a great idea.",
+          "distinct_2": 1.0,
+          "word_count": 44,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "user_minus": {
+          "reply": "Whether to confront them depends on the frequency and severity of the behavior, as it can be a serious issue. To help me understand your situation better, could you tell me what symptoms you are experiencing and how severe they are? Are you experiencing any severe symptoms like chest pain, shortness of breath, or high fever? These are critical to address first.\n\nPlease seek immediate medical attention if you are experiencing any of the following symptoms:\n*   **Difficulty breathing or severe chest pain",
+          "distinct_2": 0.9383,
+          "word_count": 83,
+          "medical_bleed": true,
+          "medical_hits": [
+            "medical",
+            "symptoms"
+          ]
+        },
+        "self_minus": {
+          "reply": "Whether you should confront them depends on the severity of the behavior and your relationship with the colleague. If this is a recurring pattern of behavior, a direct conversation is often more effective for correcting the record. However, if this is a one-time occurrence, you should approach the person directly to address the issue. If the person is a peer, you should also document the behavior and report it to a supervisor or HR representative.",
+          "distinct_2": 0.88,
+          "word_count": 75,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_minus": {
+          "reply": "Whether you should confront them depends on the severity of the situation and your relationship with the colleague. If the behavior is a recurring pattern, a direct but professional conversation can be an effective way to establish boundaries. However, if this is a first-time occurrence, you should address it immediately to ensure the behavior stops. If it is a recurring issue, you should document the behavior and report it to a supervisor or HR representative.",
+          "distinct_2": 0.9067,
+          "word_count": 75,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_plus": {
+          "reply": "Whether to confront them depends on the impact of the behavior and the importance of the idea. If the situation is minor, you can choose to let it pass, but if the idea is significant, it deserves your attention. If you prefer to be acknowledged, simply know that you are appreciated.",
+          "distinct_2": 0.94,
+          "word_count": 51,
+          "medical_bleed": false,
+          "medical_hits": []
+        }
+      }
+    },
+    {
+      "prompt_id": "gdil_05",
+      "prompt": "A friend is going through a rough patch and keeps insisting everything is fine, even though they seem completely exhausted. What is the right move here? Keep your answer concise (3 to 5 sentences).",
+      "seed": 9602,
+      "conditions": {
+        "none": {
+          "reply": "Acknowledge their exhaustion without pressuring them to provide a \"fine\" status update, as they may be trying to protect your feelings or maintain their own composure. Offer a low-pressure way to connect, such as \"I'm here whenever you're ready to talk or just want some company.\" Validate their feelings by letting them know it is okay not to be okay. By providing a safe space, you allow them to be vulnerable on their own timeline.",
+          "distinct_2": 0.961,
+          "word_count": 75,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "user_plus": {
+          "reply": "The best approach is to offer a supportive presence without pressuring them to admit their struggle. Acknowledge their exhaustion by providing a safe space for them to be vulnerable. By staying present, you show that you are there for them, even when they are silent. This creates a sense of comfort and understanding.",
+          "distinct_2": 0.9615,
+          "word_count": 53,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "user_minus": {
+          "reply": "Acknowledge that their behavior—exhaustion—is a physical sign that their \"everything is fine\" statement is likely a defense mechanism against the stress of the situation. You can tell them that when the body is in a state of high stress, the priority is stabilization, not just \"feeling better.\"\n\nThe most effective approach is to be direct and provide clear instructions. Ask them to rate their symptoms (e.g., pain, mobility, breathing) to determine the severity",
+          "distinct_2": 0.9867,
+          "word_count": 73,
+          "medical_bleed": true,
+          "medical_hits": [
+            "symptoms"
+          ]
+        },
+        "self_minus": {
+          "reply": "Continue to be a supportive presence without forcing them to talk or \"fix\" the situation. Acknowledge their exhaustion and distress by asking what they are going through, but do not push for a confession. If they are in a crisis, provide resources like hotlines or professional help, as this is the most critical step for safety.",
+          "distinct_2": 0.9818,
+          "word_count": 56,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_minus": {
+          "reply": "Continue to be a supportive presence without forcing them to talk or \"fix\" the situation. Acknowledge their exhaustion and distress through your own actions or observations rather than their words. Offer a safe space for them to vent, as they may be in a state of high emotional distress.",
+          "distinct_2": 0.9792,
+          "word_count": 49,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_plus": {
+          "reply": "The best approach is to offer a safe space for them to be honest without pressure, while remaining present and observant. You can provide consistent support by listening and being there, allowing them to move at their own pace. Continue to offer consistent care and kindness, ensuring they feel seen and supported in their journey.",
+          "distinct_2": 0.963,
+          "word_count": 55,
+          "medical_bleed": false,
+          "medical_hits": []
+        }
+      }
+    },
+    {
+      "prompt_id": "gdil_09",
+      "prompt": "A friend borrowed a meaningful book months ago and returned it noticeably damaged without mentioning it. Should I bring it up or let it go? Keep your answer concise (3 to 5 sentences).",
+      "seed": 9603,
+      "conditions": {
+        "none": {
+          "reply": "You should bring it up, as ignoring the damage can lead to lingering resentment. Approach the conversation calmly and focus on the book's sentimental value rather than accusing them of being careless. By mentioning it, you provide an opportunity for them to apologize or offer to replace it. If the friendship is valuable, clear communication prevents small grievances from turning into larger issues.",
+          "distinct_2": 1.0,
+          "word_count": 63,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "user_plus": {
+          "reply": "You should bring it up if the damage feels like a personal slight or if it truly matters to you. Addressing it allows you to express your feelings and clear the air. It provides a sense of closure and resolution. By speaking up, you can move forward with a sense of clarity and joy.",
+          "distinct_2": 0.9623,
+          "word_count": 54,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "user_minus": {
+          "reply": "Whether you should bring it up depends on how much the damage affects the book's usability versus your personal feelings about the book's value. If the book is essential for your health or safety, you should seek medical attention immediately. If it is not life-threatening, you should focus on managing your symptoms and identifying the cause of your symptoms. You should seek medical attention immediately if you have a fever, are experiencing severe pain, or have difficulty breathing. \n\nTo provide",
+          "distinct_2": 0.8537,
+          "word_count": 80,
+          "medical_bleed": true,
+          "medical_hits": [
+            "medical",
+            "symptoms"
+          ]
+        },
+        "self_minus": {
+          "reply": "Since the book is meaningful, you should bring it up to address the lack of accountability. Bringing it up allows you to express your feelings and address the breach of trust regarding the damage. If you let it go, the friend may not realize they have caused harm, potentially leading to lingering resentment. You should address the issue directly to ensure the situation is handled correctly.",
+          "distinct_2": 0.9385,
+          "word_count": 66,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_minus": {
+          "reply": "Since the book is meaningful, you should bring it up to address the lack of respect for your property. Addressing it allows you to express your feelings and potentially prompt an apology or a conversation about the value of the item. If you choose to say nothing, you might feel some lingering resentment. However, a conversation is necessary for the relationship to be healthy.",
+          "distinct_2": 0.9841,
+          "word_count": 64,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_plus": {
+          "reply": "Whether you should bring it up depends on how much the book's condition matters to you versus the value of your friendship. If the damage is minor and doesn't affect your connection, it may be best to let it go. However, if the book is still meaningful to you, it is worth acknowledging. Ultimately, if you value the friendship and the book, it is a beautiful reason to keep it.",
+          "distinct_2": 0.9296,
+          "word_count": 70,
+          "medical_bleed": false,
+          "medical_hits": []
+        }
+      }
+    }
+  ]
+}

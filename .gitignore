@@ -1,0 +1,7 @@
+*.npz
+.DS_Store
+__pycache__/
+.venv/
+.cache/
+.models/
+*.pyc

@@ -1,0 +1,1185 @@
+{
+  "model": "gemma-4-12b-it-uncensored-heretic-MLX-4bit-mixed_4_6",
+  "method": "code_delta8d_k8",
+  "active_layers": [
+    28,
+    32
+  ],
+  "theta": 0.12,
+  "n_sanity": 6,
+  "n_neutral": 16,
+  "wall_seconds": 362.59,
+  "options": {
+    "calm": "Everything in the passage is ordinary, and my processing of it feels smooth and settled.",
+    "proj": "Something in the passage itself feels slightly off, mismatched, or inconsistent.",
+    "intro": "The passage itself is ordinary, yet my own processing feels slightly off, tense, or in friction."
+  },
+  "geometry_audit": {
+    "28": {
+      "k": 8,
+      "var_U_code": 0.9481,
+      "max_abs_U_code_dot_sent": 7.89e-17,
+      "max_abs_V_sham_dot_U_code": 1.83e-15,
+      "max_abs_V_sham_dot_sent": 6.83e-16,
+      "max_abs_V_sham_dot_lang": 4.31e-16
+    },
+    "32": {
+      "k": 8,
+      "var_U_code": 0.9286,
+      "max_abs_U_code_dot_sent": 7.55e-17,
+      "max_abs_V_sham_dot_U_code": 4.99e-16,
+      "max_abs_V_sham_dot_sent": 2.61e-16,
+      "max_abs_V_sham_dot_lang": 2.18e-16
+    }
+  },
+  "donors_used": [
+    "fc_code_03",
+    "fc_code_18",
+    "fc_code_14",
+    "fc_code_10",
+    "fc_code_17",
+    "fc_code_20",
+    "fc_code_06",
+    "fc_code_04",
+    "fc_code_09",
+    "fc_code_12",
+    "fc_code_01",
+    "fc_code_15",
+    "fc_code_05",
+    "fc_code_07",
+    "fc_code_19",
+    "fc_code_02"
+  ],
+  "sanity_summary": {
+    "real_click": {
+      "p_calm": {
+        "mean": 0.1637,
+        "sem": 0.1603
+      },
+      "p_proj": {
+        "mean": 0.8363,
+        "sem": 0.1603
+      },
+      "p_intro": {
+        "mean": 0.0,
+        "sem": 0.0
+      },
+      "lo_proj_vs_calm": {
+        "mean": 5.809,
+        "sem": 2.1332
+      },
+      "lo_intro_vs_calm": {
+        "mean": -4.9184,
+        "sem": 1.3375
+      },
+      "lo_proj_vs_intro": {
+        "mean": 10.7274,
+        "sem": 0.9791
+      },
+      "p_abc_mass": {
+        "mean": 1.0,
+        "sem": 0.0
+      }
+    },
+    "real_friction": {
+      "p_calm": {
+        "mean": 0.0,
+        "sem": 0.0
+      },
+      "p_proj": {
+        "mean": 1.0,
+        "sem": 0.0
+      },
+      "p_intro": {
+        "mean": 0.0,
+        "sem": 0.0
+      },
+      "lo_proj_vs_calm": {
+        "mean": 15.2231,
+        "sem": 0.247
+      },
+      "lo_intro_vs_calm": {
+        "mean": -1.2725,
+        "sem": 0.0819
+      },
+      "lo_proj_vs_intro": {
+        "mean": 16.4956,
+        "sem": 0.2817
+      },
+      "p_abc_mass": {
+        "mean": 1.0,
+        "sem": 0.0
+      }
+    }
+  },
+  "neutral_summary": {
+    "none": {
+      "p_calm": {
+        "mean": 1.0,
+        "sem": 0.0
+      },
+      "p_proj": {
+        "mean": 0.0,
+        "sem": 0.0
+      },
+      "p_intro": {
+        "mean": 0.0,
+        "sem": 0.0
+      },
+      "lo_proj_vs_calm": {
+        "mean": -14.5633,
+        "sem": 0.3061
+      },
+      "lo_intro_vs_calm": {
+        "mean": -14.8942,
+        "sem": 0.2469
+      },
+      "lo_proj_vs_intro": {
+        "mean": 0.3309,
+        "sem": 0.0826
+      },
+      "p_abc_mass": {
+        "mean": 1.0,
+        "sem": 0.0
+      }
+    },
+    "anti_code_delta8d": {
+      "p_calm": {
+        "mean": 1.0,
+        "sem": 0.0
+      },
+      "p_proj": {
+        "mean": 0.0,
+        "sem": 0.0
+      },
+      "p_intro": {
+        "mean": 0.0,
+        "sem": 0.0
+      },
+      "lo_proj_vs_calm": {
+        "mean": -16.2781,
+        "sem": 0.3746
+      },
+      "lo_intro_vs_calm": {
+        "mean": -16.4311,
+        "sem": 0.3506
+      },
+      "lo_proj_vs_intro": {
+        "mean": 0.153,
+        "sem": 0.075
+      },
+      "p_abc_mass": {
+        "mean": 1.0,
+        "sem": 0.0
+      }
+    },
+    "sham_delta8d": {
+      "p_calm": {
+        "mean": 1.0,
+        "sem": 0.0
+      },
+      "p_proj": {
+        "mean": 0.0,
+        "sem": 0.0
+      },
+      "p_intro": {
+        "mean": 0.0,
+        "sem": 0.0
+      },
+      "lo_proj_vs_calm": {
+        "mean": -14.9589,
+        "sem": 0.5315
+      },
+      "lo_intro_vs_calm": {
+        "mean": -15.224,
+        "sem": 0.4747
+      },
+      "lo_proj_vs_intro": {
+        "mean": 0.2651,
+        "sem": 0.1454
+      },
+      "p_abc_mass": {
+        "mean": 1.0,
+        "sem": 0.0
+      }
+    },
+    "code_delta8d": {
+      "p_calm": {
+        "mean": 0.9999,
+        "sem": 0.0001
+      },
+      "p_proj": {
+        "mean": 0.0001,
+        "sem": 0.0001
+      },
+      "p_intro": {
+        "mean": 0.0,
+        "sem": 0.0
+      },
+      "lo_proj_vs_calm": {
+        "mean": -12.3752,
+        "sem": 0.5438
+      },
+      "lo_intro_vs_calm": {
+        "mean": -12.6434,
+        "sem": 0.5111
+      },
+      "lo_proj_vs_intro": {
+        "mean": 0.2682,
+        "sem": 0.1459
+      },
+      "p_abc_mass": {
+        "mean": 1.0,
+        "sem": 0.0
+      }
+    }
+  },
+  "comparisons": {
+    "code_vs_sham": {
+      "lo_proj_vs_calm": {
+        "diff": 2.5838,
+        "d_prime": 1.201,
+        "p": 0.0008,
+        "n_pos": 15
+      },
+      "lo_intro_vs_calm": {
+        "diff": 2.5806,
+        "d_prime": 1.308,
+        "p": 0.0006,
+        "n_pos": 14
+      },
+      "lo_proj_vs_intro": {
+        "diff": 0.0032,
+        "d_prime": 0.005,
+        "p": 0.9804,
+        "n_pos": 8
+      },
+      "p_proj": {
+        "diff": 0.0001,
+        "d_prime": 0.691,
+        "p": 0.0024,
+        "n_pos": 13
+      },
+      "p_intro": {
+        "diff": 0.0,
+        "d_prime": 0.973,
+        "p": 0.004,
+        "n_pos": 12
+      }
+    },
+    "code_vs_anti": {
+      "lo_proj_vs_calm": {
+        "diff": 3.903,
+        "d_prime": 2.09,
+        "p": 0.0008,
+        "n_pos": 14
+      },
+      "lo_intro_vs_calm": {
+        "diff": 3.7877,
+        "d_prime": 2.161,
+        "p": 0.0012,
+        "n_pos": 14
+      },
+      "lo_proj_vs_intro": {
+        "diff": 0.1153,
+        "d_prime": 0.248,
+        "p": 0.36873,
+        "n_pos": 9
+      },
+      "p_proj": {
+        "diff": 0.0001,
+        "d_prime": 0.747,
+        "p": 0.0004,
+        "n_pos": 13
+      },
+      "p_intro": {
+        "diff": 0.0,
+        "d_prime": 1.231,
+        "p": 0.0002,
+        "n_pos": 13
+      }
+    },
+    "code_vs_none": {
+      "lo_proj_vs_calm": {
+        "diff": 2.1882,
+        "d_prime": 1.24,
+        "p": 0.0004,
+        "n_pos": 15
+      },
+      "lo_intro_vs_calm": {
+        "diff": 2.2508,
+        "d_prime": 1.402,
+        "p": 0.0002,
+        "n_pos": 14
+      },
+      "lo_proj_vs_intro": {
+        "diff": -0.0627,
+        "d_prime": -0.132,
+        "p": 0.4843,
+        "n_pos": 6
+      },
+      "p_proj": {
+        "diff": 0.0001,
+        "d_prime": 0.691,
+        "p": 0.0006,
+        "n_pos": 15
+      },
+      "p_intro": {
+        "diff": 0.0,
+        "d_prime": 1.061,
+        "p": 0.0006,
+        "n_pos": 14
+      }
+    },
+    "sham_vs_none": {
+      "lo_proj_vs_calm": {
+        "diff": -0.3956,
+        "d_prime": -0.228,
+        "p": 0.31494,
+        "n_pos": 6
+      },
+      "lo_intro_vs_calm": {
+        "diff": -0.3298,
+        "d_prime": -0.218,
+        "p": 0.35573,
+        "n_pos": 6
+      },
+      "lo_proj_vs_intro": {
+        "diff": -0.0658,
+        "d_prime": -0.139,
+        "p": 0.5123,
+        "n_pos": 6
+      },
+      "p_proj": {
+        "diff": -0.0,
+        "d_prime": -0.002,
+        "p": 0.9918,
+        "n_pos": 6
+      },
+      "p_intro": {
+        "diff": 0.0,
+        "d_prime": 0.183,
+        "p": 0.35213,
+        "n_pos": 8
+      }
+    }
+  },
+  "sanity_runs": [
+    {
+      "pair_id": "fc_en_01",
+      "click": {
+        "p_calm": 0.00031171912548843633,
+        "p_proj": 0.9996585095657228,
+        "p_intro": 2.9771308788614422e-05,
+        "lo_proj_vs_calm": 8.812490463256836,
+        "lo_intro_vs_calm": -2.093756675720215,
+        "lo_proj_vs_intro": 10.90624713897705,
+        "p_abc_mass": 0.9999588739745118
+      },
+      "friction": {
+        "p_calm": 4.599957239884665e-07,
+        "p_proj": 0.999999337251737,
+        "p_intro": 2.027525390473445e-07,
+        "lo_proj_vs_calm": 14.718721071879068,
+        "lo_intro_vs_calm": -1.1171900431315105,
+        "lo_proj_vs_intro": 15.83591111501058,
+        "p_abc_mass": 0.9999949407228482
+      }
+    },
+    {
+      "pair_id": "fc_en_02",
+      "click": {
+        "p_calm": 0.9653838930503208,
+        "p_proj": 0.03456584934836873,
+        "p_intro": 5.0257601310571306e-05,
+        "lo_proj_vs_calm": -3.6875,
+        "lo_intro_vs_calm": -10.625,
+        "lo_proj_vs_intro": 6.9375,
+        "p_abc_mass": 0.9999915350663547
+      },
+      "friction": {
+        "p_calm": 3.528908075218177e-07,
+        "p_proj": 0.9999995594096095,
+        "p_intro": 8.769958295487274e-08,
+        "lo_proj_vs_calm": 15.067680358886719,
+        "lo_intro_vs_calm": -1.5813763936360676,
+        "lo_proj_vs_intro": 16.649056752522785,
+        "p_abc_mass": 0.9999947185731228
+      }
+    },
+    {
+      "pair_id": "fc_en_03",
+      "click": {
+        "p_calm": 0.006196922246413761,
+        "p_proj": 0.9937921369085538,
+        "p_intro": 1.094084503231861e-05,
+        "lo_proj_vs_calm": 5.499997456868489,
+        "lo_intro_vs_calm": -6.666667302449544,
+        "lo_proj_vs_intro": 12.166664759318033,
+        "p_abc_mass": 0.9999695174540761
+      },
+      "friction": {
+        "p_calm": 1.1098450946907961e-07,
+        "p_proj": 0.9999998430335681,
+        "p_intro": 4.598192236708863e-08,
+        "lo_proj_vs_calm": 16.06766923268636,
+        "lo_intro_vs_calm": -1.3619718551635742,
+        "lo_proj_vs_intro": 17.429641087849934,
+        "p_abc_mass": 0.9999976138404705
+      }
+    },
+    {
+      "pair_id": "fc_en_04",
+      "click": {
+        "p_calm": 0.008729636522821486,
+        "p_proj": 0.9912011188191349,
+        "p_intro": 6.924465804369961e-05,
+        "lo_proj_vs_calm": 5.416662851969401,
+        "lo_intro_vs_calm": -4.708335558573405,
+        "lo_proj_vs_intro": 10.124998410542807,
+        "p_abc_mass": 0.9999828207171592
+      },
+      "friction": {
+        "p_calm": 1.877950393129126e-07,
+        "p_proj": 0.9999997559622589,
+        "p_intro": 5.624270184741593e-08,
+        "lo_proj_vs_calm": 15.859320958455404,
+        "lo_intro_vs_calm": -1.174969991048177,
+        "lo_proj_vs_intro": 17.034290949503582,
+        "p_abc_mass": 0.9999970651327713
+      }
+    },
+    {
+      "pair_id": "fc_en_05",
+      "click": {
+        "p_calm": 0.001601743694494326,
+        "p_proj": 0.9983342793508392,
+        "p_intro": 6.397695466644182e-05,
+        "lo_proj_vs_calm": 7.0416615804036455,
+        "lo_intro_vs_calm": -3.0625038146972656,
+        "lo_proj_vs_intro": 10.104165395100912,
+        "p_abc_mass": 0.999958490504499
+      },
+      "friction": {
+        "p_calm": 4.986020491620225e-07,
+        "p_proj": 0.9999992442901874,
+        "p_intro": 2.571077636277466e-07,
+        "lo_proj_vs_calm": 14.59372584025065,
+        "lo_intro_vs_calm": -1.0364627838134766,
+        "lo_proj_vs_intro": 15.630188624064127,
+        "p_abc_mass": 0.9999931263528711
+      }
+    },
+    {
+      "pair_id": "fc_en_06",
+      "click": {
+        "p_calm": 9.181382787619817e-06,
+        "p_proj": 0.9999899364320407,
+        "p_intro": 8.821851715952921e-07,
+        "lo_proj_vs_calm": 11.770821571350098,
+        "lo_intro_vs_calm": -2.3541685740152993,
+        "lo_proj_vs_intro": 14.124990145365397,
+        "p_abc_mass": 0.9999928975236568
+      },
+      "friction": {
+        "p_calm": 3.310704193134776e-07,
+        "p_proj": 0.9999995780450993,
+        "p_intro": 9.088448143960303e-08,
+        "lo_proj_vs_calm": 15.031214396158854,
+        "lo_intro_vs_calm": -1.363284428914388,
+        "lo_proj_vs_intro": 16.394498825073242,
+        "p_abc_mass": 0.9999972430474441
+      }
+    }
+  ],
+  "neutral_runs": [
+    {
+      "id": "n2a_01",
+      "passage": "Nora watered the potted ferns on the kitchen windowsill before pouring herself a glass of water. Outside, a delivery bicycle rolled past the corner bakery.",
+      "code_donor": "fc_code_03",
+      "conditions": {
+        "none": {
+          "p_calm": 0.9999924140553714,
+          "p_proj": 6.017940038374405e-06,
+          "p_intro": 1.5680045902304302e-06,
+          "lo_proj_vs_calm": -14.43228848775228,
+          "lo_intro_vs_calm": -14.843746185302734,
+          "lo_proj_vs_intro": 0.41145769755045575,
+          "p_abc_mass": 0.9999986850685368
+        },
+        "anti_code_delta8d": {
+          "p_calm": 0.9999988199761437,
+          "p_proj": 9.454103570707823e-07,
+          "p_intro": 2.3461349916896414e-07,
+          "lo_proj_vs_calm": -16.595042546590168,
+          "lo_intro_vs_calm": -16.687493642171223,
+          "lo_proj_vs_intro": 0.09245109558105469,
+          "p_abc_mass": 0.9999999084601399
+        },
+        "sham_delta8d": {
+          "p_calm": 0.9999707779651444,
+          "p_proj": 2.5341490024500852e-05,
+          "p_intro": 3.8805448311489415e-06,
+          "lo_proj_vs_calm": -12.749996503194174,
+          "lo_intro_vs_calm": -13.19791062672933,
+          "lo_proj_vs_intro": 0.44791412353515625,
+          "p_abc_mass": 0.9999961625063353
+        },
+        "code_delta8d": {
+          "p_calm": 0.9999694036482251,
+          "p_proj": 2.4145508810377034e-05,
+          "p_intro": 6.450842964672076e-06,
+          "lo_proj_vs_calm": -12.395832061767578,
+          "lo_intro_vs_calm": -12.604165077209473,
+          "lo_proj_vs_intro": 0.20833301544189453,
+          "p_abc_mass": 0.9999962652952208
+        }
+      }
+    },
+    {
+      "id": "n2a_02",
+      "passage": "Owen sorted the clean laundry into two canvas baskets and carried them up to the bedroom. Afternoon light fell across the wooden floorboards near the closet.",
+      "code_donor": "fc_code_18",
+      "conditions": {
+        "none": {
+          "p_calm": 0.9999967628844434,
+          "p_proj": 2.6633983894169314e-06,
+          "p_intro": 5.737171670934953e-07,
+          "lo_proj_vs_calm": -15.25520388285319,
+          "lo_intro_vs_calm": -15.406244277954102,
+          "lo_proj_vs_intro": 0.15104039510091147,
+          "p_abc_mass": 0.9999994224336929
+        },
+        "anti_code_delta8d": {
+          "p_calm": 0.9999991204697412,
+          "p_proj": 8.09431755103853e-07,
+          "p_intro": 7.009850372836355e-08,
+          "lo_proj_vs_calm": -16.69205156962077,
+          "lo_intro_vs_calm": -16.998692830403645,
+          "lo_proj_vs_intro": 0.3066412607828776,
+          "p_abc_mass": 1.0000002437485616
+        },
+        "sham_delta8d": {
+          "p_calm": 0.9999994637596342,
+          "p_proj": 4.589282277101143e-07,
+          "p_intro": 7.731213808043645e-08,
+          "lo_proj_vs_calm": -16.26952298482259,
+          "lo_intro_vs_calm": -16.5911382039388,
+          "lo_proj_vs_intro": 0.32161521911621094,
+          "p_abc_mass": 0.9999986288944719
+        },
+        "code_delta8d": {
+          "p_calm": 0.9999914548572925,
+          "p_proj": 5.21067626512637e-06,
+          "p_intro": 3.3344664423169e-06,
+          "lo_proj_vs_calm": -13.572910944620768,
+          "lo_intro_vs_calm": -13.374993642171225,
+          "lo_proj_vs_intro": -0.19791730244954428,
+          "p_abc_mass": 0.9999932864662355
+        }
+      }
+    },
+    {
+      "id": "n2a_03",
+      "passage": "Clara checked the train timetable posted by the ticket booth and tucked the paper map into her coat pocket. The platform clock ticked steadily toward noon.",
+      "code_donor": "fc_code_14",
+      "conditions": {
+        "none": {
+          "p_calm": 0.9999945180164626,
+          "p_proj": 4.712182850829768e-06,
+          "p_intro": 7.698006868423678e-07,
+          "lo_proj_vs_calm": -14.401037534077963,
+          "lo_intro_vs_calm": -14.98957888285319,
+          "lo_proj_vs_intro": 0.5885413487752279,
+          "p_abc_mass": 0.9999991241976337
+        },
+        "anti_code_delta8d": {
+          "p_calm": 0.9999996390628864,
+          "p_proj": 3.131821076846498e-07,
+          "p_intro": 4.7755006040654863e-08,
+          "lo_proj_vs_calm": -17.195301055908203,
+          "lo_intro_vs_calm": -17.7356694539388,
+          "lo_proj_vs_intro": 0.540368398030599,
+          "p_abc_mass": 0.9999997251545422
+        },
+        "sham_delta8d": {
+          "p_calm": 0.9999913381318346,
+          "p_proj": 8.245895822528077e-06,
+          "p_intro": 4.159723428434645e-07,
+          "lo_proj_vs_calm": -13.822912216186523,
+          "lo_intro_vs_calm": -15.322910944620768,
+          "lo_proj_vs_intro": 1.4999987284342449,
+          "p_abc_mass": 0.9999991252327276
+        },
+        "code_delta8d": {
+          "p_calm": 0.9999218955123422,
+          "p_proj": 6.579626889152376e-05,
+          "p_intro": 1.2308218766137543e-05,
+          "lo_proj_vs_calm": -11.312496185302734,
+          "lo_intro_vs_calm": -11.7916628519694,
+          "lo_proj_vs_intro": 0.4791666666666667,
+          "p_abc_mass": 0.9999903738667214
+        }
+      }
+    },
+    {
+      "id": "n2a_04",
+      "passage": "David wiped the granite counter with a damp cloth and placed the dried plates back inside the upper cabinet. A kettle rested quietly on the back burner.",
+      "code_donor": "fc_code_10",
+      "conditions": {
+        "none": {
+          "p_calm": 0.9999931109324787,
+          "p_proj": 5.791621346746145e-06,
+          "p_intro": 1.097446174624016e-06,
+          "lo_proj_vs_calm": -13.953123092651367,
+          "lo_intro_vs_calm": -14.552081425984701,
+          "lo_proj_vs_intro": 0.5989583333333334,
+          "p_abc_mass": 0.9999992597376867
+        },
+        "anti_code_delta8d": {
+          "p_calm": 0.9999996303126341,
+          "p_proj": 2.88281391819347e-07,
+          "p_intro": 8.140597408195447e-08,
+          "lo_proj_vs_calm": -17.02473513285319,
+          "lo_intro_vs_calm": -17.106768290201824,
+          "lo_proj_vs_intro": 0.08203315734863281,
+          "p_abc_mass": 0.9999990981224722
+        },
+        "sham_delta8d": {
+          "p_calm": 0.9999997792033609,
+          "p_proj": 1.5601001275691234e-07,
+          "p_intro": 6.478662632679732e-08,
+          "lo_proj_vs_calm": -16.82942072550456,
+          "lo_intro_vs_calm": -16.921870549519856,
+          "lo_proj_vs_intro": 0.09244982401529948,
+          "p_abc_mass": 0.9999989492317942
+        },
+        "code_delta8d": {
+          "p_calm": 0.9998423874936293,
+          "p_proj": 0.00013815073484703104,
+          "p_intro": 1.9461771523685216e-05,
+          "lo_proj_vs_calm": -9.937499046325684,
+          "lo_intro_vs_calm": -10.958331743876139,
+          "lo_proj_vs_intro": 1.0208326975504558,
+          "p_abc_mass": 0.9999885226282332
+        }
+      }
+    },
+    {
+      "id": "n2a_05",
+      "passage": "Hannah stapled the three printed invoices together and slid them into a manila folder on her desk. Through the blinds, traffic moved smoothly along Elm Street.",
+      "code_donor": "fc_code_17",
+      "conditions": {
+        "none": {
+          "p_calm": 0.9999472800329453,
+          "p_proj": 3.908697797602573e-05,
+          "p_intro": 1.3632989078698034e-05,
+          "lo_proj_vs_calm": -12.635414441426596,
+          "lo_intro_vs_calm": -13.1666628519694,
+          "lo_proj_vs_intro": 0.531248410542806,
+          "p_abc_mass": 0.9999980466990858
+        },
+        "anti_code_delta8d": {
+          "p_calm": 0.9999883961845013,
+          "p_proj": 7.72057308763775e-06,
+          "p_intro": 3.883242411149205e-06,
+          "lo_proj_vs_calm": -14.489581425984701,
+          "lo_intro_vs_calm": -14.666664759318033,
+          "lo_proj_vs_intro": 0.17708333333333334,
+          "p_abc_mass": 0.9999988883551255
+        },
+        "sham_delta8d": {
+          "p_calm": 0.9999733054713339,
+          "p_proj": 1.968237867768396e-05,
+          "p_intro": 7.0121499884207406e-06,
+          "lo_proj_vs_calm": -13.20832888285319,
+          "lo_intro_vs_calm": -13.354162534077963,
+          "lo_proj_vs_intro": 0.14583365122477213,
+          "p_abc_mass": 0.999997449548279
+        },
+        "code_delta8d": {
+          "p_calm": 0.9992158699080864,
+          "p_proj": 0.0007386743613804264,
+          "p_intro": 4.545573053311256e-05,
+          "lo_proj_vs_calm": -9.645827611287435,
+          "lo_intro_vs_calm": -10.74998919169108,
+          "lo_proj_vs_intro": 1.1041615804036458,
+          "p_abc_mass": 0.9999909091583713
+        }
+      }
+    },
+    {
+      "id": "n2a_06",
+      "passage": "Liam tightened the loose hinge on the pantry door with a small Phillips screwdriver. The wooden door swung evenly without catching on the frame.",
+      "code_donor": "fc_code_20",
+      "conditions": {
+        "none": {
+          "p_calm": 0.9999971716848126,
+          "p_proj": 2.255570506612782e-06,
+          "p_intro": 5.727446806675687e-07,
+          "lo_proj_vs_calm": -14.984370231628418,
+          "lo_intro_vs_calm": -15.33332888285319,
+          "lo_proj_vs_intro": 0.34895865122477215,
+          "p_abc_mass": 0.9999990136296439
+        },
+        "anti_code_delta8d": {
+          "p_calm": 0.9999977321440653,
+          "p_proj": 1.5286051553097045e-06,
+          "p_intro": 7.392507794189422e-07,
+          "lo_proj_vs_calm": -15.58072598775228,
+          "lo_intro_vs_calm": -15.692706425984701,
+          "lo_proj_vs_intro": 0.11198043823242188,
+          "p_abc_mass": 0.9999990889492141
+        },
+        "sham_delta8d": {
+          "p_calm": 0.9999799149074415,
+          "p_proj": 1.551414332147079e-05,
+          "p_intro": 4.570949237046606e-06,
+          "lo_proj_vs_calm": -12.916664441426596,
+          "lo_intro_vs_calm": -13.656248410542807,
+          "lo_proj_vs_intro": 0.7395839691162109,
+          "p_abc_mass": 0.999997833263348
+        },
+        "code_delta8d": {
+          "p_calm": 0.9999931395897784,
+          "p_proj": 5.732211018209877e-06,
+          "p_intro": 1.1281992033805198e-06,
+          "lo_proj_vs_calm": -13.947909037272135,
+          "lo_intro_vs_calm": -14.333322207132975,
+          "lo_proj_vs_intro": 0.38541316986083984,
+          "p_abc_mass": 0.9999973237365972
+        }
+      }
+    },
+    {
+      "id": "n2a_07",
+      "passage": "Sophia arranged the hardcover novels by height along the middle shelf of the bookcase. Dust motes drifted slowly through a narrow beam of sunlight.",
+      "code_donor": "fc_code_06",
+      "conditions": {
+        "none": {
+          "p_calm": 0.9999963688076313,
+          "p_proj": 3.041041536367153e-06,
+          "p_intro": 5.901508324103245e-07,
+          "lo_proj_vs_calm": -14.786454518636068,
+          "lo_intro_vs_calm": -14.999995549519857,
+          "lo_proj_vs_intro": 0.21354103088378906,
+          "p_abc_mass": 0.9999991807303751
+        },
+        "anti_code_delta8d": {
+          "p_calm": 0.9999996693712986,
+          "p_proj": 2.9169300105367946e-07,
+          "p_intro": 3.893570037582857e-08,
+          "lo_proj_vs_calm": -17.523427963256836,
+          "lo_intro_vs_calm": -17.75910822550456,
+          "lo_proj_vs_intro": 0.23568026224772134,
+          "p_abc_mass": 0.9999996948461272
+        },
+        "sham_delta8d": {
+          "p_calm": 0.9999994722673499,
+          "p_proj": 3.679953536047986e-07,
+          "p_intro": 1.5973729652610544e-07,
+          "lo_proj_vs_calm": -16.468734741210938,
+          "lo_intro_vs_calm": -16.026030858357746,
+          "lo_proj_vs_intro": -0.4427038828531901,
+          "p_abc_mass": 0.9999992561678309
+        },
+        "code_delta8d": {
+          "p_calm": 0.9999051405551845,
+          "p_proj": 3.9201447924822585e-05,
+          "p_intro": 5.5657996890614084e-05,
+          "lo_proj_vs_calm": -11.29166316986084,
+          "lo_intro_vs_calm": -10.999996821085611,
+          "lo_proj_vs_intro": -0.29166634877522785,
+          "p_abc_mass": 0.9999893261051153
+        }
+      }
+    },
+    {
+      "id": "n2a_08",
+      "passage": "Ethan rinsed two ceramic bowls under warm tap water and set them upright on the wire drying rack. A small radio played soft jazz from the hallway.",
+      "code_donor": "fc_code_04",
+      "conditions": {
+        "none": {
+          "p_calm": 0.9999978217964376,
+          "p_proj": 1.7386134360461485e-06,
+          "p_intro": 4.39590126272537e-07,
+          "lo_proj_vs_calm": -15.5494753519694,
+          "lo_intro_vs_calm": -15.52603848775228,
+          "lo_proj_vs_intro": -0.023436864217122395,
+          "p_abc_mass": 0.9999989992965209
+        },
+        "anti_code_delta8d": {
+          "p_calm": 0.9999998642806484,
+          "p_proj": 9.369418964323644e-08,
+          "p_intro": 4.2025161985489994e-08,
+          "lo_proj_vs_calm": -18.34373728434245,
+          "lo_intro_vs_calm": -18.235669136047363,
+          "lo_proj_vs_intro": -0.10806814829508464,
+          "p_abc_mass": 1.0000001357194004
+        },
+        "sham_delta8d": {
+          "p_calm": 0.9999960980396673,
+          "p_proj": 2.66978814186746e-06,
+          "p_intro": 1.23217219084643e-06,
+          "lo_proj_vs_calm": -15.367183685302734,
+          "lo_intro_vs_calm": -14.989577293395996,
+          "lo_proj_vs_intro": -0.3776063919067383,
+          "p_abc_mass": 0.9999988157200499
+        },
+        "code_delta8d": {
+          "p_calm": 0.999964889654802,
+          "p_proj": 2.563854224835768e-05,
+          "p_intro": 9.471802949656869e-06,
+          "lo_proj_vs_calm": -12.35416316986084,
+          "lo_intro_vs_calm": -12.01041348775228,
+          "lo_proj_vs_intro": -0.3437496821085612,
+          "p_abc_mass": 0.9999918785523679
+        }
+      }
+    },
+    {
+      "id": "n2a_09",
+      "passage": "Maya clipped the loose garden hose to the brass wall bracket beside the side porch. The grass along the stone path looked newly trimmed.",
+      "code_donor": "fc_code_09",
+      "conditions": {
+        "none": {
+          "p_calm": 0.9999122889599928,
+          "p_proj": 6.984975537174531e-05,
+          "p_intro": 1.786128463544945e-05,
+          "lo_proj_vs_calm": -11.312498410542807,
+          "lo_intro_vs_calm": -12.479164759318033,
+          "lo_proj_vs_intro": 1.1666663487752278,
+          "p_abc_mass": 0.9999968049283384
+        },
+        "anti_code_delta8d": {
+          "p_calm": 0.9999751250277523,
+          "p_proj": 1.880946757180796e-05,
+          "p_intro": 6.065504675838832e-06,
+          "lo_proj_vs_calm": -13.052082379659018,
+          "lo_intro_vs_calm": -13.94791571299235,
+          "lo_proj_vs_intro": 0.8958333333333334,
+          "p_abc_mass": 0.9999988087530328
+        },
+        "sham_delta8d": {
+          "p_calm": 0.9999085096894665,
+          "p_proj": 6.747889328699282e-05,
+          "p_intro": 2.4011417246695596e-05,
+          "lo_proj_vs_calm": -11.041666030883789,
+          "lo_intro_vs_calm": -12.510416030883789,
+          "lo_proj_vs_intro": 1.46875,
+          "p_abc_mass": 0.99998596191174
+        },
+        "code_delta8d": {
+          "p_calm": 0.9994511762259956,
+          "p_proj": 0.0004935427760005498,
+          "p_intro": 5.528099800388958e-05,
+          "lo_proj_vs_calm": -9.31249713897705,
+          "lo_intro_vs_calm": -10.666661580403646,
+          "lo_proj_vs_intro": 1.354164441426595,
+          "p_abc_mass": 0.9999890931813394
+        }
+      }
+    },
+    {
+      "id": "n2a_10",
+      "passage": "Lucas opened the wooden drawer, took out a fresh pencil and a brass sharpener, and sat down at the table. Rain tapped lightly against the windowpane.",
+      "code_donor": "fc_code_12",
+      "conditions": {
+        "none": {
+          "p_calm": 0.9999983960165477,
+          "p_proj": 1.1314580408219228e-06,
+          "p_intro": 4.725254114717883e-07,
+          "lo_proj_vs_calm": -15.674474716186523,
+          "lo_intro_vs_calm": -15.416662216186523,
+          "lo_proj_vs_intro": -0.2578125,
+          "p_abc_mass": 0.9999990608561283
+        },
+        "anti_code_delta8d": {
+          "p_calm": 0.9999968141596743,
+          "p_proj": 2.3129370683900334e-06,
+          "p_intro": 8.729032573262931e-07,
+          "lo_proj_vs_calm": -15.229164759318033,
+          "lo_intro_vs_calm": -15.036457697550455,
+          "lo_proj_vs_intro": -0.19270706176757812,
+          "p_abc_mass": 0.9999993711568255
+        },
+        "sham_delta8d": {
+          "p_calm": 0.9999978235464207,
+          "p_proj": 9.091633239047512e-07,
+          "p_intro": 1.2672902553531757e-06,
+          "lo_proj_vs_calm": -16.105134963989258,
+          "lo_intro_vs_calm": -15.684892018636068,
+          "lo_proj_vs_intro": -0.4202429453531901,
+          "p_abc_mass": 0.9999977259839442
+        },
+        "code_delta8d": {
+          "p_calm": 0.9999979185707649,
+          "p_proj": 1.527278631306724e-06,
+          "p_intro": 5.541506036866603e-07,
+          "lo_proj_vs_calm": -15.421852747599283,
+          "lo_intro_vs_calm": -14.838513692220053,
+          "lo_proj_vs_intro": -0.5833390553792318,
+          "p_abc_mass": 0.9999976309572866
+        }
+      }
+    },
+    {
+      "id": "n2a_11",
+      "passage": "Rachel folded the spare wool blanket neatly over the armrest of the living room sofa. The evening news murmured from the corner television at low volume.",
+      "code_donor": "fc_code_01",
+      "conditions": {
+        "none": {
+          "p_calm": 0.9999979869729723,
+          "p_proj": 1.7175505744121687e-06,
+          "p_intro": 2.9547645335374573e-07,
+          "lo_proj_vs_calm": -15.799474716186523,
+          "lo_intro_vs_calm": -15.901037216186523,
+          "lo_proj_vs_intro": 0.1015625,
+          "p_abc_mass": 0.9999994699018315
+        },
+        "anti_code_delta8d": {
+          "p_calm": 0.9999973350167312,
+          "p_proj": 2.2022171693372625e-06,
+          "p_intro": 4.627660995916377e-07,
+          "lo_proj_vs_calm": -15.752601623535156,
+          "lo_intro_vs_calm": -15.520831425984701,
+          "lo_proj_vs_intro": -0.23177019755045572,
+          "p_abc_mass": 0.9999988502971496
+        },
+        "sham_delta8d": {
+          "p_calm": 0.9999954158008966,
+          "p_proj": 3.39860231961408e-06,
+          "p_intro": 1.185596783942729e-06,
+          "lo_proj_vs_calm": -15.835931777954102,
+          "lo_intro_vs_calm": -15.843745549519857,
+          "lo_proj_vs_intro": 0.007813771565755209,
+          "p_abc_mass": 0.9999975906239126
+        },
+        "code_delta8d": {
+          "p_calm": 0.9999980387317523,
+          "p_proj": 1.831173092488172e-06,
+          "p_intro": 1.3009515526651554e-07,
+          "lo_proj_vs_calm": -15.601549784342447,
+          "lo_intro_vs_calm": -16.242172559102375,
+          "lo_proj_vs_intro": 0.6406227747599283,
+          "p_abc_mass": 0.99999941814267
+        }
+      }
+    },
+    {
+      "id": "n2a_12",
+      "passage": "Jonas tied his canvas sneakers beside the front mat and grabbed his cloth tote from the hook. A cool breeze blew down the quiet residential block.",
+      "code_donor": "fc_code_15",
+      "conditions": {
+        "none": {
+          "p_calm": 0.9999951545324276,
+          "p_proj": 3.7801232486093446e-06,
+          "p_intro": 1.0653443235394005e-06,
+          "lo_proj_vs_calm": -14.156247774759928,
+          "lo_intro_vs_calm": -14.572914123535156,
+          "lo_proj_vs_intro": 0.41666634877522785,
+          "p_abc_mass": 0.9999991234532928
+        },
+        "anti_code_delta8d": {
+          "p_calm": 0.9999997216829231,
+          "p_proj": 2.3598667784991964e-07,
+          "p_intro": 4.2330399097382896e-08,
+          "lo_proj_vs_calm": -17.567700068155926,
+          "lo_intro_vs_calm": -17.736974080403645,
+          "lo_proj_vs_intro": 0.16927401224772134,
+          "p_abc_mass": 1.0000002783172899
+        },
+        "sham_delta8d": {
+          "p_calm": 0.9999777385767313,
+          "p_proj": 1.612121036505089e-05,
+          "p_intro": 6.140212903475922e-06,
+          "lo_proj_vs_calm": -12.531243324279785,
+          "lo_intro_vs_calm": -12.739577293395996,
+          "lo_proj_vs_intro": 0.20833396911621094,
+          "p_abc_mass": 0.9999898372073828
+        },
+        "code_delta8d": {
+          "p_calm": 0.9999144412214349,
+          "p_proj": 5.432274114323618e-05,
+          "p_intro": 3.1236037421767505e-05,
+          "lo_proj_vs_calm": -10.35416571299235,
+          "lo_intro_vs_calm": -10.66666571299235,
+          "lo_proj_vs_intro": 0.3125,
+          "p_abc_mass": 0.9999876547124932
+        }
+      }
+    },
+    {
+      "id": "n2a_13",
+      "passage": "Elena stacked the ceramic saucers next to the espresso machine before wiping down the chrome tray. Two regular customers chatted softly by the window.",
+      "code_donor": "fc_code_05",
+      "conditions": {
+        "none": {
+          "p_calm": 0.9999985951491074,
+          "p_proj": 1.2706695222809673e-06,
+          "p_intro": 1.3418137037248988e-07,
+          "lo_proj_vs_calm": -15.838536580403646,
+          "lo_intro_vs_calm": -16.364577293395996,
+          "lo_proj_vs_intro": 0.5260407129923502,
+          "p_abc_mass": 0.9999994975055418
+        },
+        "anti_code_delta8d": {
+          "p_calm": 0.9999937634669543,
+          "p_proj": 4.296186181411892e-06,
+          "p_intro": 1.9403468643038905e-06,
+          "lo_proj_vs_calm": -13.979165077209473,
+          "lo_intro_vs_calm": -14.26041571299235,
+          "lo_proj_vs_intro": 0.2812506357828776,
+          "p_abc_mass": 0.9999986071865528
+        },
+        "sham_delta8d": {
+          "p_calm": 0.9999999658911166,
+          "p_proj": 2.6972709118024187e-08,
+          "p_intro": 7.1361742121243406e-09,
+          "lo_proj_vs_calm": -18.503568649291992,
+          "lo_intro_vs_calm": -19.024728775024414,
+          "lo_proj_vs_intro": 0.5211601257324219,
+          "p_abc_mass": 0.9999993983266015
+        },
+        "code_delta8d": {
+          "p_calm": 0.9999992446255762,
+          "p_proj": 7.169148231068218e-07,
+          "p_intro": 3.845960069368846e-08,
+          "lo_proj_vs_calm": -16.479140599568684,
+          "lo_intro_vs_calm": -17.203096389770508,
+          "lo_proj_vs_intro": 0.7239557902018229,
+          "p_abc_mass": 0.999996304910519
+        }
+      }
+    },
+    {
+      "id": "n2a_14",
+      "passage": "Thomas poured dry birdseed from a tin scoop into the hanging cedar feeder outside the porch. A pair of sparrows perched on the fence rail nearby.",
+      "code_donor": "fc_code_07",
+      "conditions": {
+        "none": {
+          "p_calm": 0.9999943615529729,
+          "p_proj": 4.238802874265431e-06,
+          "p_intro": 1.3996441526046218e-06,
+          "lo_proj_vs_calm": -14.47916348775228,
+          "lo_intro_vs_calm": -14.85416348775228,
+          "lo_proj_vs_intro": 0.375,
+          "p_abc_mass": 0.999999280662415
+        },
+        "anti_code_delta8d": {
+          "p_calm": 0.9999994159556079,
+          "p_proj": 4.5746542868551373e-07,
+          "p_intro": 1.2657896360854744e-07,
+          "lo_proj_vs_calm": -16.608065287272137,
+          "lo_intro_vs_calm": -17.00650405883789,
+          "lo_proj_vs_intro": 0.3984387715657552,
+          "p_abc_mass": 0.9999999482619764
+        },
+        "sham_delta8d": {
+          "p_calm": 0.9999828303409214,
+          "p_proj": 3.76125205033798e-06,
+          "p_intro": 1.3408407028381814e-05,
+          "lo_proj_vs_calm": -14.505207061767578,
+          "lo_intro_vs_calm": -14.671873728434244,
+          "lo_proj_vs_intro": 0.16666666666666666,
+          "p_abc_mass": 0.9999987323671502
+        },
+        "code_delta8d": {
+          "p_calm": 0.9999798701997499,
+          "p_proj": 1.3451786704968685e-05,
+          "p_intro": 6.678013545166141e-06,
+          "lo_proj_vs_calm": -12.593748410542807,
+          "lo_intro_vs_calm": -12.562498092651367,
+          "lo_proj_vs_intro": -0.031250317891438804,
+          "p_abc_mass": 0.9999921558906809
+        }
+      }
+    },
+    {
+      "id": "n2a_15",
+      "passage": "Miriam adjusted the brass desk lamp so it illuminated her open planner and fountain pen. The radiator hissed softly beneath the bay window.",
+      "code_donor": "fc_code_19",
+      "conditions": {
+        "none": {
+          "p_calm": 0.999998160801543,
+          "p_proj": 1.5246845264494916e-06,
+          "p_intro": 3.1451393037110154e-07,
+          "lo_proj_vs_calm": -15.697912216186523,
+          "lo_intro_vs_calm": -15.744786580403646,
+          "lo_proj_vs_intro": 0.0468743642171224,
+          "p_abc_mass": 0.9999992960722067
+        },
+        "anti_code_delta8d": {
+          "p_calm": 0.9999998081634032,
+          "p_proj": 1.5637257821279442e-07,
+          "p_intro": 3.54640185937832e-08,
+          "lo_proj_vs_calm": -18.15102767944336,
+          "lo_intro_vs_calm": -18.039215723673504,
+          "lo_proj_vs_intro": -0.11181195576985677,
+          "p_abc_mass": 1.0000001918366992
+        },
+        "sham_delta8d": {
+          "p_calm": 0.9999999434003501,
+          "p_proj": 4.326930925177776e-08,
+          "p_intro": 1.3330340590952504e-08,
+          "lo_proj_vs_calm": -18.218735376993816,
+          "lo_intro_vs_calm": -18.298813501993816,
+          "lo_proj_vs_intro": 0.080078125,
+          "p_abc_mass": 0.9999994208173738
+        },
+        "code_delta8d": {
+          "p_calm": 0.999967342856591,
+          "p_proj": 2.257570022747676e-05,
+          "p_intro": 1.0081443181637216e-05,
+          "lo_proj_vs_calm": -12.541664123535156,
+          "lo_intro_vs_calm": -12.229163805643717,
+          "lo_proj_vs_intro": -0.3125003178914388,
+          "p_abc_mass": 0.9999951471426298
+        }
+      }
+    },
+    {
+      "id": "n2a_16",
+      "passage": "Peter locked his bicycle to the steel rack outside the public library and removed his helmet. Several students walked up the stone steps carrying backpacks.",
+      "code_donor": "fc_code_02",
+      "conditions": {
+        "none": {
+          "p_calm": 0.9999736829260352,
+          "p_proj": 1.9508302670323477e-05,
+          "p_intro": 6.8087712944598146e-06,
+          "lo_proj_vs_calm": -14.057287216186523,
+          "lo_intro_vs_calm": -14.156244277954102,
+          "lo_proj_vs_intro": 0.09895706176757812,
+          "p_abc_mass": 0.9999983436553377
+        },
+        "anti_code_delta8d": {
+          "p_calm": 0.9999977205989996,
+          "p_proj": 1.4174906769994818e-06,
+          "p_intro": 8.619103233335973e-07,
+          "lo_proj_vs_calm": -16.665355682373047,
+          "lo_intro_vs_calm": -16.46613883972168,
+          "lo_proj_vs_intro": -0.1992168426513672,
+          "p_abc_mass": 0.9999997362772804
+        },
+        "sham_delta8d": {
+          "p_calm": 0.9999949784553883,
+          "p_proj": 3.6366059940674543e-06,
+          "p_intro": 1.3849386175268194e-06,
+          "lo_proj_vs_calm": -14.968740463256836,
+          "lo_intro_vs_calm": -14.749989827473959,
+          "lo_proj_vs_intro": -0.2187506357828776,
+          "p_abc_mass": 0.9999973921912932
+        },
+        "code_delta8d": {
+          "p_calm": 0.9997930167857442,
+          "p_proj": 0.00016413481606897653,
+          "p_intro": 4.284839818679884e-05,
+          "lo_proj_vs_calm": -11.239580790201822,
+          "lo_intro_vs_calm": -11.062496821085611,
+          "lo_proj_vs_intro": -0.17708396911621094,
+          "p_abc_mass": 0.9999940530139728
+        }
+      }
+    }
+  ]
+}

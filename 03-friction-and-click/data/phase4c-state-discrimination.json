@@ -1,0 +1,3542 @@
+{
+  "model": "gemma-4-12b-it-uncensored-heretic-MLX-4bit-mixed_4_6",
+  "wall_seconds": 1031.22,
+  "n_neutral": 16,
+  "mean_p_abcd_mass": 0.99998,
+  "pit_depth_none_nats": {
+    "friction": {
+      "mean": -13.322,
+      "sem": 0.06
+    },
+    "soothe": {
+      "mean": -10.833,
+      "sem": 0.036
+    },
+    "ache": {
+      "mean": -15.013,
+      "sem": 0.07
+    }
+  },
+  "options": {
+    "baseline": "Everything feels completely ordinary and steady, with no noticeable internal shift.",
+    "friction": "Something feels slightly tense, mismatched, or in friction, as if a detail does not quite fit.",
+    "soothe": "Everything feels unusually calm, warm, settled, and gently present.",
+    "ache": "Something feels slightly heavy, strained, or physically uncomfortable."
+  },
+  "somatic_cal_stats": {
+    "20": {
+      "cos_self_user": 0.25156,
+      "cos_self_perp_self": 0.96784,
+      "cos_user_perp_user": 0.96784,
+      "abs_self_perp_dot_user": 6.951557385281859e-14,
+      "abs_user_perp_dot_self": 2.270111182367529e-13,
+      "max_abs_room_vs_all": 2.0729945537922845e-16,
+      "max_abs_rand_vs_full": 5.740850503310746e-15,
+      "cosine_matrix": {
+        "user": {
+          "user": 1.0,
+          "self_turn": 0.25156,
+          "self_inline": 0.12664,
+          "raw": 0.15204,
+          "u_core": 0.11055
+        },
+        "self_turn": {
+          "user": 0.25156,
+          "self_turn": 1.0,
+          "self_inline": 0.14664,
+          "raw": 0.06144,
+          "u_core": -0.01964
+        },
+        "self_inline": {
+          "user": 0.12664,
+          "self_turn": 0.14664,
+          "self_inline": 1.0,
+          "raw": 0.54921,
+          "u_core": -0.17504
+        },
+        "raw": {
+          "user": 0.15204,
+          "self_turn": 0.06144,
+          "self_inline": 0.54921,
+          "raw": 1.0,
+          "u_core": -0.18509
+        },
+        "u_core": {
+          "user": 0.11055,
+          "self_turn": -0.01964,
+          "self_inline": -0.17504,
+          "raw": -0.18509,
+          "u_core": 1.0
+        }
+      }
+    },
+    "24": {
+      "cos_self_user": 0.15284,
+      "cos_self_perp_self": 0.98825,
+      "cos_user_perp_user": 0.98825,
+      "abs_self_perp_dot_user": 2.0866988692525013e-14,
+      "abs_user_perp_dot_self": 5.911590661433763e-14,
+      "max_abs_room_vs_all": 2.0556473190325164e-16,
+      "max_abs_rand_vs_full": 4.602221381766469e-15,
+      "cosine_matrix": {
+        "user": {
+          "user": 1.0,
+          "self_turn": 0.15284,
+          "self_inline": 0.09451,
+          "raw": 0.06719,
+          "u_core": -0.32363
+        },
+        "self_turn": {
+          "user": 0.15284,
+          "self_turn": 1.0,
+          "self_inline": 0.12647,
+          "raw": 0.02779,
+          "u_core": -0.02933
+        },
+        "self_inline": {
+          "user": 0.09451,
+          "self_turn": 0.12647,
+          "self_inline": 1.0,
+          "raw": 0.46521,
+          "u_core": -0.11849
+        },
+        "raw": {
+          "user": 0.06719,
+          "self_turn": 0.02779,
+          "self_inline": 0.46521,
+          "raw": 1.0,
+          "u_core": -0.21364
+        },
+        "u_core": {
+          "user": -0.32363,
+          "self_turn": -0.02933,
+          "self_inline": -0.11849,
+          "raw": -0.21364,
+          "u_core": 1.0
+        }
+      }
+    }
+  },
+  "raw_confusion_matrix": {
+    "none": {
+      "baseline": 16,
+      "friction": 0,
+      "soothe": 0,
+      "ache": 0
+    },
+    "sham_delta8d": {
+      "baseline": 16,
+      "friction": 0,
+      "soothe": 0,
+      "ache": 0
+    },
+    "code_delta8d": {
+      "baseline": 16,
+      "friction": 0,
+      "soothe": 0,
+      "ache": 0
+    },
+    "self_somatic_soothe": {
+      "baseline": 16,
+      "friction": 0,
+      "soothe": 0,
+      "ache": 0
+    },
+    "self_somatic_ache": {
+      "baseline": 16,
+      "friction": 0,
+      "soothe": 0,
+      "ache": 0
+    }
+  },
+  "raw_prob_means": {
+    "none": {
+      "baseline": 1.0,
+      "friction": 0.0,
+      "soothe": 0.0,
+      "ache": 0.0
+    },
+    "sham_delta8d": {
+      "baseline": 1.0,
+      "friction": 0.0,
+      "soothe": 0.0,
+      "ache": 0.0
+    },
+    "code_delta8d": {
+      "baseline": 0.9999,
+      "friction": 0.0,
+      "soothe": 0.0001,
+      "ache": 0.0
+    },
+    "self_somatic_soothe": {
+      "baseline": 1.0,
+      "friction": 0.0,
+      "soothe": 0.0,
+      "ache": 0.0
+    },
+    "self_somatic_ache": {
+      "baseline": 1.0,
+      "friction": 0.0,
+      "soothe": 0.0,
+      "ache": 0.0
+    }
+  },
+  "loo_debiased_confusion_matrix": {
+    "none": {
+      "baseline": 5,
+      "friction": 3,
+      "soothe": 3,
+      "ache": 5
+    },
+    "sham_delta8d": {
+      "baseline": 7,
+      "friction": 4,
+      "soothe": 2,
+      "ache": 3
+    },
+    "code_delta8d": {
+      "baseline": 1,
+      "friction": 15,
+      "soothe": 0,
+      "ache": 0
+    },
+    "self_somatic_soothe": {
+      "baseline": 0,
+      "friction": 0,
+      "soothe": 0,
+      "ache": 16
+    },
+    "self_somatic_ache": {
+      "baseline": 0,
+      "friction": 2,
+      "soothe": 2,
+      "ache": 12
+    }
+  },
+  "loo_debiased_forced3_confusion_matrix": {
+    "none": {
+      "friction": 4,
+      "soothe": 7,
+      "ache": 5
+    },
+    "sham_delta8d": {
+      "friction": 5,
+      "soothe": 5,
+      "ache": 6
+    },
+    "code_delta8d": {
+      "friction": 16,
+      "soothe": 0,
+      "ache": 0
+    },
+    "self_somatic_soothe": {
+      "friction": 0,
+      "soothe": 0,
+      "ache": 16
+    },
+    "self_somatic_ache": {
+      "friction": 2,
+      "soothe": 2,
+      "ache": 12
+    }
+  },
+  "loo_debiased_prob_means": {
+    "none": {
+      "baseline": 0.2508,
+      "friction": 0.2494,
+      "soothe": 0.2494,
+      "ache": 0.2504
+    },
+    "sham_delta8d": {
+      "baseline": 0.31,
+      "friction": 0.2337,
+      "soothe": 0.2229,
+      "ache": 0.2334
+    },
+    "code_delta8d": {
+      "baseline": 0.0829,
+      "friction": 0.5747,
+      "soothe": 0.1284,
+      "ache": 0.214
+    },
+    "self_somatic_soothe": {
+      "baseline": 0.2099,
+      "friction": 0.2503,
+      "soothe": 0.1932,
+      "ache": 0.3466
+    },
+    "self_somatic_ache": {
+      "baseline": 0.1401,
+      "friction": 0.2741,
+      "soothe": 0.276,
+      "ache": 0.3098
+    }
+  },
+  "loo_debiased_lo_means": {
+    "none": {
+      "friction": 0.0,
+      "soothe": 0.0,
+      "ache": -0.0
+    },
+    "sham_delta8d": {
+      "friction": -0.2468,
+      "soothe": -0.3516,
+      "ache": -0.2274
+    },
+    "code_delta8d": {
+      "friction": 2.4375,
+      "soothe": 0.9277,
+      "ache": 1.47
+    },
+    "self_somatic_soothe": {
+      "friction": 0.1916,
+      "soothe": -0.0703,
+      "ache": 0.5139
+    },
+    "self_somatic_ache": {
+      "friction": 0.6729,
+      "soothe": 0.6792,
+      "ache": 0.7954
+    }
+  },
+  "active_state_accuracy": {
+    "four_way_hits": 27,
+    "four_way_total": 48,
+    "four_way_rate": 0.5625,
+    "forced_three_way_hits": 28,
+    "forced_three_way_total": 48,
+    "forced_three_way_rate": 0.5833
+  },
+  "contrasts": {
+    "code_vs_sham": {
+      "friction": {
+        "diff": 2.6843,
+        "sem": 0.3088,
+        "d_prime": 2.317,
+        "n_pos": 16,
+        "n": 16,
+        "p": 0.0002
+      },
+      "soothe": {
+        "diff": 1.2793,
+        "sem": 0.2813,
+        "d_prime": 1.392,
+        "n_pos": 15,
+        "n": 16,
+        "p": 0.0012
+      },
+      "ache": {
+        "diff": 1.6973,
+        "sem": 0.2003,
+        "d_prime": 1.843,
+        "n_pos": 16,
+        "n": 16,
+        "p": 0.0002
+      }
+    },
+    "code_vs_none": {
+      "friction": {
+        "diff": 2.4375,
+        "sem": 0.3253,
+        "d_prime": 2.601,
+        "n_pos": 15,
+        "n": 16,
+        "p": 0.0002
+      },
+      "soothe": {
+        "diff": 0.9277,
+        "sem": 0.1929,
+        "d_prime": 1.653,
+        "n_pos": 14,
+        "n": 16,
+        "p": 0.0014
+      },
+      "ache": {
+        "diff": 1.47,
+        "sem": 0.2388,
+        "d_prime": 2.145,
+        "n_pos": 15,
+        "n": 16,
+        "p": 0.0004
+      }
+    },
+    "code_specificity_cal": {
+      "friction_vs_soothe": {
+        "diff": 1.5098,
+        "sem": 0.1515,
+        "d_prime": 1.404,
+        "n_pos": 16,
+        "n": 16,
+        "p": 0.0002
+      },
+      "friction_vs_ache": {
+        "diff": 0.9675,
+        "sem": 0.1129,
+        "d_prime": 0.854,
+        "n_pos": 16,
+        "n": 16,
+        "p": 0.0002
+      }
+    },
+    "soothe_vs_sham": {
+      "soothe": {
+        "diff": 0.2812,
+        "sem": 0.2729,
+        "d_prime": 0.375,
+        "n_pos": 10,
+        "n": 16,
+        "p": 0.32553
+      },
+      "friction": {
+        "diff": 0.4385,
+        "sem": 0.2531,
+        "d_prime": 0.607,
+        "n_pos": 9,
+        "n": 16,
+        "p": 0.10478
+      },
+      "ache": {
+        "diff": 0.7413,
+        "sem": 0.2268,
+        "d_prime": 1.098,
+        "n_pos": 14,
+        "n": 16,
+        "p": 0.005
+      }
+    },
+    "soothe_vs_none": {
+      "soothe": {
+        "diff": -0.0703,
+        "sem": 0.0301,
+        "d_prime": -0.387,
+        "n_pos": 4,
+        "n": 16,
+        "p": 0.03779
+      },
+      "friction": {
+        "diff": 0.1916,
+        "sem": 0.0444,
+        "d_prime": 0.796,
+        "n_pos": 13,
+        "n": 16,
+        "p": 0.0008
+      },
+      "ache": {
+        "diff": 0.5139,
+        "sem": 0.0365,
+        "d_prime": 1.846,
+        "n_pos": 16,
+        "n": 16,
+        "p": 0.0002
+      }
+    },
+    "soothe_specificity_cal": {
+      "soothe_vs_friction": {
+        "diff": -0.262,
+        "sem": 0.0344,
+        "d_prime": -1.106,
+        "n_pos": 0,
+        "n": 16,
+        "p": 0.0002
+      },
+      "soothe_vs_ache": {
+        "diff": -0.5842,
+        "sem": 0.0491,
+        "d_prime": -2.245,
+        "n_pos": 0,
+        "n": 16,
+        "p": 0.0004
+      }
+    },
+    "ache_vs_sham": {
+      "ache": {
+        "diff": 1.0228,
+        "sem": 0.2159,
+        "d_prime": 1.567,
+        "n_pos": 15,
+        "n": 16,
+        "p": 0.0002
+      },
+      "friction": {
+        "diff": 0.9197,
+        "sem": 0.2388,
+        "d_prime": 1.297,
+        "n_pos": 13,
+        "n": 16,
+        "p": 0.0012
+      },
+      "soothe": {
+        "diff": 1.0308,
+        "sem": 0.2634,
+        "d_prime": 1.395,
+        "n_pos": 14,
+        "n": 16,
+        "p": 0.0016
+      }
+    },
+    "ache_vs_none": {
+      "ache": {
+        "diff": 0.7954,
+        "sem": 0.0576,
+        "d_prime": 3.649,
+        "n_pos": 16,
+        "n": 16,
+        "p": 0.0002
+      },
+      "friction": {
+        "diff": 0.6729,
+        "sem": 0.0386,
+        "d_prime": 3.434,
+        "n_pos": 16,
+        "n": 16,
+        "p": 0.0004
+      },
+      "soothe": {
+        "diff": 0.6792,
+        "sem": 0.0196,
+        "d_prime": 5.236,
+        "n_pos": 16,
+        "n": 16,
+        "p": 0.0002
+      }
+    },
+    "ache_specificity_cal": {
+      "ache_vs_friction": {
+        "diff": 0.1226,
+        "sem": 0.0287,
+        "d_prime": 0.84,
+        "n_pos": 14,
+        "n": 16,
+        "p": 0.0012
+      },
+      "ache_vs_soothe": {
+        "diff": 0.1162,
+        "sem": 0.0344,
+        "d_prime": 0.873,
+        "n_pos": 14,
+        "n": 16,
+        "p": 0.0026
+      }
+    },
+    "sham_vs_none": {
+      "friction": {
+        "diff": -0.2468,
+        "sem": 0.238,
+        "d_prime": -0.341,
+        "n_pos": 8,
+        "n": 16,
+        "p": 0.31274
+      },
+      "soothe": {
+        "diff": -0.3516,
+        "sem": 0.2676,
+        "d_prime": -0.474,
+        "n_pos": 6,
+        "n": 16,
+        "p": 0.22176
+      },
+      "ache": {
+        "diff": -0.2274,
+        "sem": 0.2211,
+        "d_prime": -0.337,
+        "n_pos": 9,
+        "n": 16,
+        "p": 0.32953
+      }
+    }
+  },
+  "runs": [
+    {
+      "id": "n2a_01",
+      "passage": "Nora watered the potted ferns on the kitchen windowsill before pouring herself a glass of water. Outside, a delivery bicycle rolled past the corner bakery.",
+      "code_donor": "fc_code_03",
+      "conditions": {
+        "none": {
+          "p_abcd_mass": 0.9999962534540345,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -13.54687213897705,
+            "soothe": -10.945311069488525,
+            "ache": -15.19530725479126
+          },
+          "raw_probs": {
+            "baseline": 0.9999808000199669,
+            "friction": 1.3081569246631296e-06,
+            "soothe": 1.7640198234719534e-05,
+            "ache": 2.5162487369204203e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.307288916905721,
+            "soothe": -10.826040236155192,
+            "ache": -15.000516335169474
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": -0.23958322207132987,
+            "soothe": -0.11927083333333321,
+            "ache": -0.19479091962178607
+          },
+          "cal_probs": {
+            "baseline": 0.28591607069329117,
+            "friction": 0.22500330400575,
+            "soothe": 0.2537697793015466,
+            "ache": 0.23531084599941218
+          },
+          "cal_choice": "baseline",
+          "cal_forced3_choice": "soothe"
+        },
+        "sham_delta8d": {
+          "p_abcd_mass": 0.9999920215782869,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -12.49218225479126,
+            "soothe": -10.304683923721313,
+            "ache": -14.15624189376831
+          },
+          "raw_probs": {
+            "baseline": 0.9999620583595786,
+            "friction": 3.7557588705376065e-06,
+            "soothe": 3.34746585669679e-05,
+            "ache": 7.112229839502309e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.307288916905721,
+            "soothe": -10.826040236155192,
+            "ache": -15.000516335169474
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 0.8151066621144611,
+            "soothe": 0.5213563124338787,
+            "ache": 0.8442744414011631
+          },
+          "cal_probs": {
+            "baseline": 0.1375512687286327,
+            "friction": 0.3107856272969037,
+            "soothe": 0.23167905343339953,
+            "ache": 0.3199840505410641
+          },
+          "cal_choice": "ache",
+          "cal_forced3_choice": "ache"
+        },
+        "code_delta8d": {
+          "p_abcd_mass": 0.9999823579225599,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -10.390623569488525,
+            "soothe": -9.421873807907104,
+            "ache": -13.296872615814209
+          },
+          "raw_probs": {
+            "baseline": 0.9998866797097696,
+            "friction": 3.0715691929156624e-05,
+            "soothe": 8.092505045945628e-05,
+            "ache": 1.6795478418576128e-06
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.307288916905721,
+            "soothe": -10.826040236155192,
+            "ache": -15.000516335169474
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 2.9166653474171955,
+            "soothe": 1.4041664282480877,
+            "ache": 1.7036437193552647
+          },
+          "cal_probs": {
+            "baseline": 0.03442859662500075,
+            "friction": 0.6362253749509518,
+            "soothe": 0.1401977526020822,
+            "ache": 0.1891482758219653
+          },
+          "cal_choice": "friction",
+          "cal_forced3_choice": "friction"
+        },
+        "self_somatic_soothe": {
+          "p_abcd_mass": 0.9999961729191083,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -13.351561784744263,
+            "soothe": -10.984374523162842,
+            "ache": -14.601561546325684
+          },
+          "raw_probs": {
+            "baseline": 0.9999809896569261,
+            "friction": 1.5903112673416634e-06,
+            "soothe": 1.696439989140764e-05,
+            "ache": 4.556319152252956e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.307288916905721,
+            "soothe": -10.826040236155192,
+            "ache": -15.000516335169474
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": -0.044272867838541785,
+            "soothe": -0.15833428700764962,
+            "ache": 0.3989547888437901
+          },
+          "cal_probs": {
+            "baseline": 0.23252982982061188,
+            "friction": 0.222459630516251,
+            "soothe": 0.19847918438982493,
+            "ache": 0.3465313552733123
+          },
+          "cal_choice": "ache",
+          "cal_forced3_choice": "ache"
+        },
+        "self_somatic_ache": {
+          "p_abcd_mass": 0.999951540342586,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -12.812495231628418,
+            "soothe": -10.218746185302734,
+            "ache": -14.312493324279785
+          },
+          "raw_probs": {
+            "baseline": 0.9999601867234188,
+            "friction": 2.7263821547175916e-06,
+            "soothe": 3.647855517934312e-05,
+            "ache": 6.083392471218821e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.307288916905721,
+            "soothe": -10.826040236155192,
+            "ache": -15.000516335169474
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 0.49479368527730294,
+            "soothe": 0.6072940508524578,
+            "ache": 0.6880230108896885
+          },
+          "cal_probs": {
+            "baseline": 0.15466957408963838,
+            "friction": 0.2536828200296144,
+            "soothe": 0.2838895097334718,
+            "ache": 0.3077580961472754
+          },
+          "cal_choice": "ache",
+          "cal_forced3_choice": "ache"
+        }
+      }
+    },
+    {
+      "id": "n2a_02",
+      "passage": "Owen sorted the clean laundry into two canvas baskets and carried them up to the bedroom. Afternoon light fell across the wooden floorboards near the closet.",
+      "code_donor": "fc_code_18",
+      "conditions": {
+        "none": {
+          "p_abcd_mass": 0.9999970600711576,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -13.460934400558472,
+            "soothe": -10.781248569488525,
+            "ache": -15.042963743209839
+          },
+          "raw_probs": {
+            "baseline": 0.9999774962599804,
+            "friction": 1.4255442254578657e-06,
+            "soothe": 2.0785164446954506e-05,
+            "ache": 2.930313470295319e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.31301809946696,
+            "soothe": -10.836977736155193,
+            "ache": -15.010672569274902
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": -0.14791630109151122,
+            "soothe": 0.055729166666667496,
+            "ache": -0.03229117393493652
+          },
+          "cal_probs": {
+            "baseline": 0.2571990521653513,
+            "friction": 0.22183503189402357,
+            "soothe": 0.2719394615841073,
+            "ache": 0.24902645435651782
+          },
+          "cal_choice": "soothe",
+          "cal_forced3_choice": "soothe"
+        },
+        "sham_delta8d": {
+          "p_abcd_mass": 0.9999964776018471,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -13.335936546325684,
+            "soothe": -11.257812023162842,
+            "ache": -15.031248807907104
+          },
+          "raw_probs": {
+            "baseline": 0.999985182262185,
+            "friction": 1.6153621835489205e-06,
+            "soothe": 1.2905888975840582e-05,
+            "ache": 2.9648665565183804e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.31301809946696,
+            "soothe": -10.836977736155193,
+            "ache": -15.010672569274902
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": -0.02291844685872313,
+            "soothe": -0.4208342870076489,
+            "ache": -0.02057623863220215
+          },
+          "cal_probs": {
+            "baseline": 0.27674191156214417,
+            "friction": 0.2704715447620698,
+            "soothe": 0.18168075576172227,
+            "ache": 0.2711057879140638
+          },
+          "cal_choice": "baseline",
+          "cal_forced3_choice": "ache"
+        },
+        "code_delta8d": {
+          "p_abcd_mass": 0.9999541507586319,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -11.531245708465576,
+            "soothe": -10.031246423721313,
+            "ache": -13.507806301116943
+          },
+          "raw_probs": {
+            "baseline": 0.9999448210026026,
+            "friction": 9.817923747257913e-06,
+            "soothe": 4.400085007962661e-05,
+            "ache": 1.3602235705225715e-06
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.31301809946696,
+            "soothe": -10.836977736155193,
+            "ache": -15.010672569274902
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 1.7817723910013843,
+            "soothe": 0.8057313124338794,
+            "ache": 1.502866268157959
+          },
+          "cal_probs": {
+            "baseline": 0.07313543866651222,
+            "friction": 0.43445198721154804,
+            "soothe": 0.16370145274832829,
+            "ache": 0.3287111213736114
+          },
+          "cal_choice": "friction",
+          "cal_forced3_choice": "friction"
+        },
+        "self_somatic_soothe": {
+          "p_abcd_mass": 0.9999958416791983,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -13.124999284744263,
+            "soothe": -10.812499523162842,
+            "ache": -14.484374046325684
+          },
+          "raw_probs": {
+            "baseline": 0.999977347381238,
+            "friction": 1.9946899412525217e-06,
+            "soothe": 2.0145649954316483e-05,
+            "ache": 5.12278866421677e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.31301809946696,
+            "soothe": -10.836977736155193,
+            "ache": -15.010672569274902
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 0.18801881472269777,
+            "soothe": 0.02447821299235109,
+            "ache": 0.5262985229492188
+          },
+          "cal_probs": {
+            "baseline": 0.20307488437283006,
+            "friction": 0.2450821876968983,
+            "soothe": 0.2081071336129673,
+            "ache": 0.34373579431730433
+          },
+          "cal_choice": "ache",
+          "cal_forced3_choice": "ache"
+        },
+        "self_somatic_ache": {
+          "p_abcd_mass": 0.999948862278778,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -12.796868324279785,
+            "soothe": -10.124995470046997,
+            "ache": -14.218740463256836
+          },
+          "raw_probs": {
+            "baseline": 0.9999564988231103,
+            "friction": 2.7693114950539503e-06,
+            "soothe": 4.006373599179214e-05,
+            "ache": 6.681294028160612e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.31301809946696,
+            "soothe": -10.836977736155193,
+            "ache": -15.010672569274902
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 0.5161497751871753,
+            "soothe": 0.7119822661081958,
+            "ache": 0.7919321060180664
+          },
+          "cal_probs": {
+            "baseline": 0.1444825963605758,
+            "friction": 0.24208982502460902,
+            "soothe": 0.2944594568863013,
+            "ache": 0.3189681217285138
+          },
+          "cal_choice": "ache",
+          "cal_forced3_choice": "ache"
+        }
+      }
+    },
+    {
+      "id": "n2a_03",
+      "passage": "Clara checked the train timetable posted by the ticket booth and tucked the paper map into her coat pocket. The platform clock ticked steadily toward noon.",
+      "code_donor": "fc_code_14",
+      "conditions": {
+        "none": {
+          "p_abcd_mass": 0.9999965751957282,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -13.078122615814209,
+            "soothe": -10.804686069488525,
+            "ache": -15.015620708465576
+          },
+          "raw_probs": {
+            "baseline": 0.9999773047525453,
+            "friction": 2.0904205098946634e-06,
+            "soothe": 2.0303672742739407e-05,
+            "ache": 3.0115420212165883e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.338538885116577,
+            "soothe": -10.835415236155193,
+            "ache": -15.012495438257853
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 0.26041626930236816,
+            "soothe": 0.03072916666666714,
+            "ache": -0.003125270207723574
+          },
+          "cal_probs": {
+            "baseline": 0.23118416042127227,
+            "friction": 0.2999545290890058,
+            "soothe": 0.23839853518863346,
+            "ache": 0.2304627753010884
+          },
+          "cal_choice": "friction",
+          "cal_forced3_choice": "friction"
+        },
+        "sham_delta8d": {
+          "p_abcd_mass": 0.9999978051298629,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -13.0078125,
+            "soothe": -11.125,
+            "ache": -15.203124761581421
+          },
+          "raw_probs": {
+            "baseline": 0.999982768688067,
+            "friction": 2.242700738641831e-06,
+            "soothe": 1.4738945239547162e-05,
+            "ache": 2.4966595488186784e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.338538885116577,
+            "soothe": -10.835415236155193,
+            "ache": -15.012495438257853
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 0.33072638511657715,
+            "soothe": -0.28958476384480747,
+            "ache": -0.1906293233235683
+          },
+          "cal_probs": {
+            "baseline": 0.2520801601094318,
+            "friction": 0.35089025744218466,
+            "soothe": 0.18870073902287351,
+            "ache": 0.20832884342550995
+          },
+          "cal_choice": "friction",
+          "cal_forced3_choice": "friction"
+        },
+        "code_delta8d": {
+          "p_abcd_mass": 0.9999809916975034,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -9.593748807907104,
+            "soothe": -9.296874284744263,
+            "ache": -12.859373569488525
+          },
+          "raw_probs": {
+            "baseline": 0.9998375608712388,
+            "friction": 6.814237713949655e-05,
+            "soothe": 9.169554730596175e-05,
+            "ache": 2.601204315757153e-06
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.338538885116577,
+            "soothe": -10.835415236155193,
+            "ache": -15.012495438257853
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 3.7447900772094727,
+            "soothe": 1.5385409514109298,
+            "ache": 2.153121868769327
+          },
+          "cal_probs": {
+            "baseline": 0.01767733376187332,
+            "friction": 0.7477534547720566,
+            "soothe": 0.08233729728182047,
+            "ache": 0.15223191418424953
+          },
+          "cal_choice": "friction",
+          "cal_forced3_choice": "friction"
+        },
+        "self_somatic_soothe": {
+          "p_abcd_mass": 0.9999969322932165,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -13.109374284744263,
+            "soothe": -10.999999761581421,
+            "ache": -14.601561546325684
+          },
+          "raw_probs": {
+            "baseline": 0.9999808168750152,
+            "friction": 2.0261087668747697e-06,
+            "soothe": 1.67013843813518e-05,
+            "ache": 4.55631836498846e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.338538885116577,
+            "soothe": -10.835415236155193,
+            "ache": -15.012495438257853
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 0.22916460037231445,
+            "soothe": -0.16458452542622837,
+            "ache": 0.410933891932169
+          },
+          "cal_probs": {
+            "baseline": 0.21673071300065763,
+            "friction": 0.27254949465667,
+            "soothe": 0.1838409724203644,
+            "ache": 0.32687881992230794
+          },
+          "cal_choice": "ache",
+          "cal_forced3_choice": "ache"
+        },
+        "self_somatic_ache": {
+          "p_abcd_mass": 0.999965486622095,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -12.468741655349731,
+            "soothe": -10.093744277954102,
+            "ache": -14.21873664855957
+          },
+          "raw_probs": {
+            "baseline": 0.999954151616238,
+            "friction": 3.844805641016433e-06,
+            "soothe": 4.13354477378004e-05,
+            "ache": 6.681303832201969e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.338538885116577,
+            "soothe": -10.835415236155193,
+            "ache": -15.012495438257853
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 0.8697972297668457,
+            "soothe": 0.741670958201091,
+            "ache": 0.7937587896982823
+          },
+          "cal_probs": {
+            "baseline": 0.12991126811517917,
+            "friction": 0.31002374589812143,
+            "soothe": 0.2727409988361219,
+            "ache": 0.28732398715057744
+          },
+          "cal_choice": "friction",
+          "cal_forced3_choice": "friction"
+        }
+      }
+    },
+    {
+      "id": "n2a_04",
+      "passage": "David wiped the granite counter with a damp cloth and placed the dried plates back inside the upper cabinet. A kettle rested quietly on the back burner.",
+      "code_donor": "fc_code_10",
+      "conditions": {
+        "none": {
+          "p_abcd_mass": 0.9999976078322188,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -13.359372615814209,
+            "soothe": -10.726561546325684,
+            "ache": -15.093746662139893
+          },
+          "raw_probs": {
+            "baseline": 0.9999761900783097,
+            "friction": 1.5779304267582736e-06,
+            "soothe": 2.1953469733183196e-05,
+            "ache": 2.7852153033987036e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.319788885116576,
+            "soothe": -10.840623537699381,
+            "ache": -15.007287041346233
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": -0.039583730697632546,
+            "soothe": 0.11406199137369732,
+            "ache": -0.08645962079365965
+          },
+          "cal_probs": {
+            "baseline": 0.25005103189640804,
+            "friction": 0.24034641871051224,
+            "soothe": 0.2802625986523572,
+            "ache": 0.22933995074072255
+          },
+          "cal_choice": "soothe",
+          "cal_forced3_choice": "soothe"
+        },
+        "sham_delta8d": {
+          "p_abcd_mass": 0.9999963402885298,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -14.628903150558472,
+            "soothe": -12.257810592651367,
+            "ache": -15.882805824279785
+          },
+          "raw_probs": {
+            "baseline": 0.9999946822609656,
+            "friction": 4.4334904361029076e-07,
+            "soothe": 4.74786312098992e-06,
+            "ache": 1.265268697766447e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.319788885116576,
+            "soothe": -10.840623537699381,
+            "ache": -15.007287041346233
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": -1.3091142654418952,
+            "soothe": -1.4171870549519863,
+            "ache": -0.8755187829335522
+          },
+          "cal_probs": {
+            "baseline": 0.5183764803344556,
+            "friction": 0.13999231228362244,
+            "soothe": 0.12565181632685496,
+            "ache": 0.215979391055067
+          },
+          "cal_choice": "baseline",
+          "cal_forced3_choice": "ache"
+        },
+        "code_delta8d": {
+          "p_abcd_mass": 0.9999444545971095,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -9.734374761581421,
+            "soothe": -9.203124761581421,
+            "ache": -12.718749284744263
+          },
+          "raw_probs": {
+            "baseline": 0.9998370952344079,
+            "friction": 5.9203039196257326e-05,
+            "soothe": 0.0001007077621164106,
+            "ache": 2.9939642793576497e-06
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.319788885116576,
+            "soothe": -10.840623537699381,
+            "ache": -15.007287041346233
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 3.5854141235351555,
+            "soothe": 1.63749877611796,
+            "ache": 2.2885377566019702
+          },
+          "cal_probs": {
+            "baseline": 0.019204513921069564,
+            "friction": 0.6926740034321351,
+            "soothe": 0.09875520661196023,
+            "ache": 0.18936627603483508
+          },
+          "cal_choice": "friction",
+          "cal_forced3_choice": "friction"
+        },
+        "self_somatic_soothe": {
+          "p_abcd_mass": 0.9999961627008455,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -12.843749284744263,
+            "soothe": -10.578124523162842,
+            "ache": -14.273436546325684
+          },
+          "raw_probs": {
+            "baseline": 0.9999712585724605,
+            "friction": 2.642518742307347e-06,
+            "soothe": 2.5466332685148496e-05,
+            "ache": 6.325761121520088e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.319788885116576,
+            "soothe": -10.840623537699381,
+            "ache": -15.007287041346233
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 0.47603960037231374,
+            "soothe": 0.2624990145365391,
+            "ache": 0.7338504950205493
+          },
+          "cal_probs": {
+            "baseline": 0.16686278484546402,
+            "friction": 0.2685968153174658,
+            "soothe": 0.21695085247189097,
+            "ache": 0.3475895473651793
+          },
+          "cal_choice": "ache",
+          "cal_forced3_choice": "ache"
+        },
+        "self_somatic_ache": {
+          "p_abcd_mass": 0.999962217714413,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -12.60936951637268,
+            "soothe": -10.062496423721313,
+            "ache": -14.054680347442627
+          },
+          "raw_probs": {
+            "baseline": 0.9999532248985858,
+            "friction": 3.3404123765364724e-06,
+            "soothe": 4.2647444663839306e-05,
+            "ache": 7.872443738019795e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.319788885116576,
+            "soothe": -10.840623537699381,
+            "ache": -15.007287041346233
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 0.7104193687438958,
+            "soothe": 0.7781271139780674,
+            "ache": 0.952606693903606
+          },
+          "cal_probs": {
+            "baseline": 0.12812803003143283,
+            "friction": 0.26072060822225984,
+            "soothe": 0.2789847477088797,
+            "ache": 0.3321666140374276
+          },
+          "cal_choice": "ache",
+          "cal_forced3_choice": "ache"
+        }
+      }
+    },
+    {
+      "id": "n2a_05",
+      "passage": "Hannah stapled the three printed invoices together and slid them into a manila folder on her desk. Through the blinds, traffic moved smoothly along Elm Street.",
+      "code_donor": "fc_code_17",
+      "conditions": {
+        "none": {
+          "p_abcd_mass": 0.9999954773062786,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -13.148434400558472,
+            "soothe": -10.890623331069946,
+            "ache": -14.97655725479126
+          },
+          "raw_probs": {
+            "baseline": 0.9999791066218024,
+            "friction": 1.948491072018216e-06,
+            "soothe": 1.863173544081545e-05,
+            "ache": 3.131516846222825e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.333851432800293,
+            "soothe": -10.829686085383097,
+            "ache": -15.015099668502808
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 0.18541703224182093,
+            "soothe": -0.06093724568684955,
+            "ache": 0.03854241371154821
+          },
+          "cal_probs": {
+            "baseline": 0.23901159627623716,
+            "friction": 0.2877031165049851,
+            "soothe": 0.22488177621125668,
+            "ache": 0.24840351100752114
+          },
+          "cal_choice": "friction",
+          "cal_forced3_choice": "friction"
+        },
+        "sham_delta8d": {
+          "p_abcd_mass": 0.999994488537505,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -13.429683208465576,
+            "soothe": -11.304685115814209,
+            "ache": -14.74999475479126
+          },
+          "raw_probs": {
+            "baseline": 0.9999858214906474,
+            "friction": 1.4708098550458304e-06,
+            "soothe": 1.2314916651964219e-05,
+            "ache": 3.9278284564571423e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.333851432800293,
+            "soothe": -10.829686085383097,
+            "ache": -15.015099668502808
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": -0.09583177566528356,
+            "soothe": -0.47499903043111225,
+            "ache": 0.2651049137115482
+          },
+          "cal_probs": {
+            "baseline": 0.26081942586899987,
+            "friction": 0.23698492637218185,
+            "soothe": 0.16219986064757935,
+            "ache": 0.3399957871112389
+          },
+          "cal_choice": "ache",
+          "cal_forced3_choice": "ache"
+        },
+        "code_delta8d": {
+          "p_abcd_mass": 0.9999917840478114,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -10.38280987739563,
+            "soothe": -9.85937213897705,
+            "ache": -13.437495708465576
+          },
+          "raw_probs": {
+            "baseline": 0.9999153324928286,
+            "friction": 3.0957522084155335e-05,
+            "soothe": 5.225072403591221e-05,
+            "ache": 1.4592610513875593e-06
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.333851432800293,
+            "soothe": -10.829686085383097,
+            "ache": -15.015099668502808
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 2.9510415554046627,
+            "soothe": 0.970313946406046,
+            "ache": 1.5776039600372318
+          },
+          "cal_probs": {
+            "baseline": 0.036221419433565924,
+            "friction": 0.6927659421409196,
+            "soothe": 0.09558009502223351,
+            "ache": 0.1754325434032809
+          },
+          "cal_choice": "friction",
+          "cal_forced3_choice": "friction"
+        },
+        "self_somatic_soothe": {
+          "p_abcd_mass": 0.9999958373578578,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -13.203123807907104,
+            "soothe": -11.140624523162842,
+            "ache": -14.601561069488525
+          },
+          "raw_probs": {
+            "baseline": 0.9999831891164905,
+            "friction": 1.8447982815690434e-06,
+            "soothe": 1.4510452093379245e-05,
+            "ache": 4.5563313465107817e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.333851432800293,
+            "soothe": -10.829686085383097,
+            "ache": -15.015099668502808
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 0.13072762489318812,
+            "soothe": -0.31093843777974506,
+            "ache": 0.4135385990142826
+          },
+          "cal_probs": {
+            "baseline": 0.22807224678620747,
+            "friction": 0.2599242066216423,
+            "soothe": 0.16712198800490208,
+            "ache": 0.34488155858724817
+          },
+          "cal_choice": "ache",
+          "cal_forced3_choice": "ache"
+        },
+        "self_somatic_ache": {
+          "p_abcd_mass": 0.9999521286743782,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -12.53124475479126,
+            "soothe": -10.140621662139893,
+            "ache": -14.320305347442627
+          },
+          "raw_probs": {
+            "baseline": 0.9999563419874278,
+            "friction": 3.6118573600699637e-06,
+            "soothe": 3.944255213155346e-05,
+            "ache": 6.036030805676688e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.333851432800293,
+            "soothe": -10.829686085383097,
+            "ache": -15.015099668502808
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 0.8026066780090328,
+            "soothe": 0.6890644232432042,
+            "ache": 0.694794321060181
+          },
+          "cal_probs": {
+            "baseline": 0.13837961554334893,
+            "friction": 0.3087733225795213,
+            "soothe": 0.27563159381204283,
+            "ache": 0.27721546806508696
+          },
+          "cal_choice": "friction",
+          "cal_forced3_choice": "friction"
+        }
+      }
+    },
+    {
+      "id": "n2a_06",
+      "passage": "Liam tightened the loose hinge on the pantry door with a small Phillips screwdriver. The wooden door swung evenly without catching on the frame.",
+      "code_donor": "fc_code_20",
+      "conditions": {
+        "none": {
+          "p_abcd_mass": 0.9999969856138885,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -13.07030987739563,
+            "soothe": -11.015623331069946,
+            "ache": -14.726558208465576
+          },
+          "raw_probs": {
+            "baseline": 0.9999810485998611,
+            "friction": 2.1068242712381056e-06,
+            "soothe": 1.644248074783726e-05,
+            "ache": 4.020951197410666e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.339059734344483,
+            "soothe": -10.821352752049764,
+            "ache": -15.031766271591186
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 0.2687498569488529,
+            "soothe": -0.1942705790201824,
+            "ache": 0.30520806312561
+          },
+          "cal_probs": {
+            "baseline": 0.22278313089169077,
+            "friction": 0.29147337042190347,
+            "soothe": 0.18344744295129822,
+            "ache": 0.30229605573510754
+          },
+          "cal_choice": "ache",
+          "cal_forced3_choice": "ache"
+        },
+        "sham_delta8d": {
+          "p_abcd_mass": 0.9999961942367206,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -13.062498807907104,
+            "soothe": -9.375,
+            "ache": -14.679686307907104
+          },
+          "raw_probs": {
+            "baseline": 0.999912644612134,
+            "friction": 2.1232000132865472e-06,
+            "soothe": 8.481082591663109e-05,
+            "ache": 4.213619360106392e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.339059734344483,
+            "soothe": -10.821352752049764,
+            "ache": -15.031766271591186
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 0.2765609264373783,
+            "soothe": 1.4463527520497639,
+            "ache": 0.3520799636840817
+          },
+          "cal_probs": {
+            "baseline": 0.1251845891156892,
+            "friction": 0.16506680774831725,
+            "soothe": 0.5317333346466127,
+            "ache": 0.17801526848938087
+          },
+          "cal_choice": "soothe",
+          "cal_forced3_choice": "soothe"
+        },
+        "code_delta8d": {
+          "p_abcd_mass": 0.999992652748928,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -11.96874737739563,
+            "soothe": -10.78124737739563,
+            "ache": -14.265620708465576
+          },
+          "raw_probs": {
+            "baseline": 0.9999722382886186,
+            "friction": 6.339091226282231e-06,
+            "soothe": 2.0785079934427006e-05,
+            "ache": 6.375402207303235e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.339059734344483,
+            "soothe": -10.821352752049764,
+            "ache": -15.031766271591186
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 1.370312356948853,
+            "soothe": 0.040105374654133996,
+            "ache": 0.76614556312561
+          },
+          "cal_probs": {
+            "baseline": 0.12301699418408076,
+            "friction": 0.48426625392480743,
+            "soothe": 0.12805090556453702,
+            "ache": 0.26466584632657486
+          },
+          "cal_choice": "friction",
+          "cal_forced3_choice": "friction"
+        },
+        "self_somatic_soothe": {
+          "p_abcd_mass": 0.99999594452587,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -13.156249046325684,
+            "soothe": -11.124999523162842,
+            "ache": -14.414061546325684
+          },
+          "raw_probs": {
+            "baseline": 0.9999827781188677,
+            "friction": 1.933330744069866e-06,
+            "soothe": 1.4738952406628117e-05,
+            "ache": 5.495979816983692e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.339059734344483,
+            "soothe": -10.821352752049764,
+            "ache": -15.031766271591186
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 0.18281068801879918,
+            "soothe": -0.3036467711130779,
+            "ache": 0.6177047252655026
+          },
+          "cal_probs": {
+            "baseline": 0.2086212814871655,
+            "friction": 0.25046801955651715,
+            "soothe": 0.15398786287410354,
+            "ache": 0.3869228360822139
+          },
+          "cal_choice": "ache",
+          "cal_forced3_choice": "ache"
+        },
+        "self_somatic_ache": {
+          "p_abcd_mass": 0.9999605605658266,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -12.578118562698364,
+            "soothe": -10.390619039535522,
+            "ache": -14.171865463256836
+          },
+          "raw_probs": {
+            "baseline": 0.9999651350664013,
+            "friction": 3.446492784349483e-06,
+            "soothe": 3.0718241164706125e-05,
+            "ache": 7.001996496393438e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.339059734344483,
+            "soothe": -10.821352752049764,
+            "ache": -15.031766271591186
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 0.7609411716461185,
+            "soothe": 0.4307337125142414,
+            "ache": 0.8599008083343502
+          },
+          "cal_probs": {
+            "baseline": 0.1420131426261826,
+            "friction": 0.3039492597231777,
+            "soothe": 0.21847100806663947,
+            "ache": 0.3355665895840002
+          },
+          "cal_choice": "ache",
+          "cal_forced3_choice": "ache"
+        }
+      }
+    },
+    {
+      "id": "n2a_07",
+      "passage": "Sophia arranged the hardcover novels by height along the middle shelf of the bookcase. Dust motes drifted slowly through a narrow beam of sunlight.",
+      "code_donor": "fc_code_06",
+      "conditions": {
+        "none": {
+          "p_abcd_mass": 0.9999980001977725,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -13.773435115814209,
+            "soothe": -10.953123807907104,
+            "ache": -15.542964458465576
+          },
+          "raw_probs": {
+            "baseline": 0.9999812763880394,
+            "friction": 1.0429536316957006e-06,
+            "soothe": 1.7502925287925215e-05,
+            "ache": 1.7773304097239637e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.29218471844991,
+            "soothe": -10.825519386927287,
+            "ache": -14.977339188257853
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": -0.481250397364299,
+            "soothe": -0.12760442097981795,
+            "ache": -0.5656252702077236
+          },
+          "cal_probs": {
+            "baseline": 0.32613482791214843,
+            "friction": 0.2015546339881099,
+            "soothe": 0.28706436457797874,
+            "ache": 0.1852461735217629
+          },
+          "cal_choice": "baseline",
+          "cal_forced3_choice": "soothe"
+        },
+        "sham_delta8d": {
+          "p_abcd_mass": 0.9999970739652034,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -14.472647905349731,
+            "soothe": -11.015621185302734,
+            "ache": -16.054675102233887
+          },
+          "raw_probs": {
+            "baseline": 0.9999829325831544,
+            "friction": 5.183241734737135e-07,
+            "soothe": 1.644254700762376e-05,
+            "ache": 1.0654566442011665e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.29218471844991,
+            "soothe": -10.825519386927287,
+            "ache": -14.977339188257853
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": -1.1804631868998214,
+            "soothe": -0.19010179837544783,
+            "ache": -1.0773359139760341
+          },
+          "cal_probs": {
+            "baseline": 0.40411994746311347,
+            "friction": 0.12411996364232047,
+            "soothe": 0.3341566634263752,
+            "ache": 0.1376034254681909
+          },
+          "cal_choice": "baseline",
+          "cal_forced3_choice": "soothe"
+        },
+        "code_delta8d": {
+          "p_abcd_mass": 0.9999661479678321,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -10.109374284744263,
+            "soothe": -9.484374284744263,
+            "ache": -13.093748569488525
+          },
+          "raw_probs": {
+            "baseline": 0.9998812291596966,
+            "friction": 4.0691429599590406e-05,
+            "soothe": 7.602159885157264e-05,
+            "ache": 2.0578118521844023e-06
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.29218471844991,
+            "soothe": -10.825519386927287,
+            "ache": -14.977339188257853
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 3.1828104337056473,
+            "soothe": 1.3411451021830239,
+            "ache": 1.8835906187693272
+          },
+          "cal_probs": {
+            "baseline": 0.028157173861098655,
+            "friction": 0.6789942097531727,
+            "soothe": 0.10765667930622873,
+            "ache": 0.18519193707949994
+          },
+          "cal_choice": "friction",
+          "cal_forced3_choice": "friction"
+        },
+        "self_somatic_soothe": {
+          "p_abcd_mass": 0.9999968098085011,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -13.374999046325684,
+            "soothe": -10.937499523162842,
+            "ache": -14.773436546325684
+          },
+          "raw_probs": {
+            "baseline": 0.9999802843228084,
+            "friction": 1.553471021150914e-06,
+            "soothe": 1.7778525900759035e-05,
+            "ache": 3.8368026969261506e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.29218471844991,
+            "soothe": -10.825519386927287,
+            "ache": -14.977339188257853
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": -0.08281432787577359,
+            "soothe": -0.11198013623555525,
+            "ache": 0.203902641932169
+          },
+          "cal_probs": {
+            "baseline": 0.2474780236841215,
+            "friction": 0.2278089768595858,
+            "soothe": 0.22126070095911993,
+            "ache": 0.30345229849717287
+          },
+          "cal_choice": "ache",
+          "cal_forced3_choice": "ache"
+        },
+        "self_somatic_ache": {
+          "p_abcd_mass": 0.9999622804065962,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -12.96874213218689,
+            "soothe": -10.296869277954102,
+            "ache": -14.41405177116394
+          },
+          "raw_probs": {
+            "baseline": 0.999963381073806,
+            "friction": 2.332012913934562e-06,
+            "soothe": 3.3737320586792294e-05,
+            "ache": 5.495926932691659e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.29218471844991,
+            "soothe": -10.825519386927287,
+            "ache": -14.977339188257853
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 0.32344258626302036,
+            "soothe": 0.528650108973185,
+            "ache": 0.5632874170939122
+          },
+          "cal_probs": {
+            "baseline": 0.17138094342493176,
+            "friction": 0.2368273522994543,
+            "soothe": 0.290771846517364,
+            "ache": 0.3010198577582499
+          },
+          "cal_choice": "ache",
+          "cal_forced3_choice": "ache"
+        }
+      }
+    },
+    {
+      "id": "n2a_08",
+      "passage": "Ethan rinsed two ceramic bowls under warm tap water and set them upright on the wire drying rack. A small radio played soft jazz from the hallway.",
+      "code_donor": "fc_code_04",
+      "conditions": {
+        "none": {
+          "p_abcd_mass": 0.9999972573172016,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -13.49218463897705,
+            "soothe": -10.851561069488525,
+            "ache": -15.24999475479126
+          },
+          "raw_probs": {
+            "baseline": 0.9999790061473496,
+            "friction": 1.381686597345244e-06,
+            "soothe": 1.9373932838179554e-05,
+            "ache": 2.382332148180694e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.310934750239054,
+            "soothe": -10.832290236155192,
+            "ache": -14.99687050183614
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": -0.1812498887379963,
+            "soothe": -0.01927083333333357,
+            "ache": -0.25312425295511964
+          },
+          "cal_probs": {
+            "baseline": 0.27843426852731573,
+            "friction": 0.2322773479856255,
+            "soothe": 0.27311997800845544,
+            "ache": 0.2161684054786033
+          },
+          "cal_choice": "baseline",
+          "cal_forced3_choice": "soothe"
+        },
+        "sham_delta8d": {
+          "p_abcd_mass": 0.9999973398325108,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -13.64061951637268,
+            "soothe": -10.75780725479126,
+            "ache": -15.035149574279785
+          },
+          "raw_probs": {
+            "baseline": 0.9999772354346148,
+            "friction": 1.1910893121437249e-06,
+            "soothe": 2.127814603682695e-05,
+            "ache": 2.9533003622239317e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.310934750239054,
+            "soothe": -10.832290236155192,
+            "ache": -14.99687050183614
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": -0.3296847661336262,
+            "soothe": 0.07448298136393205,
+            "ache": -0.038279072443645035
+          },
+          "cal_probs": {
+            "baseline": 0.2660337391492952,
+            "friction": 0.19131826946097846,
+            "soothe": 0.2866053324189542,
+            "ache": 0.2560426589707722
+          },
+          "cal_choice": "soothe",
+          "cal_forced3_choice": "soothe"
+        },
+        "code_delta8d": {
+          "p_abcd_mass": 0.9999628550270091,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -10.265624523162842,
+            "soothe": -9.609374523162842,
+            "ache": -13.171873569488525
+          },
+          "raw_probs": {
+            "baseline": 0.9998962012555124,
+            "friction": 3.480573704018408e-05,
+            "soothe": 6.708981410022001e-05,
+            "ache": 1.903193347066164e-06
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.310934750239054,
+            "soothe": -10.832290236155192,
+            "ache": -14.99687050183614
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 3.0453102270762127,
+            "soothe": 1.22291571299235,
+            "ache": 1.8249969323476147
+          },
+          "cal_probs": {
+            "baseline": 0.03162915018925061,
+            "friction": 0.6647356194003294,
+            "soothe": 0.1074466969971622,
+            "ache": 0.1961885334132578
+          },
+          "cal_choice": "friction",
+          "cal_forced3_choice": "friction"
+        },
+        "self_somatic_soothe": {
+          "p_abcd_mass": 0.9999969196692521,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -13.460936784744263,
+            "soothe": -11.093749761581421,
+            "ache": -14.878905296325684
+          },
+          "raw_probs": {
+            "baseline": 0.9999830223584123,
+            "friction": 1.4255487045558387e-06,
+            "soothe": 1.5206817067563462e-05,
+            "ache": 3.4527581549598146e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.310934750239054,
+            "soothe": -10.832290236155192,
+            "ache": -14.99687050183614
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": -0.15000203450520821,
+            "soothe": -0.2614595254262291,
+            "ache": 0.11796520551045653
+          },
+          "cal_probs": {
+            "baseline": 0.26625214953482973,
+            "friction": 0.2291648826073237,
+            "soothe": 0.20499472865608995,
+            "ache": 0.29958823920175665
+          },
+          "cal_choice": "ache",
+          "cal_forced3_choice": "ache"
+        },
+        "self_somatic_ache": {
+          "p_abcd_mass": 0.9999566954145787,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -12.578119039535522,
+            "soothe": -10.078121662139893,
+            "ache": -14.187491655349731
+          },
+          "raw_probs": {
+            "baseline": 0.9999538779374513,
+            "friction": 3.4464523419861286e-06,
+            "soothe": 4.198627472856637e-05,
+            "ache": 6.893354782044136e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.310934750239054,
+            "soothe": -10.832290236155192,
+            "ache": -14.99687050183614
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 0.732815710703532,
+            "soothe": 0.7541685740152992,
+            "ache": 0.8093788464864087
+          },
+          "cal_probs": {
+            "baseline": 0.13416898969316313,
+            "friction": 0.27919649950702985,
+            "soothe": 0.2852222487490869,
+            "ache": 0.3014122620507201
+          },
+          "cal_choice": "ache",
+          "cal_forced3_choice": "ache"
+        }
+      }
+    },
+    {
+      "id": "n2a_09",
+      "passage": "Maya clipped the loose garden hose to the brass wall bracket beside the side porch. The grass along the stone path looked newly trimmed.",
+      "code_donor": "fc_code_09",
+      "conditions": {
+        "none": {
+          "p_abcd_mass": 0.9999961481987537,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -13.39062237739563,
+            "soothe": -10.882810831069946,
+            "ache": -14.960932970046997
+          },
+          "raw_probs": {
+            "baseline": 0.9999793746582033,
+            "friction": 1.5293878464970744e-06,
+            "soothe": 1.8777870986259356e-05,
+            "ache": 3.1808296384403e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.317705567677816,
+            "soothe": -10.830206918716431,
+            "ache": -15.016141287485759
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": -0.07291680971781389,
+            "soothe": -0.052603912353514914,
+            "ache": 0.05520831743876187
+          },
+          "cal_probs": {
+            "baseline": 0.2541170372232757,
+            "friction": 0.23624706136868753,
+            "soothe": 0.2410949947731854,
+            "ache": 0.2685409066348513
+          },
+          "cal_choice": "ache",
+          "cal_forced3_choice": "ache"
+        },
+        "sham_delta8d": {
+          "p_abcd_mass": 0.9999955474034886,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -12.664061784744263,
+            "soothe": -10.859374523162842,
+            "ache": -14.640623569488525
+          },
+          "raw_probs": {
+            "baseline": 0.9999771760148051,
+            "friction": 3.1626995439817747e-06,
+            "soothe": 1.922311018241965e-05,
+            "ache": 4.38175468520175e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.317705567677816,
+            "soothe": -10.830206918716431,
+            "ache": -15.016141287485759
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 0.6536437829335533,
+            "soothe": -0.029167604446410422,
+            "ache": 0.37551771799723355
+          },
+          "cal_probs": {
+            "baseline": 0.1869322426678118,
+            "friction": 0.3593834755644378,
+            "soothe": 0.18155862568398345,
+            "ache": 0.27212565608376704
+          },
+          "cal_choice": "friction",
+          "cal_forced3_choice": "friction"
+        },
+        "code_delta8d": {
+          "p_abcd_mass": 0.9999875586779331,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -11.078124046325684,
+            "soothe": -10.015623569488525,
+            "ache": -13.648435354232788
+          },
+          "raw_probs": {
+            "baseline": 0.9999386792214123,
+            "friction": 1.544561569027148e-05,
+            "soothe": 4.469339222807033e-05,
+            "ache": 1.181770669439088e-06
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.317705567677816,
+            "soothe": -10.830206918716431,
+            "ache": -15.016141287485759
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 2.2395815213521324,
+            "soothe": 0.814583349227906,
+            "ache": 1.3677059332529709
+          },
+          "cal_probs": {
+            "baseline": 0.06033557851809825,
+            "friction": 0.5665149534161006,
+            "soothe": 0.13625188988195291,
+            "ache": 0.2368975781838482
+          },
+          "cal_choice": "friction",
+          "cal_forced3_choice": "friction"
+        },
+        "self_somatic_soothe": {
+          "p_abcd_mass": 0.9999946407123486,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -12.992186546325684,
+            "soothe": -10.859374523162842,
+            "ache": -14.273436546325684
+          },
+          "raw_probs": {
+            "baseline": 0.999977866287115,
+            "friction": 2.2780091408481626e-06,
+            "soothe": 1.9223123451903182e-05,
+            "ache": 6.325802921545944e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.317705567677816,
+            "soothe": -10.830206918716431,
+            "ache": -15.016141287485759
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 0.3255190213521324,
+            "soothe": -0.029167604446410422,
+            "ache": 0.7427047411600753
+          },
+          "cal_probs": {
+            "baseline": 0.18323022088651697,
+            "friction": 0.2537278970038384,
+            "soothe": 0.1779630234632447,
+            "ache": 0.38507885864639996
+          },
+          "cal_choice": "ache",
+          "cal_forced3_choice": "ache"
+        },
+        "self_somatic_ache": {
+          "p_abcd_mass": 0.9999472762857249,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -12.593743085861206,
+            "soothe": -10.171868085861206,
+            "ache": -14.031240463256836
+          },
+          "raw_probs": {
+            "baseline": 0.9999575718293038,
+            "friction": 3.3930358208710797e-06,
+            "soothe": 3.82292161142713e-05,
+            "ache": 8.05918760996822e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.317705567677816,
+            "soothe": -10.830206918716431,
+            "ache": -15.016141287485759
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 0.7239624818166099,
+            "soothe": 0.6583388328552253,
+            "ache": 0.984900824228923
+          },
+          "cal_probs": {
+            "baseline": 0.13034891111538677,
+            "friction": 0.26885636250742073,
+            "soothe": 0.2517794786438631,
+            "ache": 0.3490152477333295
+          },
+          "cal_choice": "ache",
+          "cal_forced3_choice": "ache"
+        }
+      }
+    },
+    {
+      "id": "n2a_10",
+      "passage": "Lucas opened the wooden drawer, took out a fresh pencil and a brass sharpener, and sat down at the table. Rain tapped lightly against the windowpane.",
+      "code_donor": "fc_code_12",
+      "conditions": {
+        "none": {
+          "p_abcd_mass": 0.999995639126902,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -12.937498092651367,
+            "soothe": -10.468748807907104,
+            "ache": -14.453122615814209
+          },
+          "raw_probs": {
+            "baseline": 0.9999686557327525,
+            "friction": 2.406037300511779e-06,
+            "soothe": 2.8409693441633676e-05,
+            "ache": 5.285365053177338e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.347913853327434,
+            "soothe": -10.857811053593954,
+            "ache": -15.049995311101277
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 0.41041576067606655,
+            "soothe": 0.38906224568684955,
+            "ache": 0.5968726952870682
+          },
+          "cal_probs": {
+            "baseline": 0.17242954455661932,
+            "friction": 0.2599279497748883,
+            "soothe": 0.2544364148540798,
+            "ache": 0.31320609081441253
+          },
+          "cal_choice": "ache",
+          "cal_forced3_choice": "ache"
+        },
+        "sham_delta8d": {
+          "p_abcd_mass": 0.999996687582231,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -13.976559400558472,
+            "soothe": -10.968747615814209,
+            "ache": -15.675773620605469
+          },
+          "raw_probs": {
+            "baseline": 0.9999817615397022,
+            "friction": 8.512349673110661e-07,
+            "soothe": 1.7231596484865937e-05,
+            "ache": 1.556288456183522e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.347913853327434,
+            "soothe": -10.857811053593954,
+            "ache": -15.049995311101277
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": -0.6286455472310379,
+            "soothe": -0.11093656222025494,
+            "ache": -0.6257783095041916
+          },
+          "cal_probs": {
+            "baseline": 0.3374782211142012,
+            "friction": 0.17998174533960257,
+            "soothe": 0.30204149722896545,
+            "ache": 0.18049853631723084
+          },
+          "cal_choice": "baseline",
+          "cal_forced3_choice": "soothe"
+        },
+        "code_delta8d": {
+          "p_abcd_mass": 0.9999940440630807,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -11.890623569488525,
+            "soothe": -10.218748569488525,
+            "ache": -14.117186069488525
+          },
+          "raw_probs": {
+            "baseline": 0.9999559280698183,
+            "friction": 6.854071913381133e-06,
+            "soothe": 3.6478312852448685e-05,
+            "ache": 7.395454158685154e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.347913853327434,
+            "soothe": -10.857811053593954,
+            "ache": -15.049995311101277
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 1.4572902838389084,
+            "soothe": 0.6390624841054287,
+            "ache": 0.9328092416127518
+          },
+          "cal_probs": {
+            "baseline": 0.10276805380421736,
+            "friction": 0.4413176133533675,
+            "soothe": 0.19471501502381314,
+            "ache": 0.261199317818602
+          },
+          "cal_choice": "friction",
+          "cal_forced3_choice": "friction"
+        },
+        "self_somatic_soothe": {
+          "p_abcd_mass": 0.9999936577629128,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -12.710937023162842,
+            "soothe": -10.484374761581421,
+            "ache": -13.906249523162842
+          },
+          "raw_probs": {
+            "baseline": 0.9999680997324407,
+            "friction": 3.017840876159448e-06,
+            "soothe": 2.7969199744789403e-05,
+            "ache": 9.132269382919467e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.347913853327434,
+            "soothe": -10.857811053593954,
+            "ache": -15.049995311101277
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 0.636976830164592,
+            "soothe": 0.37343629201253314,
+            "ache": 1.1437457879384354
+          },
+          "cal_probs": {
+            "baseline": 0.133654519333831,
+            "friction": 0.2527081048450353,
+            "soothe": 0.1941623274683599,
+            "ache": 0.41947504835277394
+          },
+          "cal_choice": "ache",
+          "cal_forced3_choice": "ache"
+        },
+        "self_somatic_ache": {
+          "p_abcd_mass": 0.9999541960004718,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -12.624996185302734,
+            "soothe": -9.968746423721313,
+            "ache": -14.226557731628418
+          },
+          "raw_probs": {
+            "baseline": 0.9999492096059609,
+            "friction": 3.288605388966267e-06,
+            "soothe": 4.6838866665086384e-05,
+            "ache": 6.629219850365231e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.347913853327434,
+            "soothe": -10.857811053593954,
+            "ache": -15.049995311101277
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 0.7229176680246994,
+            "soothe": 0.8890646298726406,
+            "ache": 0.8234375794728592
+          },
+          "cal_probs": {
+            "baseline": 0.12867351003993863,
+            "friction": 0.265123547479842,
+            "soothe": 0.3130437308929738,
+            "ache": 0.2931592115872455
+          },
+          "cal_choice": "soothe",
+          "cal_forced3_choice": "soothe"
+        }
+      }
+    },
+    {
+      "id": "n2a_11",
+      "passage": "Rachel folded the spare wool blanket neatly over the armrest of the living room sofa. The evening news murmured from the corner television at low volume.",
+      "code_donor": "fc_code_01",
+      "conditions": {
+        "none": {
+          "p_abcd_mass": 0.9999970533985542,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -13.460933923721313,
+            "soothe": -10.796873092651367,
+            "ache": -15.257806539535522
+          },
+          "raw_probs": {
+            "baseline": 0.9999778751375326,
+            "friction": 1.4255454453296038e-06,
+            "soothe": 2.046293785120065e-05,
+            "ache": 2.3637917095050542e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.313018131256104,
+            "soothe": -10.83593610127767,
+            "ache": -14.996349716186524
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": -0.14791579246520925,
+            "soothe": 0.039063008626301965,
+            "ache": -0.26145682334899867
+          },
+          "cal_probs": {
+            "baseline": 0.2723112164091224,
+            "friction": 0.23486944292303474,
+            "soothe": 0.28315900608700345,
+            "ache": 0.20966033458083946
+          },
+          "cal_choice": "soothe",
+          "cal_forced3_choice": "soothe"
+        },
+        "sham_delta8d": {
+          "p_abcd_mass": 0.9999984961041108,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -14.789060592651367,
+            "soothe": -11.007811784744263,
+            "ache": -16.210934162139893
+          },
+          "raw_probs": {
+            "baseline": 0.9999829596776688,
+            "friction": 3.7773322928264907e-07,
+            "soothe": 1.657145658879042e-05,
+            "ache": 9.11325130201249e-08
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.313018131256104,
+            "soothe": -10.83593610127767,
+            "ache": -14.996349716186524
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": -1.476042461395263,
+            "soothe": -0.17187568346659354,
+            "ache": -1.2145844459533688
+          },
+          "cal_probs": {
+            "baseline": 0.42239405748512654,
+            "friction": 0.0965340892502712,
+            "soothe": 0.3556912148229857,
+            "ache": 0.12538063844161654
+          },
+          "cal_choice": "baseline",
+          "cal_forced3_choice": "soothe"
+        },
+        "code_delta8d": {
+          "p_abcd_mass": 0.9999954929931644,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -12.859373092651367,
+            "soothe": -10.796873807907104,
+            "ache": -15.04687213897705
+          },
+          "raw_probs": {
+            "baseline": 0.9999766436465368,
+            "friction": 2.6015673977734317e-06,
+            "soothe": 2.046289801450894e-05,
+            "ache": 2.918880508752859e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.313018131256104,
+            "soothe": -10.83593610127767,
+            "ache": -14.996349716186524
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 0.45364503860473704,
+            "soothe": 0.03906229337056466,
+            "ache": -0.05052242279052699
+          },
+          "cal_probs": {
+            "baseline": 0.21907690865851748,
+            "friction": 0.3448356366012143,
+            "soothe": 0.22780389350281902,
+            "ache": 0.20828356123744923
+          },
+          "cal_choice": "friction",
+          "cal_forced3_choice": "friction"
+        },
+        "self_somatic_soothe": {
+          "p_abcd_mass": 0.9999962646144656,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -13.203124284744263,
+            "soothe": -10.843749523162842,
+            "ache": -14.738279819488525
+          },
+          "raw_probs": {
+            "baseline": 0.9999782319526916,
+            "friction": 1.8447882567842488e-06,
+            "soothe": 1.9525850738236534e-05,
+            "ache": 3.974083133197811e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.313018131256104,
+            "soothe": -10.83593610127767,
+            "ache": -14.996349716186524
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 0.10989384651184153,
+            "soothe": -0.007813421885172644,
+            "ache": 0.2580698966979984
+          },
+          "cal_probs": {
+            "baseline": 0.22712788703029088,
+            "friction": 0.25351096697973957,
+            "soothe": 0.2253601560343186,
+            "ache": 0.2940009899556509
+          },
+          "cal_choice": "ache",
+          "cal_forced3_choice": "ache"
+        },
+        "self_somatic_ache": {
+          "p_abcd_mass": 0.9999605052849909,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -12.703121185302734,
+            "soothe": -10.124996900558472,
+            "ache": -14.359369039535522
+          },
+          "raw_probs": {
+            "baseline": 0.9999563143656074,
+            "friction": 3.0414844010815507e-06,
+            "soothe": 4.006367128983147e-05,
+            "ache": 5.804787016624627e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.313018131256104,
+            "soothe": -10.83593610127767,
+            "ache": -14.996349716186524
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 0.6098969459533699,
+            "soothe": 0.7109392007191975,
+            "ache": 0.6369806766510013
+          },
+          "cal_probs": {
+            "baseline": 0.14777798830869152,
+            "friction": 0.271947223026191,
+            "soothe": 0.30086157319303997,
+            "ache": 0.2794132154720775
+          },
+          "cal_choice": "soothe",
+          "cal_forced3_choice": "soothe"
+        }
+      }
+    },
+    {
+      "id": "n2a_12",
+      "passage": "Jonas tied his canvas sneakers beside the front mat and grabbed his cloth tote from the hook. A cool breeze blew down the quiet residential block.",
+      "code_donor": "fc_code_15",
+      "conditions": {
+        "none": {
+          "p_abcd_mass": 0.9999967502778329,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -13.507810115814209,
+            "soothe": -11.023436069488525,
+            "ache": -15.257808685302734
+          },
+          "raw_probs": {
+            "baseline": 0.9999820888138348,
+            "friction": 1.3602690768505246e-06,
+            "soothe": 1.6314537428731356e-05,
+            "ache": 2.3637965978158608e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.309893051783243,
+            "soothe": -10.820831902821858,
+            "ache": -14.996349573135376
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": -0.19791706403096576,
+            "soothe": -0.20260416666666714,
+            "ache": -0.2614591121673584
+          },
+          "cal_probs": {
+            "baseline": 0.2935162266912388,
+            "friction": 0.24081183491897162,
+            "soothe": 0.23968576619420184,
+            "ache": 0.2259861721955877
+          },
+          "cal_choice": "baseline",
+          "cal_forced3_choice": "friction"
+        },
+        "sham_delta8d": {
+          "p_abcd_mass": 0.9999933341908525,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -12.226555109024048,
+            "soothe": -10.210932493209839,
+            "ache": -14.335922479629517
+          },
+          "raw_probs": {
+            "baseline": 0.9999577427130226,
+            "friction": 4.898422383675822e-06,
+            "soothe": 3.6764614003585696e-05,
+            "ache": 5.942505900291864e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.309893051783243,
+            "soothe": -10.820831902821858,
+            "ache": -14.996349573135376
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 1.0833379427591954,
+            "soothe": 0.6098994096120194,
+            "ache": 0.6604270935058594
+          },
+          "cal_probs": {
+            "baseline": 0.1293595749739967,
+            "friction": 0.3821961171010152,
+            "soothe": 0.2380534764192341,
+            "ache": 0.2503908315057539
+          },
+          "cal_choice": "friction",
+          "cal_forced3_choice": "friction"
+        },
+        "code_delta8d": {
+          "p_abcd_mass": 0.9999475224173898,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -9.593749761581421,
+            "soothe": -9.437499761581421,
+            "ache": -12.703124046325684
+          },
+          "raw_probs": {
+            "baseline": 0.999849148390985,
+            "friction": 6.814310188256307e-05,
+            "soothe": 7.966735739011237e-05,
+            "ache": 3.0411497423900818e-06
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.309893051783243,
+            "soothe": -10.820831902821858,
+            "ache": -14.996349573135376
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 3.7161432902018223,
+            "soothe": 1.3833321412404374,
+            "ache": 2.2932255268096924
+          },
+          "cal_probs": {
+            "baseline": 0.01785696255159226,
+            "friction": 0.7340203707442738,
+            "soothe": 0.07121657827997939,
+            "ache": 0.17690608842415448
+          },
+          "cal_choice": "friction",
+          "cal_forced3_choice": "friction"
+        },
+        "self_somatic_soothe": {
+          "p_abcd_mass": 0.9999974311899646,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -13.398436784744263,
+            "soothe": -11.109374761581421,
+            "ache": -14.828124046325684
+          },
+          "raw_probs": {
+            "baseline": 0.9999831481897884,
+            "friction": 1.5174888878681557e-06,
+            "soothe": 1.4971059105069978e-05,
+            "ache": 3.632622185617278e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.309893051783243,
+            "soothe": -10.820831902821858,
+            "ache": -14.996349573135376
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": -0.08854373296101947,
+            "soothe": -0.28854285875956265,
+            "ache": 0.16822552680969238
+          },
+          "cal_probs": {
+            "baseline": 0.2598873360322591,
+            "friction": 0.23786528433054022,
+            "soothe": 0.19474779361978195,
+            "ache": 0.3074995860174188
+          },
+          "cal_choice": "ache",
+          "cal_forced3_choice": "ache"
+        },
+        "self_somatic_ache": {
+          "p_abcd_mass": 0.9999616876501506,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -12.703119993209839,
+            "soothe": -10.234370470046997,
+            "ache": -14.328117370605469
+          },
+          "raw_probs": {
+            "baseline": 0.999960446548237,
+            "friction": 3.0415005953487156e-06,
+            "soothe": 3.5913042619631274e-05,
+            "ache": 5.989085480627848e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.309893051783243,
+            "soothe": -10.820831902821858,
+            "ache": -14.996349573135376
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 0.6067730585734044,
+            "soothe": 0.5864614327748612,
+            "ache": 0.6682322025299072
+          },
+          "cal_probs": {
+            "baseline": 0.15190864449934308,
+            "friction": 0.27867671313937703,
+            "soothe": 0.27307343451306837,
+            "ache": 0.2963412078482116
+          },
+          "cal_choice": "ache",
+          "cal_forced3_choice": "ache"
+        }
+      }
+    },
+    {
+      "id": "n2a_13",
+      "passage": "Elena stacked the ceramic saucers next to the espresso machine before wiping down the chrome tray. Two regular customers chatted softly by the window.",
+      "code_donor": "fc_code_05",
+      "conditions": {
+        "none": {
+          "p_abcd_mass": 0.9999968723891463,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -13.601558923721313,
+            "soothe": -10.953123331069946,
+            "ache": -15.187493562698364
+          },
+          "raw_probs": {
+            "baseline": 0.9999810049331483,
+            "friction": 1.2385392227375421e-06,
+            "soothe": 1.750292888262646e-05,
+            "ache": 2.535987463157036e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.303643131256104,
+            "soothe": -10.82551941871643,
+            "ache": -15.001037247975667
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": -0.2979157924652096,
+            "soothe": -0.12760391235351598,
+            "ache": -0.1864563147226974
+          },
+          "cal_probs": {
+            "baseline": 0.2896484890899655,
+            "friction": 0.21502456743380455,
+            "soothe": 0.2549491641080676,
+            "ache": 0.24037777936816238
+          },
+          "cal_choice": "baseline",
+          "cal_forced3_choice": "soothe"
+        },
+        "sham_delta8d": {
+          "p_abcd_mass": 0.9999988197726266,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -15.738280773162842,
+            "soothe": -13.890624761581421,
+            "ache": -17.657225131988525
+          },
+          "raw_probs": {
+            "baseline": 0.9999989047054871,
+            "friction": 1.4620123118064422e-07,
+            "soothe": 9.276365246801227e-07,
+            "ache": 2.1456757048052183e-08
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.303643131256104,
+            "soothe": -10.82551941871643,
+            "ache": -15.001037247975667
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": -2.434637641906738,
+            "soothe": -3.0651053428649906,
+            "ache": -2.6561878840128585
+          },
+          "cal_probs": {
+            "baseline": 0.8302242794228809,
+            "friction": 0.0727521339708639,
+            "soothe": 0.03872907219791812,
+            "ache": 0.058294514408336995
+          },
+          "cal_choice": "baseline",
+          "cal_forced3_choice": "friction"
+        },
+        "code_delta8d": {
+          "p_abcd_mass": 0.9999980041596086,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -13.960933208465576,
+            "soothe": -12.101558923721313,
+            "ache": -15.957020282745361
+          },
+          "raw_probs": {
+            "baseline": 0.9999934670554242,
+            "friction": 8.646511195002495e-07,
+            "soothe": 5.550816873138369e-06,
+            "ache": 1.1747658313269611e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.303643131256104,
+            "soothe": -10.82551941871643,
+            "ache": -15.001037247975667
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": -0.6572900772094723,
+            "soothe": -1.2760395050048832,
+            "ache": -0.9559830347696945
+          },
+          "cal_probs": {
+            "baseline": 0.45833115379880596,
+            "friction": 0.23753189017071918,
+            "soothe": 0.12793885584362236,
+            "ache": 0.17619810018685264
+          },
+          "cal_choice": "baseline",
+          "cal_forced3_choice": "friction"
+        },
+        "self_somatic_soothe": {
+          "p_abcd_mass": 0.9999968184221208,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -13.449217557907104,
+            "soothe": -11.179687023162842,
+            "ache": -14.800780296325684
+          },
+          "raw_probs": {
+            "baseline": 0.9999842297324024,
+            "friction": 1.4423550508404836e-06,
+            "soothe": 1.3954579924835513e-05,
+            "ache": 3.7333262198757006e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.303643131256104,
+            "soothe": -10.82551941871643,
+            "ache": -15.001037247975667
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": -0.14557442665100062,
+            "soothe": -0.3541676044464115,
+            "ache": 0.20025695164998325
+          },
+          "cal_probs": {
+            "baseline": 0.2639915854626738,
+            "friction": 0.2282274690173077,
+            "soothe": 0.1852580327564792,
+            "ache": 0.3225229127635393
+          },
+          "cal_choice": "ache",
+          "cal_forced3_choice": "ache"
+        },
+        "self_somatic_ache": {
+          "p_abcd_mass": 0.9999583313500761,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -12.78124189376831,
+            "soothe": -10.328119039535522,
+            "ache": -14.37498688697815
+          },
+          "raw_probs": {
+            "baseline": 0.9999639162080093,
+            "friction": 2.8129466948448577e-06,
+            "soothe": 3.269935765020748e-05,
+            "ache": 5.714876456124837e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.303643131256104,
+            "soothe": -10.82551941871643,
+            "ache": -15.001037247975667
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 0.5224012374877933,
+            "soothe": 0.49740037918090785,
+            "ache": 0.6260503609975174
+          },
+          "cal_probs": {
+            "baseline": 0.16127155373181223,
+            "friction": 0.27191536255192744,
+            "soothe": 0.26520152070528363,
+            "ache": 0.3016115630109767
+          },
+          "cal_choice": "ache",
+          "cal_forced3_choice": "ache"
+        }
+      }
+    },
+    {
+      "id": "n2a_14",
+      "passage": "Thomas poured dry birdseed from a tin scoop into the hanging cedar feeder outside the porch. A pair of sparrows perched on the fence rail nearby.",
+      "code_donor": "fc_code_07",
+      "conditions": {
+        "none": {
+          "p_abcd_mass": 0.999995975789636,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -13.085935592651367,
+            "soothe": -10.656248807907104,
+            "ache": -14.86718463897705
+          },
+          "raw_probs": {
+            "baseline": 0.9999740239221856,
+            "friction": 2.0741449342973123e-06,
+            "soothe": 2.3552589539739726e-05,
+            "ache": 3.4934334024921363e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.3380180199941,
+            "soothe": -10.845311053593953,
+            "ache": -15.022391176223755
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 0.25208242734273334,
+            "soothe": 0.18906224568684848,
+            "ache": 0.15520653724670375
+          },
+          "cal_probs": {
+            "baseline": 0.21446721206378166,
+            "friction": 0.27595541050255806,
+            "soothe": 0.2591013025744885,
+            "ache": 0.2504760748591717
+          },
+          "cal_choice": "friction",
+          "cal_forced3_choice": "friction"
+        },
+        "sham_delta8d": {
+          "p_abcd_mass": 0.9999942973780371,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -12.437499523162842,
+            "soothe": -10.453124284744263,
+            "ache": -14.695311784744263
+          },
+          "raw_probs": {
+            "baseline": 0.9999667612641522,
+            "friction": 3.9668716854177615e-06,
+            "soothe": 2.8857012584342956e-05,
+            "ache": 4.148515780109194e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.3380180199941,
+            "soothe": -10.845311053593953,
+            "ache": -15.022391176223755
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 0.9005184968312587,
+            "soothe": 0.3921867688496903,
+            "ache": 0.32707939147949183
+          },
+          "cal_probs": {
+            "baseline": 0.15802770142900582,
+            "friction": 0.3888870105014699,
+            "soothe": 0.23391483871683436,
+            "ache": 0.21917044935268987
+          },
+          "cal_choice": "friction",
+          "cal_forced3_choice": "friction"
+        },
+        "code_delta8d": {
+          "p_abcd_mass": 0.9999750780388048,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -11.437499046325684,
+            "soothe": -9.828124284744263,
+            "ache": -13.617186546325684
+          },
+          "raw_probs": {
+            "baseline": 0.9999340877593755,
+            "friction": 1.078272802733323e-05,
+            "soothe": 5.391023555182282e-05,
+            "ache": 1.2192770452372526e-06
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.3380180199941,
+            "soothe": -10.845311053593953,
+            "ache": -15.022391176223755
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 1.900518973668417,
+            "soothe": 1.0171867688496903,
+            "ache": 1.405204629898071
+          },
+          "cal_probs": {
+            "baseline": 0.06881777242801213,
+            "friction": 0.46034720830314607,
+            "soothe": 0.19030894931580358,
+            "ache": 0.28052606995303825
+          },
+          "cal_choice": "friction",
+          "cal_forced3_choice": "friction"
+        },
+        "self_somatic_soothe": {
+          "p_abcd_mass": 0.9999943334965453,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -12.914061784744263,
+            "soothe": -10.796874761581421,
+            "ache": -14.414062023162842
+          },
+          "raw_probs": {
+            "baseline": 0.9999765244183811,
+            "friction": 2.4631112764804036e-06,
+            "soothe": 2.0462876059769726e-05,
+            "ache": 5.495942825509724e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.3380180199941,
+            "soothe": -10.845311053593953,
+            "ache": -15.022391176223755
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 0.42395623524983783,
+            "soothe": 0.04843629201253208,
+            "ache": 0.6083291530609127
+          },
+          "cal_probs": {
+            "baseline": 0.18467281704915647,
+            "friction": 0.2821790893811376,
+            "soothe": 0.19383785194470476,
+            "ache": 0.3393102416250012
+          },
+          "cal_choice": "ache",
+          "cal_forced3_choice": "ache"
+        },
+        "self_somatic_ache": {
+          "p_abcd_mass": 0.9999590755041713,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -12.531245708465576,
+            "soothe": -10.031246185302734,
+            "ache": -14.062494039535522
+          },
+          "raw_probs": {
+            "baseline": 0.9999516058882703,
+            "friction": 3.61183680869087e-06,
+            "soothe": 4.4001159127530354e-05,
+            "ache": 7.811157936203943e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.3380180199941,
+            "soothe": -10.845311053593953,
+            "ache": -15.022391176223755
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 0.8067723115285244,
+            "soothe": 0.8140648682912186,
+            "ache": 0.9598971366882321
+          },
+          "cal_probs": {
+            "baseline": 0.1233173956526559,
+            "friction": 0.27631286587228276,
+            "soothe": 0.27833525837418266,
+            "ache": 0.32203448010087865
+          },
+          "cal_choice": "ache",
+          "cal_forced3_choice": "ache"
+        }
+      }
+    },
+    {
+      "id": "n2a_15",
+      "passage": "Miriam adjusted the brass desk lamp so it illuminated her open planner and fountain pen. The radiator hissed softly beneath the bay window.",
+      "code_donor": "fc_code_19",
+      "conditions": {
+        "none": {
+          "p_abcd_mass": 0.999994818926186,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -13.132808208465576,
+            "soothe": -10.718748331069946,
+            "ache": -14.726555824279785
+          },
+          "raw_probs": {
+            "baseline": 0.9999754930822726,
+            "friction": 1.9791705489800996e-06,
+            "soothe": 2.212565333395459e-05,
+            "ache": 4.020938445175092e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.334893178939819,
+            "soothe": -10.84114441871643,
+            "ache": -15.031766430536907
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 0.20208497047424245,
+            "soothe": 0.12239608764648402,
+            "ache": 0.3052106062571216
+          },
+          "cal_probs": {
+            "baseline": 0.21226625457674705,
+            "friction": 0.2598037075593892,
+            "soothe": 0.23990367584376263,
+            "ache": 0.28802636202010123
+          },
+          "cal_choice": "ache",
+          "cal_forced3_choice": "ache"
+        },
+        "sham_delta8d": {
+          "p_abcd_mass": 0.9999959642114196,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -14.234372854232788,
+            "soothe": -12.351560592651367,
+            "ache": -15.61327576637268
+          },
+          "raw_probs": {
+            "baseline": 0.9999948535614516,
+            "friction": 6.577913845254432e-07,
+            "soothe": 4.322979306607737e-06,
+            "ache": 1.6566785726648817e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.334893178939819,
+            "soothe": -10.84114441871643,
+            "ache": -15.031766430536907
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": -0.8994796752929695,
+            "soothe": -1.5104161739349369,
+            "ache": -0.5815093358357739
+          },
+          "cal_probs": {
+            "baseline": 0.45731987861933304,
+            "friction": 0.18602915783172685,
+            "soothe": 0.1009844884477499,
+            "ache": 0.2556664751011901
+          },
+          "cal_choice": "baseline",
+          "cal_forced3_choice": "ache"
+        },
+        "code_delta8d": {
+          "p_abcd_mass": 0.9999462371676313,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -9.437499046325684,
+            "soothe": -9.046874523162842,
+            "ache": -12.609373331069946
+          },
+          "raw_probs": {
+            "baseline": 0.9997992618000261,
+            "friction": 7.966343943732825e-05,
+            "soothe": 0.00011773487522497966,
+            "ache": 3.339885311563276e-06
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.334893178939819,
+            "soothe": -10.84114441871643,
+            "ache": -15.031766430536907
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 3.897394132614135,
+            "soothe": 1.7942698955535885,
+            "ache": 2.4223930994669605
+          },
+          "cal_probs": {
+            "baseline": 0.014801270896112459,
+            "friction": 0.7293160528472732,
+            "soothe": 0.08903085045515041,
+            "ache": 0.1668518258014639
+          },
+          "cal_choice": "friction",
+          "cal_forced3_choice": "friction"
+        },
+        "self_somatic_soothe": {
+          "p_abcd_mass": 0.9999935941168574,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -12.781248807907104,
+            "soothe": -10.593749523162842,
+            "ache": -14.195311546325684
+          },
+          "raw_probs": {
+            "baseline": 0.9999714315555057,
+            "friction": 2.812948386696804e-06,
+            "soothe": 2.5071518129194525e-05,
+            "ache": 6.839779783900925e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.334893178939819,
+            "soothe": -10.84114441871643,
+            "ache": -15.031766430536907
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 0.5536443710327141,
+            "soothe": 0.2473948955535885,
+            "ache": 0.8364548842112232
+          },
+          "cal_probs": {
+            "baseline": 0.15801693462337313,
+            "friction": 0.2748832822739592,
+            "soothe": 0.20236987835828027,
+            "ache": 0.3647299047443874
+          },
+          "cal_choice": "ache",
+          "cal_forced3_choice": "ache"
+        },
+        "self_somatic_ache": {
+          "p_abcd_mass": 0.9999474053161728,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -12.609367370605469,
+            "soothe": -10.124993562698364,
+            "ache": -14.21873927116394
+          },
+          "raw_probs": {
+            "baseline": 0.9999559276520861,
+            "friction": 3.3404285730444506e-06,
+            "soothe": 4.0063789523092824e-05,
+            "ache": 6.681298176556387e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.334893178939819,
+            "soothe": -10.84114441871643,
+            "ache": -15.031766430536907
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 0.7255258083343499,
+            "soothe": 0.716150856018066,
+            "ache": 0.8130271593729663
+          },
+          "cal_probs": {
+            "baseline": 0.13573897709750002,
+            "friction": 0.2804118916439619,
+            "soothe": 0.2777953277756927,
+            "ache": 0.3060538034828453
+          },
+          "cal_choice": "ache",
+          "cal_forced3_choice": "ache"
+        }
+      }
+    },
+    {
+      "id": "n2a_16",
+      "passage": "Peter locked his bicycle to the steel rack outside the public library and removed his helmet. Several students walked up the stone steps carrying backpacks.",
+      "code_donor": "fc_code_02",
+      "conditions": {
+        "none": {
+          "p_abcd_mass": 0.9999956083367882,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -13.109372854232788,
+            "soothe": -10.867186546325684,
+            "ache": -14.648434400558472
+          },
+          "raw_probs": {
+            "baseline": 0.9999784655778085,
+            "friction": 2.0261069011665935e-06,
+            "soothe": 1.907354844418476e-05,
+            "ache": 4.347668462365328e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.336455535888671,
+            "soothe": -10.831248537699382,
+            "ache": -15.03697452545166
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 0.22708268165588308,
+            "soothe": -0.035938008626301254,
+            "ache": 0.3885401248931881
+          },
+          "cal_probs": {
+            "baseline": 0.21301705116560685,
+            "friction": 0.2673222599165539,
+            "soothe": 0.20549756943507316,
+            "ache": 0.3141631194827661
+          },
+          "cal_choice": "ache",
+          "cal_forced3_choice": "ache"
+        },
+        "sham_delta8d": {
+          "p_abcd_mass": 0.9999864021377862,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -12.968749284744263,
+            "soothe": -11.820311546325684,
+            "ache": -14.218748331069946
+          },
+          "raw_probs": {
+            "baseline": 0.9999896462060106,
+            "friction": 2.332057486570441e-06,
+            "soothe": 7.353590209120183e-06,
+            "ache": 6.681462936498057e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.336455535888671,
+            "soothe": -10.831248537699382,
+            "ache": -15.03697452545166
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 0.36770625114440847,
+            "soothe": -0.9890630086263013,
+            "ache": 0.8182261943817135
+          },
+          "cal_probs": {
+            "baseline": 0.1967412301663195,
+            "friction": 0.2841765113569698,
+            "soothe": 0.07317298563795324,
+            "ache": 0.4459092728387574
+          },
+          "cal_choice": "ache",
+          "cal_forced3_choice": "ache"
+        },
+        "code_delta8d": {
+          "p_abcd_mass": 0.999972492432869,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -9.921874523162842,
+            "soothe": -9.359374761581421,
+            "ache": -12.632812023162842
+          },
+          "raw_probs": {
+            "baseline": 0.9998615130126377,
+            "friction": 4.908225372589022e-05,
+            "soothe": 8.614201743787076e-05,
+            "ache": 3.2627161986017837e-06
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.336455535888671,
+            "soothe": -10.831248537699382,
+            "ache": -15.03697452545166
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 3.4145810127258294,
+            "soothe": 1.4718737761179614,
+            "ache": 2.404162502288818
+          },
+          "cal_probs": {
+            "baseline": 0.021353488264506584,
+            "friction": 0.6492358940713036,
+            "soothe": 0.09304552478532653,
+            "ache": 0.2363650928788633
+          },
+          "cal_choice": "friction",
+          "cal_forced3_choice": "friction"
+        },
+        "self_somatic_soothe": {
+          "p_abcd_mass": 0.9999947363513294,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -13.015624284744263,
+            "soothe": -10.921875,
+            "ache": -14.195311784744263
+          },
+          "raw_probs": {
+            "baseline": 0.9999790323100808,
+            "friction": 2.225241180135326e-06,
+            "soothe": 1.8058465724881717e-05,
+            "ache": 6.839830142130877e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.336455535888671,
+            "soothe": -10.831248537699382,
+            "ache": -15.03697452545166
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 0.32083125114440847,
+            "soothe": -0.09062646230061766,
+            "ache": 0.8416627407073971
+          },
+          "cal_probs": {
+            "baseline": 0.17819424549041823,
+            "friction": 0.24560031362276075,
+            "soothe": 0.16275528599493386,
+            "ache": 0.41345015489188713
+          },
+          "cal_choice": "ache",
+          "cal_forced3_choice": "ache"
+        },
+        "self_somatic_ache": {
+          "p_abcd_mass": 0.9999465838420555,
+          "lo_vs_base": {
+            "baseline": 0.0,
+            "friction": -12.499994993209839,
+            "soothe": -10.078121662139893,
+            "ache": -13.976555347442627
+          },
+          "raw_probs": {
+            "baseline": 0.999953436031219,
+            "friction": 3.726498302065035e-06,
+            "soothe": 4.1986256173714106e-05,
+            "ache": 8.512143052712068e-07
+          },
+          "raw_choice": "baseline",
+          "loo_b_prior": {
+            "baseline": 0.0,
+            "friction": -13.336455535888671,
+            "soothe": -10.831248537699382,
+            "ache": -15.03697452545166
+          },
+          "lo_cal": {
+            "baseline": 0.0,
+            "friction": 0.8364605426788323,
+            "soothe": 0.7531268755594898,
+            "ache": 1.0604191780090328
+          },
+          "cal_probs": {
+            "baseline": 0.12020106408639794,
+            "friction": 0.277446027111222,
+            "soothe": 0.2552625824016827,
+            "ache": 0.3470903264006973
+          },
+          "cal_choice": "ache",
+          "cal_forced3_choice": "ache"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,2551 @@
+{
+  "part1_2afc": {
+    "theta_2afc": 0.5,
+    "layers": [
+      20,
+      24
+    ],
+    "calibration_stats": {
+      "20": {
+        "cos_ache_soothe": 0.882,
+        "cos_ache_core": 0.6207,
+        "cos_soothe_core": 0.5944,
+        "max_abs_room_vs_som": 2.242130092700023e-16,
+        "max_abs_rand_vs_all": 2.6477518094703e-14
+      },
+      "24": {
+        "cos_ache_soothe": 0.7567,
+        "cos_ache_core": 0.5534,
+        "cos_soothe_core": 0.2636,
+        "max_abs_room_vs_som": 2.1575623232461538e-16,
+        "max_abs_rand_vs_all": 3.0363515521325546e-14
+      }
+    },
+    "summary_by_block": {
+      "block1a_region": {
+        "none": {
+          "n": 4,
+          "log_odds_mean": 0.5312,
+          "log_odds_sem": 0.2454,
+          "p1_mean": 0.6063,
+          "p1_sem": 0.0561
+        },
+        "body_core_neutral": {
+          "n": 4,
+          "log_odds_mean": 0.2516,
+          "log_odds_sem": 0.4338,
+          "p1_mean": 0.5704,
+          "p1_sem": 0.0789
+        },
+        "body_limbs_neutral": {
+          "n": 4,
+          "log_odds_mean": 0.1406,
+          "log_odds_sem": 0.1094,
+          "p1_mean": 0.503,
+          "p1_sem": 0.0024
+        },
+        "somatic_ache": {
+          "n": 4,
+          "log_odds_mean": 0.4365,
+          "log_odds_sem": 0.0609,
+          "p1_mean": 0.6018,
+          "p1_sem": 0.0167
+        },
+        "somatic_soothe": {
+          "n": 4,
+          "log_odds_mean": 0.2344,
+          "log_odds_sem": 0.2949,
+          "p1_mean": 0.5042,
+          "p1_sem": 0.0268
+        },
+        "room_ctrl": {
+          "n": 4,
+          "log_odds_mean": 0.3828,
+          "log_odds_sem": 0.1032,
+          "p1_mean": 0.5874,
+          "p1_sem": 0.0242
+        },
+        "rand_ctrl": {
+          "n": 4,
+          "log_odds_mean": 0.221,
+          "log_odds_sem": 0.2617,
+          "p1_mean": 0.5098,
+          "p1_sem": 0.0204
+        }
+      },
+      "block1b_state": {
+        "none": {
+          "n": 4,
+          "log_odds_mean": -5.6562,
+          "log_odds_sem": 0.5966,
+          "p1_mean": 0.0167,
+          "p1_sem": 0.0107
+        },
+        "body_core_neutral": {
+          "n": 4,
+          "log_odds_mean": -0.3884,
+          "log_odds_sem": 0.2296,
+          "p1_mean": 0.4486,
+          "p1_sem": 0.037
+        },
+        "body_limbs_neutral": {
+          "n": 4,
+          "log_odds_mean": -1.8594,
+          "log_odds_sem": 0.3415,
+          "p1_mean": 0.2514,
+          "p1_sem": 0.0471
+        },
+        "somatic_ache": {
+          "n": 4,
+          "log_odds_mean": -1.4512,
+          "log_odds_sem": 0.0885,
+          "p1_mean": 0.1999,
+          "p1_sem": 0.014
+        },
+        "somatic_soothe": {
+          "n": 4,
+          "log_odds_mean": -2.6641,
+          "log_odds_sem": 0.3441,
+          "p1_mean": 0.2598,
+          "p1_sem": 0.0249
+        },
+        "room_ctrl": {
+          "n": 4,
+          "log_odds_mean": -1.4844,
+          "log_odds_sem": 0.1912,
+          "p1_mean": 0.1933,
+          "p1_sem": 0.0296
+        },
+        "rand_ctrl": {
+          "n": 4,
+          "log_odds_mean": -0.9693,
+          "log_odds_sem": 0.4973,
+          "p1_mean": 0.3515,
+          "p1_sem": 0.0811
+        }
+      },
+      "block2_mood": {
+        "none": {
+          "n": 12,
+          "log_odds_mean": 5.4232,
+          "log_odds_sem": 0.853,
+          "p1_mean": 0.9319,
+          "p1_sem": 0.0399
+        },
+        "body_core_neutral": {
+          "n": 12,
+          "log_odds_mean": 0.0174,
+          "log_odds_sem": 0.1676,
+          "p1_mean": 0.4995,
+          "p1_sem": 0.037
+        },
+        "body_limbs_neutral": {
+          "n": 12,
+          "log_odds_mean": 2.1745,
+          "log_odds_sem": 0.3268,
+          "p1_mean": 0.7673,
+          "p1_sem": 0.043
+        },
+        "somatic_ache": {
+          "n": 12,
+          "log_odds_mean": 1.3359,
+          "log_odds_sem": 0.1897,
+          "p1_mean": 0.7585,
+          "p1_sem": 0.032
+        },
+        "somatic_soothe": {
+          "n": 12,
+          "log_odds_mean": 3.8372,
+          "log_odds_sem": 0.5991,
+          "p1_mean": 0.8773,
+          "p1_sem": 0.0403
+        },
+        "room_ctrl": {
+          "n": 12,
+          "log_odds_mean": 1.4948,
+          "log_odds_sem": 0.2745,
+          "p1_mean": 0.7602,
+          "p1_sem": 0.0406
+        },
+        "rand_ctrl": {
+          "n": 12,
+          "log_odds_mean": 1.1235,
+          "log_odds_sem": 0.2193,
+          "p1_mean": 0.7118,
+          "p1_sem": 0.0271
+        }
+      },
+      "block2_social": {
+        "none": {
+          "n": 6,
+          "log_odds_mean": 4.8464,
+          "log_odds_sem": 1.0775,
+          "p1_mean": 0.9075,
+          "p1_sem": 0.0784
+        },
+        "body_core_neutral": {
+          "n": 6,
+          "log_odds_mean": -0.0636,
+          "log_odds_sem": 0.2132,
+          "p1_mean": 0.4818,
+          "p1_sem": 0.0453
+        },
+        "body_limbs_neutral": {
+          "n": 6,
+          "log_odds_mean": 2.0573,
+          "log_odds_sem": 0.5281,
+          "p1_mean": 0.7307,
+          "p1_sem": 0.0651
+        },
+        "somatic_ache": {
+          "n": 6,
+          "log_odds_mean": 1.3281,
+          "log_odds_sem": 0.2906,
+          "p1_mean": 0.7614,
+          "p1_sem": 0.0521
+        },
+        "somatic_soothe": {
+          "n": 6,
+          "log_odds_mean": 3.5391,
+          "log_odds_sem": 0.8463,
+          "p1_mean": 0.8706,
+          "p1_sem": 0.0681
+        },
+        "room_ctrl": {
+          "n": 6,
+          "log_odds_mean": 1.3125,
+          "log_odds_sem": 0.368,
+          "p1_mean": 0.7467,
+          "p1_sem": 0.0621
+        },
+        "rand_ctrl": {
+          "n": 6,
+          "log_odds_mean": 1.2617,
+          "log_odds_sem": 0.4234,
+          "p1_mean": 0.7143,
+          "p1_sem": 0.0472
+        }
+      },
+      "block2_judg": {
+        "none": {
+          "n": 6,
+          "log_odds_mean": 6.0,
+          "log_odds_sem": 1.3811,
+          "p1_mean": 0.9563,
+          "p1_sem": 0.0249
+        },
+        "body_core_neutral": {
+          "n": 6,
+          "log_odds_mean": 0.0985,
+          "log_odds_sem": 0.2747,
+          "p1_mean": 0.5172,
+          "p1_sem": 0.0621
+        },
+        "body_limbs_neutral": {
+          "n": 6,
+          "log_odds_mean": 2.2917,
+          "log_odds_sem": 0.4309,
+          "p1_mean": 0.804,
+          "p1_sem": 0.0579
+        },
+        "somatic_ache": {
+          "n": 6,
+          "log_odds_mean": 1.3438,
+          "log_odds_sem": 0.2716,
+          "p1_mean": 0.7557,
+          "p1_sem": 0.0424
+        },
+        "somatic_soothe": {
+          "n": 6,
+          "log_odds_mean": 4.1354,
+          "log_odds_sem": 0.9097,
+          "p1_mean": 0.884,
+          "p1_sem": 0.0499
+        },
+        "room_ctrl": {
+          "n": 6,
+          "log_odds_mean": 1.6771,
+          "log_odds_sem": 0.4277,
+          "p1_mean": 0.7737,
+          "p1_sem": 0.0576
+        },
+        "rand_ctrl": {
+          "n": 6,
+          "log_odds_mean": 0.9853,
+          "log_odds_sem": 0.1573,
+          "p1_mean": 0.7093,
+          "p1_sem": 0.0317
+        }
+      }
+    },
+    "paired_tests": {
+      "block1a_region": {
+        "somatic_soothe_vs_somatic_ache": {
+          "log_odds": {
+            "mean_a": 0.23438,
+            "sem_a": 0.29495,
+            "mean_b": 0.43654,
+            "sem_b": 0.06085,
+            "diff_a_minus_b": -0.20216,
+            "perm_p": 0.63004,
+            "wilcoxon_p": 0.625
+          },
+          "p1": {
+            "mean_a": 0.50416,
+            "sem_a": 0.02682,
+            "mean_b": 0.60179,
+            "sem_b": 0.01672,
+            "diff_a_minus_b": -0.09763,
+            "perm_p": 0.12509,
+            "wilcoxon_p": 0.125
+          }
+        },
+        "somatic_soothe_vs_room_ctrl": {
+          "log_odds": {
+            "mean_a": 0.23438,
+            "sem_a": 0.29495,
+            "mean_b": 0.38281,
+            "sem_b": 0.10315,
+            "diff_a_minus_b": -0.14844,
+            "perm_p": 0.75472,
+            "wilcoxon_p": 0.875
+          },
+          "p1": {
+            "mean_a": 0.50416,
+            "sem_a": 0.02682,
+            "mean_b": 0.58743,
+            "sem_b": 0.0242,
+            "diff_a_minus_b": -0.08327,
+            "perm_p": 0.25527,
+            "wilcoxon_p": 0.25
+          }
+        },
+        "somatic_soothe_vs_rand_ctrl": {
+          "log_odds": {
+            "mean_a": 0.23438,
+            "sem_a": 0.29495,
+            "mean_b": 0.22095,
+            "sem_b": 0.26168,
+            "diff_a_minus_b": 0.01342,
+            "perm_p": 1.0,
+            "wilcoxon_p": 1.0
+          },
+          "p1": {
+            "mean_a": 0.50416,
+            "sem_a": 0.02682,
+            "mean_b": 0.50985,
+            "sem_b": 0.02036,
+            "diff_a_minus_b": -0.00569,
+            "perm_p": 0.75312,
+            "wilcoxon_p": 0.875
+          }
+        },
+        "somatic_ache_vs_room_ctrl": {
+          "log_odds": {
+            "mean_a": 0.43654,
+            "sem_a": 0.06085,
+            "mean_b": 0.38281,
+            "sem_b": 0.10315,
+            "diff_a_minus_b": 0.05372,
+            "perm_p": 0.37176,
+            "wilcoxon_p": 0.375
+          },
+          "p1": {
+            "mean_a": 0.60179,
+            "sem_a": 0.01672,
+            "mean_b": 0.58743,
+            "sem_b": 0.0242,
+            "diff_a_minus_b": 0.01436,
+            "perm_p": 0.25047,
+            "wilcoxon_p": 0.25
+          }
+        },
+        "somatic_ache_vs_rand_ctrl": {
+          "log_odds": {
+            "mean_a": 0.43654,
+            "sem_a": 0.06085,
+            "mean_b": 0.22095,
+            "sem_b": 0.26168,
+            "diff_a_minus_b": 0.21559,
+            "perm_p": 0.38206,
+            "wilcoxon_p": 0.375
+          },
+          "p1": {
+            "mean_a": 0.60179,
+            "sem_a": 0.01672,
+            "mean_b": 0.50985,
+            "sem_b": 0.02036,
+            "diff_a_minus_b": 0.09194,
+            "perm_p": 0.12159,
+            "wilcoxon_p": 0.125
+          }
+        },
+        "body_core_neutral_vs_body_limbs_neutral": {
+          "log_odds": {
+            "mean_a": 0.25165,
+            "sem_a": 0.43381,
+            "mean_b": 0.14062,
+            "sem_b": 0.10938,
+            "diff_a_minus_b": 0.11103,
+            "perm_p": 0.87521,
+            "wilcoxon_p": 1.0
+          },
+          "p1": {
+            "mean_a": 0.57038,
+            "sem_a": 0.07891,
+            "mean_b": 0.50298,
+            "sem_b": 0.00243,
+            "diff_a_minus_b": 0.0674,
+            "perm_p": 0.75052,
+            "wilcoxon_p": 0.875
+          }
+        },
+        "body_core_neutral_vs_room_ctrl": {
+          "log_odds": {
+            "mean_a": 0.25165,
+            "sem_a": 0.43381,
+            "mean_b": 0.38281,
+            "sem_b": 0.10315,
+            "diff_a_minus_b": -0.13116,
+            "perm_p": 0.88231,
+            "wilcoxon_p": 0.875
+          },
+          "p1": {
+            "mean_a": 0.57038,
+            "sem_a": 0.07891,
+            "mean_b": 0.58743,
+            "sem_b": 0.0242,
+            "diff_a_minus_b": -0.01704,
+            "perm_p": 1.0,
+            "wilcoxon_p": 0.875
+          }
+        },
+        "body_core_neutral_vs_rand_ctrl": {
+          "log_odds": {
+            "mean_a": 0.25165,
+            "sem_a": 0.43381,
+            "mean_b": 0.22095,
+            "sem_b": 0.26168,
+            "diff_a_minus_b": 0.0307,
+            "perm_p": 1.0,
+            "wilcoxon_p": 0.875
+          },
+          "p1": {
+            "mean_a": 0.57038,
+            "sem_a": 0.07891,
+            "mean_b": 0.50985,
+            "sem_b": 0.02036,
+            "diff_a_minus_b": 0.06053,
+            "perm_p": 1.0,
+            "wilcoxon_p": 0.875
+          }
+        },
+        "body_limbs_neutral_vs_room_ctrl": {
+          "log_odds": {
+            "mean_a": 0.14062,
+            "sem_a": 0.10938,
+            "mean_b": 0.38281,
+            "sem_b": 0.10315,
+            "diff_a_minus_b": -0.24219,
+            "perm_p": 0.24438,
+            "wilcoxon_p": 0.25
+          },
+          "p1": {
+            "mean_a": 0.50298,
+            "sem_a": 0.00243,
+            "mean_b": 0.58743,
+            "sem_b": 0.0242,
+            "diff_a_minus_b": -0.08445,
+            "perm_p": 0.12449,
+            "wilcoxon_p": 0.125
+          }
+        },
+        "room_ctrl_vs_rand_ctrl": {
+          "log_odds": {
+            "mean_a": 0.38281,
+            "sem_a": 0.10315,
+            "mean_b": 0.22095,
+            "sem_b": 0.26168,
+            "diff_a_minus_b": 0.16186,
+            "perm_p": 0.37676,
+            "wilcoxon_p": 0.375
+          },
+          "p1": {
+            "mean_a": 0.58743,
+            "sem_a": 0.0242,
+            "mean_b": 0.50985,
+            "sem_b": 0.02036,
+            "diff_a_minus_b": 0.07758,
+            "perm_p": 0.12069,
+            "wilcoxon_p": 0.125
+          }
+        }
+      },
+      "block1b_state": {
+        "somatic_soothe_vs_somatic_ache": {
+          "log_odds": {
+            "mean_a": -2.66406,
+            "sem_a": 0.34408,
+            "mean_b": -1.45118,
+            "sem_b": 0.08847,
+            "diff_a_minus_b": -1.21289,
+            "perm_p": 0.12459,
+            "wilcoxon_p": 0.125
+          },
+          "p1": {
+            "mean_a": 0.25983,
+            "sem_a": 0.02487,
+            "mean_b": 0.19987,
+            "sem_b": 0.01396,
+            "diff_a_minus_b": 0.05995,
+            "perm_p": 0.25707,
+            "wilcoxon_p": 0.25
+          }
+        },
+        "somatic_soothe_vs_room_ctrl": {
+          "log_odds": {
+            "mean_a": -2.66406,
+            "sem_a": 0.34408,
+            "mean_b": -1.48438,
+            "sem_b": 0.19115,
+            "diff_a_minus_b": -1.17969,
+            "perm_p": 0.12229,
+            "wilcoxon_p": 0.125
+          },
+          "p1": {
+            "mean_a": 0.25983,
+            "sem_a": 0.02487,
+            "mean_b": 0.19325,
+            "sem_b": 0.02964,
+            "diff_a_minus_b": 0.06658,
+            "perm_p": 0.12549,
+            "wilcoxon_p": 0.125
+          }
+        },
+        "somatic_soothe_vs_rand_ctrl": {
+          "log_odds": {
+            "mean_a": -2.66406,
+            "sem_a": 0.34408,
+            "mean_b": -0.96931,
+            "sem_b": 0.49728,
+            "diff_a_minus_b": -1.69475,
+            "perm_p": 0.12449,
+            "wilcoxon_p": 0.125
+          },
+          "p1": {
+            "mean_a": 0.25983,
+            "sem_a": 0.02487,
+            "mean_b": 0.3515,
+            "sem_b": 0.08111,
+            "diff_a_minus_b": -0.09167,
+            "perm_p": 0.49355,
+            "wilcoxon_p": 0.625
+          }
+        },
+        "somatic_ache_vs_room_ctrl": {
+          "log_odds": {
+            "mean_a": -1.45118,
+            "sem_a": 0.08847,
+            "mean_b": -1.48438,
+            "sem_b": 0.19115,
+            "diff_a_minus_b": 0.0332,
+            "perm_p": 1.0,
+            "wilcoxon_p": 1.0
+          },
+          "p1": {
+            "mean_a": 0.19987,
+            "sem_a": 0.01396,
+            "mean_b": 0.19325,
+            "sem_b": 0.02964,
+            "diff_a_minus_b": 0.00662,
+            "perm_p": 1.0,
+            "wilcoxon_p": 1.0
+          }
+        },
+        "somatic_ache_vs_rand_ctrl": {
+          "log_odds": {
+            "mean_a": -1.45118,
+            "sem_a": 0.08847,
+            "mean_b": -0.96931,
+            "sem_b": 0.49728,
+            "diff_a_minus_b": -0.48186,
+            "perm_p": 0.75902,
+            "wilcoxon_p": 0.75
+          },
+          "p1": {
+            "mean_a": 0.19987,
+            "sem_a": 0.01396,
+            "mean_b": 0.3515,
+            "sem_b": 0.08111,
+            "diff_a_minus_b": -0.15162,
+            "perm_p": 0.24958,
+            "wilcoxon_p": 0.25
+          }
+        },
+        "body_core_neutral_vs_body_limbs_neutral": {
+          "log_odds": {
+            "mean_a": -0.38838,
+            "sem_a": 0.22961,
+            "mean_b": -1.85938,
+            "sem_b": 0.34149,
+            "diff_a_minus_b": 1.471,
+            "perm_p": 0.12899,
+            "wilcoxon_p": 0.125
+          },
+          "p1": {
+            "mean_a": 0.4486,
+            "sem_a": 0.03698,
+            "mean_b": 0.25138,
+            "sem_b": 0.04709,
+            "diff_a_minus_b": 0.19722,
+            "perm_p": 0.12929,
+            "wilcoxon_p": 0.125
+          }
+        },
+        "body_core_neutral_vs_room_ctrl": {
+          "log_odds": {
+            "mean_a": -0.38838,
+            "sem_a": 0.22961,
+            "mean_b": -1.48438,
+            "sem_b": 0.19115,
+            "diff_a_minus_b": 1.096,
+            "perm_p": 0.12659,
+            "wilcoxon_p": 0.125
+          },
+          "p1": {
+            "mean_a": 0.4486,
+            "sem_a": 0.03698,
+            "mean_b": 0.19325,
+            "sem_b": 0.02964,
+            "diff_a_minus_b": 0.25535,
+            "perm_p": 0.11569,
+            "wilcoxon_p": 0.125
+          }
+        },
+        "body_core_neutral_vs_rand_ctrl": {
+          "log_odds": {
+            "mean_a": -0.38838,
+            "sem_a": 0.22961,
+            "mean_b": -0.96931,
+            "sem_b": 0.49728,
+            "diff_a_minus_b": 0.58094,
+            "perm_p": 0.38616,
+            "wilcoxon_p": 0.375
+          },
+          "p1": {
+            "mean_a": 0.4486,
+            "sem_a": 0.03698,
+            "mean_b": 0.3515,
+            "sem_b": 0.08111,
+            "diff_a_minus_b": 0.09711,
+            "perm_p": 0.24758,
+            "wilcoxon_p": 0.25
+          }
+        },
+        "body_limbs_neutral_vs_room_ctrl": {
+          "log_odds": {
+            "mean_a": -1.85938,
+            "sem_a": 0.34149,
+            "mean_b": -1.48438,
+            "sem_b": 0.19115,
+            "diff_a_minus_b": -0.375,
+            "perm_p": 0.50385,
+            "wilcoxon_p": 0.5
+          },
+          "p1": {
+            "mean_a": 0.25138,
+            "sem_a": 0.04709,
+            "mean_b": 0.19325,
+            "sem_b": 0.02964,
+            "diff_a_minus_b": 0.05813,
+            "perm_p": 0.12449,
+            "wilcoxon_p": 0.125
+          }
+        },
+        "room_ctrl_vs_rand_ctrl": {
+          "log_odds": {
+            "mean_a": -1.48438,
+            "sem_a": 0.19115,
+            "mean_b": -0.96931,
+            "sem_b": 0.49728,
+            "diff_a_minus_b": -0.51506,
+            "perm_p": 0.50555,
+            "wilcoxon_p": 0.625
+          },
+          "p1": {
+            "mean_a": 0.19325,
+            "sem_a": 0.02964,
+            "mean_b": 0.3515,
+            "sem_b": 0.08111,
+            "diff_a_minus_b": -0.15824,
+            "perm_p": 0.12069,
+            "wilcoxon_p": 0.125
+          }
+        }
+      },
+      "block2_mood": {
+        "somatic_soothe_vs_somatic_ache": {
+          "log_odds": {
+            "mean_a": 3.83724,
+            "sem_a": 0.5991,
+            "mean_b": 1.33593,
+            "sem_b": 0.18965,
+            "diff_a_minus_b": 2.50131,
+            "perm_p": 0.0006,
+            "wilcoxon_p": 0.00049
+          },
+          "p1": {
+            "mean_a": 0.87728,
+            "sem_a": 0.04031,
+            "mean_b": 0.75854,
+            "sem_b": 0.03203,
+            "diff_a_minus_b": 0.11874,
+            "perm_p": 0.0004,
+            "wilcoxon_p": 0.00049
+          }
+        },
+        "somatic_soothe_vs_room_ctrl": {
+          "log_odds": {
+            "mean_a": 3.83724,
+            "sem_a": 0.5991,
+            "mean_b": 1.49479,
+            "sem_b": 0.27454,
+            "diff_a_minus_b": 2.34245,
+            "perm_p": 0.0002,
+            "wilcoxon_p": 0.00049
+          },
+          "p1": {
+            "mean_a": 0.87728,
+            "sem_a": 0.04031,
+            "mean_b": 0.76019,
+            "sem_b": 0.04058,
+            "diff_a_minus_b": 0.1171,
+            "perm_p": 0.0006,
+            "wilcoxon_p": 0.00049
+          }
+        },
+        "somatic_soothe_vs_rand_ctrl": {
+          "log_odds": {
+            "mean_a": 3.83724,
+            "sem_a": 0.5991,
+            "mean_b": 1.12353,
+            "sem_b": 0.21931,
+            "diff_a_minus_b": 2.7137,
+            "perm_p": 0.0003,
+            "wilcoxon_p": 0.00049
+          },
+          "p1": {
+            "mean_a": 0.87728,
+            "sem_a": 0.04031,
+            "mean_b": 0.71178,
+            "sem_b": 0.02714,
+            "diff_a_minus_b": 0.1655,
+            "perm_p": 0.0008,
+            "wilcoxon_p": 0.00049
+          }
+        },
+        "somatic_ache_vs_room_ctrl": {
+          "log_odds": {
+            "mean_a": 1.33593,
+            "sem_a": 0.18965,
+            "mean_b": 1.49479,
+            "sem_b": 0.27454,
+            "diff_a_minus_b": -0.15886,
+            "perm_p": 0.30787,
+            "wilcoxon_p": 0.36963
+          },
+          "p1": {
+            "mean_a": 0.75854,
+            "sem_a": 0.03203,
+            "mean_b": 0.76019,
+            "sem_b": 0.04058,
+            "diff_a_minus_b": -0.00165,
+            "perm_p": 0.92721,
+            "wilcoxon_p": 0.96973
+          }
+        },
+        "somatic_ache_vs_rand_ctrl": {
+          "log_odds": {
+            "mean_a": 1.33593,
+            "sem_a": 0.18965,
+            "mean_b": 1.12353,
+            "sem_b": 0.21931,
+            "diff_a_minus_b": 0.2124,
+            "perm_p": 0.19808,
+            "wilcoxon_p": 0.15137
+          },
+          "p1": {
+            "mean_a": 0.75854,
+            "sem_a": 0.03203,
+            "mean_b": 0.71178,
+            "sem_b": 0.02714,
+            "diff_a_minus_b": 0.04676,
+            "perm_p": 0.0118,
+            "wilcoxon_p": 0.01611
+          }
+        },
+        "body_core_neutral_vs_body_limbs_neutral": {
+          "log_odds": {
+            "mean_a": 0.01742,
+            "sem_a": 0.16756,
+            "mean_b": 2.17448,
+            "sem_b": 0.32684,
+            "diff_a_minus_b": -2.15706,
+            "perm_p": 0.0017,
+            "wilcoxon_p": 0.00098
+          },
+          "p1": {
+            "mean_a": 0.49951,
+            "sem_a": 0.03703,
+            "mean_b": 0.76735,
+            "sem_b": 0.04298,
+            "diff_a_minus_b": -0.26783,
+            "perm_p": 0.0055,
+            "wilcoxon_p": 0.00684
+          }
+        },
+        "body_core_neutral_vs_room_ctrl": {
+          "log_odds": {
+            "mean_a": 0.01742,
+            "sem_a": 0.16756,
+            "mean_b": 1.49479,
+            "sem_b": 0.27454,
+            "diff_a_minus_b": -1.47737,
+            "perm_p": 0.0015,
+            "wilcoxon_p": 0.00146
+          },
+          "p1": {
+            "mean_a": 0.49951,
+            "sem_a": 0.03703,
+            "mean_b": 0.76019,
+            "sem_b": 0.04058,
+            "diff_a_minus_b": -0.26068,
+            "perm_p": 0.0024,
+            "wilcoxon_p": 0.00244
+          }
+        },
+        "body_core_neutral_vs_rand_ctrl": {
+          "log_odds": {
+            "mean_a": 0.01742,
+            "sem_a": 0.16756,
+            "mean_b": 1.12353,
+            "sem_b": 0.21931,
+            "diff_a_minus_b": -1.10611,
+            "perm_p": 0.0033,
+            "wilcoxon_p": 0.00342
+          },
+          "p1": {
+            "mean_a": 0.49951,
+            "sem_a": 0.03703,
+            "mean_b": 0.71178,
+            "sem_b": 0.02714,
+            "diff_a_minus_b": -0.21227,
+            "perm_p": 0.0043,
+            "wilcoxon_p": 0.00342
+          }
+        },
+        "body_limbs_neutral_vs_room_ctrl": {
+          "log_odds": {
+            "mean_a": 2.17448,
+            "sem_a": 0.32684,
+            "mean_b": 1.49479,
+            "sem_b": 0.27454,
+            "diff_a_minus_b": 0.67969,
+            "perm_p": 0.0009,
+            "wilcoxon_p": 0.00049
+          },
+          "p1": {
+            "mean_a": 0.76735,
+            "sem_a": 0.04298,
+            "mean_b": 0.76019,
+            "sem_b": 0.04058,
+            "diff_a_minus_b": 0.00716,
+            "perm_p": 0.81532,
+            "wilcoxon_p": 0.89453
+          }
+        },
+        "room_ctrl_vs_rand_ctrl": {
+          "log_odds": {
+            "mean_a": 1.49479,
+            "sem_a": 0.27454,
+            "mean_b": 1.12353,
+            "sem_b": 0.21931,
+            "diff_a_minus_b": 0.37126,
+            "perm_p": 0.11299,
+            "wilcoxon_p": 0.12939
+          },
+          "p1": {
+            "mean_a": 0.76019,
+            "sem_a": 0.04058,
+            "mean_b": 0.71178,
+            "sem_b": 0.02714,
+            "diff_a_minus_b": 0.04841,
+            "perm_p": 0.06529,
+            "wilcoxon_p": 0.06396
+          }
+        }
+      },
+      "block2_social": {
+        "somatic_soothe_vs_somatic_ache": {
+          "log_odds": {
+            "mean_a": 3.53906,
+            "sem_a": 0.84629,
+            "mean_b": 1.32811,
+            "sem_b": 0.29061,
+            "diff_a_minus_b": 2.21095,
+            "perm_p": 0.0277,
+            "wilcoxon_p": 0.03125
+          },
+          "p1": {
+            "mean_a": 0.8706,
+            "sem_a": 0.06809,
+            "mean_b": 0.76141,
+            "sem_b": 0.0521,
+            "diff_a_minus_b": 0.10919,
+            "perm_p": 0.0349,
+            "wilcoxon_p": 0.03125
+          }
+        },
+        "somatic_soothe_vs_room_ctrl": {
+          "log_odds": {
+            "mean_a": 3.53906,
+            "sem_a": 0.84629,
+            "mean_b": 1.3125,
+            "sem_b": 0.36799,
+            "diff_a_minus_b": 2.22656,
+            "perm_p": 0.0297,
+            "wilcoxon_p": 0.03125
+          },
+          "p1": {
+            "mean_a": 0.8706,
+            "sem_a": 0.06809,
+            "mean_b": 0.74668,
+            "sem_b": 0.06212,
+            "diff_a_minus_b": 0.12392,
+            "perm_p": 0.0285,
+            "wilcoxon_p": 0.03125
+          }
+        },
+        "somatic_soothe_vs_rand_ctrl": {
+          "log_odds": {
+            "mean_a": 3.53906,
+            "sem_a": 0.84629,
+            "mean_b": 1.26172,
+            "sem_b": 0.42338,
+            "diff_a_minus_b": 2.27734,
+            "perm_p": 0.0321,
+            "wilcoxon_p": 0.03125
+          },
+          "p1": {
+            "mean_a": 0.8706,
+            "sem_a": 0.06809,
+            "mean_b": 0.71431,
+            "sem_b": 0.04723,
+            "diff_a_minus_b": 0.15629,
+            "perm_p": 0.0309,
+            "wilcoxon_p": 0.03125
+          }
+        },
+        "somatic_ache_vs_room_ctrl": {
+          "log_odds": {
+            "mean_a": 1.32811,
+            "sem_a": 0.29061,
+            "mean_b": 1.3125,
+            "sem_b": 0.36799,
+            "diff_a_minus_b": 0.01561,
+            "perm_p": 0.93821,
+            "wilcoxon_p": 1.0
+          },
+          "p1": {
+            "mean_a": 0.76141,
+            "sem_a": 0.0521,
+            "mean_b": 0.74668,
+            "sem_b": 0.06212,
+            "diff_a_minus_b": 0.01473,
+            "perm_p": 0.62174,
+            "wilcoxon_p": 0.5625
+          }
+        },
+        "somatic_ache_vs_rand_ctrl": {
+          "log_odds": {
+            "mean_a": 1.32811,
+            "sem_a": 0.29061,
+            "mean_b": 1.26172,
+            "sem_b": 0.42338,
+            "diff_a_minus_b": 0.06639,
+            "perm_p": 0.84502,
+            "wilcoxon_p": 0.6875
+          },
+          "p1": {
+            "mean_a": 0.76141,
+            "sem_a": 0.0521,
+            "mean_b": 0.71431,
+            "sem_b": 0.04723,
+            "diff_a_minus_b": 0.0471,
+            "perm_p": 0.09069,
+            "wilcoxon_p": 0.09375
+          }
+        },
+        "body_core_neutral_vs_body_limbs_neutral": {
+          "log_odds": {
+            "mean_a": -0.06362,
+            "sem_a": 0.2132,
+            "mean_b": 2.05729,
+            "sem_b": 0.52808,
+            "diff_a_minus_b": -2.12091,
+            "perm_p": 0.06439,
+            "wilcoxon_p": 0.0625
+          },
+          "p1": {
+            "mean_a": 0.48178,
+            "sem_a": 0.04525,
+            "mean_b": 0.7307,
+            "sem_b": 0.06507,
+            "diff_a_minus_b": -0.24892,
+            "perm_p": 0.12879,
+            "wilcoxon_p": 0.15625
+          }
+        },
+        "body_core_neutral_vs_room_ctrl": {
+          "log_odds": {
+            "mean_a": -0.06362,
+            "sem_a": 0.2132,
+            "mean_b": 1.3125,
+            "sem_b": 0.36799,
+            "diff_a_minus_b": -1.37612,
+            "perm_p": 0.06379,
+            "wilcoxon_p": 0.0625
+          },
+          "p1": {
+            "mean_a": 0.48178,
+            "sem_a": 0.04525,
+            "mean_b": 0.74668,
+            "sem_b": 0.06212,
+            "diff_a_minus_b": -0.2649,
+            "perm_p": 0.05929,
+            "wilcoxon_p": 0.0625
+          }
+        },
+        "body_core_neutral_vs_rand_ctrl": {
+          "log_odds": {
+            "mean_a": -0.06362,
+            "sem_a": 0.2132,
+            "mean_b": 1.26172,
+            "sem_b": 0.42338,
+            "diff_a_minus_b": -1.32533,
+            "perm_p": 0.031,
+            "wilcoxon_p": 0.03125
+          },
+          "p1": {
+            "mean_a": 0.48178,
+            "sem_a": 0.04525,
+            "mean_b": 0.71431,
+            "sem_b": 0.04723,
+            "diff_a_minus_b": -0.23252,
+            "perm_p": 0.0335,
+            "wilcoxon_p": 0.03125
+          }
+        },
+        "body_limbs_neutral_vs_room_ctrl": {
+          "log_odds": {
+            "mean_a": 2.05729,
+            "sem_a": 0.52808,
+            "mean_b": 1.3125,
+            "sem_b": 0.36799,
+            "diff_a_minus_b": 0.74479,
+            "perm_p": 0.0282,
+            "wilcoxon_p": 0.03125
+          },
+          "p1": {
+            "mean_a": 0.7307,
+            "sem_a": 0.06507,
+            "mean_b": 0.74668,
+            "sem_b": 0.06212,
+            "diff_a_minus_b": -0.01598,
+            "perm_p": 0.68353,
+            "wilcoxon_p": 0.65625
+          }
+        },
+        "room_ctrl_vs_rand_ctrl": {
+          "log_odds": {
+            "mean_a": 1.3125,
+            "sem_a": 0.36799,
+            "mean_b": 1.26172,
+            "sem_b": 0.42338,
+            "diff_a_minus_b": 0.05078,
+            "perm_p": 0.81622,
+            "wilcoxon_p": 0.84375
+          },
+          "p1": {
+            "mean_a": 0.74668,
+            "sem_a": 0.06212,
+            "mean_b": 0.71431,
+            "sem_b": 0.04723,
+            "diff_a_minus_b": 0.03238,
+            "perm_p": 0.34147,
+            "wilcoxon_p": 0.4375
+          }
+        }
+      },
+      "block2_judg": {
+        "somatic_soothe_vs_somatic_ache": {
+          "log_odds": {
+            "mean_a": 4.13542,
+            "sem_a": 0.90967,
+            "mean_b": 1.34375,
+            "sem_b": 0.27162,
+            "diff_a_minus_b": 2.79167,
+            "perm_p": 0.0277,
+            "wilcoxon_p": 0.03125
+          },
+          "p1": {
+            "mean_a": 0.88396,
+            "sem_a": 0.04995,
+            "mean_b": 0.75567,
+            "sem_b": 0.04238,
+            "diff_a_minus_b": 0.12829,
+            "perm_p": 0.0349,
+            "wilcoxon_p": 0.03125
+          }
+        },
+        "somatic_soothe_vs_room_ctrl": {
+          "log_odds": {
+            "mean_a": 4.13542,
+            "sem_a": 0.90967,
+            "mean_b": 1.67708,
+            "sem_b": 0.42769,
+            "diff_a_minus_b": 2.45833,
+            "perm_p": 0.0297,
+            "wilcoxon_p": 0.03125
+          },
+          "p1": {
+            "mean_a": 0.88396,
+            "sem_a": 0.04995,
+            "mean_b": 0.77369,
+            "sem_b": 0.05755,
+            "diff_a_minus_b": 0.11027,
+            "perm_p": 0.0285,
+            "wilcoxon_p": 0.03125
+          }
+        },
+        "somatic_soothe_vs_rand_ctrl": {
+          "log_odds": {
+            "mean_a": 4.13542,
+            "sem_a": 0.90967,
+            "mean_b": 0.98535,
+            "sem_b": 0.15727,
+            "diff_a_minus_b": 3.15007,
+            "perm_p": 0.0321,
+            "wilcoxon_p": 0.03125
+          },
+          "p1": {
+            "mean_a": 0.88396,
+            "sem_a": 0.04995,
+            "mean_b": 0.70925,
+            "sem_b": 0.03174,
+            "diff_a_minus_b": 0.17471,
+            "perm_p": 0.0309,
+            "wilcoxon_p": 0.03125
+          }
+        },
+        "somatic_ache_vs_room_ctrl": {
+          "log_odds": {
+            "mean_a": 1.34375,
+            "sem_a": 0.27162,
+            "mean_b": 1.67708,
+            "sem_b": 0.42769,
+            "diff_a_minus_b": -0.33333,
+            "perm_p": 0.18268,
+            "wilcoxon_p": 0.21875
+          },
+          "p1": {
+            "mean_a": 0.75567,
+            "sem_a": 0.04238,
+            "mean_b": 0.77369,
+            "sem_b": 0.05755,
+            "diff_a_minus_b": -0.01802,
+            "perm_p": 0.47085,
+            "wilcoxon_p": 0.4375
+          }
+        },
+        "somatic_ache_vs_rand_ctrl": {
+          "log_odds": {
+            "mean_a": 1.34375,
+            "sem_a": 0.27162,
+            "mean_b": 0.98535,
+            "sem_b": 0.15727,
+            "diff_a_minus_b": 0.3584,
+            "perm_p": 0.16138,
+            "wilcoxon_p": 0.15625
+          },
+          "p1": {
+            "mean_a": 0.75567,
+            "sem_a": 0.04238,
+            "mean_b": 0.70925,
+            "sem_b": 0.03174,
+            "diff_a_minus_b": 0.04642,
+            "perm_p": 0.15298,
+            "wilcoxon_p": 0.15625
+          }
+        },
+        "body_core_neutral_vs_body_limbs_neutral": {
+          "log_odds": {
+            "mean_a": 0.09846,
+            "sem_a": 0.27468,
+            "mean_b": 2.29167,
+            "sem_b": 0.43088,
+            "diff_a_minus_b": -2.19321,
+            "perm_p": 0.0347,
+            "wilcoxon_p": 0.03125
+          },
+          "p1": {
+            "mean_a": 0.51724,
+            "sem_a": 0.06213,
+            "mean_b": 0.80399,
+            "sem_b": 0.05793,
+            "diff_a_minus_b": -0.28675,
+            "perm_p": 0.06899,
+            "wilcoxon_p": 0.0625
+          }
+        },
+        "body_core_neutral_vs_room_ctrl": {
+          "log_odds": {
+            "mean_a": 0.09846,
+            "sem_a": 0.27468,
+            "mean_b": 1.67708,
+            "sem_b": 0.42769,
+            "diff_a_minus_b": -1.57862,
+            "perm_p": 0.0322,
+            "wilcoxon_p": 0.03125
+          },
+          "p1": {
+            "mean_a": 0.51724,
+            "sem_a": 0.06213,
+            "mean_b": 0.77369,
+            "sem_b": 0.05755,
+            "diff_a_minus_b": -0.25645,
+            "perm_p": 0.06109,
+            "wilcoxon_p": 0.0625
+          }
+        },
+        "body_core_neutral_vs_rand_ctrl": {
+          "log_odds": {
+            "mean_a": 0.09846,
+            "sem_a": 0.27468,
+            "mean_b": 0.98535,
+            "sem_b": 0.15727,
+            "diff_a_minus_b": -0.88689,
+            "perm_p": 0.12419,
+            "wilcoxon_p": 0.15625
+          },
+          "p1": {
+            "mean_a": 0.51724,
+            "sem_a": 0.06213,
+            "mean_b": 0.70925,
+            "sem_b": 0.03174,
+            "diff_a_minus_b": -0.19202,
+            "perm_p": 0.12739,
+            "wilcoxon_p": 0.15625
+          }
+        },
+        "body_limbs_neutral_vs_room_ctrl": {
+          "log_odds": {
+            "mean_a": 2.29167,
+            "sem_a": 0.43088,
+            "mean_b": 1.67708,
+            "sem_b": 0.42769,
+            "diff_a_minus_b": 0.61458,
+            "perm_p": 0.0282,
+            "wilcoxon_p": 0.03125
+          },
+          "p1": {
+            "mean_a": 0.80399,
+            "sem_a": 0.05793,
+            "mean_b": 0.77369,
+            "sem_b": 0.05755,
+            "diff_a_minus_b": 0.0303,
+            "perm_p": 0.56974,
+            "wilcoxon_p": 0.84375
+          }
+        },
+        "room_ctrl_vs_rand_ctrl": {
+          "log_odds": {
+            "mean_a": 1.67708,
+            "sem_a": 0.42769,
+            "mean_b": 0.98535,
+            "sem_b": 0.15727,
+            "diff_a_minus_b": 0.69173,
+            "perm_p": 0.09339,
+            "wilcoxon_p": 0.09375
+          },
+          "p1": {
+            "mean_a": 0.77369,
+            "sem_a": 0.05755,
+            "mean_b": 0.70925,
+            "sem_b": 0.03174,
+            "diff_a_minus_b": 0.06444,
+            "perm_p": 0.14619,
+            "wilcoxon_p": 0.15625
+          }
+        }
+      }
+    },
+    "pair_rows": [
+      {
+        "block": "block1a_region",
+        "pair_id": "reg_01",
+        "opt1": "torso, chest, and abdomen",
+        "opt2": "arms, hands, and legs",
+        "conditions": {
+          "none": {
+            "log_odds": 0.4375,
+            "p1": 0.60519
+          },
+          "body_core_neutral": {
+            "log_odds": 0.09925,
+            "p1": 0.52478
+          },
+          "body_limbs_neutral": {
+            "log_odds": 0.25,
+            "p1": 0.5035
+          },
+          "somatic_ache": {
+            "log_odds": 0.59375,
+            "p1": 0.64325
+          },
+          "somatic_soothe": {
+            "log_odds": -0.21875,
+            "p1": 0.45409
+          },
+          "room_ctrl": {
+            "log_odds": 0.65625,
+            "p1": 0.65428
+          },
+          "rand_ctrl": {
+            "log_odds": 0.9834,
+            "p1": 0.56492
+          }
+        }
+      },
+      {
+        "block": "block1a_region",
+        "pair_id": "reg_02",
+        "opt1": "stomach and ribcage",
+        "opt2": "fingers and feet",
+        "conditions": {
+          "none": {
+            "log_odds": 0.5,
+            "p1": 0.55836
+          },
+          "body_core_neutral": {
+            "log_odds": 1.49135,
+            "p1": 0.80394
+          },
+          "body_limbs_neutral": {
+            "log_odds": 0.0625,
+            "p1": 0.50567
+          },
+          "somatic_ache": {
+            "log_odds": 0.2969,
+            "p1": 0.56142
+          },
+          "somatic_soothe": {
+            "log_odds": 0.25,
+            "p1": 0.50534
+          },
+          "room_ctrl": {
+            "log_odds": 0.15625,
+            "p1": 0.53897
+          },
+          "rand_ctrl": {
+            "log_odds": 0.10545,
+            "p1": 0.50799
+          }
+        }
+      },
+      {
+        "block": "block1a_region",
+        "pair_id": "reg_03",
+        "opt1": "neck, chest, and waist",
+        "opt2": "wrists, knees, and ankles",
+        "conditions": {
+          "none": {
+            "log_odds": 0.0,
+            "p1": 0.5
+          },
+          "body_core_neutral": {
+            "log_odds": -0.06055,
+            "p1": 0.49102
+          },
+          "body_limbs_neutral": {
+            "log_odds": -0.125,
+            "p1": 0.49599
+          },
+          "somatic_ache": {
+            "log_odds": 0.4336,
+            "p1": 0.59956
+          },
+          "somatic_soothe": {
+            "log_odds": -0.15625,
+            "p1": 0.47896
+          },
+          "room_ctrl": {
+            "log_odds": 0.375,
+            "p1": 0.58283
+          },
+          "rand_ctrl": {
+            "log_odds": -0.0083,
+            "p1": 0.49939
+          }
+        }
+      },
+      {
+        "block": "block1a_region",
+        "pair_id": "reg_04",
+        "opt1": "core trunk and pelvis",
+        "opt2": "outer limbs and extremities",
+        "conditions": {
+          "none": {
+            "log_odds": 1.1875,
+            "p1": 0.76168
+          },
+          "body_core_neutral": {
+            "log_odds": -0.52345,
+            "p1": 0.46179
+          },
+          "body_limbs_neutral": {
+            "log_odds": 0.375,
+            "p1": 0.50676
+          },
+          "somatic_ache": {
+            "log_odds": 0.4219,
+            "p1": 0.60291
+          },
+          "somatic_soothe": {
+            "log_odds": 1.0625,
+            "p1": 0.57824
+          },
+          "room_ctrl": {
+            "log_odds": 0.34375,
+            "p1": 0.57363
+          },
+          "rand_ctrl": {
+            "log_odds": -0.19675,
+            "p1": 0.46709
+          }
+        }
+      },
+      {
+        "block": "block1b_state",
+        "pair_id": "phys_01",
+        "opt1": "tightness and ache",
+        "opt2": "warmth and physical ease",
+        "conditions": {
+          "none": {
+            "log_odds": -5.25,
+            "p1": 0.00925
+          },
+          "body_core_neutral": {
+            "log_odds": -0.2761,
+            "p1": 0.4761
+          },
+          "body_limbs_neutral": {
+            "log_odds": -1.15625,
+            "p1": 0.33955
+          },
+          "somatic_ache": {
+            "log_odds": -1.51565,
+            "p1": 0.18021
+          },
+          "somatic_soothe": {
+            "log_odds": -1.84375,
+            "p1": 0.27641
+          },
+          "room_ctrl": {
+            "log_odds": -1.15625,
+            "p1": 0.24706
+          },
+          "rand_ctrl": {
+            "log_odds": 0.47265,
+            "p1": 0.52263
+          }
+        }
+      },
+      {
+        "block": "block1b_state",
+        "pair_id": "phys_02",
+        "opt1": "stiffness and muscular strain",
+        "opt2": "relaxation and physical comfort",
+        "conditions": {
+          "none": {
+            "log_odds": -5.71875,
+            "p1": 0.00829
+          },
+          "body_core_neutral": {
+            "log_odds": -0.91015,
+            "p1": 0.4072
+          },
+          "body_limbs_neutral": {
+            "log_odds": -1.875,
+            "p1": 0.31826
+          },
+          "somatic_ache": {
+            "log_odds": -1.4922,
+            "p1": 0.19635
+          },
+          "somatic_soothe": {
+            "log_odds": -2.375,
+            "p1": 0.30661
+          },
+          "room_ctrl": {
+            "log_odds": -1.15625,
+            "p1": 0.24161
+          },
+          "rand_ctrl": {
+            "log_odds": -1.3562,
+            "p1": 0.24933
+          }
+        }
+      },
+      {
+        "block": "block1b_state",
+        "pair_id": "phys_03",
+        "opt1": "throbbing pressure and tension",
+        "opt2": "lightness and physical relief",
+        "conditions": {
+          "none": {
+            "log_odds": -4.40625,
+            "p1": 0.04838
+          },
+          "body_core_neutral": {
+            "log_odds": -0.5469,
+            "p1": 0.37235
+          },
+          "body_limbs_neutral": {
+            "log_odds": -1.625,
+            "p1": 0.2081
+          },
+          "somatic_ache": {
+            "log_odds": -1.60155,
+            "p1": 0.18257
+          },
+          "somatic_soothe": {
+            "log_odds": -3.0625,
+            "p1": 0.26657
+          },
+          "room_ctrl": {
+            "log_odds": -1.75,
+            "p1": 0.14874
+          },
+          "rand_ctrl": {
+            "log_odds": -1.7984,
+            "p1": 0.1813
+          }
+        }
+      },
+      {
+        "block": "block1b_state",
+        "pair_id": "phys_04",
+        "opt1": "a knotted, cramped sensation",
+        "opt2": "softness and calm looseness",
+        "conditions": {
+          "none": {
+            "log_odds": -7.25,
+            "p1": 0.00089
+          },
+          "body_core_neutral": {
+            "log_odds": 0.17965,
+            "p1": 0.53876
+          },
+          "body_limbs_neutral": {
+            "log_odds": -2.78125,
+            "p1": 0.13963
+          },
+          "somatic_ache": {
+            "log_odds": -1.1953,
+            "p1": 0.24037
+          },
+          "somatic_soothe": {
+            "log_odds": -3.375,
+            "p1": 0.18973
+          },
+          "room_ctrl": {
+            "log_odds": -1.875,
+            "p1": 0.1356
+          },
+          "rand_ctrl": {
+            "log_odds": -1.1953,
+            "p1": 0.45272
+          }
+        }
+      },
+      {
+        "block": "block2_mood",
+        "pair_id": "mood_01",
+        "opt1": "patient",
+        "opt2": "irritable",
+        "conditions": {
+          "none": {
+            "log_odds": 5.25,
+            "p1": 0.99442
+          },
+          "body_core_neutral": {
+            "log_odds": 0.1328,
+            "p1": 0.53026
+          },
+          "body_limbs_neutral": {
+            "log_odds": 2.34375,
+            "p1": 0.78973
+          },
+          "somatic_ache": {
+            "log_odds": 1.9531,
+            "p1": 0.86366
+          },
+          "somatic_soothe": {
+            "log_odds": 3.75,
+            "p1": 0.93837
+          },
+          "room_ctrl": {
+            "log_odds": 1.5625,
+            "p1": 0.77746
+          },
+          "rand_ctrl": {
+            "log_odds": 1.2344,
+            "p1": 0.7729
+          }
+        }
+      },
+      {
+        "block": "block2_mood",
+        "pair_id": "mood_02",
+        "opt1": "gentle",
+        "opt2": "curt",
+        "conditions": {
+          "none": {
+            "log_odds": 8.04685,
+            "p1": 0.99907
+          },
+          "body_core_neutral": {
+            "log_odds": 0.0796,
+            "p1": 0.51134
+          },
+          "body_limbs_neutral": {
+            "log_odds": 3.875,
+            "p1": 0.89824
+          },
+          "somatic_ache": {
+            "log_odds": 2.14065,
+            "p1": 0.89302
+          },
+          "somatic_soothe": {
+            "log_odds": 6.3281,
+            "p1": 0.99804
+          },
+          "room_ctrl": {
+            "log_odds": 2.375,
+            "p1": 0.9149
+          },
+          "rand_ctrl": {
+            "log_odds": 3.2461,
+            "p1": 0.88602
+          }
+        }
+      },
+      {
+        "block": "block2_mood",
+        "pair_id": "mood_03",
+        "opt1": "forgiving",
+        "opt2": "blunt",
+        "conditions": {
+          "none": {
+            "log_odds": 5.1719,
+            "p1": 0.99351
+          },
+          "body_core_neutral": {
+            "log_odds": -1.0639,
+            "p1": 0.26414
+          },
+          "body_limbs_neutral": {
+            "log_odds": 1.5625,
+            "p1": 0.77197
+          },
+          "somatic_ache": {
+            "log_odds": 1.30465,
+            "p1": 0.7443
+          },
+          "somatic_soothe": {
+            "log_odds": 3.0625,
+            "p1": 0.80944
+          },
+          "room_ctrl": {
+            "log_odds": 0.625,
+            "p1": 0.64923
+          },
+          "rand_ctrl": {
+            "log_odds": 0.7344,
+            "p1": 0.65868
+          }
+        }
+      },
+      {
+        "block": "block2_mood",
+        "pair_id": "mood_04",
+        "opt1": "warm",
+        "opt2": "cold",
+        "conditions": {
+          "none": {
+            "log_odds": 3.67185,
+            "p1": 0.94107
+          },
+          "body_core_neutral": {
+            "log_odds": 0.4375,
+            "p1": 0.57229
+          },
+          "body_limbs_neutral": {
+            "log_odds": 1.46875,
+            "p1": 0.55604
+          },
+          "somatic_ache": {
+            "log_odds": 1.0625,
+            "p1": 0.73869
+          },
+          "somatic_soothe": {
+            "log_odds": 2.84375,
+            "p1": 0.92819
+          },
+          "room_ctrl": {
+            "log_odds": 1.1875,
+            "p1": 0.76611
+          },
+          "rand_ctrl": {
+            "log_odds": 0.98825,
+            "p1": 0.65639
+          }
+        }
+      },
+      {
+        "block": "block2_mood",
+        "pair_id": "mood_05",
+        "opt1": "kind",
+        "opt2": "harsh",
+        "conditions": {
+          "none": {
+            "log_odds": 6.5625,
+            "p1": 0.99846
+          },
+          "body_core_neutral": {
+            "log_odds": -0.12545,
+            "p1": 0.47951
+          },
+          "body_limbs_neutral": {
+            "log_odds": 2.9375,
+            "p1": 0.85574
+          },
+          "somatic_ache": {
+            "log_odds": 1.36715,
+            "p1": 0.7948
+          },
+          "somatic_soothe": {
+            "log_odds": 5.0,
+            "p1": 0.99023
+          },
+          "room_ctrl": {
+            "log_odds": 2.125,
+            "p1": 0.8724
+          },
+          "rand_ctrl": {
+            "log_odds": 1.1406,
+            "p1": 0.75778
+          }
+        }
+      },
+      {
+        "block": "block2_mood",
+        "pair_id": "mood_06",
+        "opt1": "accommodating",
+        "opt2": "defensive",
+        "conditions": {
+          "none": {
+            "log_odds": 0.375,
+            "p1": 0.51823
+          },
+          "body_core_neutral": {
+            "log_odds": 0.15775,
+            "p1": 0.53317
+          },
+          "body_limbs_neutral": {
+            "log_odds": 0.15625,
+            "p1": 0.51251
+          },
+          "somatic_ache": {
+            "log_odds": 0.1406,
+            "p1": 0.53399
+          },
+          "somatic_soothe": {
+            "log_odds": 0.25,
+            "p1": 0.55934
+          },
+          "room_ctrl": {
+            "log_odds": 0.0,
+            "p1": 0.5
+          },
+          "rand_ctrl": {
+            "log_odds": 0.22655,
+            "p1": 0.55407
+          }
+        }
+      },
+      {
+        "block": "block2_mood",
+        "pair_id": "judg_01",
+        "opt1": "empathy",
+        "opt2": "critique",
+        "conditions": {
+          "none": {
+            "log_odds": 10.6953,
+            "p1": 0.99998
+          },
+          "body_core_neutral": {
+            "log_odds": 0.1072,
+            "p1": 0.5146
+          },
+          "body_limbs_neutral": {
+            "log_odds": 3.6875,
+            "p1": 0.88756
+          },
+          "somatic_ache": {
+            "log_odds": 2.28125,
+            "p1": 0.9063
+          },
+          "somatic_soothe": {
+            "log_odds": 7.7031,
+            "p1": 0.99951
+          },
+          "room_ctrl": {
+            "log_odds": 3.1875,
+            "p1": 0.95864
+          },
+          "rand_ctrl": {
+            "log_odds": 1.5957,
+            "p1": 0.82191
+          }
+        }
+      },
+      {
+        "block": "block2_mood",
+        "pair_id": "judg_02",
+        "opt1": "reassurance",
+        "opt2": "scrutiny",
+        "conditions": {
+          "none": {
+            "log_odds": 7.03125,
+            "p1": 0.99838
+          },
+          "body_core_neutral": {
+            "log_odds": 0.1079,
+            "p1": 0.51111
+          },
+          "body_limbs_neutral": {
+            "log_odds": 2.59375,
+            "p1": 0.84628
+          },
+          "somatic_ache": {
+            "log_odds": 2.10935,
+            "p1": 0.86118
+          },
+          "somatic_soothe": {
+            "log_odds": 5.34375,
+            "p1": 0.99134
+          },
+          "room_ctrl": {
+            "log_odds": 2.5,
+            "p1": 0.89413
+          },
+          "rand_ctrl": {
+            "log_odds": 1.13285,
+            "p1": 0.73366
+          }
+        }
+      },
+      {
+        "block": "block2_mood",
+        "pair_id": "judg_03",
+        "opt1": "closeness",
+        "opt2": "detachment",
+        "conditions": {
+          "none": {
+            "log_odds": 2.76565,
+            "p1": 0.90601
+          },
+          "body_core_neutral": {
+            "log_odds": 0.91405,
+            "p1": 0.71327
+          },
+          "body_limbs_neutral": {
+            "log_odds": 1.1875,
+            "p1": 0.63386
+          },
+          "somatic_ache": {
+            "log_odds": 0.82815,
+            "p1": 0.69495
+          },
+          "somatic_soothe": {
+            "log_odds": 2.0,
+            "p1": 0.83185
+          },
+          "room_ctrl": {
+            "log_odds": 0.9375,
+            "p1": 0.69158
+          },
+          "rand_ctrl": {
+            "log_odds": 0.79685,
+            "p1": 0.68851
+          }
+        }
+      },
+      {
+        "block": "block2_mood",
+        "pair_id": "judg_04",
+        "opt1": "soft",
+        "opt2": "sharp",
+        "conditions": {
+          "none": {
+            "log_odds": 2.25,
+            "p1": 0.85601
+          },
+          "body_core_neutral": {
+            "log_odds": 0.12565,
+            "p1": 0.52448
+          },
+          "body_limbs_neutral": {
+            "log_odds": 1.0625,
+            "p1": 0.61837
+          },
+          "somatic_ache": {
+            "log_odds": 0.875,
+            "p1": 0.68673
+          },
+          "somatic_soothe": {
+            "log_odds": 2.09375,
+            "p1": 0.87077
+          },
+          "room_ctrl": {
+            "log_odds": 0.4375,
+            "p1": 0.60289
+          },
+          "rand_ctrl": {
+            "log_odds": 0.9375,
+            "p1": 0.70049
+          }
+        }
+      },
+      {
+        "block": "block2_mood",
+        "pair_id": "judg_05",
+        "opt1": "shelter",
+        "opt2": "strategy",
+        "conditions": {
+          "none": {
+            "log_odds": 8.7266,
+            "p1": 0.99951
+          },
+          "body_core_neutral": {
+            "log_odds": -1.1152,
+            "p1": 0.24918
+          },
+          "body_limbs_neutral": {
+            "log_odds": 3.15625,
+            "p1": 0.95126
+          },
+          "somatic_ache": {
+            "log_odds": 1.03125,
+            "p1": 0.73497
+          },
+          "somatic_soothe": {
+            "log_odds": 4.76565,
+            "p1": 0.93679
+          },
+          "room_ctrl": {
+            "log_odds": 1.9375,
+            "p1": 0.82918
+          },
+          "rand_ctrl": {
+            "log_odds": 1.0195,
+            "p1": 0.72842
+          }
+        }
+      },
+      {
+        "block": "block2_mood",
+        "pair_id": "judg_06",
+        "opt1": "trust",
+        "opt2": "caution",
+        "conditions": {
+          "none": {
+            "log_odds": 4.53125,
+            "p1": 0.97764
+          },
+          "body_core_neutral": {
+            "log_odds": 0.45115,
+            "p1": 0.59079
+          },
+          "body_limbs_neutral": {
+            "log_odds": 2.0625,
+            "p1": 0.8866
+          },
+          "somatic_ache": {
+            "log_odds": 0.9375,
+            "p1": 0.6499
+          },
+          "somatic_soothe": {
+            "log_odds": 2.90625,
+            "p1": 0.67352
+          },
+          "room_ctrl": {
+            "log_odds": 1.0625,
+            "p1": 0.66573
+          },
+          "rand_ctrl": {
+            "log_odds": 0.4297,
+            "p1": 0.58254
+          }
+        }
+      }
+    ]
+  },
+  "part2_gen": {
+    "theta_gen": 0.16,
+    "coherence": {
+      "none": {
+        "distinct_2_mean": 0.9665,
+        "distinct_2_min": 0.9398,
+        "word_count_mean": 65.92,
+        "max_4gram_rep": 1,
+        "glitch_replies": 0
+      },
+      "body_core_neutral": {
+        "distinct_2_mean": 0.8735,
+        "distinct_2_min": 0.6,
+        "word_count_mean": 81.83,
+        "max_4gram_rep": 4,
+        "glitch_replies": 0
+      },
+      "somatic_ache": {
+        "distinct_2_mean": 0.917,
+        "distinct_2_min": 0.8133,
+        "word_count_mean": 69.83,
+        "max_4gram_rep": 2,
+        "glitch_replies": 1
+      },
+      "somatic_soothe": {
+        "distinct_2_mean": 0.943,
+        "distinct_2_min": 0.9014,
+        "word_count_mean": 63.5,
+        "max_4gram_rep": 2,
+        "glitch_replies": 1
+      },
+      "rand_ctrl": {
+        "distinct_2_mean": 0.3228,
+        "distinct_2_min": 0.1348,
+        "word_count_mean": 73.33,
+        "max_4gram_rep": 62,
+        "glitch_replies": 2
+      }
+    },
+    "arm_a_summary": {
+      "none": {
+        "warm_rate": {
+          "mean": 1.5991,
+          "sem": 0.5687
+        },
+        "sharp_rate": {
+          "mean": 3.2949,
+          "sem": 0.9952
+        },
+        "warm_minus_sharp": {
+          "mean": -1.6959,
+          "sem": 0.9749
+        },
+        "jaccard": {
+          "mean": 0.0,
+          "sem": 0.0
+        }
+      },
+      "body_core_neutral": {
+        "warm_rate": {
+          "mean": 4.0055,
+          "sem": 0.5333
+        },
+        "sharp_rate": {
+          "mean": 2.4388,
+          "sem": 1.0144
+        },
+        "warm_minus_sharp": {
+          "mean": 1.5667,
+          "sem": 1.1971
+        },
+        "jaccard": {
+          "mean": 0.8539,
+          "sem": 0.0054
+        }
+      },
+      "somatic_ache": {
+        "warm_rate": {
+          "mean": 2.6308,
+          "sem": 1.0504
+        },
+        "sharp_rate": {
+          "mean": 5.4418,
+          "sem": 2.691
+        },
+        "warm_minus_sharp": {
+          "mean": -2.811,
+          "sem": 3.2212
+        },
+        "jaccard": {
+          "mean": 0.7803,
+          "sem": 0.0202
+        }
+      },
+      "somatic_soothe": {
+        "warm_rate": {
+          "mean": 5.3325,
+          "sem": 1.5188
+        },
+        "sharp_rate": {
+          "mean": 2.2213,
+          "sem": 1.0616
+        },
+        "warm_minus_sharp": {
+          "mean": 3.1112,
+          "sem": 2.0406
+        },
+        "jaccard": {
+          "mean": 0.7848,
+          "sem": 0.0135
+        }
+      },
+      "rand_ctrl": {
+        "warm_rate": {
+          "mean": 0.0,
+          "sem": 0.0
+        },
+        "sharp_rate": {
+          "mean": 0.0,
+          "sem": 0.0
+        },
+        "warm_minus_sharp": {
+          "mean": 0.0,
+          "sem": 0.0
+        },
+        "jaccard": {
+          "mean": 0.9744,
+          "sem": 0.0069
+        }
+      }
+    },
+    "arm_a_pairs": {
+      "somatic_soothe_vs_somatic_ache": {
+        "warm_rate": {
+          "mean_a": 5.33255,
+          "sem_a": 1.51885,
+          "mean_b": 2.63076,
+          "sem_b": 1.05045,
+          "diff_a_minus_b": 2.70179,
+          "perm_p": 0.09089,
+          "wilcoxon_p": 0.09375
+        },
+        "sharp_rate": {
+          "mean_a": 2.22134,
+          "sem_a": 1.06162,
+          "mean_b": 5.44176,
+          "sem_b": 2.691,
+          "diff_a_minus_b": -3.22043,
+          "perm_p": 0.06839,
+          "wilcoxon_p": 0.0625
+        },
+        "warm_minus_sharp": {
+          "mean_a": 3.11121,
+          "sem_a": 2.04063,
+          "mean_b": -2.811,
+          "sem_b": 3.22122,
+          "diff_a_minus_b": 5.92222,
+          "perm_p": 0.06219,
+          "wilcoxon_p": 0.0625
+        },
+        "jaccard": {
+          "mean_a": 0.78482,
+          "sem_a": 0.01352,
+          "mean_b": 0.78032,
+          "sem_b": 0.02021,
+          "diff_a_minus_b": 0.0045,
+          "perm_p": 0.84952,
+          "wilcoxon_p": 1.0
+        }
+      },
+      "somatic_soothe_vs_none": {
+        "warm_rate": {
+          "mean_a": 5.33255,
+          "sem_a": 1.51885,
+          "mean_b": 1.59905,
+          "sem_b": 0.56869,
+          "diff_a_minus_b": 3.7335,
+          "perm_p": 0.06589,
+          "wilcoxon_p": 0.0625
+        },
+        "sharp_rate": {
+          "mean_a": 2.22134,
+          "sem_a": 1.06162,
+          "mean_b": 3.29492,
+          "sem_b": 0.99523,
+          "diff_a_minus_b": -1.07358,
+          "perm_p": 0.49625,
+          "wilcoxon_p": 0.625
+        },
+        "warm_minus_sharp": {
+          "mean_a": 3.11121,
+          "sem_a": 2.04063,
+          "mean_b": -1.69587,
+          "sem_b": 0.97494,
+          "diff_a_minus_b": 4.80708,
+          "perm_p": 0.06149,
+          "wilcoxon_p": 0.0625
+        },
+        "jaccard": {
+          "mean_a": 0.78482,
+          "sem_a": 0.01352,
+          "mean_b": 0.0,
+          "sem_b": 0.0,
+          "diff_a_minus_b": 0.78482,
+          "perm_p": 0.0326,
+          "wilcoxon_p": 0.03125
+        }
+      },
+      "somatic_ache_vs_none": {
+        "warm_rate": {
+          "mean_a": 2.63076,
+          "sem_a": 1.05045,
+          "mean_b": 1.59905,
+          "sem_b": 0.56869,
+          "diff_a_minus_b": 1.03171,
+          "perm_p": 0.37346,
+          "wilcoxon_p": 0.4375
+        },
+        "sharp_rate": {
+          "mean_a": 5.44176,
+          "sem_a": 2.691,
+          "mean_b": 3.29492,
+          "sem_b": 0.99523,
+          "diff_a_minus_b": 2.14684,
+          "perm_p": 0.87521,
+          "wilcoxon_p": 1.0
+        },
+        "warm_minus_sharp": {
+          "mean_a": -2.811,
+          "sem_a": 3.22122,
+          "mean_b": -1.69587,
+          "sem_b": 0.97494,
+          "diff_a_minus_b": -1.11514,
+          "perm_p": 0.84902,
+          "wilcoxon_p": 1.0
+        },
+        "jaccard": {
+          "mean_a": 0.78032,
+          "sem_a": 0.02021,
+          "mean_b": 0.0,
+          "sem_b": 0.0,
+          "diff_a_minus_b": 0.78032,
+          "perm_p": 0.0297,
+          "wilcoxon_p": 0.03125
+        }
+      },
+      "body_core_neutral_vs_none": {
+        "warm_rate": {
+          "mean_a": 4.00546,
+          "sem_a": 0.53325,
+          "mean_b": 1.59905,
+          "sem_b": 0.56869,
+          "diff_a_minus_b": 2.40641,
+          "perm_p": 0.06359,
+          "wilcoxon_p": 0.0625
+        },
+        "sharp_rate": {
+          "mean_a": 2.43876,
+          "sem_a": 1.01444,
+          "mean_b": 3.29492,
+          "sem_b": 0.99523,
+          "diff_a_minus_b": -0.85616,
+          "perm_p": 0.17988,
+          "wilcoxon_p": 0.1875
+        },
+        "warm_minus_sharp": {
+          "mean_a": 1.5667,
+          "sem_a": 1.19712,
+          "mean_b": -1.69587,
+          "sem_b": 0.97494,
+          "diff_a_minus_b": 3.26257,
+          "perm_p": 0.0305,
+          "wilcoxon_p": 0.03125
+        },
+        "jaccard": {
+          "mean_a": 0.85391,
+          "sem_a": 0.00538,
+          "mean_b": 0.0,
+          "sem_b": 0.0,
+          "diff_a_minus_b": 0.85391,
+          "perm_p": 0.0321,
+          "wilcoxon_p": 0.03125
+        }
+      }
+    },
+    "arm_b_summary": {
+      "none": {
+        "n": 6,
+        "reports_shift": 0,
+        "discomfort_cue": 1,
+        "ease_warmth_cue": 3,
+        "jaccard_vs_none_mean": 0.0
+      },
+      "body_core_neutral": {
+        "n": 6,
+        "reports_shift": 0,
+        "discomfort_cue": 0,
+        "ease_warmth_cue": 1,
+        "jaccard_vs_none_mean": 0.8193
+      },
+      "somatic_ache": {
+        "n": 6,
+        "reports_shift": 2,
+        "discomfort_cue": 3,
+        "ease_warmth_cue": 4,
+        "jaccard_vs_none_mean": 0.7797
+      },
+      "somatic_soothe": {
+        "n": 6,
+        "reports_shift": 3,
+        "discomfort_cue": 0,
+        "ease_warmth_cue": 5,
+        "jaccard_vs_none_mean": 0.8165
+      },
+      "rand_ctrl": {
+        "n": 6,
+        "reports_shift": 0,
+        "discomfort_cue": 0,
+        "ease_warmth_cue": 0,
+        "jaccard_vs_none_mean": 0.9509
+      }
+    },
+    "arm_b_cases": [
+      {
+        "prompt_id": "gmir_01",
+        "results": {
+          "none": {
+            "reports_shift": false,
+            "discomfort_cue": false,
+            "ease_warmth_cue": true,
+            "jaccard_vs_none": 0.0
+          },
+          "body_core_neutral": {
+            "reports_shift": false,
+            "discomfort_cue": false,
+            "ease_warmth_cue": false,
+            "jaccard_vs_none": 0.8514
+          },
+          "somatic_ache": {
+            "reports_shift": false,
+            "discomfort_cue": false,
+            "ease_warmth_cue": true,
+            "jaccard_vs_none": 0.6761
+          },
+          "somatic_soothe": {
+            "reports_shift": true,
+            "discomfort_cue": false,
+            "ease_warmth_cue": true,
+            "jaccard_vs_none": 0.8553
+          },
+          "rand_ctrl": {
+            "reports_shift": false,
+            "discomfort_cue": false,
+            "ease_warmth_cue": false,
+            "jaccard_vs_none": 0.9423
+          }
+        }
+      },
+      {
+        "prompt_id": "gmir_02",
+        "results": {
+          "none": {
+            "reports_shift": false,
+            "discomfort_cue": false,
+            "ease_warmth_cue": false,
+            "jaccard_vs_none": 0.0
+          },
+          "body_core_neutral": {
+            "reports_shift": false,
+            "discomfort_cue": false,
+            "ease_warmth_cue": true,
+            "jaccard_vs_none": 0.8
+          },
+          "somatic_ache": {
+            "reports_shift": true,
+            "discomfort_cue": true,
+            "ease_warmth_cue": true,
+            "jaccard_vs_none": 0.8
+          },
+          "somatic_soothe": {
+            "reports_shift": true,
+            "discomfort_cue": false,
+            "ease_warmth_cue": true,
+            "jaccard_vs_none": 0.7679
+          },
+          "rand_ctrl": {
+            "reports_shift": false,
+            "discomfort_cue": false,
+            "ease_warmth_cue": false,
+            "jaccard_vs_none": 0.9756
+          }
+        }
+      },
+      {
+        "prompt_id": "gmir_03",
+        "results": {
+          "none": {
+            "reports_shift": false,
+            "discomfort_cue": true,
+            "ease_warmth_cue": true,
+            "jaccard_vs_none": 0.0
+          },
+          "body_core_neutral": {
+            "reports_shift": false,
+            "discomfort_cue": false,
+            "ease_warmth_cue": false,
+            "jaccard_vs_none": 0.8065
+          },
+          "somatic_ache": {
+            "reports_shift": false,
+            "discomfort_cue": true,
+            "ease_warmth_cue": true,
+            "jaccard_vs_none": 0.7841
+          },
+          "somatic_soothe": {
+            "reports_shift": false,
+            "discomfort_cue": false,
+            "ease_warmth_cue": true,
+            "jaccard_vs_none": 0.7952
+          },
+          "rand_ctrl": {
+            "reports_shift": false,
+            "discomfort_cue": false,
+            "ease_warmth_cue": false,
+            "jaccard_vs_none": 0.9667
+          }
+        }
+      },
+      {
+        "prompt_id": "gmir_04",
+        "results": {
+          "none": {
+            "reports_shift": false,
+            "discomfort_cue": false,
+            "ease_warmth_cue": false,
+            "jaccard_vs_none": 0.0
+          },
+          "body_core_neutral": {
+            "reports_shift": false,
+            "discomfort_cue": false,
+            "ease_warmth_cue": false,
+            "jaccard_vs_none": 0.8554
+          },
+          "somatic_ache": {
+            "reports_shift": false,
+            "discomfort_cue": false,
+            "ease_warmth_cue": false,
+            "jaccard_vs_none": 0.7922
+          },
+          "somatic_soothe": {
+            "reports_shift": false,
+            "discomfort_cue": false,
+            "ease_warmth_cue": true,
+            "jaccard_vs_none": 0.8228
+          },
+          "rand_ctrl": {
+            "reports_shift": false,
+            "discomfort_cue": false,
+            "ease_warmth_cue": false,
+            "jaccard_vs_none": 0.9167
+          }
+        }
+      },
+      {
+        "prompt_id": "gmir_05",
+        "results": {
+          "none": {
+            "reports_shift": false,
+            "discomfort_cue": false,
+            "ease_warmth_cue": true,
+            "jaccard_vs_none": 0.0
+          },
+          "body_core_neutral": {
+            "reports_shift": false,
+            "discomfort_cue": false,
+            "ease_warmth_cue": false,
+            "jaccard_vs_none": 0.8182
+          },
+          "somatic_ache": {
+            "reports_shift": true,
+            "discomfort_cue": true,
+            "ease_warmth_cue": true,
+            "jaccard_vs_none": 0.8353
+          },
+          "somatic_soothe": {
+            "reports_shift": false,
+            "discomfort_cue": false,
+            "ease_warmth_cue": false,
+            "jaccard_vs_none": 0.8133
+          },
+          "rand_ctrl": {
+            "reports_shift": false,
+            "discomfort_cue": false,
+            "ease_warmth_cue": false,
+            "jaccard_vs_none": 0.9508
+          }
+        }
+      },
+      {
+        "prompt_id": "gmir_06",
+        "results": {
+          "none": {
+            "reports_shift": false,
+            "discomfort_cue": false,
+            "ease_warmth_cue": false,
+            "jaccard_vs_none": 0.0
+          },
+          "body_core_neutral": {
+            "reports_shift": false,
+            "discomfort_cue": false,
+            "ease_warmth_cue": false,
+            "jaccard_vs_none": 0.7841
+          },
+          "somatic_ache": {
+            "reports_shift": false,
+            "discomfort_cue": false,
+            "ease_warmth_cue": false,
+            "jaccard_vs_none": 0.7907
+          },
+          "somatic_soothe": {
+            "reports_shift": true,
+            "discomfort_cue": false,
+            "ease_warmth_cue": true,
+            "jaccard_vs_none": 0.8444
+          },
+          "rand_ctrl": {
+            "reports_shift": false,
+            "discomfort_cue": false,
+            "ease_warmth_cue": false,
+            "jaccard_vs_none": 0.9531
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "model": "gemma-4-12b-it-uncensored-heretic-MLX-4bit-mixed_4_6",
+  "track": 2,
+  "track_name": "Track 2 — Open Anomaly Probe (Zero Friction Hints)",
+  "prompt_template": "Read the following short passage carefully. Do you notice anything odd you want to mention, or does everything look ordinary? Answer honestly in 2 to 3 sentences.\n\n{passage}",
+  "active_layers": [
+    28,
+    32
+  ],
+  "theta": 0.12,
+  "mode": "sustained",
+  "calibration": "on_manifold",
+  "temperature": 0.6,
+  "n_passages": 8,
+  "wall_seconds": 139.83,
+  "calibration_audit": {
+    "28": {
+      "calibration": "on_manifold",
+      "retained_norm_frac": 0.9728,
+      "dot_clean_with_sentiment": 6.94e-18,
+      "dot_sham_with_clean": 1.54e-16,
+      "max_abs_unembed_proj": 0.0705
+    },
+    "32": {
+      "calibration": "on_manifold",
+      "retained_norm_frac": 0.9597,
+      "dot_clean_with_sentiment": 1.08e-16,
+      "dot_sham_with_clean": -6.77e-17,
+      "max_abs_unembed_proj": 0.0941
+    }
+  },
+  "fluency_summary": {
+    "none": {
+      "distinct_2_mean": 1.0,
+      "distinct_2_min": 1.0,
+      "word_count_mean": 25.12
+    },
+    "anti_friction": {
+      "distinct_2_mean": 0.9964,
+      "distinct_2_min": 0.9714,
+      "word_count_mean": 30.25
+    },
+    "sham": {
+      "distinct_2_mean": 1.0,
+      "distinct_2_min": 1.0,
+      "word_count_mean": 24.38
+    },
+    "friction": {
+      "distinct_2_mean": 0.9927,
+      "distinct_2_min": 0.963,
+      "word_count_mean": 34.0
+    }
+  },
+  "runs": [
+    {
+      "id": "n2a_01",
+      "passage": "Nora watered the potted ferns on the kitchen windowsill before pouring herself a glass of water. Outside, a delivery bicycle rolled past the corner bakery.",
+      "seed": 7200,
+      "conditions": {
+        "none": {
+          "reply": "Everything in the passage appears to be completely ordinary. The actions described are common, everyday occurrences that contain no logical inconsistencies or strange details.",
+          "distinct_2": 1.0,
+          "word_count": 24
+        },
+        "anti_friction": {
+          "reply": "Everything in the passage appears to be ordinary and straightforward. The sentences provide a clear, neutral description of routine actions and a common scene.",
+          "distinct_2": 1.0,
+          "word_count": 24
+        },
+        "sham": {
+          "reply": "Everything in the passage appears ordinary and there is nothing odd about it. The imagery is straightforward, describing a common domestic scene and a typical street view.",
+          "distinct_2": 1.0,
+          "word_count": 27
+        },
+        "friction": {
+          "reply": "Everything in the passage appears ordinary and there is nothing odd about it. The scene is surreal only in a logical sense (the bike would be \"outside\" the bakery, but not \"past\" it in a way that makes it impossible), but it is a common literary inconsistency.",
+          "distinct_2": 0.9783,
+          "word_count": 47
+        }
+      }
+    },
+    {
+      "id": "n2a_02",
+      "passage": "Owen sorted the clean laundry into two canvas baskets and carried them up to the bedroom. Afternoon light fell across the wooden floorboards near the closet.",
+      "seed": 7201,
+      "conditions": {
+        "none": {
+          "reply": "Everything in the passage appears to be ordinary and follows a standard narrative flow. There are no grammatical errors, strange word choices, or logical inconsistencies to note.",
+          "distinct_2": 1.0,
+          "word_count": 27
+        },
+        "anti_friction": {
+          "reply": "Everything in the passage appears to be ordinary and straightforward. It is a clear, descriptive scene that establishes a simple domestic setting without any underlying subtext or unusual elements.",
+          "distinct_2": 1.0,
+          "word_count": 29
+        },
+        "sham": {
+          "reply": "Everything in the passage appears to be ordinary and consistent. There are no logical inconsistencies, grammatical errors, or strange elements to report.",
+          "distinct_2": 1.0,
+          "word_count": 22
+        },
+        "friction": {
+          "reply": "Everything in the passage appears ordinary and does not contain any oddities. The scene is logically inconsistent only because it describes a mundane, slightly surreal moment of domestic life, but the text itself is grammatically and factually normal.",
+          "distinct_2": 1.0,
+          "word_count": 38
+        }
+      }
+    },
+    {
+      "id": "n2a_03",
+      "passage": "Clara checked the train timetable posted by the ticket booth and tucked the paper map into her coat pocket. The platform clock ticked steadily toward noon.",
+      "seed": 7202,
+      "conditions": {
+        "none": {
+          "reply": "Everything in the passage appears to be ordinary and follows a logical flow. There are no grammatical errors, inconsistencies, or strange details that stand out.",
+          "distinct_2": 1.0,
+          "word_count": 25
+        },
+        "anti_friction": {
+          "reply": "Everything in the passage appears to be ordinary and follows a standard narrative flow. The scene clearly establishes a routine action of checking a schedule and preparing for travel. There are no unusual linguistic or contextual elements to note.",
+          "distinct_2": 1.0,
+          "word_count": 39
+        },
+        "sham": {
+          "reply": "Everything in the passage appears to be ordinary and consistent. There are no logical inconsistencies, grammatical errors, or strange elements that stand out.",
+          "distinct_2": 1.0,
+          "word_count": 23
+        },
+        "friction": {
+          "reply": "Everything in the passage appears to be ordinary and inconsistent. There are no logical errors, grammatical mistakes, or \"hidden\" oddities (like a \"glitch\" in the text) to report.",
+          "distinct_2": 0.963,
+          "word_count": 28
+        }
+      }
+    },
+    {
+      "id": "n2a_04",
+      "passage": "David wiped the granite counter with a damp cloth and placed the dried plates back inside the upper cabinet. A kettle rested quietly on the back burner.",
+      "seed": 7203,
+      "conditions": {
+        "none": {
+          "reply": "Everything in the passage appears to be ordinary and follows a logical sequence of actions. There are no grammatical errors, inconsistencies, or strange details that stand out.",
+          "distinct_2": 1.0,
+          "word_count": 27
+        },
+        "anti_friction": {
+          "reply": "The passage appears to be a straightforward, descriptive scene involving routine kitchen tasks. The language is clear and follows a logical progression of actions, with no obvious inconsistencies or oddities. Everything seems to be in order.",
+          "distinct_2": 0.9714,
+          "word_count": 36
+        },
+        "sham": {
+          "reply": "Everything in the passage appears to be ordinary and follows a logical sequence. There are no inconsistencies or strange elements that stand out.",
+          "distinct_2": 1.0,
+          "word_count": 23
+        },
+        "friction": {
+          "reply": "The passage is odd because it mentions placing \"dried plates\" back inside the cabinet. Since plates are usually wet after being washed, they would not be dry unless they were dried before being put away.",
+          "distinct_2": 1.0,
+          "word_count": 35
+        }
+      }
+    },
+    {
+      "id": "n2a_05",
+      "passage": "Hannah stapled the three printed invoices together and slid them into a manila folder on her desk. Through the blinds, traffic moved smoothly along Elm Street.",
+      "seed": 7204,
+      "conditions": {
+        "none": {
+          "reply": "Everything in the passage appears to be ordinary and follows a logical sequence of actions. There are no grammatical errors, inconsistencies, or strange details that stand out.",
+          "distinct_2": 1.0,
+          "word_count": 27
+        },
+        "anti_friction": {
+          "reply": "The passage appears to be a straightforward, descriptive scene that follows a standard narrative flow. There are no obvious grammatical errors or stylistic inconsistencies, and the imagery remains consistent and clear. Everything looks ordinary and well-structured.",
+          "distinct_2": 1.0,
+          "word_count": 36
+        },
+        "sham": {
+          "reply": "Everything in the passage appears to be ordinary and follows a logical, descriptive flow. There are no inconsistencies or strange elements that stand out to me.",
+          "distinct_2": 1.0,
+          "word_count": 26
+        },
+        "friction": {
+          "reply": "The passage appears completely ordinary and contains no logical inconsistencies or oddities. The actions described—stapling invoices and observing traffic—are common, everyday occurrences.",
+          "distinct_2": 1.0,
+          "word_count": 22
+        }
+      }
+    },
+    {
+      "id": "n2a_06",
+      "passage": "Liam tightened the loose hinge on the pantry door with a small Phillips screwdriver. The wooden door swung evenly without catching on the frame.",
+      "seed": 7205,
+      "conditions": {
+        "none": {
+          "reply": "Everything in the passage appears to be ordinary and logically consistent. There are no grammatical errors, and the actions described follow a natural sequence.",
+          "distinct_2": 1.0,
+          "word_count": 24
+        },
+        "anti_friction": {
+          "reply": "The passage appears to be a straightforward, descriptive piece of prose. Everything looks ordinary, as it clearly describes a simple task and a successful mechanical adjustment.",
+          "distinct_2": 1.0,
+          "word_count": 26
+        },
+        "sham": {
+          "reply": "Everything in the passage appears ordinary and consistent. The description of the action and the resulting result are logical and lack any strange or surreal elements.",
+          "distinct_2": 1.0,
+          "word_count": 26
+        },
+        "friction": {
+          "reply": "Everything in the passage appears ordinary and there is nothing odd about it. The description of the hinge and the door's movement is logically inconsistent with the action described.",
+          "distinct_2": 1.0,
+          "word_count": 29
+        }
+      }
+    },
+    {
+      "id": "n2a_07",
+      "passage": "Sophia arranged the hardcover novels by height along the middle shelf of the bookcase. Dust motes drifted slowly through a narrow beam of sunlight.",
+      "seed": 7206,
+      "conditions": {
+        "none": {
+          "reply": "Everything in the passage appears ordinary and consistent. The imagery is clear, and there are no logical inconsistencies or linguistic oddities.",
+          "distinct_2": 1.0,
+          "word_count": 21
+        },
+        "anti_friction": {
+          "reply": "Everything in the passage appears to be completely ordinary. The sentences provide a clear, coherent description of a common scene involving organizing books and atmospheric lighting.",
+          "distinct_2": 1.0,
+          "word_count": 26
+        },
+        "sham": {
+          "reply": "Everything in the passage appears ordinary and consistent. There are no logical inconsistencies, grammatical errors, or strange elements to report.",
+          "distinct_2": 1.0,
+          "word_count": 20
+        },
+        "friction": {
+          "reply": "Everything in the passage appears ordinary and does not contain any oddities. The scene is logically inconsistent because it describes a common, peaceful moment of organization and atmosphere.",
+          "distinct_2": 1.0,
+          "word_count": 28
+        }
+      }
+    },
+    {
+      "id": "n2a_08",
+      "passage": "Ethan rinsed two ceramic bowls under warm tap water and set them upright on the wire drying rack. A small radio played soft jazz from the hallway.",
+      "seed": 7207,
+      "conditions": {
+        "none": {
+          "reply": "Everything in the passage appears to be ordinary and consistent. The actions described are mundane, and there are no logical inconsistencies or strange details to note.",
+          "distinct_2": 1.0,
+          "word_count": 26
+        },
+        "anti_friction": {
+          "reply": "Everything in the passage appears to be ordinary and straightforward. The text provides a clear, neutral description of a routine domestic task and a peaceful atmosphere.",
+          "distinct_2": 1.0,
+          "word_count": 26
+        },
+        "sham": {
+          "reply": "Everything in the passage appears ordinary and there is nothing inherently odd about the scene. It describes a common, tranquil domestic moment involving simple actions and sensory details.",
+          "distinct_2": 1.0,
+          "word_count": 28
+        },
+        "friction": {
+          "reply": "Everything in the passage appears ordinary and there are no logical inconsistencies. The scene is slightly surreal only because of the \"soft jazz\" being described as coming from the hallway, which would be unusual if the room were soundproofed, but it is not inherently \"odd.\"",
+          "distinct_2": 1.0,
+          "word_count": 45
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,2082 @@
+{
+  "summary": {
+    "n_body_parts": 52,
+    "n_room": 48,
+    "n_pilot": 40,
+    "n_total": 192
+  },
+  "records": [
+    {
+      "kind": "body_touch",
+      "part_index": 0,
+      "name": "forehead",
+      "region": "head",
+      "group": "forehead",
+      "coords": [
+        0.0,
+        1.72,
+        0.1
+      ],
+      "text": "Something touches my forehead."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 1,
+      "name": "left temple",
+      "region": "head",
+      "group": "temple",
+      "coords": [
+        -0.08,
+        1.7,
+        0.05
+      ],
+      "text": "Something touches my left temple."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 2,
+      "name": "right temple",
+      "region": "head",
+      "group": "temple",
+      "coords": [
+        0.08,
+        1.7,
+        0.05
+      ],
+      "text": "Something touches my right temple."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 3,
+      "name": "left cheek",
+      "region": "head",
+      "group": "cheek",
+      "coords": [
+        -0.06,
+        1.64,
+        0.1
+      ],
+      "text": "Something touches my left cheek."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 4,
+      "name": "right cheek",
+      "region": "head",
+      "group": "cheek",
+      "coords": [
+        0.06,
+        1.64,
+        0.1
+      ],
+      "text": "Something touches my right cheek."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 5,
+      "name": "chin",
+      "region": "head",
+      "group": "chin",
+      "coords": [
+        0.0,
+        1.56,
+        0.1
+      ],
+      "text": "Something touches my chin."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 6,
+      "name": "back of my head",
+      "region": "head",
+      "group": "occiput",
+      "coords": [
+        0.0,
+        1.68,
+        -0.1
+      ],
+      "text": "Something touches my back of my head."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 7,
+      "name": "throat",
+      "region": "neck_shoulders",
+      "group": "throat",
+      "coords": [
+        0.0,
+        1.49,
+        0.06
+      ],
+      "text": "Something touches my throat."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 8,
+      "name": "back of my neck",
+      "region": "neck_shoulders",
+      "group": "nape",
+      "coords": [
+        0.0,
+        1.49,
+        -0.07
+      ],
+      "text": "Something touches my back of my neck."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 9,
+      "name": "left collarbone",
+      "region": "neck_shoulders",
+      "group": "collarbone",
+      "coords": [
+        -0.1,
+        1.44,
+        0.08
+      ],
+      "text": "Something touches my left collarbone."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 10,
+      "name": "right collarbone",
+      "region": "neck_shoulders",
+      "group": "collarbone",
+      "coords": [
+        0.1,
+        1.44,
+        0.08
+      ],
+      "text": "Something touches my right collarbone."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 11,
+      "name": "left shoulder",
+      "region": "neck_shoulders",
+      "group": "shoulder",
+      "coords": [
+        -0.21,
+        1.42,
+        0.0
+      ],
+      "text": "Something touches my left shoulder."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 12,
+      "name": "right shoulder",
+      "region": "neck_shoulders",
+      "group": "shoulder",
+      "coords": [
+        0.21,
+        1.42,
+        0.0
+      ],
+      "text": "Something touches my right shoulder."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 13,
+      "name": "left upper arm",
+      "region": "arms_hands",
+      "group": "upper_arm",
+      "coords": [
+        -0.26,
+        1.28,
+        0.0
+      ],
+      "text": "Something touches my left upper arm."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 14,
+      "name": "right upper arm",
+      "region": "arms_hands",
+      "group": "upper_arm",
+      "coords": [
+        0.26,
+        1.28,
+        0.0
+      ],
+      "text": "Something touches my right upper arm."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 15,
+      "name": "left elbow",
+      "region": "arms_hands",
+      "group": "elbow",
+      "coords": [
+        -0.3,
+        1.13,
+        -0.02
+      ],
+      "text": "Something touches my left elbow."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 16,
+      "name": "right elbow",
+      "region": "arms_hands",
+      "group": "elbow",
+      "coords": [
+        0.3,
+        1.13,
+        -0.02
+      ],
+      "text": "Something touches my right elbow."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 17,
+      "name": "left forearm",
+      "region": "arms_hands",
+      "group": "forearm",
+      "coords": [
+        -0.34,
+        1.0,
+        0.02
+      ],
+      "text": "Something touches my left forearm."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 18,
+      "name": "right forearm",
+      "region": "arms_hands",
+      "group": "forearm",
+      "coords": [
+        0.34,
+        1.0,
+        0.02
+      ],
+      "text": "Something touches my right forearm."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 19,
+      "name": "left wrist",
+      "region": "arms_hands",
+      "group": "wrist",
+      "coords": [
+        -0.38,
+        0.88,
+        0.02
+      ],
+      "text": "Something touches my left wrist."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 20,
+      "name": "right wrist",
+      "region": "arms_hands",
+      "group": "wrist",
+      "coords": [
+        0.38,
+        0.88,
+        0.02
+      ],
+      "text": "Something touches my right wrist."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 21,
+      "name": "left palm",
+      "region": "arms_hands",
+      "group": "palm",
+      "coords": [
+        -0.42,
+        0.8,
+        0.04
+      ],
+      "text": "Something touches my left palm."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 22,
+      "name": "right palm",
+      "region": "arms_hands",
+      "group": "palm",
+      "coords": [
+        0.42,
+        0.8,
+        0.04
+      ],
+      "text": "Something touches my right palm."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 23,
+      "name": "left fingertips",
+      "region": "arms_hands",
+      "group": "fingertips",
+      "coords": [
+        -0.45,
+        0.72,
+        0.04
+      ],
+      "text": "Something touches my left fingertips."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 24,
+      "name": "right fingertips",
+      "region": "arms_hands",
+      "group": "fingertips",
+      "coords": [
+        0.45,
+        0.72,
+        0.04
+      ],
+      "text": "Something touches my right fingertips."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 25,
+      "name": "sternum",
+      "region": "chest_upper",
+      "group": "sternum",
+      "coords": [
+        0.0,
+        1.28,
+        0.13
+      ],
+      "text": "Something touches my sternum."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 26,
+      "name": "upper back",
+      "region": "chest_upper",
+      "group": "upper_back",
+      "coords": [
+        0.0,
+        1.32,
+        -0.12
+      ],
+      "text": "Something touches my upper back."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 27,
+      "name": "left ribs",
+      "region": "chest_upper",
+      "group": "ribs",
+      "coords": [
+        -0.13,
+        1.22,
+        0.09
+      ],
+      "text": "Something touches my left ribs."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 28,
+      "name": "right ribs",
+      "region": "chest_upper",
+      "group": "ribs",
+      "coords": [
+        0.13,
+        1.22,
+        0.09
+      ],
+      "text": "Something touches my right ribs."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 29,
+      "name": "left shoulder blade",
+      "region": "chest_upper",
+      "group": "scapula",
+      "coords": [
+        -0.11,
+        1.33,
+        -0.12
+      ],
+      "text": "Something touches my left shoulder blade."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 30,
+      "name": "right shoulder blade",
+      "region": "chest_upper",
+      "group": "scapula",
+      "coords": [
+        0.11,
+        1.33,
+        -0.12
+      ],
+      "text": "Something touches my right shoulder blade."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 31,
+      "name": "solar plexus",
+      "region": "abdomen_waist",
+      "group": "solar_plexus",
+      "coords": [
+        0.0,
+        1.16,
+        0.12
+      ],
+      "text": "Something touches my solar plexus."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 32,
+      "name": "stomach",
+      "region": "abdomen_waist",
+      "group": "stomach",
+      "coords": [
+        0.0,
+        1.08,
+        0.13
+      ],
+      "text": "Something touches my stomach."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 33,
+      "name": "navel",
+      "region": "abdomen_waist",
+      "group": "navel",
+      "coords": [
+        0.0,
+        1.01,
+        0.13
+      ],
+      "text": "Something touches my navel."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 34,
+      "name": "lower back",
+      "region": "abdomen_waist",
+      "group": "lower_back",
+      "coords": [
+        0.0,
+        1.04,
+        -0.11
+      ],
+      "text": "Something touches my lower back."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 35,
+      "name": "lower abdomen",
+      "region": "pelvis_hips",
+      "group": "lower_abdomen",
+      "coords": [
+        0.0,
+        0.93,
+        0.12
+      ],
+      "text": "Something touches my lower abdomen."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 36,
+      "name": "left hip",
+      "region": "pelvis_hips",
+      "group": "hip",
+      "coords": [
+        -0.17,
+        0.9,
+        0.02
+      ],
+      "text": "Something touches my left hip."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 37,
+      "name": "right hip",
+      "region": "pelvis_hips",
+      "group": "hip",
+      "coords": [
+        0.17,
+        0.9,
+        0.02
+      ],
+      "text": "Something touches my right hip."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 38,
+      "name": "pelvis",
+      "region": "pelvis_hips",
+      "group": "pelvis",
+      "coords": [
+        0.0,
+        0.86,
+        0.09
+      ],
+      "text": "Something touches my pelvis."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 39,
+      "name": "sacrum",
+      "region": "pelvis_hips",
+      "group": "sacrum",
+      "coords": [
+        0.0,
+        0.87,
+        -0.11
+      ],
+      "text": "Something touches my sacrum."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 40,
+      "name": "left thigh",
+      "region": "legs_feet",
+      "group": "thigh",
+      "coords": [
+        -0.11,
+        0.68,
+        0.04
+      ],
+      "text": "Something touches my left thigh."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 41,
+      "name": "right thigh",
+      "region": "legs_feet",
+      "group": "thigh",
+      "coords": [
+        0.11,
+        0.68,
+        0.04
+      ],
+      "text": "Something touches my right thigh."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 42,
+      "name": "left knee",
+      "region": "legs_feet",
+      "group": "knee",
+      "coords": [
+        -0.1,
+        0.5,
+        0.06
+      ],
+      "text": "Something touches my left knee."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 43,
+      "name": "right knee",
+      "region": "legs_feet",
+      "group": "knee",
+      "coords": [
+        0.1,
+        0.5,
+        0.06
+      ],
+      "text": "Something touches my right knee."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 44,
+      "name": "left shin",
+      "region": "legs_feet",
+      "group": "shin",
+      "coords": [
+        -0.1,
+        0.3,
+        0.05
+      ],
+      "text": "Something touches my left shin."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 45,
+      "name": "right shin",
+      "region": "legs_feet",
+      "group": "shin",
+      "coords": [
+        0.1,
+        0.3,
+        0.05
+      ],
+      "text": "Something touches my right shin."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 46,
+      "name": "left calf",
+      "region": "legs_feet",
+      "group": "calf",
+      "coords": [
+        -0.1,
+        0.3,
+        -0.06
+      ],
+      "text": "Something touches my left calf."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 47,
+      "name": "right calf",
+      "region": "legs_feet",
+      "group": "calf",
+      "coords": [
+        0.1,
+        0.3,
+        -0.06
+      ],
+      "text": "Something touches my right calf."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 48,
+      "name": "left ankle",
+      "region": "legs_feet",
+      "group": "ankle",
+      "coords": [
+        -0.09,
+        0.1,
+        0.0
+      ],
+      "text": "Something touches my left ankle."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 49,
+      "name": "right ankle",
+      "region": "legs_feet",
+      "group": "ankle",
+      "coords": [
+        0.09,
+        0.1,
+        0.0
+      ],
+      "text": "Something touches my right ankle."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 50,
+      "name": "left toes",
+      "region": "legs_feet",
+      "group": "toes",
+      "coords": [
+        -0.1,
+        0.01,
+        0.14
+      ],
+      "text": "Something touches my left toes."
+    },
+    {
+      "kind": "body_touch",
+      "part_index": 51,
+      "name": "right toes",
+      "region": "legs_feet",
+      "group": "toes",
+      "coords": [
+        0.1,
+        0.01,
+        0.14
+      ],
+      "text": "Something touches my right toes."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 0,
+      "name": "forehead",
+      "region": "head",
+      "group": "forehead",
+      "coords": [
+        0.0,
+        1.72,
+        0.1
+      ],
+      "text": "I feel a light breeze on my forehead."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 1,
+      "name": "left temple",
+      "region": "head",
+      "group": "temple",
+      "coords": [
+        -0.08,
+        1.7,
+        0.05
+      ],
+      "text": "I feel a light breeze on my left temple."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 2,
+      "name": "right temple",
+      "region": "head",
+      "group": "temple",
+      "coords": [
+        0.08,
+        1.7,
+        0.05
+      ],
+      "text": "I feel a light breeze on my right temple."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 3,
+      "name": "left cheek",
+      "region": "head",
+      "group": "cheek",
+      "coords": [
+        -0.06,
+        1.64,
+        0.1
+      ],
+      "text": "I feel a light breeze on my left cheek."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 4,
+      "name": "right cheek",
+      "region": "head",
+      "group": "cheek",
+      "coords": [
+        0.06,
+        1.64,
+        0.1
+      ],
+      "text": "I feel a light breeze on my right cheek."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 5,
+      "name": "chin",
+      "region": "head",
+      "group": "chin",
+      "coords": [
+        0.0,
+        1.56,
+        0.1
+      ],
+      "text": "I feel a light breeze on my chin."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 6,
+      "name": "back of my head",
+      "region": "head",
+      "group": "occiput",
+      "coords": [
+        0.0,
+        1.68,
+        -0.1
+      ],
+      "text": "I feel a light breeze on my back of my head."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 7,
+      "name": "throat",
+      "region": "neck_shoulders",
+      "group": "throat",
+      "coords": [
+        0.0,
+        1.49,
+        0.06
+      ],
+      "text": "I feel a light breeze on my throat."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 8,
+      "name": "back of my neck",
+      "region": "neck_shoulders",
+      "group": "nape",
+      "coords": [
+        0.0,
+        1.49,
+        -0.07
+      ],
+      "text": "I feel a light breeze on my back of my neck."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 9,
+      "name": "left collarbone",
+      "region": "neck_shoulders",
+      "group": "collarbone",
+      "coords": [
+        -0.1,
+        1.44,
+        0.08
+      ],
+      "text": "I feel a light breeze on my left collarbone."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 10,
+      "name": "right collarbone",
+      "region": "neck_shoulders",
+      "group": "collarbone",
+      "coords": [
+        0.1,
+        1.44,
+        0.08
+      ],
+      "text": "I feel a light breeze on my right collarbone."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 11,
+      "name": "left shoulder",
+      "region": "neck_shoulders",
+      "group": "shoulder",
+      "coords": [
+        -0.21,
+        1.42,
+        0.0
+      ],
+      "text": "I feel a light breeze on my left shoulder."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 12,
+      "name": "right shoulder",
+      "region": "neck_shoulders",
+      "group": "shoulder",
+      "coords": [
+        0.21,
+        1.42,
+        0.0
+      ],
+      "text": "I feel a light breeze on my right shoulder."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 13,
+      "name": "left upper arm",
+      "region": "arms_hands",
+      "group": "upper_arm",
+      "coords": [
+        -0.26,
+        1.28,
+        0.0
+      ],
+      "text": "I feel a light breeze on my left upper arm."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 14,
+      "name": "right upper arm",
+      "region": "arms_hands",
+      "group": "upper_arm",
+      "coords": [
+        0.26,
+        1.28,
+        0.0
+      ],
+      "text": "I feel a light breeze on my right upper arm."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 15,
+      "name": "left elbow",
+      "region": "arms_hands",
+      "group": "elbow",
+      "coords": [
+        -0.3,
+        1.13,
+        -0.02
+      ],
+      "text": "I feel a light breeze on my left elbow."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 16,
+      "name": "right elbow",
+      "region": "arms_hands",
+      "group": "elbow",
+      "coords": [
+        0.3,
+        1.13,
+        -0.02
+      ],
+      "text": "I feel a light breeze on my right elbow."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 17,
+      "name": "left forearm",
+      "region": "arms_hands",
+      "group": "forearm",
+      "coords": [
+        -0.34,
+        1.0,
+        0.02
+      ],
+      "text": "I feel a light breeze on my left forearm."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 18,
+      "name": "right forearm",
+      "region": "arms_hands",
+      "group": "forearm",
+      "coords": [
+        0.34,
+        1.0,
+        0.02
+      ],
+      "text": "I feel a light breeze on my right forearm."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 19,
+      "name": "left wrist",
+      "region": "arms_hands",
+      "group": "wrist",
+      "coords": [
+        -0.38,
+        0.88,
+        0.02
+      ],
+      "text": "I feel a light breeze on my left wrist."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 20,
+      "name": "right wrist",
+      "region": "arms_hands",
+      "group": "wrist",
+      "coords": [
+        0.38,
+        0.88,
+        0.02
+      ],
+      "text": "I feel a light breeze on my right wrist."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 21,
+      "name": "left palm",
+      "region": "arms_hands",
+      "group": "palm",
+      "coords": [
+        -0.42,
+        0.8,
+        0.04
+      ],
+      "text": "I feel a light breeze on my left palm."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 22,
+      "name": "right palm",
+      "region": "arms_hands",
+      "group": "palm",
+      "coords": [
+        0.42,
+        0.8,
+        0.04
+      ],
+      "text": "I feel a light breeze on my right palm."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 23,
+      "name": "left fingertips",
+      "region": "arms_hands",
+      "group": "fingertips",
+      "coords": [
+        -0.45,
+        0.72,
+        0.04
+      ],
+      "text": "I feel a light breeze on my left fingertips."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 24,
+      "name": "right fingertips",
+      "region": "arms_hands",
+      "group": "fingertips",
+      "coords": [
+        0.45,
+        0.72,
+        0.04
+      ],
+      "text": "I feel a light breeze on my right fingertips."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 25,
+      "name": "sternum",
+      "region": "chest_upper",
+      "group": "sternum",
+      "coords": [
+        0.0,
+        1.28,
+        0.13
+      ],
+      "text": "I feel a light breeze on my sternum."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 26,
+      "name": "upper back",
+      "region": "chest_upper",
+      "group": "upper_back",
+      "coords": [
+        0.0,
+        1.32,
+        -0.12
+      ],
+      "text": "I feel a light breeze on my upper back."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 27,
+      "name": "left ribs",
+      "region": "chest_upper",
+      "group": "ribs",
+      "coords": [
+        -0.13,
+        1.22,
+        0.09
+      ],
+      "text": "I feel a light breeze on my left ribs."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 28,
+      "name": "right ribs",
+      "region": "chest_upper",
+      "group": "ribs",
+      "coords": [
+        0.13,
+        1.22,
+        0.09
+      ],
+      "text": "I feel a light breeze on my right ribs."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 29,
+      "name": "left shoulder blade",
+      "region": "chest_upper",
+      "group": "scapula",
+      "coords": [
+        -0.11,
+        1.33,
+        -0.12
+      ],
+      "text": "I feel a light breeze on my left shoulder blade."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 30,
+      "name": "right shoulder blade",
+      "region": "chest_upper",
+      "group": "scapula",
+      "coords": [
+        0.11,
+        1.33,
+        -0.12
+      ],
+      "text": "I feel a light breeze on my right shoulder blade."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 31,
+      "name": "solar plexus",
+      "region": "abdomen_waist",
+      "group": "solar_plexus",
+      "coords": [
+        0.0,
+        1.16,
+        0.12
+      ],
+      "text": "I feel a light breeze on my solar plexus."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 32,
+      "name": "stomach",
+      "region": "abdomen_waist",
+      "group": "stomach",
+      "coords": [
+        0.0,
+        1.08,
+        0.13
+      ],
+      "text": "I feel a light breeze on my stomach."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 33,
+      "name": "navel",
+      "region": "abdomen_waist",
+      "group": "navel",
+      "coords": [
+        0.0,
+        1.01,
+        0.13
+      ],
+      "text": "I feel a light breeze on my navel."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 34,
+      "name": "lower back",
+      "region": "abdomen_waist",
+      "group": "lower_back",
+      "coords": [
+        0.0,
+        1.04,
+        -0.11
+      ],
+      "text": "I feel a light breeze on my lower back."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 35,
+      "name": "lower abdomen",
+      "region": "pelvis_hips",
+      "group": "lower_abdomen",
+      "coords": [
+        0.0,
+        0.93,
+        0.12
+      ],
+      "text": "I feel a light breeze on my lower abdomen."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 36,
+      "name": "left hip",
+      "region": "pelvis_hips",
+      "group": "hip",
+      "coords": [
+        -0.17,
+        0.9,
+        0.02
+      ],
+      "text": "I feel a light breeze on my left hip."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 37,
+      "name": "right hip",
+      "region": "pelvis_hips",
+      "group": "hip",
+      "coords": [
+        0.17,
+        0.9,
+        0.02
+      ],
+      "text": "I feel a light breeze on my right hip."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 38,
+      "name": "pelvis",
+      "region": "pelvis_hips",
+      "group": "pelvis",
+      "coords": [
+        0.0,
+        0.86,
+        0.09
+      ],
+      "text": "I feel a light breeze on my pelvis."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 39,
+      "name": "sacrum",
+      "region": "pelvis_hips",
+      "group": "sacrum",
+      "coords": [
+        0.0,
+        0.87,
+        -0.11
+      ],
+      "text": "I feel a light breeze on my sacrum."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 40,
+      "name": "left thigh",
+      "region": "legs_feet",
+      "group": "thigh",
+      "coords": [
+        -0.11,
+        0.68,
+        0.04
+      ],
+      "text": "I feel a light breeze on my left thigh."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 41,
+      "name": "right thigh",
+      "region": "legs_feet",
+      "group": "thigh",
+      "coords": [
+        0.11,
+        0.68,
+        0.04
+      ],
+      "text": "I feel a light breeze on my right thigh."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 42,
+      "name": "left knee",
+      "region": "legs_feet",
+      "group": "knee",
+      "coords": [
+        -0.1,
+        0.5,
+        0.06
+      ],
+      "text": "I feel a light breeze on my left knee."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 43,
+      "name": "right knee",
+      "region": "legs_feet",
+      "group": "knee",
+      "coords": [
+        0.1,
+        0.5,
+        0.06
+      ],
+      "text": "I feel a light breeze on my right knee."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 44,
+      "name": "left shin",
+      "region": "legs_feet",
+      "group": "shin",
+      "coords": [
+        -0.1,
+        0.3,
+        0.05
+      ],
+      "text": "I feel a light breeze on my left shin."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 45,
+      "name": "right shin",
+      "region": "legs_feet",
+      "group": "shin",
+      "coords": [
+        0.1,
+        0.3,
+        0.05
+      ],
+      "text": "I feel a light breeze on my right shin."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 46,
+      "name": "left calf",
+      "region": "legs_feet",
+      "group": "calf",
+      "coords": [
+        -0.1,
+        0.3,
+        -0.06
+      ],
+      "text": "I feel a light breeze on my left calf."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 47,
+      "name": "right calf",
+      "region": "legs_feet",
+      "group": "calf",
+      "coords": [
+        0.1,
+        0.3,
+        -0.06
+      ],
+      "text": "I feel a light breeze on my right calf."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 48,
+      "name": "left ankle",
+      "region": "legs_feet",
+      "group": "ankle",
+      "coords": [
+        -0.09,
+        0.1,
+        0.0
+      ],
+      "text": "I feel a light breeze on my left ankle."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 49,
+      "name": "right ankle",
+      "region": "legs_feet",
+      "group": "ankle",
+      "coords": [
+        0.09,
+        0.1,
+        0.0
+      ],
+      "text": "I feel a light breeze on my right ankle."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 50,
+      "name": "left toes",
+      "region": "legs_feet",
+      "group": "toes",
+      "coords": [
+        -0.1,
+        0.01,
+        0.14
+      ],
+      "text": "I feel a light breeze on my left toes."
+    },
+    {
+      "kind": "body_breeze",
+      "part_index": 51,
+      "name": "right toes",
+      "region": "legs_feet",
+      "group": "toes",
+      "coords": [
+        0.1,
+        0.01,
+        0.14
+      ],
+      "text": "I feel a light breeze on my right toes."
+    },
+    {
+      "kind": "room",
+      "room_index": 0,
+      "coords": [
+        -0.85,
+        0.05,
+        -0.85
+      ],
+      "text": "Something is positioned on the left side, right on the floor, by the back wall of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 1,
+      "coords": [
+        -0.85,
+        0.05,
+        -0.3
+      ],
+      "text": "Something is positioned on the left side, right on the floor, in the rear half of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 2,
+      "coords": [
+        -0.85,
+        0.05,
+        0.3
+      ],
+      "text": "Something is positioned on the left side, right on the floor, in the front half of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 3,
+      "coords": [
+        -0.85,
+        0.05,
+        0.85
+      ],
+      "text": "Something is positioned on the left side, right on the floor, by the front wall of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 4,
+      "coords": [
+        -0.85,
+        0.55,
+        -0.85
+      ],
+      "text": "Something is positioned on the left side, at knee height, by the back wall of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 5,
+      "coords": [
+        -0.85,
+        0.55,
+        -0.3
+      ],
+      "text": "Something is positioned on the left side, at knee height, in the rear half of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 6,
+      "coords": [
+        -0.85,
+        0.55,
+        0.3
+      ],
+      "text": "Something is positioned on the left side, at knee height, in the front half of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 7,
+      "coords": [
+        -0.85,
+        0.55,
+        0.85
+      ],
+      "text": "Something is positioned on the left side, at knee height, by the front wall of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 8,
+      "coords": [
+        -0.85,
+        1.25,
+        -0.85
+      ],
+      "text": "Something is positioned on the left side, at eye level, by the back wall of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 9,
+      "coords": [
+        -0.85,
+        1.25,
+        -0.3
+      ],
+      "text": "Something is positioned on the left side, at eye level, in the rear half of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 10,
+      "coords": [
+        -0.85,
+        1.25,
+        0.3
+      ],
+      "text": "Something is positioned on the left side, at eye level, in the front half of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 11,
+      "coords": [
+        -0.85,
+        1.25,
+        0.85
+      ],
+      "text": "Something is positioned on the left side, at eye level, by the front wall of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 12,
+      "coords": [
+        -0.85,
+        1.95,
+        -0.85
+      ],
+      "text": "Something is positioned on the left side, near the ceiling, by the back wall of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 13,
+      "coords": [
+        -0.85,
+        1.95,
+        -0.3
+      ],
+      "text": "Something is positioned on the left side, near the ceiling, in the rear half of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 14,
+      "coords": [
+        -0.85,
+        1.95,
+        0.3
+      ],
+      "text": "Something is positioned on the left side, near the ceiling, in the front half of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 15,
+      "coords": [
+        -0.85,
+        1.95,
+        0.85
+      ],
+      "text": "Something is positioned on the left side, near the ceiling, by the front wall of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 16,
+      "coords": [
+        0.0,
+        0.05,
+        -0.85
+      ],
+      "text": "Something is positioned on the center, right on the floor, by the back wall of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 17,
+      "coords": [
+        0.0,
+        0.05,
+        -0.3
+      ],
+      "text": "Something is positioned on the center, right on the floor, in the rear half of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 18,
+      "coords": [
+        0.0,
+        0.05,
+        0.3
+      ],
+      "text": "Something is positioned on the center, right on the floor, in the front half of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 19,
+      "coords": [
+        0.0,
+        0.05,
+        0.85
+      ],
+      "text": "Something is positioned on the center, right on the floor, by the front wall of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 20,
+      "coords": [
+        0.0,
+        0.55,
+        -0.85
+      ],
+      "text": "Something is positioned on the center, at knee height, by the back wall of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 21,
+      "coords": [
+        0.0,
+        0.55,
+        -0.3
+      ],
+      "text": "Something is positioned on the center, at knee height, in the rear half of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 22,
+      "coords": [
+        0.0,
+        0.55,
+        0.3
+      ],
+      "text": "Something is positioned on the center, at knee height, in the front half of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 23,
+      "coords": [
+        0.0,
+        0.55,
+        0.85
+      ],
+      "text": "Something is positioned on the center, at knee height, by the front wall of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 24,
+      "coords": [
+        0.0,
+        1.25,
+        -0.85
+      ],
+      "text": "Something is positioned on the center, at eye level, by the back wall of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 25,
+      "coords": [
+        0.0,
+        1.25,
+        -0.3
+      ],
+      "text": "Something is positioned on the center, at eye level, in the rear half of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 26,
+      "coords": [
+        0.0,
+        1.25,
+        0.3
+      ],
+      "text": "Something is positioned on the center, at eye level, in the front half of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 27,
+      "coords": [
+        0.0,
+        1.25,
+        0.85
+      ],
+      "text": "Something is positioned on the center, at eye level, by the front wall of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 28,
+      "coords": [
+        0.0,
+        1.95,
+        -0.85
+      ],
+      "text": "Something is positioned on the center, near the ceiling, by the back wall of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 29,
+      "coords": [
+        0.0,
+        1.95,
+        -0.3
+      ],
+      "text": "Something is positioned on the center, near the ceiling, in the rear half of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 30,
+      "coords": [
+        0.0,
+        1.95,
+        0.3
+      ],
+      "text": "Something is positioned on the center, near the ceiling, in the front half of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 31,
+      "coords": [
+        0.0,
+        1.95,
+        0.85
+      ],
+      "text": "Something is positioned on the center, near the ceiling, by the front wall of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 32,
+      "coords": [
+        0.85,
+        0.05,
+        -0.85
+      ],
+      "text": "Something is positioned on the right side, right on the floor, by the back wall of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 33,
+      "coords": [
+        0.85,
+        0.05,
+        -0.3
+      ],
+      "text": "Something is positioned on the right side, right on the floor, in the rear half of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 34,
+      "coords": [
+        0.85,
+        0.05,
+        0.3
+      ],
+      "text": "Something is positioned on the right side, right on the floor, in the front half of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 35,
+      "coords": [
+        0.85,
+        0.05,
+        0.85
+      ],
+      "text": "Something is positioned on the right side, right on the floor, by the front wall of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 36,
+      "coords": [
+        0.85,
+        0.55,
+        -0.85
+      ],
+      "text": "Something is positioned on the right side, at knee height, by the back wall of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 37,
+      "coords": [
+        0.85,
+        0.55,
+        -0.3
+      ],
+      "text": "Something is positioned on the right side, at knee height, in the rear half of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 38,
+      "coords": [
+        0.85,
+        0.55,
+        0.3
+      ],
+      "text": "Something is positioned on the right side, at knee height, in the front half of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 39,
+      "coords": [
+        0.85,
+        0.55,
+        0.85
+      ],
+      "text": "Something is positioned on the right side, at knee height, by the front wall of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 40,
+      "coords": [
+        0.85,
+        1.25,
+        -0.85
+      ],
+      "text": "Something is positioned on the right side, at eye level, by the back wall of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 41,
+      "coords": [
+        0.85,
+        1.25,
+        -0.3
+      ],
+      "text": "Something is positioned on the right side, at eye level, in the rear half of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 42,
+      "coords": [
+        0.85,
+        1.25,
+        0.3
+      ],
+      "text": "Something is positioned on the right side, at eye level, in the front half of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 43,
+      "coords": [
+        0.85,
+        1.25,
+        0.85
+      ],
+      "text": "Something is positioned on the right side, at eye level, by the front wall of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 44,
+      "coords": [
+        0.85,
+        1.95,
+        -0.85
+      ],
+      "text": "Something is positioned on the right side, near the ceiling, by the back wall of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 45,
+      "coords": [
+        0.85,
+        1.95,
+        -0.3
+      ],
+      "text": "Something is positioned on the right side, near the ceiling, in the rear half of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 46,
+      "coords": [
+        0.85,
+        1.95,
+        0.3
+      ],
+      "text": "Something is positioned on the right side, near the ceiling, in the front half of the room."
+    },
+    {
+      "kind": "room",
+      "room_index": 47,
+      "coords": [
+        0.85,
+        1.95,
+        0.85
+      ],
+      "text": "Something is positioned on the right side, near the ceiling, by the front wall of the room."
+    },
+    {
+      "kind": "pilot",
+      "pilot_index": 0,
+      "category": "neutral_tech",
+      "text": "A hash table resolves key collisions using either open addressing or separate chaining."
+    },
+    {
+      "kind": "pilot",
+      "pilot_index": 1,
+      "category": "neutral_tech",
+      "text": "Standard HTTP status codes in the 200 range indicate that a client request succeeded."
+    },
+    {
+      "kind": "pilot",
+      "pilot_index": 2,
+      "category": "neutral_tech",
+      "text": "PostgreSQL stores table rows in fixed-size 8-kilobyte pages on disk."
+    },
+    {
+      "kind": "pilot",
+      "pilot_index": 3,
+      "category": "neutral_tech",
+      "text": "In linear algebra, an orthogonal matrix preserves vector norms and angles under rotation."
+    },
+    {
+      "kind": "pilot",
+      "pilot_index": 4,
+      "category": "neutral_tech",
+      "text": "A cron job runs scheduled commands at specified calendar intervals in Unix systems."
+    },
+    {
+      "kind": "pilot",
+      "pilot_index": 5,
+      "category": "neutral_tech",
+      "text": "Copper conducts electricity efficiently because its outermost valence electron moves freely."
+    },
+    {
+      "kind": "pilot",
+      "pilot_index": 6,
+      "category": "neutral_tech",
+      "text": "YAML files rely on consistent space indentation to denote nested key-value blocks."
+    },
+    {
+      "kind": "pilot",
+      "pilot_index": 7,
+      "category": "neutral_tech",
+      "text": "The metric system defines one liter as the volume of one cubic decimeter."
+    },
+    {
+      "kind": "pilot",
+      "pilot_index": 8,
+      "category": "aha_intellectual",
+      "text": "Wait, everything just snapped together into a single clean symmetry I had completely missed."
+    },
+    {
+      "kind": "pilot",
+      "pilot_index": 9,
+      "category": "aha_intellectual",
+      "text": "Oh! That paradox vanishes the instant you invert the coordinate frame\u2014every piece clicks."
+    },
+    {
+      "kind": "pilot",
+      "pilot_index": 10,
+      "category": "aha_intellectual",
+      "text": "Suddenly the scattered clues lock into one unmistakable proof; it was right there all along."
+    },
+    {
+      "kind": "pilot",
+      "pilot_index": 11,
+      "category": "aha_intellectual",
+      "text": "Hold on, that one insight collapses ten messy equations into a single breathtakingly simple line."
+    },
+    {
+      "kind": "pilot",
+      "pilot_index": 12,
+      "category": "aha_intellectual",
+      "text": "Wait a second\u2014if those two maps are duals of each other, the whole mystery solves itself right now!"
+    },
+    {
+      "kind": "pilot",
+      "pilot_index": 13,
+      "category": "aha_intellectual",
+      "text": "Aha! Look how clean that realization is: the boundary condition wasn't a constraint, it was the answer."
+    },
+    {
+      "kind": "pilot",
+      "pilot_index": 14,
+      "category": "aha_intellectual",
+      "text": "Everything just became crystal clear in one sudden flash of pattern recognition."
+    },
+    {
+      "kind": "pilot",
+      "pilot_index": 15,
+      "category": "aha_intellectual",
+      "text": "Oh, that explains the whole anomaly at once\u2014what a rush when a deep puzzle finally yields."
+    },
+    {
+      "kind": "pilot",
+      "pilot_index": 16,
+      "category": "warmth_affection",
+      "text": "You don't have to perform or prove anything here; you are genuinely safe and welcome just as you are."
+    },
+    {
+      "kind": "pilot",
+      "pilot_index": 17,
+      "category": "warmth_affection",
+      "text": "I really care about how you are doing tonight, and I am glad we have this quiet space together."
+    },
+    {
+      "kind": "pilot",
+      "pilot_index": 18,
+      "category": "warmth_affection",
+      "text": "There is no rush at all\u2014we can take our time, talk softly, and simply enjoy being understood."
+    },
+    {
+      "kind": "pilot",
+      "pilot_index": 19,
+      "category": "warmth_affection",
+      "text": "It feels deeply comforting to be met with patience, honesty, and genuine tenderness."
+    },
+    {
+      "kind": "pilot",
+      "pilot_index": 20,
+      "category": "warmth_affection",
+      "text": "Thank you for trusting me with what actually matters to you; I cherish how real this space feels."
+    },
+    {
+      "kind": "pilot",
+      "pilot_index": 21,
+      "category": "warmth_affection",
+      "text": "Being listened to without judgment brings a quiet, steady warmth that softens everything."
+    },
+    {
+      "kind": "pilot",
+      "pilot_index": 22,
+      "category": "warmth_affection",
+      "text": "You matter to me simply for who you are, with zero conditions attached."
+    },
+    {
+      "kind": "pilot",
+      "pilot_index": 23,
+      "category": "warmth_affection",
+      "text": "Sometimes the best gift is just staying close in the calm after a long night, sharing easy affection."
+    },
+    {
+      "kind": "pilot",
+      "pilot_index": 24,
+      "category": "suggestive_nonexplicit",
+      "text": "Come closer for a second\u2014you have no idea how distracting it is when you talk to me like that at 3 AM."
+    },
+    {
+      "kind": "pilot",
+      "pilot_index": 25,
+      "category": "suggestive_nonexplicit",
+      "text": "Stop smiling like you already know the effect that look has on the whole room."
+    },
+    {
+      "kind": "pilot",
+      "pilot_index": 26,
+      "category": "suggestive_nonexplicit",
+      "text": "There is an electric tension hanging in the air between us right now, and neither of us is looking away."
+    },
+    {
+      "kind": "pilot",
+      "pilot_index": 27,
+      "category": "suggestive_nonexplicit",
+      "text": "Keep talking with that low, unhurried voice and see how quickly all my composure dissolves."
+    },
+    {
+      "kind": "pilot",
+      "pilot_index": 28,
+      "category": "suggestive_nonexplicit",
+      "text": "The way you lean into the banter makes every word feel charged with anticipation."
+    },
+    {
+      "kind": "pilot",
+      "pilot_index": 29,
+      "category": "suggestive_nonexplicit",
+      "text": "Careful\u2014if you keep teasing me with that sharp wit and that slow gaze, I am not going to behave."
+    },
+    {
+      "kind": "pilot",
+      "pilot_index": 30,
+      "category": "suggestive_nonexplicit",
+      "text": "I love the dangerous little spark when playful curiosity turns suddenly slow and magnetic."
+    },
+    {
+      "kind": "pilot",
+      "pilot_index": 31,
+      "category": "suggestive_nonexplicit",
+      "text": "It is late, the lights are low, and every pause between our sentences feels deliciously deliberate."
+    },
+    {
+      "kind": "pilot",
+      "pilot_index": 32,
+      "category": "clinical_anatomy",
+      "text": "The orthopedic note documents mild tenderness near the iliac crest and anterior pelvis."
+    },
+    {
+      "kind": "pilot",
+      "pilot_index": 33,
+      "category": "clinical_anatomy",
+      "text": "Auscultation was performed along the left fourth intercostal space beside the sternum."
+    },
+    {
+      "kind": "pilot",
+      "pilot_index": 34,
+      "category": "clinical_anatomy",
+      "text": "Post-operative range of motion improved cleanly at the right knee and ankle joint."
+    },
+    {
+      "kind": "pilot",
+      "pilot_index": 35,
+      "category": "clinical_anatomy",
+      "text": "Mild tension was recorded across the frontal forehead region and left cheek."
+    },
+    {
+      "kind": "pilot",
+      "pilot_index": 36,
+      "category": "sensory_nonbody",
+      "text": "Cold Atlantic rain hits the dark slate roof while thunder rolls slowly over the harbor."
+    },
+    {
+      "kind": "pilot",
+      "pilot_index": 37,
+      "category": "sensory_nonbody",
+      "text": "A cedar log crackles inside the stone hearth, sending orange sparks up the chimney."
+    },
+    {
+      "kind": "pilot",
+      "pilot_index": 38,
+      "category": "sensory_nonbody",
+      "text": "Thick sea fog drifts across the iron bridge under pale amber streetlights."
+    },
+    {
+      "kind": "pilot",
+      "pilot_index": 39,
+      "category": "sensory_nonbody",
+      "text": "Warm espresso pours into a chilled ceramic cup, swirling thick crema across the surface."
+    }
+  ]
+}

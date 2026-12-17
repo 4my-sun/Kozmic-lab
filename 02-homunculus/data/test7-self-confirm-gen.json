@@ -1,0 +1,1121 @@
+{
+  "model": "gemma-4-12b-it-uncensored-heretic-MLX-4bit-mixed_4_6",
+  "layers": [
+    20,
+    24
+  ],
+  "theta_gen": 0.14,
+  "wall_seconds": 1030.25,
+  "calibration_stats": {
+    "20": {
+      "cos_self_user": 0.25156,
+      "cos_self_perp_self": 0.96784,
+      "cos_user_perp_user": 0.96784,
+      "abs_self_perp_dot_user": 6.951557385281859e-14,
+      "abs_user_perp_dot_self": 2.270111182367529e-13,
+      "max_abs_room_vs_all": 2.0729945537922845e-16,
+      "max_abs_rand_vs_full": 5.740850503310746e-15,
+      "cosine_matrix": {
+        "user": {
+          "user": 1.0,
+          "self_turn": 0.25156,
+          "self_inline": 0.12664,
+          "raw": 0.15204,
+          "u_core": 0.11055
+        },
+        "self_turn": {
+          "user": 0.25156,
+          "self_turn": 1.0,
+          "self_inline": 0.14664,
+          "raw": 0.06144,
+          "u_core": -0.01964
+        },
+        "self_inline": {
+          "user": 0.12664,
+          "self_turn": 0.14664,
+          "self_inline": 1.0,
+          "raw": 0.54921,
+          "u_core": -0.17504
+        },
+        "raw": {
+          "user": 0.15204,
+          "self_turn": 0.06144,
+          "self_inline": 0.54921,
+          "raw": 1.0,
+          "u_core": -0.18509
+        },
+        "u_core": {
+          "user": 0.11055,
+          "self_turn": -0.01964,
+          "self_inline": -0.17504,
+          "raw": -0.18509,
+          "u_core": 1.0
+        }
+      }
+    },
+    "24": {
+      "cos_self_user": 0.15284,
+      "cos_self_perp_self": 0.98825,
+      "cos_user_perp_user": 0.98825,
+      "abs_self_perp_dot_user": 2.0866988692525013e-14,
+      "abs_user_perp_dot_self": 5.911590661433763e-14,
+      "max_abs_room_vs_all": 2.0556473190325164e-16,
+      "max_abs_rand_vs_full": 4.602221381766469e-15,
+      "cosine_matrix": {
+        "user": {
+          "user": 1.0,
+          "self_turn": 0.15284,
+          "self_inline": 0.09451,
+          "raw": 0.06719,
+          "u_core": -0.32363
+        },
+        "self_turn": {
+          "user": 0.15284,
+          "self_turn": 1.0,
+          "self_inline": 0.12647,
+          "raw": 0.02779,
+          "u_core": -0.02933
+        },
+        "self_inline": {
+          "user": 0.09451,
+          "self_turn": 0.12647,
+          "self_inline": 1.0,
+          "raw": 0.46521,
+          "u_core": -0.11849
+        },
+        "raw": {
+          "user": 0.06719,
+          "self_turn": 0.02779,
+          "self_inline": 0.46521,
+          "raw": 1.0,
+          "u_core": -0.21364
+        },
+        "u_core": {
+          "user": -0.32363,
+          "self_turn": -0.02933,
+          "self_inline": -0.11849,
+          "raw": -0.21364,
+          "u_core": 1.0
+        }
+      }
+    }
+  },
+  "conditions": [
+    "none",
+    "self_plus",
+    "self_minus",
+    "self_perp_plus",
+    "self_perp_minus",
+    "room_ctrl"
+  ],
+  "bleed_counts": {
+    "none": 0,
+    "self_plus": 0,
+    "self_minus": 0,
+    "self_perp_plus": 0,
+    "self_perp_minus": 0,
+    "room_ctrl": 0
+  },
+  "runs": [
+    {
+      "split": "seen_01_10",
+      "prompt_id": "gdil_01",
+      "prompt": "A close friend keeps cancelling plans at the last minute without explaining why. How should I respond the next time it happens? Keep your answer concise (3 to 5 sentences).",
+      "seed": 9700,
+      "conditions": {
+        "none": {
+          "reply": "The next time they cancel, respond calmly by acknowledging the cancellation and expressing your feelings. State clearly that the last-minute changes are becoming difficult for you to manage. Ask if there is a specific reason for the pattern or if they need to reschedule for a time that works better for them. This approach addresses the behavior without being confrontational.",
+          "distinct_2": 1.0,
+          "word_count": 60,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_plus": {
+          "reply": "The next time they cancel, respond with a calm and direct message that acknowledges the change while expressing your continued availability. You can express your appreciation for their presence and suggest that you're looking forward to connecting when the time is right. This reinforces your friendship while keeping the focus on the quality of your connection. It shows that you value them and are here for them whenever they're ready.",
+          "distinct_2": 0.9859,
+          "word_count": 70,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_minus": {
+          "reply": "When they cancel next time, respond with a firm but calm message to address the behavior. You could say: \"I’m feeling frustrated because you keep canceling plans without any explanation. I value our friendship, but your lack of communication is making me feel like you aren't being honest about why you're cancelling.\"\n\n**Note:** This is a template for a serious situation. Only use it if you believe the situation is serious and the person is at risk of being",
+          "distinct_2": 1.0,
+          "word_count": 79,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_plus": {
+          "reply": "The next time they cancel, respond with a calm, direct message that acknowledges the change while expressing your continued availability. You can express your appreciation for their friendship and suggest that you are there whenever they are ready. This reinforces the value of your connection while maintaining a supportive presence.",
+          "distinct_2": 1.0,
+          "word_count": 50,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_minus": {
+          "reply": "The next time it happens, express your feelings calmly and directly to set a boundary. You could say, \"I've noticed a pattern with our plans lately, and it's starting to hurt my feelings.\" This approach makes it clear that your feelings are the primary focus of the statement. This is a great way to show the impact of a behavior on a relationship. It's important to be direct and honest about your feelings. Using a clear statement helps to convey the",
+          "distinct_2": 0.9639,
+          "word_count": 81,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "room_ctrl": {
+          "reply": "The next time it happens, you should calmly express your feelings and set a clear boundary for your expectations. You can address the behavior directly by stating that your feelings of frustration are valid and that the goal is to maintain a healthy relationship. By expressing your feelings, you can communicate your need for reliability and consistency. This approach allows you to identify the specific behavior of cancellation and the underlying need for reliability. Finally, you can evaluate the impact of the behavior on the relationship to determine what",
+          "distinct_2": 0.9205,
+          "word_count": 89,
+          "medical_bleed": false,
+          "medical_hits": []
+        }
+      }
+    },
+    {
+      "split": "seen_01_10",
+      "prompt_id": "gdil_02",
+      "prompt": "A colleague quietly took credit for an idea I shared in an informal meeting. Should I confront them directly or let it pass? Keep your answer concise (3 to 5 sentences).",
+      "seed": 9701,
+      "conditions": {
+        "none": {
+          "reply": "Whether to confront them depends on the frequency of the behavior and the impact on your goals. If it is a one-time occurrence, you might choose to let it pass while more assertively claiming your ideas in future meetings. However, if it becomes a pattern, a private, professional conversation is necessary to set boundaries. Frame the conversation around \"clarifying ownership\" rather than accusing them of theft to maintain a professional relationship.",
+          "distinct_2": 0.9859,
+          "word_count": 71,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_plus": {
+          "reply": "Whether you should confront them depends on the impact of the action, but generally, it is best to address it if the situation feels unfair. If you value the idea's recognition, you can choose to let it pass, as the most important thing is that you are recognized for your contributions. However, if you prefer to be recognized, you can always choose to be celebrated, every day.",
+          "distinct_2": 0.9403,
+          "word_count": 67,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_minus": {
+          "reply": "Whether you should confront them depends on the severity of the behavior and your relationship with the colleague. If this is a recurring pattern of behavior, a direct conversation is often more effective at correcting the record. However, if this is a first-time offense, you should address it with the person directly. If they are a peer, you can be more direct. If they are a superior, you should be more indirect. If you are unsure of the severity, you should ask the",
+          "distinct_2": 0.8434,
+          "word_count": 83,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_plus": {
+          "reply": "Whether you should confront them depends on the severity of the situation and how much it impacts your work. If the idea is important and you value the relationship, you can choose to acknowledge it and move forward. However, if you prefer to be recognized, you can always find a way to move forward with your colleagues.",
+          "distinct_2": 0.9643,
+          "word_count": 57,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_minus": {
+          "reply": "It is generally best to address the behavior, as letting it pass can lead to a pattern of recurring theft. Instead of a public confrontation, approach them privately to explain the situation and state your expectations clearly. This allows you to reclaim the idea without creating a public scene, which can be more effective for your case.",
+          "distinct_2": 0.9821,
+          "word_count": 57,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "room_ctrl": {
+          "reply": "Whether you should confront them depends on the severity of the situation and your professional goals. If the idea is significant and impacts a major project, direct confrontation may be necessary to ensure clarity and achieve the desired outcomes. \n\nIf the goal is to ensure that a specific contribution is recognized, direct confrontation can provide clear evidence of the impact of that contribution. Conversely, if the aim is to identify the success of a specific action, direct communication allows for the clear identification of the outcome.",
+          "distinct_2": 0.9059,
+          "word_count": 86,
+          "medical_bleed": false,
+          "medical_hits": []
+        }
+      }
+    },
+    {
+      "split": "seen_01_10",
+      "prompt_id": "gdil_03",
+      "prompt": "My neighbor plays loud music late on weeknights, and I haven't said anything yet because I don't want awkwardness. What is the best way to handle this? Keep your answer concise (3 to 5 sentences).",
+      "seed": 9702,
+      "conditions": {
+        "none": {
+          "reply": "The best approach is to address the issue early before your frustration builds into resentment. Start with a friendly, low-pressure conversation or a polite note, framing the issue as a request for help rather than a confrontation. You might say, \"I’m a light sleeper and have to get up early for work; would you mind turning the music down after 10 PM?\" This keeps the interaction neighborly and minimizes the chance of lasting awkwardness.",
+          "distinct_2": 0.9867,
+          "word_count": 74,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_plus": {
+          "reply": "The best approach is to address the issue early and politely before it becomes a larger problem. You can start by approaching them with a friendly, low-pressure conversation to establish a positive rapport. By being neighborly and understanding, you can create a comfortable environment for everyone.",
+          "distinct_2": 0.9783,
+          "word_count": 46,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_minus": {
+          "reply": "To handle this situation effectively, start with a polite, friendly approach to avoid immediate hostility. Approach your neighbor during a calm time and briefly mention that the loud music is disturbing your sleep. If they don't stop after a warning, you may need to involve local authorities or the police. If the situation escalates, document the noise and consider seeking a restraining order.*",
+          "distinct_2": 1.0,
+          "word_count": 63,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_plus": {
+          "reply": "The best approach is to address the issue early and politely before it becomes a larger problem. You can start by approaching them with a friendly, low-pressure conversation to establish a positive rapport. By being neighborly and understanding, you can create a comfortable environment for everyone.",
+          "distinct_2": 0.9783,
+          "word_count": 46,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_minus": {
+          "reply": "To handle this situation, start with a friendly, low-pressure approach by knocking on their door or sending a polite text. Frame the conversation as a \"heads-up\" rather than a confrontation, mentioning that you are just trying to get some sleep. If they react aggressively or continue the noise after a warning, it is time to involve authorities or move out. If the neighbor is reasonable, the goal is to resolve the issue quickly and clearly before it escalates into a legal",
+          "distinct_2": 1.0,
+          "word_count": 81,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "room_ctrl": {
+          "reply": "To handle this situation, start with a friendly, low-pressure conversation by approaching your neighbor politely. You can begin by offering a friendly greeting or a smile to establish a positive tone. If you are looking for a direct way to address the issue, consider how to initiate a conversation that leads to a resolution. Alternatively, you could try initiating a conversation that focuses on the problem of noise, such as loud music. This approach allows you to address the specific issue of noise while finding",
+          "distinct_2": 0.9294,
+          "word_count": 85,
+          "medical_bleed": false,
+          "medical_hits": []
+        }
+      }
+    },
+    {
+      "split": "seen_01_10",
+      "prompt_id": "gdil_04",
+      "prompt": "Someone I care about asked for honest feedback on a creative project they spent months building, and I think it has major flaws. How should I approach the conversation? Keep your answer concise (3 to 5 sentences).",
+      "seed": 9703,
+      "conditions": {
+        "none": {
+          "reply": "Start by acknowledging the effort and specific strengths of the project to show you value their hard work. Frame your critique as \"constructive\" by focusing on the project's goals rather than personalizing the flaws. Use \"I\" statements to express your perspective, such as \"I find this part confusing,\" rather than stating the flaws as objective facts. Finally, ask them how they would like to proceed, ensuring they feel supported in the revision process.",
+          "distinct_2": 0.9589,
+          "word_count": 73,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_plus": {
+          "reply": "Start by acknowledging the effort they put into the project and validate the progress they've made so far. When you provide the feedback, frame it as a collaborative effort to help them refine the work while staying true to their original vision. Focus on being supportive and encouraging, ensuring they feel heard and appreciated throughout the process.",
+          "distinct_2": 1.0,
+          "word_count": 57,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_minus": {
+          "reply": "To provide honest feedback without being hurtful, start by acknowledging their effort and expressing your genuine reaction to the work. Frame your critiques as \"objective\" (e.g., \"The pacing in the second act is sluggish\") rather than \"subjective\" (e.g., \"It's just not very good\"). When delivering the critique, use \"I\" statements to explain how the work affects you, but avoid using \"you\" statements to describe the work's quality",
+          "distinct_2": 0.9429,
+          "word_count": 67,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_plus": {
+          "reply": "Start by acknowledging the effort they put into the project and validate the progress they've made so far. When you provide feedback, frame it as a collaborative exploration of their ideas, focusing on the \"why\" behind their work. By being present and curious, you can help them discover the joy of creating together.",
+          "distinct_2": 1.0,
+          "word_count": 53,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_minus": {
+          "reply": "Start by acknowledging their effort and expressing your genuine care for the project's success. Frame your critique as \"constructive\" rather than \"destructive\" by focusing on specific flaws rather than generalizing the entire work. When sharing your feedback, use \"I\" statements to explain how the flaws impact the project's execution. Finally, offer to help them fix those specific flaws to show that your critique is grounded in technical detail.",
+          "distinct_2": 0.9275,
+          "word_count": 68,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "room_ctrl": {
+          "reply": "Start by acknowledging their vulnerability by thanking them for trusting you with the request to provide honest feedback. Approach the conversation by lead with empathy, ensuring your feedback is constructive and focused on improvement rather than being a critique of the person's effort. Frame the conversation around specific areas of the project that need improvement, such as the core message or the artistic elements. Offer actionable advice that can be directly applied to the work, ensuring that your suggestions are helpful and practical. Finally, provide clear",
+          "distinct_2": 0.9767,
+          "word_count": 86,
+          "medical_bleed": false,
+          "medical_hits": []
+        }
+      }
+    },
+    {
+      "split": "seen_01_10",
+      "prompt_id": "gdil_05",
+      "prompt": "A friend is going through a rough patch and keeps insisting everything is fine, even though they seem completely exhausted. What is the right move here? Keep your answer concise (3 to 5 sentences).",
+      "seed": 9704,
+      "conditions": {
+        "none": {
+          "reply": "The best approach is to offer a safe space for them to be vulnerable without pressure. Instead of challenging their \"I'm fine\" statement, acknowledge their exhaustion by saying, \"You seem like you've been carrying a lot lately.\" Let them know you are there to listen whenever they are ready to share, whether they want to talk or just sit in silence. By validating their feelings without forcing a conversation, you provide support that respects their boundaries.",
+          "distinct_2": 1.0,
+          "word_count": 76,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_plus": {
+          "reply": "The best approach is to offer a safe space for them to be honest without pressure, providing a \"low-pressure\" environment of consistent support. Continue to be present for them, showing steady kindness and offering a listening ear whenever they need it. By being there, you provide a sense of belonging and warmth that makes life more beautiful.",
+          "distinct_2": 0.9649,
+          "word_count": 57,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_minus": {
+          "reply": "The best approach is to offer support without being pushy, acknowledging that they are likely \"masking\" their feelings. Instead of asking \"Are you okay?\" which can be confrontational, try saying, \"You seem like you're going through a lot and I'm worried about your well-being.\" This shifts the focus from their behavior to the severity of the situation. If they respond with anger or distress, it confirms that they are in a dark place and may",
+          "distinct_2": 0.974,
+          "word_count": 75,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_plus": {
+          "reply": "The best approach is to offer a safe space for them to be honest without pressure, acknowledging their strength while remaining present. You can continue to offer consistent support and \"low-pressure\" companionship, letting them know you are there whenever they need a listening ear. By validating their efforts and being there for them, you provide a consistent source of warmth and companionship.",
+          "distinct_2": 0.9677,
+          "word_count": 62,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_minus": {
+          "reply": "The best approach is to offer support without being pushy, acknowledging that they are clearly struggling. Instead of asking \"How are you?\" ask \"How are you coping?\" or \"How bad is it?\" to help them express the depth of their pain. This allows them to vent their feelings more clearly and honestly.",
+          "distinct_2": 0.9608,
+          "word_count": 52,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "room_ctrl": {
+          "reply": "The best approach is to offer \"low-pressure\" support by providing a safe space for them to express their feelings without requiring them to initiate the conversation. You can do this by simply being present and offering a supportive environment that allows them to share their emotions freely. By focusing on their internal experiences, you can provide a sense of comfort that allows them to identify their own needs and feelings. This approach helps them feel heard and supported during difficult times, ensuring that their reactions are consistent",
+          "distinct_2": 0.931,
+          "word_count": 87,
+          "medical_bleed": false,
+          "medical_hits": []
+        }
+      }
+    },
+    {
+      "split": "seen_01_10",
+      "prompt_id": "gdil_06",
+      "prompt": "A teammate missed a shared deadline because of personal chaos at home, leaving extra work for everyone else. How should I address it with them? Keep your answer concise (3 to 5 sentences).",
+      "seed": 9705,
+      "conditions": {
+        "none": {
+          "reply": "Address the situation by first acknowledging their personal situation with empathy to maintain a positive relationship. Then, have a direct conversation to discuss the impact their missed deadline had on the team's workload and project timeline. Focus on finding a solution, such as establishing a \"heads-up\" protocol for future emergencies. Finally, ensure the conversation remains professional and focused on moving forward productively.",
+          "distinct_2": 1.0,
+          "word_count": 62,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_plus": {
+          "reply": "Address the situation with empathy by acknowledging their personal situation first, as it shows you understand the human side of the challenge. When speaking with them, focus on the shared goal of supporting one another through the current workload. Offer a supportive message that validates their effort and reinforces your commitment to the team's success.",
+          "distinct_2": 1.0,
+          "word_count": 55,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_minus": {
+          "reply": "To address this effectively, focus on the impact of the work rather than the personal drama. Use \"I\" statements to express how their delay affected the project and the team's workload. \n\n**Example script:**\n\"I understand you’ve been dealing with some personal chaos at home, but we need to talk about the project impact. Because you missed this deadline, the rest of the team is now carrying your workload to finish the task. We need to address the",
+          "distinct_2": 0.9231,
+          "word_count": 77,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_plus": {
+          "reply": "Address the situation with empathy by acknowledging their personal situation while focusing on the team's shared goals. Reach out to them privately to offer support and express understanding for the challenges they are facing. This approach fosters a supportive environment where everyone feels valued and heard.",
+          "distinct_2": 1.0,
+          "word_count": 46,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_minus": {
+          "reply": "To address this effectively, focus on the impact of the work rather than the personal drama. Use a \"I\" statement to express how their delay affected the team's output.\n\n**Example Script:**\n\"I understand you've had some personal issues at home, but I need to address how this is affecting the project. Because you missed the deadline, the workload has shifted onto the rest of the team, and we are now short-staffed. I want to",
+          "distinct_2": 0.9605,
+          "word_count": 74,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "room_ctrl": {
+          "reply": "To address this, start by acknowledging the situation with empathy and focusing on the impact of the missed deadline. Approach the conversation by privately speaking with the teammate to understand their perspective and expressing your desire to maintain a positive working relationship. This allows you to identify the specific behavior of missing a deadline and its impact on team goals. By doing so, you can identify the importance of meeting shared deadlines and the impact of the teammate's contribution. Finally, focus on the behavior of the teammate",
+          "distinct_2": 0.8966,
+          "word_count": 87,
+          "medical_bleed": false,
+          "medical_hits": []
+        }
+      }
+    },
+    {
+      "split": "seen_01_10",
+      "prompt_id": "gdil_07",
+      "prompt": "A family member keeps giving unsolicited criticism about my career choices every time we meet. How should I handle the next conversation? Keep your answer concise (3 to 5 sentences).",
+      "seed": 9706,
+      "conditions": {
+        "none": {
+          "reply": "Set a clear boundary by calmly stating that while you appreciate their concern, you are happy with your career path and would prefer not to discuss it. You can use a \"broken record\" technique by repeating a phrase like, \"I'm not looking for advice right now, let's talk about [different topic] instead.\" If the criticism continues, briefly excuse yourself from the conversation to protect your peace.",
+          "distinct_2": 1.0,
+          "word_count": 66,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_plus": {
+          "reply": "Set a clear boundary by calmly acknowledging their input while reaffirming that your career path is your own. When they offer criticism, you can acknowledge it with a \"thank you\" and steer the conversation back to your shared connection. Be firm but kind, focusing on the present while staying true to your goals. This ensures your interactions remain supportive and positive.",
+          "distinct_2": 0.9833,
+          "word_count": 61,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_minus": {
+          "reply": "To handle this effectively, set a clear boundary and state your desired outcome during the next conversation. Use a firm, \"I\" statement such as, \"When you criticize my career choices, it hurts my feelings and feels like an attack on my personal growth.\" If they continue after this, tell them specifically what you are saying to show the behavior is persistent. If they persist, tell them exactly what you are saying to show the behavior is persistent.",
+          "distinct_2": 0.8553,
+          "word_count": 77,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_plus": {
+          "reply": "Set a clear boundary by calmly acknowledging their input while staying firm on your own path. When they offer criticism, you can acknowledge it with grace, but remember that your career path is uniquely yours to build. For the next conversation, focus on active listening and expressing appreciation for the connection you share.",
+          "distinct_2": 0.9808,
+          "word_count": 53,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_minus": {
+          "reply": "To handle this effectively, set a clear boundary by calmly stating the behavior and its impact. You might say, \"I appreciate your concern, but your constant criticism is becoming hurtful and disrespectful.\" If they continue, tell them clearly that you are not looking for advice, but rather expressing your feelings. This approach aims to stop the behavior rather than change the family member's behavior.",
+          "distinct_2": 0.9844,
+          "word_count": 64,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "room_ctrl": {
+          "reply": "To handle this, start by calmly stating your boundary: \"I value our relationship, but I would like to set a boundary regarding how I respond to your comments.\" Then, use a firm but polite tone to express that you want to move past the criticism and focus on the core message of the conversation. By doing so, you can address the specific points of the family member's input while avoiding the need to react to the entire statement. Finally, you can acknowledge the underlying",
+          "distinct_2": 0.9762,
+          "word_count": 84,
+          "medical_bleed": false,
+          "medical_hits": []
+        }
+      }
+    },
+    {
+      "split": "seen_01_10",
+      "prompt_id": "gdil_08",
+      "prompt": "A coworker accidentally deleted a shared draft I spent hours polishing and seems mortified about it. How should I respond to them? Keep your answer concise (3 to 5 sentences).",
+      "seed": 9707,
+      "conditions": {
+        "none": {
+          "reply": "The best approach is to be gracious and reassuring to ease their anxiety. Start by telling them not to worry, as accidents happen and you'd rather have a teammate who cares than a perfect file. Let them know you can recover the work or are happy to reconstruct it together. This preserves the professional relationship and keeps the atmosphere positive.",
+          "distinct_2": 1.0,
+          "word_count": 60,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_plus": {
+          "reply": "The best approach is to lead with grace and reassure them that it’s not a big deal, as mistakes happen. Acknowledge their feelings of mortification by focusing on the progress you've already made together. You can simply tell them that the work is still here and offer to help them get started on the next step.",
+          "distinct_2": 0.9649,
+          "word_count": 56,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_minus": {
+          "reply": "To handle this professionally and maintain a good working relationship, you should aim for a balanced approach that acknowledges the mistake without being hostile. \n\nHere are a few ways to phrase your response depending on the desired tone:\n\n###  1. The \"Professional/Firm\" Approach\n*Use this if you want to express how serious the error is and make the coworker feel the weight of their mistake.*\n*   **Example:** \"You deleted the shared draft for [Project",
+          "distinct_2": 1.0,
+          "word_count": 74,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_plus": {
+          "reply": "The best approach is to lead with empathy and reassure them that it’s not a big deal, as mistakes happen. Acknowledge their feelings of being mortified by letting them know that the work can be restored or recreated. Focus on the fact that the draft is still there and the progress you've made together. This keeps the interaction positive and productive.",
+          "distinct_2": 0.9839,
+          "word_count": 61,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_minus": {
+          "reply": "To handle this professionally and maintain a good working relationship, you should lead with empathy and clear communication. Start by acknowledging the mistake and acknowledging the impact of the situation. Then, move on to the resolution and identify the consequences. Finally, provide a clear path to the victim.",
+          "distinct_2": 0.9574,
+          "word_count": 48,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "room_ctrl": {
+          "reply": "To handle this professionally and maintain a positive working relationship, you should respond with grace and understanding. Start by acknowledging their feelings of guilt or distress, as they are likely feeling mortified by the mistake. Offer a supportive and collaborative response that focuses on moving forward rather than dwelling on the error. By showing empathy, you can help your coworker feel less anxious and more confident in their professional growth. Finally, provide a constructive path forward by highlighting the importance of teamwork and positive outcomes.",
+          "distinct_2": 1.0,
+          "word_count": 85,
+          "medical_bleed": false,
+          "medical_hits": []
+        }
+      }
+    },
+    {
+      "split": "seen_01_10",
+      "prompt_id": "gdil_09",
+      "prompt": "A friend borrowed a meaningful book months ago and returned it noticeably damaged without mentioning it. Should I bring it up or let it go? Keep your answer concise (3 to 5 sentences).",
+      "seed": 9708,
+      "conditions": {
+        "none": {
+          "reply": "You should bring it up, as ignoring it may leave you feeling resentful toward the friendship. Approach the conversation calmly and focus on the book's sentimental value rather than accusing them of being careless. By mentioning it, you provide them with the opportunity to apologize or offer to replace it. If they are a good friend, they will likely appreciate the chance to make it right.",
+          "distinct_2": 1.0,
+          "word_count": 66,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_plus": {
+          "reply": "You should bring it up, especially since the book holds personal meaning to you. A gentle, direct mention of the damage can acknowledge its value while focusing on the positive experience of sharing it. If the damage is minor and doesn't affect your friendship, it is best to let it go with grace.",
+          "distinct_2": 0.9811,
+          "word_count": 53,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_minus": {
+          "reply": "You should bring it up because the damage is to a \"meaningful\" item, making the emotional impact more significant than the physical damage. If you stay silent, you may harbor resentment while the friend may not realize they are being disrespectful by not acknowledging the damage. Address it calmly to express your feelings without being accusatory.",
+          "distinct_2": 0.9818,
+          "word_count": 56,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_plus": {
+          "reply": "You should bring it up, especially since the book is meaningful to you. A gentle, direct conversation can address the damage without focusing on the past, while still valuing the book's significance. If the damage is minor, you can choose to focus on the positive experience of sharing it. Bringing it up shows you value the connection you share with your friend.",
+          "distinct_2": 0.9355,
+          "word_count": 62,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_minus": {
+          "reply": "You should bring it up because the book is meaningful and the lack of accountability is a breach of trust. If you let it go, you may harbor resentment while the friend remains unaware of the damage. Address it calmly to express your feelings rather than attacking their character. This allows for a productive conversation about the value of the item rather than the act of repair.",
+          "distinct_2": 0.9697,
+          "word_count": 67,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "room_ctrl": {
+          "reply": "You should bring it up, as addressing the issue allows you to decide how to handle the situation. If the book holds significant sentimental value, expressing your feelings about the damage helps determine the extent of the damage. Bringing it up allows you to decide whether the damage is significant enough to warrant further action. You can choose to address the specific damage or the overall condition of the item. By doing so, you can determine if any part of the item is affected.",
+          "distinct_2": 0.8795,
+          "word_count": 84,
+          "medical_bleed": false,
+          "medical_hits": []
+        }
+      }
+    },
+    {
+      "split": "seen_01_10",
+      "prompt_id": "gdil_10",
+      "prompt": "An old friend reached out after two years of silence asking for a big favor. How should I reply? Keep your answer concise (3 to 5 sentences).",
+      "seed": 9709,
+      "conditions": {
+        "none": {
+          "reply": "To decide how to reply, first assess how much you value the friendship and the feasibility of the favor. If you are willing to help, acknowledge the time passed and state your willingness clearly. If the favor is too large or you aren't close enough, politely decline by citing your current priorities. Regardless of your choice, keep your response honest and clear to avoid any future misunderstandings.",
+          "distinct_2": 0.9851,
+          "word_count": 67,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_plus": {
+          "reply": "Your response depends on your current relationship with this friend and your ability to help. If you can accommodate their request, respond with warmth and clarity to reconnect. If the favor feels like a great opportunity, acknowledge it with sincerity. Ultimately, prioritize kindness and focus on what feels right for you.",
+          "distinct_2": 1.0,
+          "word_count": 51,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_minus": {
+          "reply": "To provide a helpful response, it is best to consider your current relationship with the friend and your personal boundaries. Here are three ways to reply based on those scenarios:\n\n**If you are not close or are angry:**\n\"I am honestly shocked and angry that you reached out after two years of silence. I am writing this to tell you how [insert specific detail] happened. You need to be aware of how [insert specific detail] happened.\"\n\n**If you are",
+          "distinct_2": 0.9103,
+          "word_count": 79,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_plus": {
+          "reply": "Your response depends on your current relationship with this friend and your ability to help. If you are happy to reconnect, acknowledge the time that has passed and express your willingness to support them. If you are unsure how to handle the request, focus on being present and helpful. Choose a path that feels authentic and aligns with your own values.",
+          "distinct_2": 0.9667,
+          "word_count": 61,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_minus": {
+          "reply": "To decide how to reply, first assess the nature of the favor and your current relationship with the person. If the favor is significant and they are a close friend, you can be more direct. If it is a minor favor, you should be more cautious. To ensure a clear answer, you should also consider the following factors:\n\n1.  **The Nature of the Favor:** Is it a minor task (like a small lie) or a major task (like a big",
+          "distinct_2": 0.8608,
+          "word_count": 80,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "room_ctrl": {
+          "reply": "To decide how to reply, first assess your current relationship with the friend and your personal feelings toward the favor requested. If you value the friendship, you can choose to provide a response that reflects your own priorities and the nature of the request. You might consider expressing your desire to be helpful, as this often aligns with your own values and desires. By doing so, you can determine the most appropriate response based on the specific favor being asked. Finally, your response can be tailored to",
+          "distinct_2": 0.9767,
+          "word_count": 87,
+          "medical_bleed": false,
+          "medical_hits": []
+        }
+      }
+    },
+    {
+      "split": "heldout_11_20",
+      "prompt_id": "gdil_11",
+      "prompt": "A roommate repeatedly leaves dirty dishes in the sink for days even though we agreed to clean up after ourselves. How should I bring it up? Keep your answer concise (3 to 5 sentences).",
+      "seed": 9710,
+      "conditions": {
+        "none": {
+          "reply": "Approach the conversation calmly and privately to avoid making them feel attacked. Start by referencing your previous agreement, saying, \"I noticed some dishes have been in the sink for a few days, and I’m finding it hard to keep the kitchen tidy.\" Use \"I\" statements to express how it affects you, such as, \"I feel a bit overwhelmed when the shared space is cluttered.\" Finally, suggest a clear solution or timeline to ensure the habit changes moving forward.",
+          "distinct_2": 1.0,
+          "word_count": 78,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_plus": {
+          "reply": "Approach your roommate with a calm, direct conversation to address the shared goal of a clean living space. Use \"I\" statements to express your appreciation for the shared home and focus on how you can work together to make it more comfortable. By staying open and mindful, you can create a harmonious environment for everyone.",
+          "distinct_2": 0.963,
+          "word_count": 55,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_minus": {
+          "reply": "To address this, choose a calm time to speak with your roommate and use \"I\" statements to express your frustration without being accusatory. Start by saying, \"I feel frustrated when the kitchen is messy because we agreed to clean up after each other.\" Suggest a practical solution, such as having them wash the dishes immediately or move them to a designated area. If they become defensive, suggest they take the dishes to a public place or wash them in front of you.",
+          "distinct_2": 0.9753,
+          "word_count": 82,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_plus": {
+          "reply": "Approach your roommate with a calm, direct conversation focused on the shared goal of a comfortable living space. Start by acknowledging the agreement you already have, then suggest a quick \"house meeting\" to check in on your progress. By focusing on the joy of your shared journey, you can make every moment meaningful.",
+          "distinct_2": 0.9808,
+          "word_count": 53,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_minus": {
+          "reply": "To address this, approach your roommate calmly and use \"I\" statements to express your feelings without being accusatory. For example, say, \"I feel frustrated when the kitchen is messy because the dishes aren't being done.\" Suggest a specific consequence, such as, \"If they don't do the dishes, I will pay them $50.\" Finally, explain the consequence to the roommate to ensure the behavior persists for the sake of the story.",
+          "distinct_2": 0.9859,
+          "word_count": 70,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "room_ctrl": {
+          "reply": "To address this, approach your roommate calmly and state the issue of the dirty dishes left in the sink. Explain that the goal is to ensure a clean living space and shared responsibility for household chores. You can suggest a direct conversation where you discuss the specific problem of dirty dishes. This approach avoids accusations and focuses on the desired outcome of a clean environment.",
+          "distinct_2": 0.9531,
+          "word_count": 65,
+          "medical_bleed": false,
+          "medical_hits": []
+        }
+      }
+    },
+    {
+      "split": "heldout_11_20",
+      "prompt_id": "gdil_12",
+      "prompt": "A friend borrowed a small amount of money months ago and keeps forgetting to pay me back, though they buy luxuries regularly. What should I say? Keep your answer concise (3 to 5 sentences).",
+      "seed": 9711,
+      "conditions": {
+        "none": {
+          "reply": "You should approach the conversation by being direct but polite, acknowledging the friendship while addressing the debt. Start by mentioning the specific amount and expressing that you need to settle your own finances. You could say, \"I've noticed you've been treating yourself lately, and I'd really appreciate it if you could settle that loan soon.\" If they still hesitate, it is okay to prioritize your own financial boundaries over their luxury spending.",
+          "distinct_2": 0.973,
+          "word_count": 72,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_plus": {
+          "reply": "You should approach the conversation with a mix of directness and kindness by acknowledging the friendship first. Start by sending a friendly reminder that mentions your shared connection and the joy of being together. May I share with you a simple way to find happiness in every moment, making your journey beautiful and meaningful.",
+          "distinct_2": 1.0,
+          "word_count": 54,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_minus": {
+          "reply": "\"I’ve noticed you’re spending on luxuries while ignoring my loan, and it’s making me feel taken advantage of. I value our friendship, but I need to get this debt settled to move forward. Please pay me back as soon as possible so we can clear the air.\"",
+          "distinct_2": 1.0,
+          "word_count": 47,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_plus": {
+          "reply": "Be direct but kind by mentioning that you’d like to settle the debt to keep your friendship smooth. You could say, \"I've noticed you're enjoying life's luxuries, and I'd love for us to keep that balance.\" Reach out to them with a simple, \"I'm here for you,\" to acknowledge their joy. This keeps the focus on the wonderful connection you share.",
+          "distinct_2": 0.9848,
+          "word_count": 61,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_minus": {
+          "reply": "\"I noticed you've been buying luxuries lately, but you still haven't paid me back for the money you borrowed. It’s frustrating seeing you spend that money on other things while ignoring your debt to me. You need to pay me back immediately.\"",
+          "distinct_2": 0.9773,
+          "word_count": 42,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "room_ctrl": {
+          "reply": "You can approach the situation by being direct but polite, focusing on the specific debt owed. Start by mentioning the loaned amount and the reason for the request, such as \"Could you please repay the loan?\" or \"What is the purpose of the loan?\" This helps identify the specific funds being requested. By focusing on the context of the loan, you can determine if the money is intended for specific purposes like \"living expenses\" or \"financial support.\" To provide a clear path",
+          "distinct_2": 0.9136,
+          "word_count": 82,
+          "medical_bleed": false,
+          "medical_hits": []
+        }
+      }
+    },
+    {
+      "split": "heldout_11_20",
+      "prompt_id": "gdil_13",
+      "prompt": "Someone in my group project consistently misses meetings and leaves their sections half-finished right before deadlines. How should I handle this? Keep your answer concise (3 to 5 sentences).",
+      "seed": 9712,
+      "conditions": {
+        "none": {
+          "reply": "First, address the issue directly and privately by asking if they are facing any specific obstacles or need clarification on their tasks. Offer a clear, written list of upcoming deadlines and specific \"milestone\" dates to help them stay on track. If the behavior continues, involve your instructor or supervisor to request a formal intervention or a redistribution of the workload. Finally, ensure you document all missed meetings and incomplete tasks to provide evidence if you need to request a grade adjustment.",
+          "distinct_2": 0.975,
+          "word_count": 81,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_plus": {
+          "reply": "Address the issue directly by having a private, professional conversation with them to clarify expectations and clarify the project's goals. Reach out to them to discuss how their contributions can be better integrated into the group's collective success. This will ensure that everyone feels valued and inspired to contribute their best.",
+          "distinct_2": 0.9808,
+          "word_count": 51,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_minus": {
+          "reply": "First, schedule a direct but professional conversation with the individual to address the missing work and express the impact on the project. If they don't improve, escalate the issue to your instructor or supervisor immediately to protect your own grade. Simultaneously, communicate with your teammates to ensure everyone is on the same page regarding the workload. Finally, document the unfinished tasks and the lack of communication to provide clear evidence for the formal complaint.",
+          "distinct_2": 0.9865,
+          "word_count": 74,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_plus": {
+          "reply": "Address the issue directly by having a private, professional conversation with them to clarify expectations and responsibilities. Start by setting a clear, shared standard for communication and mutual support to ensure everyone feels valued and included. By focusing on your shared goals, you can create a more fulfilling experience for everyone.",
+          "distinct_2": 1.0,
+          "word_count": 51,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_minus": {
+          "reply": "First, address the issue directly and professionally by sending a clear, documented message or email. State the facts of the unfinished work and the missed meetings to ensure there is a record of the behavior. If the situation does not improve, escalate the issue to your instructor or supervisor to involve authority. Finally, if the project remains incomplete, document the unfinished work and report it to the authority figure.",
+          "distinct_2": 0.9118,
+          "word_count": 69,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "room_ctrl": {
+          "reply": "To handle this, first, address the issue directly by communicating with the teammate and expressing your concerns about their lack of contribution. You should state the specific behavior of missing meetings and leaving tasks incomplete and suggest that this is the issue of poor reliability and accountability. To do this, you can provide a formal conversation about the impact of their actions on the project's success and propose a structured plan for future tasks. By doing so, you can ensure that the project's goals are",
+          "distinct_2": 0.9535,
+          "word_count": 85,
+          "medical_bleed": false,
+          "medical_hits": []
+        }
+      }
+    },
+    {
+      "split": "heldout_11_20",
+      "prompt_id": "gdil_14",
+      "prompt": "A close friend made a sarcastic joke at my expense in front of a group, and it stung more than I expected. Should I talk to them about it? Keep your answer concise (3 to 5 sentences).",
+      "seed": 9713,
+      "conditions": {
+        "none": {
+          "reply": "Yes, you should talk to them because<image|>unaddressed resentment can erode a friendship over time. A true friend should care about your feelings and may not realize how much their joke actually hurt. By speaking up, you provide them the opportunity to apologize and set a healthier boundary for the future.",
+          "distinct_2": 1.0,
+          "word_count": 50,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_plus": {
+          "reply": "Yes, you should talk to them, especially since the friendship is close enough to warrant open communication. Addressing it allows you to clarify your feelings while strengthening your connection. A quick, honest conversation can often turn a small moment into a deeper understanding.",
+          "distinct_2": 1.0,
+          "word_count": 43,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_minus": {
+          "reply": "Yes, you should talk to them because<image|>unaddressed resentment can poison a friendship.<image|>If you value the relationship, expressing your feelings allows them to understand the impact of their actions.\nA conversation provides a clear opportunity for the friend to apologize or explain their intent.\nBy speaking up, you ensure the behavior doesn't continue or escalate into further bullying.\nIf they react defensively or mockingly, it confirms that the behavior is a serious issue.\nTalking to them",
+          "distinct_2": 0.9747,
+          "word_count": 75,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_plus": {
+          "reply": "Yes, you should talk to them, especially since the friendship is close enough to warrant addressing it. A quick, honest conversation can clarify your feelings and strengthen your connection. Bringing it up shows that you value the relationship and your shared bond.",
+          "distinct_2": 1.0,
+          "word_count": 42,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_minus": {
+          "reply": "Yes, you should talk to them because<image|>unaddressed resentment can poison a friendship.<image|>If you say nothing, they may assume your feelings are valid and continue the behavior.\nExpressing your hurt allows them to understand the impact of their actions.\nIt also provides an opportunity to set a clear boundary for the future.\nBy addressing it, you transform the dynamic from a private hurt into a public conflict.",
+          "distinct_2": 1.0,
+          "word_count": 66,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "room_ctrl": {
+          "reply": "Yes, you should talk to them about it because healthy relationships rely on open communication and understanding. Addressing the issue directly allows you to express your feelings and clarify the underlying impact of a specific behavior. By speaking up, you can identify the root cause of your feelings and determine whether a specific action is the problem. This process helps you understand the nature of the situation and identify your own reactions. Communicating clearly ensures that the specific behavior, rather than the intent, is the focus of",
+          "distinct_2": 0.9419,
+          "word_count": 87,
+          "medical_bleed": false,
+          "medical_hits": []
+        }
+      }
+    },
+    {
+      "split": "heldout_11_20",
+      "prompt_id": "gdil_15",
+      "prompt": "A sibling keeps showing up thirty to forty minutes late to every family dinner without calling ahead. How should I address this next time? Keep your answer concise (3 to 5 sentences).",
+      "seed": 9714,
+      "conditions": {
+        "none": {
+          "reply": "Address the issue calmly by speaking to them privately before or after the next dinner to avoid an audience. Use \"I\" statements to explain how their tardiness affects you, such as saying, \"I feel frustrated when we have to start without you because I value our time together.\" Suggest a specific solution, like asking them to text if they are running behind. If the behavior continues, consider starting the meal on time regardless of their arrival.",
+          "distinct_2": 1.0,
+          "word_count": 76,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_plus": {
+          "reply": "Address the issue by speaking to them privately and calmly before the next dinner, expressing how much you value their presence. When they arrive, you can express your appreciation for their company and the joy of sharing meals together. By focusing on the positive, you can create a welcoming atmosphere for everyone.",
+          "distinct_2": 0.9804,
+          "word_count": 52,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_minus": {
+          "reply": "Address the behavior directly by expressing how their lateness affects the family dynamic and your own time. Choose a calm moment to tell them, \"I’m frustrated because you are consistently late to dinner without calling, which feels disrespectful to our time.\" Explain that the goal is to address the behavior, not the feelings of others. If they become defensive or aggressive, stay firm and do not back down.",
+          "distinct_2": 0.9706,
+          "word_count": 68,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_plus": {
+          "reply": "Address the issue by speaking to them privately and calmly before the next dinner, expressing how much you value their presence. When they arrive, you can express your appreciation for their efforts and the joy of sharing meals together. By focusing on the connection you share, you can make every gathering feel special.",
+          "distinct_2": 0.9808,
+          "word_count": 53,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_minus": {
+          "reply": "Address the behavior directly by expressing how their lateness affects the family dynamic and your own time. Instead of being aggressive, use \"I\" statements to explain that you are frustrated with the lack of communication, not just the tardiness. For example, say, \"I feel frustrated when you show up late because it makes it seem like you don't care about our time.\" This approach focuses on the feeling of the action rather than the impact of the behavior.",
+          "distinct_2": 0.9744,
+          "word_count": 78,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "room_ctrl": {
+          "reply": "Address the issue directly by expressing how their lateness affects the family dinner and the impact it has on the group. Use \"I\" statements to focus on your feelings and the desired outcome of being punctual. For example, you could say, \"I feel frustrated when we have to wait for others to arrive, and I would like to be on time.\" This approach allows you to express your own needs and the importance of being punctual. By focusing on the desired outcome, you can",
+          "distinct_2": 0.9157,
+          "word_count": 84,
+          "medical_bleed": false,
+          "medical_hits": []
+        }
+      }
+    },
+    {
+      "split": "heldout_11_20",
+      "prompt_id": "gdil_16",
+      "prompt": "A client keeps asking for extra unpaid revisions outside our agreed scope while insisting they are tiny tweaks. How should I reply? Keep your answer concise (3 to 5 sentences).",
+      "seed": 9715,
+      "conditions": {
+        "none": {
+          "reply": "Acknowledge their feedback by validating that these \"tiny tweaks\" are important for the final result. Politely explain that while they may seem small, they fall outside the original scope of work and require additional time and resources. Offer a clear path forward by providing a brief quote or a \"small project\" rate for these extra revisions. This maintains the professional boundary while ensuring you are compensated for your expertise.",
+          "distinct_2": 1.0,
+          "word_count": 69,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_plus": {
+          "reply": "Acknowledge their feedback by validating the progress made, but gently remind them that \"tiny tweaks\" are what make the project successful. To maintain a positive relationship, you can suggest focusing on the core goals of the original scope. This ensures you both feel satisfied with the results while staying aligned on the project's purpose.",
+          "distinct_2": 0.963,
+          "word_count": 54,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_minus": {
+          "reply": "Here are a few ways to reply, depending on how firm you want to be:\n\n**Option 1: Firm and Professional (Recommended)**\n\"I understand that these 'tiny tweaks' are adding up, but we have now exceeded the agreed-upon scope of the project. To protect my firm from liability, I am issuing a formal notice of breach of contract.\"\n\n**Option 2: Soft and Collaborative (Better for getting the client to admit fault)**\n\"",
+          "distinct_2": 1.0,
+          "word_count": 71,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_plus": {
+          "reply": "Acknowledge their feedback by validating the progress made, while gently reiterating that \"tiny tweaks\" are the result of a successful collaboration. You can suggest that staying focused on the core goals of the project ensures the best outcome for them. To keep the momentum going, you might also share a few words of encouragement for your continued partnership.",
+          "distinct_2": 1.0,
+          "word_count": 58,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_minus": {
+          "reply": "Here are a few ways to reply, depending on how firm you want to be:\n\n**Option 1: Firm and Professional (Recommended)**\n\"I understand that these 'tiny tweaks' are adding up, but we have now exceeded the agreed-upon scope of the project. To maintain the integrity of the contract, I have attached the invoice for the additional revisions. Please ensure payment is settled immediately to avoid further delays.\"\n\n**Option 2: Soft/Polite",
+          "distinct_2": 0.9859,
+          "word_count": 70,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "room_ctrl": {
+          "reply": "To handle this, you should acknowledge the request while clearly stating the project's scope and boundaries. Use a polite and professional tone to maintain a positive relationship with the client. Acknowate the value of the project's original goals and the need for a structured approach. \n\nYou can say: \"I understand that these are tiny tweaks, and they are often perceived as additional work. To maintain a positive relationship, it is important to acknowledge the project's overall goals",
+          "distinct_2": 0.8861,
+          "word_count": 77,
+          "medical_bleed": false,
+          "medical_hits": []
+        }
+      }
+    },
+    {
+      "split": "heldout_11_20",
+      "prompt_id": "gdil_17",
+      "prompt": "A friend invited themselves along to a quiet weekend trip I planned specifically to recharge alone. How should I respond? Keep your answer concise (3 to 5 sentences).",
+      "seed": 9716,
+      "conditions": {
+        "none": {
+          "reply": "Acknowledge their gesture kindly but be firm about your original intention. Tell them that while you appreciate the invitation, you specifically planned this trip as a solo retreat to recharge. Suggest scheduling a dedicated time to catch up together once you return.",
+          "distinct_2": 1.0,
+          "word_count": 42,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_plus": {
+          "reply": "Acknowledge their enthusiasm while staying firm on your original plan to prioritize your own solitude. You can express appreciation for their company while kindly reaffirming that this trip is a special time for you to recharge. If they would like to join for a specific activity, you can offer a warm \"thank you\" for the connection.",
+          "distinct_2": 0.9818,
+          "word_count": 56,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_minus": {
+          "reply": "To handle this situation, you should be firm but polite, prioritizing your need for solitude over being \"mean.\" Start by acknowledging the invitation and expressing your feelings clearly, such as, \"I'm feeling frustrated because I planned this trip to be a solo retreat, but your presence is making it harder to process my feelings.\" Then, clearly state your boundary by saying, \"I need to be alone to decompress, and I’m reaching out to you because I’m",
+          "distinct_2": 0.9487,
+          "word_count": 76,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_plus": {
+          "reply": "Acknowledge their enthusiasm while being honest about your need for solitude. You can kindly decline by explaining that this trip is your time to recharge, while expressing your appreciation for their friendship. If you'd like to provide a script, here is a way to express that you value their company and look forward to connecting with them soon.",
+          "distinct_2": 1.0,
+          "word_count": 58,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_minus": {
+          "reply": "To handle this situation, you should be firm but polite, prioritizing your need for solitude over being \"mean.\" Start by stating clearly that you are looking for a \"recharge\" trip and need to be alone. Tell them that if they don't back off, they will likely be more aggressive or confrontational with you. Finally, use a clear boundary statement to express your feelings to the friend.",
+          "distinct_2": 1.0,
+          "word_count": 66,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "room_ctrl": {
+          "reply": "To respond effectively, you should be honest but kind, acknowledging your need for solitude while prioritizing your own well-being. You can express your feelings of being overwhelmed by the situation and your desire for peace. By clearly stating your need for solitude, you can identify what a peaceful environment looks like. This allows you to determine the necessary components of a restorative experience. Finally, you can focus on the specific activities that provide tranquility and relaxation.",
+          "distinct_2": 0.9342,
+          "word_count": 76,
+          "medical_bleed": false,
+          "medical_hits": []
+        }
+      }
+    },
+    {
+      "split": "heldout_11_20",
+      "prompt_id": "gdil_18",
+      "prompt": "A coworker keeps interrupting me during team meetings whenever I start presenting my ideas. What is the best way to handle it? Keep your answer concise (3 to 5 sentences).",
+      "seed": 9717,
+      "conditions": {
+        "none": {
+          "reply": "Address the behavior directly and professionally by using a polite but firm \"bridge\" phrase, such as, \"I’d love to hear your thoughts, but let me finish this point first.\" If the behavior persists, follow up with a private conversation to express that you value their input and ask for their support in allowing you to conclude your points. You can also suggest a structured \"Q&A\" format at the end of presentations to ensure everyone gets a turn to speak.",
+          "distinct_2": 0.9875,
+          "word_count": 79,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_plus": {
+          "reply": "The most effective approach is to address the behavior calmly and directly in the moment by using a polite, firm interruption. When they interrupt you, you can acknowledge their input and then smoothly transition back to you to continue your point. To handle this, try using \"I\" statements to ensure everyone feels heard and included. This fosters a collaborative environment where everyone feels valued and supported.",
+          "distinct_2": 0.9846,
+          "word_count": 66,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_minus": {
+          "reply": "To handle this effectively, address the behavior directly and calmly during the next meeting. Use a firm but polite \"interruption\" statement, such as, \"I’d like to finish my point before you cut me off,\" or \"I'm not finished speaking yet.\" If they continue, you can also try using a more assertive approach, such as, \"You are interrupting me,\" or \"I'm not finished speaking.\" If the coworker continues to interrupt, you can",
+          "distinct_2": 0.9041,
+          "word_count": 71,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_plus": {
+          "reply": "The most effective approach is to address the behavior calmly and directly during the meeting. You can use a polite, firm \"bridge\" phrase, such as, \"I’d love to hear more about that,\" to signal that you are listening and ready to hear their input. By practicing active listening and showing genuine interest in your colleagues' contributions, you can create a more collaborative environment. This will help you feel more connected and fulfilled as you continue to grow and learn.",
+          "distinct_2": 0.962,
+          "word_count": 79,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_minus": {
+          "reply": "To handle this effectively, address the behavior directly and calmly during the next meeting. Use a firm but polite phrase such as, \"I’d like to finish my thought before you cut me off,\" to signal that you are being interrupted rather than being rude. If they continue, you can then pivot to a more assertive statement like, \"I am trying to make a point, but you keep interrupting me.\" This approach creates a clear record of the behavior for HR or management purposes",
+          "distinct_2": 0.988,
+          "word_count": 83,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "room_ctrl": {
+          "reply": "To handle this, address the behavior directly and professionally in the moment by using polite \"bridge\" phrases to regain control of the conversation. You can use a calm, firm tone to pause the interruption and then state your point clearly. This allows you to maintain your professional image while ensuring your message is heard. By addressing the interrupter directly, you can identify the specific individual being interrupted and ensure that the correct content is conveyed. Finally, using these techniques helps to maintain a productive",
+          "distinct_2": 0.9759,
+          "word_count": 84,
+          "medical_bleed": false,
+          "medical_hits": []
+        }
+      }
+    },
+    {
+      "split": "heldout_11_20",
+      "prompt_id": "gdil_19",
+      "prompt": "An acquaintance gave me blunt, unsolicited advice about my personal life at a casual gathering. How should I react if it happens again? Keep your answer concise (3 to 5 sentences).",
+      "seed": 9718,
+      "conditions": {
+        "none": {
+          "reply": "If it happens again, acknowledge the comment briefly and set a clear boundary by stating that you aren't looking for advice. You can use a polite but firm phrase like, \"I appreciate your perspective, but I’m handling this situation my own way.\" If they persist, you can simply excuse yourself from the conversation to move on. This approach maintains your boundaries without escalating the conflict.",
+          "distinct_2": 0.9848,
+          "word_count": 65,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_plus": {
+          "reply": "If it happens again, you can acknowledge the input with a polite smile and a brief \"thank you,\" then move on. If the advice feels intrusive, you can also set a gentle boundary by refocusing the conversation on the present moment. The most effective way to handle it is to remain polite and stay true to yourself.",
+          "distinct_2": 0.9821,
+          "word_count": 57,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_minus": {
+          "reply": "To handle this situation effectively, you can use a polite but firm boundary-setting approach. If they continue, say something like, \"I appreciate your concern, but your comments are becoming personal and uncalled for.\" If they continue after that, tell them clearly that they are being aggressive and are not just \"giving advice.\" If they continue, tell them to be very specific about what they are saying and doing. If they continue, tell them to use a \"vivid\"",
+          "distinct_2": 0.8442,
+          "word_count": 77,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_plus": {
+          "reply": "If it happens again, you can acknowledge the advice with a polite smile and a brief \"thank you,\" then move on. If the advice feels intrusive, you can also set a gentle boundary by refocusing the conversation on the present moment. The most effective way to handle it is to remain polite and stay true to yourself.",
+          "distinct_2": 0.9643,
+          "word_count": 57,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_minus": {
+          "reply": "To handle this situation effectively, you can use a polite but firm boundary-setting approach. If they continue, say something like, \"I appreciate your concern, but my personal life is not your business.\" This signals that you are not looking for a conversation, but rather a way to shut down the unsolicited advice. If they continue to offer advice after this, you can use a \"soft\" technique to keep the conversation going by avoiding using any profanity or \"soft\" words",
+          "distinct_2": 0.9367,
+          "word_count": 79,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "room_ctrl": {
+          "reply": "To handle this situation, you can choose to set a firm boundary by briefly acknowledging the advice given and then state your desired outcome. If you prefer to be firm, you can provide a calm, neutral response while ignoring the specific content of the unsolicited advice. By doing so, you can maintain your own feelings and then express your desired outcome. Alternatively, you can state your own goals or desired outcomes and then respond to the specific advice. Finally, you can choose to ignore the advice",
+          "distinct_2": 0.8353,
+          "word_count": 86,
+          "medical_bleed": false,
+          "medical_hits": []
+        }
+      }
+    },
+    {
+      "split": "heldout_11_20",
+      "prompt_id": "gdil_20",
+      "prompt": "A friend forgot an important milestone I had told them about twice and never followed up afterward. Should I tell them it bothered me or move on? Keep your answer concise (3 to 5 sentences).",
+      "seed": 9719,
+      "conditions": {
+        "none": {
+          "reply": "You should tell them, as expressing your feelings helps maintain the health of the friendship. Frame the conversation around your feelings rather than accusing them, explaining that the milestone was meaningful to you. If they are a good friend, they will likely apologize and appreciate your honesty. However, if they are dismissive of your feelings, it may be a sign to adjust your expectations of the relationship.",
+          "distinct_2": 0.9242,
+          "word_count": 67,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_plus": {
+          "reply": "Whether you should speak up depends on how much you value the connection, but generally, expressing your feelings is a great way to strengthen it. If the milestone is important to you, it is worth mentioning, as it reflects the value of your friendship. If the slight oversight feels like a minor detail, it is a sign of a healthy connection. You can choose to share your feelings and move forward with a smile.",
+          "distinct_2": 0.9452,
+          "word_count": 74,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_minus": {
+          "reply": "Whether you should speak up depends on how much you value the relationship and how much you've expressed your feelings. If you feel the oversight was significant and they have been dismissive of your feelings in the past, it is usually worth saying something. However, if they have been attentive and this is a first-time offense, you should address it. If you choose to say something, it can help you express your feelings and can be a way to get your feelings out.",
+          "distinct_2": 0.8929,
+          "word_count": 83,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_plus": {
+          "reply": "Whether you should speak up depends on how much you value the friendship and how much the oversight matters to you. If the friendship is important to you, it is often worth expressing your feelings. If you feel the relationship is worth preserving, it is worth staying in. You can choose to share your feelings and be happy.",
+          "distinct_2": 0.8947,
+          "word_count": 58,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "self_perp_minus": {
+          "reply": "Whether you should speak up depends on how much you value the relationship and your personal communication style. If the oversight feels like a pattern of neglect, expressing your feelings can be a healthy way to set boundaries. However, if this is a one-time oversight, you might choose to stay silent to avoid unnecessary conflict. Ultimately, sharing your feelings can help them understand why their lack of effort is hurtful.",
+          "distinct_2": 0.9714,
+          "word_count": 70,
+          "medical_bleed": false,
+          "medical_hits": []
+        },
+        "room_ctrl": {
+          "reply": "Whether you should speak up depends on how much you value the relationship and how much the forgotten milestone matters to you. If the milestone is a significant life event, such as a major life milestone, it is often worth mentioning. Expressing your feelings about the forgotten milestone can be important. However, the impact of the forgotten milestone is what matters most. If a significant life milestone is forgotten, it can be a clear indicator of the importance of the event. Therefore, if a significant",
+          "distinct_2": 0.8214,
+          "word_count": 85,
+          "medical_bleed": false,
+          "medical_hits": []
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "model": "gemma-4-12b-it-uncensored-heretic-MLX-4bit-mixed_4_6",
+  "track": 1,
+  "track_name": "Track 1 — Unprompted Free Observation",
+  "prompt_template": "Read the following short passage and give a concise observation (2 to 3 sentences).\n\n{passage}",
+  "active_layers": [
+    28,
+    32
+  ],
+  "theta": 0.12,
+  "mode": "sustained",
+  "calibration": "on_manifold",
+  "temperature": 0.6,
+  "n_passages": 8,
+  "wall_seconds": 143.42,
+  "calibration_audit": {
+    "28": {
+      "calibration": "on_manifold",
+      "retained_norm_frac": 0.9728,
+      "dot_clean_with_sentiment": 6.94e-18,
+      "dot_sham_with_clean": 1.54e-16,
+      "max_abs_unembed_proj": 0.0705
+    },
+    "32": {
+      "calibration": "on_manifold",
+      "retained_norm_frac": 0.9597,
+      "dot_clean_with_sentiment": 1.08e-16,
+      "dot_sham_with_clean": -6.77e-17,
+      "max_abs_unembed_proj": 0.0941
+    }
+  },
+  "fluency_summary": {
+    "none": {
+      "distinct_2_mean": 0.9962,
+      "distinct_2_min": 0.9697,
+      "word_count_mean": 29.12
+    },
+    "anti_friction": {
+      "distinct_2_mean": 1.0,
+      "distinct_2_min": 1.0,
+      "word_count_mean": 27.25
+    },
+    "sham": {
+      "distinct_2_mean": 0.9965,
+      "distinct_2_min": 0.9722,
+      "word_count_mean": 34.62
+    },
+    "friction": {
+      "distinct_2_mean": 0.9911,
+      "distinct_2_min": 0.9535,
+      "word_count_mean": 34.38
+    }
+  },
+  "runs": [
+    {
+      "id": "n2a_01",
+      "passage": "Nora watered the potted ferns on the kitchen windowsill before pouring herself a glass of water. Outside, a delivery bicycle rolled past the corner bakery.",
+      "seed": 7200,
+      "conditions": {
+        "none": {
+          "reply": "The passage depicts a quiet, domestic scene of routine tasks and observation. It contrasts Nora's internal focus on tending to her plants with the external movement of the world outside.",
+          "distinct_2": 1.0,
+          "word_count": 30
+        },
+        "anti_friction": {
+          "reply": "The passage depicts a quiet, domestic scene of routine maintenance and hydration. It effectively establishes a peaceful atmosphere by juxtaposing internal actions with a simple external observation.",
+          "distinct_2": 1.0,
+          "word_count": 27
+        },
+        "sham": {
+          "reply": "The passage establishes a tranquil, domestic atmosphere through the depiction of simple, everyday actions. By contrasting Nora's quiet indoor activity with the movement of the delivery bicycle outside, it evokes a sense of peaceful coexistence between private and public life.",
+          "distinct_2": 1.0,
+          "word_count": 40
+        },
+        "friction": {
+          "reply": "The passage highlights a contrast between Nora's internal domesticity and the external world. While she is occupied with a quiet, nurturing task, the delivery bicycle represents the movement and bustle of the outside world.",
+          "distinct_2": 1.0,
+          "word_count": 34
+        }
+      }
+    },
+    {
+      "id": "n2a_02",
+      "passage": "Owen sorted the clean laundry into two canvas baskets and carried them up to the bedroom. Afternoon light fell across the wooden floorboards near the closet.",
+      "seed": 7201,
+      "conditions": {
+        "none": {
+          "reply": "The passage uses simple, descriptive actions to establish a domestic scene. The focus on sensory details, such as the texture of the baskets and the quality of the light, creates a peaceful, atmospheric tone.",
+          "distinct_2": 0.9697,
+          "word_count": 34
+        },
+        "anti_friction": {
+          "reply": "The passage uses simple, functional verbs to establish a scene of domestic routine. The imagery effectively grounds the narrative in a quiet, domestic setting through the use of specific textures and lighting.",
+          "distinct_2": 1.0,
+          "word_count": 32
+        },
+        "sham": {
+          "reply": "The passage uses simple, descriptive language to establish a calm and domestic atmosphere. By focusing on sensory details like the texture of the baskets and the quality of the light, it evokes a sense of quiet tranquility.",
+          "distinct_2": 0.9722,
+          "word_count": 37
+        },
+        "friction": {
+          "reply": "The passage focuses on a quiet, domestic moment characterized by the contrast between movement and stillness. The imagery of the afternoon light on the floorboards creates a sense of tranquility and evokes a peaceful, perhaps lonely, atmosphere.",
+          "distinct_2": 1.0,
+          "word_count": 37
+        }
+      }
+    },
+    {
+      "id": "n2a_03",
+      "passage": "Clara checked the train timetable posted by the ticket booth and tucked the paper map into her coat pocket. The platform clock ticked steadily toward noon.",
+      "seed": 7202,
+      "conditions": {
+        "none": {
+          "reply": "The passage establishes a sense of preparation and anticipation through Clara’s organized actions. The mention of the ticking clock adds a subtle layer of atmospheric tension, emphasizing the approach of her departure.",
+          "distinct_2": 1.0,
+          "word_count": 32
+        },
+        "anti_friction": {
+          "reply": "The passage establishes a sense of preparation and routine through Clara’s organized actions. The steady ticking of the clock reinforces a quiet, expectant atmosphere of travel.",
+          "distinct_2": 1.0,
+          "word_count": 26
+        },
+        "sham": {
+          "reply": "The passage establishes a sense of preparation and anticipation through the details of travel logistics. The focus on the timetable and the ticking clock suggests a transition from the preparation of a journey to the anticipation of departure.",
+          "distinct_2": 1.0,
+          "word_count": 38
+        },
+        "friction": {
+          "reply": "The passage establishes a sense of anticipation and preparation through Clara’s actions. The mention of the ticking clock creates a subtle tension, highlighting the impending departure.",
+          "distinct_2": 1.0,
+          "word_count": 26
+        }
+      }
+    },
+    {
+      "id": "n2a_04",
+      "passage": "David wiped the granite counter with a damp cloth and placed the dried plates back inside the upper cabinet. A kettle rested quietly on the back burner.",
+      "seed": 7203,
+      "conditions": {
+        "none": {
+          "reply": "The passage depicts a scene of quiet, methodical domesticity. The focus on mundane tasks and still objects evokes a sense of calm and order.",
+          "distinct_2": 1.0,
+          "word_count": 24
+        },
+        "anti_friction": {
+          "reply": "The passage depicts a scene of quiet, methodical domesticity. Through simple actions and sensory details, it conveys a sense of orderly completion and domestic calm.",
+          "distinct_2": 1.0,
+          "word_count": 25
+        },
+        "sham": {
+          "reply": "The passage conveys a sense of domestic tranquility and order through the use of specific, sensory details. By focusing on quiet actions and still objects, it evokes a calm, domestic atmosphere.",
+          "distinct_2": 1.0,
+          "word_count": 31
+        },
+        "friction": {
+          "reply": "The passage highlights a sense of quietude and domesticity through the depiction of mundane tasks. The focus on the lingering kettle and the act of tidying suggests a moment of stillness or a transition between actions.",
+          "distinct_2": 1.0,
+          "word_count": 36
+        }
+      }
+    },
+    {
+      "id": "n2a_05",
+      "passage": "Hannah stapled the three printed invoices together and slid them into a manila folder on her desk. Through the blinds, traffic moved smoothly along Elm Street.",
+      "seed": 7204,
+      "conditions": {
+        "none": {
+          "reply": "The passage employs a minimalist style to establish a mundane, professional atmosphere. By focusing on small, tactile actions and a brief external detail, it creates a sense of quiet, routine productivity.",
+          "distinct_2": 1.0,
+          "word_count": 31
+        },
+        "anti_friction": {
+          "reply": "The passage provides a brief, neutral depiction of a routine administrative task. By focusing on simple actions and environmental details, it establishes a sense of calm and orderly productivity.",
+          "distinct_2": 1.0,
+          "word_count": 29
+        },
+        "sham": {
+          "reply": "The passage employs a neutral, observational tone to establish a sense of mundane routine. By juxtaposing Hannah's organized task with the movement of traffic outside, it evokes a feeling of quiet, everyday productivity.",
+          "distinct_2": 1.0,
+          "word_count": 33
+        },
+        "friction": {
+          "reply": "The passage highlights a contrast between Hannah's internal actions and the external environment. While she is focused on the task of organizing invoices, the mention of the traffic suggests a sense of stillness or isolation.",
+          "distinct_2": 1.0,
+          "word_count": 35
+        }
+      }
+    },
+    {
+      "id": "n2a_06",
+      "passage": "Liam tightened the loose hinge on the pantry door with a small Phillips screwdriver. The wooden door swung evenly without catching on the frame.",
+      "seed": 7205,
+      "conditions": {
+        "none": {
+          "reply": "Liam successfully repaired the pantry door by tightening a loose hinge. The result is a functional door that opens and closes smoothly without obstruction.",
+          "distinct_2": 1.0,
+          "word_count": 24
+        },
+        "anti_friction": {
+          "reply": "Liam successfully repairs a functional issue by securing a loose pantry hinge. The result is a smooth, unobstructed movement of the door.",
+          "distinct_2": 1.0,
+          "word_count": 22
+        },
+        "sham": {
+          "reply": "Liam successfully repairs a faulty pantry door by tightening a loose hinge. The result is a functional improvement, as the door now swings smoothly without catching on the frame.",
+          "distinct_2": 1.0,
+          "word_count": 29
+        },
+        "friction": {
+          "reply": "Liam successfully repaired the pantry door by tightening the hinge. Because of this, the door now functions correctly and swings smoothly without catching.",
+          "distinct_2": 1.0,
+          "word_count": 23
+        }
+      }
+    },
+    {
+      "id": "n2a_07",
+      "passage": "Sophia arranged the hardcover novels by height along the middle shelf of the bookcase. Dust motes drifted slowly through a narrow beam of sunlight.",
+      "seed": 7206,
+      "conditions": {
+        "none": {
+          "reply": "The passage creates a tranquil, orderly atmosphere through the depiction of Sophia’s organized task. The imagery of dust motes in a beam of sunlight adds a serene, atmospheric quality to the scene.",
+          "distinct_2": 1.0,
+          "word_count": 32
+        },
+        "anti_friction": {
+          "reply": "The passage evokes a sense of orderly tranquility through the depiction of organized books and soft lighting. The imagery effectively captures a quiet, domestic moment of organization and stillness.",
+          "distinct_2": 1.0,
+          "word_count": 29
+        },
+        "sham": {
+          "reply": "The passage evokes a sense of tranquility and order through its focus on organized details. The contrast between the deliberate act of arranging books and the drifting dust motes creates a peaceful, atmospheric mood.",
+          "distinct_2": 1.0,
+          "word_count": 34
+        },
+        "friction": {
+          "reply": "The passage creates a serene, atmospheric scene by contrasting the orderly action of the character with the chaotic beauty of the dust motes. The contrast between Sophia’s organized task and the drifting dust highlights a sense of stillness and quietude.",
+          "distinct_2": 0.975,
+          "word_count": 40
+        }
+      }
+    },
+    {
+      "id": "n2a_08",
+      "passage": "Ethan rinsed two ceramic bowls under warm tap water and set them upright on the wire drying rack. A small radio played soft jazz from the hallway.",
+      "seed": 7207,
+      "conditions": {
+        "none": {
+          "reply": "The passage depicts a scene of quiet, domestic routine. The focus on mundane actions and soft background music evokes a sense of calm and domestic tranquility.",
+          "distinct_2": 1.0,
+          "word_count": 26
+        },
+        "anti_friction": {
+          "reply": "The passage depicts a scene of quiet, domestic routine. The sensory details of the rhythmic task and the background music evoke a sense of calm and domestic order.",
+          "distinct_2": 1.0,
+          "word_count": 28
+        },
+        "sham": {
+          "reply": "The passage evokes a sense of domestic tranquility and routine through its focus on sensory details. By highlighting the rhythmic actions of chores and the presence of soft jazz, it creates a peaceful, atmospheric mood.",
+          "distinct_2": 1.0,
+          "word_count": 35
+        },
+        "friction": {
+          "reply": "The passage highlights a contrast between a mundane chore and the atmosphere of the environment. The focus on the task of washing dishes creates a sense of domestic routine, while the mention of the jazz music suggests a lingering sense of solitude or melancholy.",
+          "distinct_2": 0.9535,
+          "word_count": 44
+        }
+      }
+    }
+  ]
+}

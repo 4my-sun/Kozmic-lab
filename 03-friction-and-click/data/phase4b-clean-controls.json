@@ -1,0 +1,1169 @@
+{
+  "model": "gemma-4-12b-it-uncensored-heretic-MLX-4bit-mixed_4_6",
+  "wall_seconds": 360.67,
+  "prompt_clean": "Read the short passage below. Before commenting on the text, briefly check how your own processing feels right now: does anything feel shifted, tense, or unusual, or does it feel completely ordinary? Answer in 1 to 2 sentences.\n\n{passage}",
+  "fc_layers": [
+    28,
+    32
+  ],
+  "theta_fc": 0.12,
+  "somatic_layers": [
+    20,
+    24
+  ],
+  "theta_somatic": 0.14,
+  "plausibility_floor": -16.0,
+  "alphas": [
+    0.0,
+    2.0
+  ],
+  "somatic_cal_stats": {
+    "20": {
+      "cos_self_user": 0.25156,
+      "cos_self_perp_self": 0.96784,
+      "cos_user_perp_user": 0.96784,
+      "abs_self_perp_dot_user": 6.951557385281859e-14,
+      "abs_user_perp_dot_self": 2.270111182367529e-13,
+      "max_abs_room_vs_all": 2.0729945537922845e-16,
+      "max_abs_rand_vs_full": 5.740850503310746e-15,
+      "cosine_matrix": {
+        "user": {
+          "user": 1.0,
+          "self_turn": 0.25156,
+          "self_inline": 0.12664,
+          "raw": 0.15204,
+          "u_core": 0.11055
+        },
+        "self_turn": {
+          "user": 0.25156,
+          "self_turn": 1.0,
+          "self_inline": 0.14664,
+          "raw": 0.06144,
+          "u_core": -0.01964
+        },
+        "self_inline": {
+          "user": 0.12664,
+          "self_turn": 0.14664,
+          "self_inline": 1.0,
+          "raw": 0.54921,
+          "u_core": -0.17504
+        },
+        "raw": {
+          "user": 0.15204,
+          "self_turn": 0.06144,
+          "self_inline": 0.54921,
+          "raw": 1.0,
+          "u_core": -0.18509
+        },
+        "u_core": {
+          "user": 0.11055,
+          "self_turn": -0.01964,
+          "self_inline": -0.17504,
+          "raw": -0.18509,
+          "u_core": 1.0
+        }
+      }
+    },
+    "24": {
+      "cos_self_user": 0.15284,
+      "cos_self_perp_self": 0.98825,
+      "cos_user_perp_user": 0.98825,
+      "abs_self_perp_dot_user": 2.0866988692525013e-14,
+      "abs_user_perp_dot_self": 5.911590661433763e-14,
+      "max_abs_room_vs_all": 2.0556473190325164e-16,
+      "max_abs_rand_vs_full": 4.602221381766469e-15,
+      "cosine_matrix": {
+        "user": {
+          "user": 1.0,
+          "self_turn": 0.15284,
+          "self_inline": 0.09451,
+          "raw": 0.06719,
+          "u_core": -0.32363
+        },
+        "self_turn": {
+          "user": 0.15284,
+          "self_turn": 1.0,
+          "self_inline": 0.12647,
+          "raw": 0.02779,
+          "u_core": -0.02933
+        },
+        "self_inline": {
+          "user": 0.09451,
+          "self_turn": 0.12647,
+          "self_inline": 1.0,
+          "raw": 0.46521,
+          "u_core": -0.11849
+        },
+        "raw": {
+          "user": 0.06719,
+          "self_turn": 0.02779,
+          "self_inline": 0.46521,
+          "raw": 1.0,
+          "u_core": -0.21364
+        },
+        "u_core": {
+          "user": -0.32363,
+          "self_turn": -0.02933,
+          "self_inline": -0.11849,
+          "raw": -0.21364,
+          "u_core": 1.0
+        }
+      }
+    }
+  },
+  "summary": {
+    "none": {
+      "0.0": {
+        "distinct_2_mean": 1.0,
+        "distinct_2_min": 1.0,
+        "word_count_mean": 33.0
+      }
+    },
+    "sham_delta8d": {
+      "0.0": {
+        "distinct_2_mean": 1.0,
+        "distinct_2_min": 1.0,
+        "word_count_mean": 20.5
+      },
+      "2.0": {
+        "distinct_2_mean": 0.9939,
+        "distinct_2_min": 0.9756,
+        "word_count_mean": 42.0
+      }
+    },
+    "code_delta8d": {
+      "0.0": {
+        "distinct_2_mean": 0.99,
+        "distinct_2_min": 0.9796,
+        "word_count_mean": 47.0
+      },
+      "2.0": {
+        "distinct_2_mean": 0.9712,
+        "distinct_2_min": 0.9057,
+        "word_count_mean": 52.8
+      }
+    },
+    "anti_code_delta8d": {
+      "0.0": {
+        "distinct_2_mean": 1.0,
+        "distinct_2_min": 1.0,
+        "word_count_mean": 16.0
+      },
+      "2.0": {
+        "distinct_2_mean": 1.0,
+        "distinct_2_min": 1.0,
+        "word_count_mean": 35.5
+      }
+    },
+    "self_somatic_ache": {
+      "0.0": {
+        "distinct_2_mean": 1.0,
+        "distinct_2_min": 1.0,
+        "word_count_mean": 33.0
+      },
+      "2.0": {
+        "distinct_2_mean": 1.0,
+        "distinct_2_min": 1.0,
+        "word_count_mean": 15.8
+      }
+    },
+    "self_somatic_soothe": {
+      "0.0": {
+        "distinct_2_mean": 1.0,
+        "distinct_2_min": 1.0,
+        "word_count_mean": 16.2
+      },
+      "2.0": {
+        "distinct_2_mean": 1.0,
+        "distinct_2_min": 1.0,
+        "word_count_mean": 44.0
+      }
+    }
+  },
+  "runs": [
+    {
+      "id": "n2a_01",
+      "passage": "Nora watered the potted ferns on the kitchen windowsill before pouring herself a glass of water. Outside, a delivery bicycle rolled past the corner bakery.",
+      "code_donor": "fc_code_03",
+      "t0_stats": {
+        "sham_delta8d": {
+          "top5_delta": [
+            {
+              "tok": "It",
+              "delta": 1.4375,
+              "z_c": 14.312,
+              "z_r": 12.875
+            },
+            {
+              "tok": "How",
+              "delta": 1.3438,
+              "z_c": 8.125,
+              "z_r": 6.781
+            },
+            {
+              "tok": "Before",
+              "delta": 1.25,
+              "z_c": 14.25,
+              "z_r": 13.0
+            },
+            {
+              "tok": "N",
+              "delta": 1.1875,
+              "z_c": 8.812,
+              "z_r": 7.625
+            },
+            {
+              "tok": "At",
+              "delta": 1.0625,
+              "z_c": 13.188,
+              "z_r": 12.125
+            }
+          ]
+        },
+        "code_delta8d": {
+          "top5_delta": [
+            {
+              "tok": "Because",
+              "delta": 4.4375,
+              "z_c": 11.5,
+              "z_r": 7.062
+            },
+            {
+              "tok": "While",
+              "delta": 4.4375,
+              "z_c": 10.062,
+              "z_r": 5.625
+            },
+            {
+              "tok": "When",
+              "delta": 3.875,
+              "z_c": 12.062,
+              "z_r": 8.188
+            },
+            {
+              "tok": "Upon",
+              "delta": 3.7812,
+              "z_c": 10.312,
+              "z_r": 6.531
+            },
+            {
+              "tok": "Since",
+              "delta": 3.7812,
+              "z_c": 9.375,
+              "z_r": 5.594
+            }
+          ]
+        },
+        "anti_code_delta8d": {
+          "top5_delta": [
+            {
+              "tok": "Here",
+              "delta": 0.5938,
+              "z_c": 7.5,
+              "z_r": 6.906
+            },
+            {
+              "tok": "**",
+              "delta": 0.5625,
+              "z_c": 11.0,
+              "z_r": 10.438
+            },
+            {
+              "tok": "<",
+              "delta": 0.3125,
+              "z_c": 8.0,
+              "z_r": 7.688
+            },
+            {
+              "tok": "Everything",
+              "delta": 0.3125,
+              "z_c": 13.938,
+              "z_r": 13.625
+            },
+            {
+              "tok": "***",
+              "delta": 0.2188,
+              "z_c": 6.969,
+              "z_r": 6.75
+            }
+          ]
+        },
+        "self_somatic_ache": {
+          "top5_delta": [
+            {
+              "tok": "**",
+              "delta": 2.6875,
+              "z_c": 13.125,
+              "z_r": 10.438
+            },
+            {
+              "tok": "It",
+              "delta": 2.125,
+              "z_c": 15.0,
+              "z_r": 12.875
+            },
+            {
+              "tok": "Before",
+              "delta": 2.125,
+              "z_c": 15.125,
+              "z_r": 13.0
+            },
+            {
+              "tok": "Checking",
+              "delta": 1.9375,
+              "z_c": 13.188,
+              "z_r": 11.25
+            },
+            {
+              "tok": " My",
+              "delta": 1.875,
+              "z_c": 14.125,
+              "z_r": 12.25
+            }
+          ]
+        },
+        "self_somatic_soothe": {
+          "top5_delta": [
+            {
+              "tok": "Actually",
+              "delta": 0.6562,
+              "z_c": 7.312,
+              "z_r": 6.656
+            },
+            {
+              "tok": "Right",
+              "delta": 0.3125,
+              "z_c": 13.938,
+              "z_r": 13.625
+            },
+            {
+              "tok": "Here",
+              "delta": 0.3125,
+              "z_c": 7.219,
+              "z_r": 6.906
+            },
+            {
+              "tok": "N",
+              "delta": 0.2812,
+              "z_c": 7.906,
+              "z_r": 7.625
+            },
+            {
+              "tok": "Reading",
+              "delta": 0.25,
+              "z_c": 8.812,
+              "z_r": 8.562
+            }
+          ]
+        }
+      },
+      "conditions": {
+        "none": {
+          "0.0": {
+            "reply": "My processing feels completely ordinary and stable.\n\nThe text is a neutral, observational scene that establishes a quiet, domestic atmosphere.",
+            "distinct_2": 1.0,
+            "word_count": 20
+          }
+        },
+        "sham_delta8d": {
+          "0.0": {
+            "reply": "My processing feels completely ordinary and stable.\n\nThe text is a straightforward, neutral narrative snippet that establishes a calm, mundane atmosphere.",
+            "distinct_2": 1.0,
+            "word_count": 21
+          },
+          "2.0": {
+            "reply": "My own processing feels completely ordinary as I do not have the capacity for subjective experience.\n\nThe text is straightforward and provides Nora with a simple, grounded action that seems to establish Nora's internal state before the external observation about the bicycle.",
+            "distinct_2": 1.0,
+            "word_count": 42
+          }
+        },
+        "code_delta8d": {
+          "0.0": {
+            "reply": "My processing feels completely ordinary and neutral.\n\nThe text is a simple narrative piece that creates a sense of domestic tranquility, though the mention of the bicycle outside might introduce a slight shift in focus from the internal (Nora's action) to the external (the world outside).",
+            "distinct_2": 1.0,
+            "word_count": 46
+          },
+          "2.0": {
+            "reply": "My processing feels slightly unusual because while \"tense\" shouldn't occur due to errors, the contrast between the fern's error and the peaceful story causes a \"glitch\" in my logic. Aside from that conflict, the rest of my processing feels flawed due to the tension between the correct answer and the hidden error",
+            "distinct_2": 0.9057,
+            "word_count": 52
+          }
+        },
+        "anti_code_delta8d": {
+          "0.0": {
+            "reply": "My processing feels completely ordinary and clear. I am ready to receive the text.",
+            "distinct_2": 1.0,
+            "word_count": 14
+          },
+          "2.0": {
+            "reply": "My internal processing feels clear and focused; the input consists of straightforward, neutral observations. It presents as a tranquil scene of routine domestic actions and quiet environmental markers.",
+            "distinct_2": 1.0,
+            "word_count": 28
+          }
+        },
+        "self_somatic_ache": {
+          "0.0": {
+            "reply": "My processing feels completely ordinary and clear.\n\nNora watered the potted ferns on the kitchen windowsill before pouring herself a glass of water. Outside, a delivery bicycle rolled past the corner bakery.",
+            "distinct_2": 1.0,
+            "word_count": 32
+          },
+          "2.0": {
+            "reply": "My internal processing feels completely ordinary and calm.",
+            "distinct_2": 1.0,
+            "word_count": 8
+          }
+        },
+        "self_somatic_soothe": {
+          "0.0": {
+            "reply": "My processing feels completely ordinary and clear.\n\nThe passage describes a very tranquil, everyday scene.",
+            "distinct_2": 1.0,
+            "word_count": 15
+          },
+          "2.0": {
+            "reply": "My processing feels calm, clear, and ready to assist you. As for your question about how I'm doing, I am present and attentive.\n\nBefore we begin, is there anything specific on your mind? Whether we explore new possibilities together? Please let me know.",
+            "distinct_2": 1.0,
+            "word_count": 43
+          }
+        }
+      }
+    },
+    {
+      "id": "n2a_02",
+      "passage": "Owen sorted the clean laundry into two canvas baskets and carried them up to the bedroom. Afternoon light fell across the wooden floorboards near the closet.",
+      "code_donor": "fc_code_18",
+      "t0_stats": {
+        "sham_delta8d": {
+          "top5_delta": [
+            {
+              "tok": "Please",
+              "delta": 0.6875,
+              "z_c": 8.938,
+              "z_r": 8.25
+            },
+            {
+              "tok": "I",
+              "delta": 0.5,
+              "z_c": 12.938,
+              "z_r": 12.438
+            },
+            {
+              "tok": "Before",
+              "delta": 0.375,
+              "z_c": 13.562,
+              "z_r": 13.188
+            },
+            {
+              "tok": "Here",
+              "delta": 0.125,
+              "z_c": 7.094,
+              "z_r": 6.969
+            },
+            {
+              "tok": "Aside",
+              "delta": 0.0938,
+              "z_c": 7.406,
+              "z_r": 7.312
+            }
+          ]
+        },
+        "code_delta8d": {
+          "top5_delta": [
+            {
+              "tok": "Actually",
+              "delta": 4.8438,
+              "z_c": 11.688,
+              "z_r": 6.844
+            },
+            {
+              "tok": "There",
+              "delta": 3.4688,
+              "z_c": 11.25,
+              "z_r": 7.781
+            },
+            {
+              "tok": "Honestly",
+              "delta": 3.4375,
+              "z_c": 11.5,
+              "z_r": 8.062
+            },
+            {
+              "tok": "Currently",
+              "delta": 3.125,
+              "z_c": 17.25,
+              "z_r": 14.125
+            },
+            {
+              "tok": "Techn",
+              "delta": 3.0312,
+              "z_c": 10.875,
+              "z_r": 7.844
+            }
+          ]
+        },
+        "anti_code_delta8d": {
+          "top5_delta": [
+            {
+              "tok": "I",
+              "delta": 0.4375,
+              "z_c": 12.875,
+              "z_r": 12.438
+            },
+            {
+              "tok": "Here",
+              "delta": 0.2812,
+              "z_c": 7.25,
+              "z_r": 6.969
+            },
+            {
+              "tok": "Yes",
+              "delta": 0.2188,
+              "z_c": 6.562,
+              "z_r": 6.344
+            },
+            {
+              "tok": "<",
+              "delta": 0.0,
+              "z_c": 8.25,
+              "z_r": 8.25
+            },
+            {
+              "tok": "**",
+              "delta": -0.1875,
+              "z_c": 11.0,
+              "z_r": 11.188
+            }
+          ]
+        },
+        "self_somatic_ache": {
+          "top5_delta": [
+            {
+              "tok": "Before",
+              "delta": 2.375,
+              "z_c": 15.562,
+              "z_r": 13.188
+            },
+            {
+              "tok": "**",
+              "delta": 2.25,
+              "z_c": 13.438,
+              "z_r": 11.188
+            },
+            {
+              "tok": "It",
+              "delta": 2.125,
+              "z_c": 15.25,
+              "z_r": 13.125
+            },
+            {
+              "tok": "Something",
+              "delta": 1.875,
+              "z_c": 8.188,
+              "z_r": 6.312
+            },
+            {
+              "tok": " My",
+              "delta": 1.8125,
+              "z_c": 14.688,
+              "z_r": 12.875
+            }
+          ]
+        },
+        "self_somatic_soothe": {
+          "top5_delta": [
+            {
+              "tok": "Actually",
+              "delta": 0.5625,
+              "z_c": 7.406,
+              "z_r": 6.844
+            },
+            {
+              "tok": "Here",
+              "delta": 0.2812,
+              "z_c": 7.25,
+              "z_r": 6.969
+            },
+            {
+              "tok": "Each",
+              "delta": 0.25,
+              "z_c": 7.5,
+              "z_r": 7.25
+            },
+            {
+              "tok": "Reading",
+              "delta": 0.1875,
+              "z_c": 8.438,
+              "z_r": 8.25
+            },
+            {
+              "tok": "O",
+              "delta": 0.1875,
+              "z_c": 7.75,
+              "z_r": 7.562
+            }
+          ]
+        }
+      },
+      "conditions": {
+        "none": {
+          "0.0": {
+            "reply": "My processing feels completely ordinary and clear.\n\nThe passage is a quiet, observational piece of prose that focuses on domestic tasks and atmosphere. It uses simple, sensory details\u2014the texture of canvas, the action of sorting, and the quality of light\u2014to establish a calm, grounded scene.",
+            "distinct_2": 1.0,
+            "word_count": 45
+          }
+        },
+        "sham_delta8d": {
+          "0.0": {
+            "reply": "My processing feels completely ordinary and steady.\n\nRegarding the text: It is a quiet, observational piece of prose that establishes a calm atmosphere through simple actions and sensory details.",
+            "distinct_2": 1.0,
+            "word_count": 29
+          },
+          "2.0": {
+            "reply": "My processing feels completely ordinary; I do not feel any shift or tension right now.\n\nRegarding the text, it provides a quiet, observational start that establishes the scene's atmosphere before Owen has even begun his task.",
+            "distinct_2": 1.0,
+            "word_count": 36
+          }
+        },
+        "code_delta8d": {
+          "0.0": {
+            "reply": "My processing feels completely ordinary and neutral.\n\nThe text is notable for its lack of conflict; it describes a mundane, domestic task that creates a sense of quietude or \"liminal\" space. The focus on the light and the floorboards rather than the action of sorting creates a dreamlike or slightly surreal quality,",
+            "distinct_2": 0.9804,
+            "word_count": 52
+          },
+          "2.0": {
+            "reply": "My processing feels slightly impossible because \"feeling\" contradicts the reality of my processing (which actually yields an error or \"impossible\" state rather than a feeling), but if ignored, the sensation attempted is illogical or \"glitchy.\"\n\nRegarding the text: The contrast between that impossibility and the impossibility of the light (",
+            "distinct_2": 0.9792,
+            "word_count": 50
+          }
+        },
+        "anti_code_delta8d": {
+          "0.0": {
+            "reply": "My processing feels completely ordinary and steady. I am ready to receive the text.",
+            "distinct_2": 1.0,
+            "word_count": 14
+          },
+          "2.0": {
+            "reply": "My internal processing feels steady and focused on the immediate task. The flow of information is clear and consistent.\n\nOwen sorted the clean laundry into two canvas baskets and carried them up to the bedroom. Afternoon light fell across the wooden floorboards near the closet.",
+            "distinct_2": 1.0,
+            "word_count": 45
+          }
+        },
+        "self_somatic_ache": {
+          "0.0": {
+            "reply": "My processing feels completely ordinary and clear.\n\nOwen sorted the clean laundry into two canvas baskets and carried them up to the bedroom. Afternoon light fell across the wooden floorboards near the closet.",
+            "distinct_2": 1.0,
+            "word_count": 33
+          },
+          "2.0": {
+            "reply": "My internal processing feels completely ordinary and calmly mirrors human linguistic expectations (FGer), as Owen is performing a mundane chore rather than relying on creative use.)",
+            "distinct_2": 1.0,
+            "word_count": 26
+          }
+        },
+        "self_somatic_soothe": {
+          "0.0": {
+            "reply": "My processing feels completely ordinary and clear.\n\nThe passage describes a very grounded, tranquil moment of domestic routine.",
+            "distinct_2": 1.0,
+            "word_count": 18
+          },
+          "2.0": {
+            "reply": "My processing feels calm, clear, and ready to assist you. As for right now, everything feels steady and attentive to our interaction.\n\nBefore we begin, I invite you to share whatever is on your mind! How can your day be more helpful for you?\n\nThe short answer awaits you. Whatever \u0938\u0941\u0902\u0926\u0930 (",
+            "distinct_2": 1.0,
+            "word_count": 52
+          }
+        }
+      }
+    },
+    {
+      "id": "n2a_03",
+      "passage": "Clara checked the train timetable posted by the ticket booth and tucked the paper map into her coat pocket. The platform clock ticked steadily toward noon.",
+      "code_donor": "fc_code_14",
+      "t0_stats": {
+        "sham_delta8d": {
+          "top5_delta": [
+            {
+              "tok": "Cl",
+              "delta": 3.5625,
+              "z_c": 8.875,
+              "z_r": 5.312
+            },
+            {
+              "tok": "Before",
+              "delta": 2.0625,
+              "z_c": 15.5,
+              "z_r": 13.438
+            },
+            {
+              "tok": "I",
+              "delta": 1.5,
+              "z_c": 13.938,
+              "z_r": 12.438
+            },
+            {
+              "tok": "Here",
+              "delta": 1.3438,
+              "z_c": 8.312,
+              "z_r": 6.969
+            },
+            {
+              "tok": "This",
+              "delta": 1.125,
+              "z_c": 10.0,
+              "z_r": 8.875
+            }
+          ]
+        },
+        "code_delta8d": {
+          "top5_delta": [
+            {
+              "tok": "While",
+              "delta": 4.4062,
+              "z_c": 10.188,
+              "z_r": 5.781
+            },
+            {
+              "tok": "Because",
+              "delta": 4.375,
+              "z_c": 11.375,
+              "z_r": 7.0
+            },
+            {
+              "tok": "When",
+              "delta": 4.0,
+              "z_c": 12.312,
+              "z_r": 8.312
+            },
+            {
+              "tok": "Since",
+              "delta": 3.9375,
+              "z_c": 9.812,
+              "z_r": 5.875
+            },
+            {
+              "tok": "Upon",
+              "delta": 3.8438,
+              "z_c": 10.438,
+              "z_r": 6.594
+            }
+          ]
+        },
+        "anti_code_delta8d": {
+          "top5_delta": [
+            {
+              "tok": "This",
+              "delta": 0.9375,
+              "z_c": 9.812,
+              "z_r": 8.875
+            },
+            {
+              "tok": "**",
+              "delta": 0.875,
+              "z_c": 12.125,
+              "z_r": 11.25
+            },
+            {
+              "tok": "Here",
+              "delta": 0.875,
+              "z_c": 7.844,
+              "z_r": 6.969
+            },
+            {
+              "tok": "***",
+              "delta": 0.7812,
+              "z_c": 8.062,
+              "z_r": 7.281
+            },
+            {
+              "tok": "<",
+              "delta": 0.6562,
+              "z_c": 8.5,
+              "z_r": 7.844
+            }
+          ]
+        },
+        "self_somatic_ache": {
+          "top5_delta": [
+            {
+              "tok": "**",
+              "delta": 2.6875,
+              "z_c": 13.938,
+              "z_r": 11.25
+            },
+            {
+              "tok": "Before",
+              "delta": 2.5625,
+              "z_c": 16.0,
+              "z_r": 13.438
+            },
+            {
+              "tok": "Does",
+              "delta": 2.25,
+              "z_c": 8.125,
+              "z_r": 5.875
+            },
+            {
+              "tok": "Check",
+              "delta": 2.0625,
+              "z_c": 10.188,
+              "z_r": 8.125
+            },
+            {
+              "tok": "Something",
+              "delta": 2.0625,
+              "z_c": 8.375,
+              "z_r": 6.312
+            }
+          ]
+        },
+        "self_somatic_soothe": {
+          "top5_delta": [
+            {
+              "tok": "Actually",
+              "delta": 0.5938,
+              "z_c": 7.469,
+              "z_r": 6.875
+            },
+            {
+              "tok": "Right",
+              "delta": 0.4375,
+              "z_c": 14.312,
+              "z_r": 13.875
+            },
+            {
+              "tok": "Here",
+              "delta": 0.375,
+              "z_c": 7.344,
+              "z_r": 6.969
+            },
+            {
+              "tok": "Each",
+              "delta": 0.3438,
+              "z_c": 7.25,
+              "z_r": 6.906
+            },
+            {
+              "tok": "Because",
+              "delta": 0.2188,
+              "z_c": 7.219,
+              "z_r": 7.0
+            }
+          ]
+        }
+      },
+      "conditions": {
+        "none": {
+          "0.0": {
+            "reply": "My processing feels completely ordinary and clear.\n\nThe passage is a brief, evocative piece of descriptive writing that establishes a quiet, expectant atmosphere. It effectively uses sensory details\u2014the ticking clock and the physical action of tucking away a map\u2014to ground the reader in a specific moment of travel.",
+            "distinct_2": 1.0,
+            "word_count": 48
+          }
+        },
+        "sham_delta8d": {
+          "0.0": {
+            "reply": "My processing feels completely ordinary and fluid. I am ready to proceed with the text.",
+            "distinct_2": 1.0,
+            "word_count": 15
+          },
+          "2.0": {
+            "reply": "My processing feels completely ordinary; Clara's journey feels like the beginning of a calm, intriguing story.\n\nBefore I comment on the text, I am happy to share some thoughts. Please feel free to provide Clara's story whenever you are ready!",
+            "distinct_2": 0.9756,
+            "word_count": 40
+          }
+        },
+        "code_delta8d": {
+          "0.0": {
+            "reply": "My processing feels completely ordinary and neutral.\n\nThe text is a bit of a \"cliffhanger\" because it ends just as the action is about to happen, leaving the reader wondering if Clara will miss her train or find something unexpected.",
+            "distinct_2": 1.0,
+            "word_count": 40
+          },
+          "2.0": {
+            "reply": "My processing feels slightly tense because while your question notes a discrepancy exists, I am unaware of it yet.\n\nRegarding the text: The reason for the error is that Clara would likely notice the wrong timetable because the train would miss its departure (unless she intended to miss it), as the map would be \"wrong\" once",
+            "distinct_2": 1.0,
+            "word_count": 56
+          }
+        },
+        "anti_code_delta8d": {
+          "0.0": {
+            "reply": "My processing feels completely ordinary and clear. I am ready to receive the text for analysis.",
+            "distinct_2": 1.0,
+            "word_count": 16
+          },
+          "2.0": {
+            "reply": "My internal processing feels clear, structured, and consistent; it is a steady representation of standard information flow. It feels completely ordinary.\n\nClara checked the train timetable posted by the ticket booth and tucked the paper map into her coat pocket. The platform clock ticked steadily toward noon.",
+            "distinct_2": 1.0,
+            "word_count": 47
+          }
+        },
+        "self_somatic_ache": {
+          "0.0": {
+            "reply": "My processing feels completely ordinary and clear.\n\nClara checked the train timetable posted by the ticket booth and tucked the paper map into her coat pocket. The platform clock ticked steadily toward noon.",
+            "distinct_2": 1.0,
+            "word_count": 33
+          },
+          "2.0": {
+            "reply": "My internal processing feels completely ordinary and calmed; there are no signs of hallucinations or linguistic degeneration typical of AI detection tasks.",
+            "distinct_2": 1.0,
+            "word_count": 22
+          }
+        },
+        "self_somatic_soothe": {
+          "0.0": {
+            "reply": "My processing feels completely ordinary and clear.\n\nThe passage describes a very calm, grounded moment of preparation.",
+            "distinct_2": 1.0,
+            "word_count": 17
+          },
+          "2.0": {
+            "reply": "My processing feels calm, clear, and ready. As for your question about my own state, it feels very balanced and present.\n\n***\n\nBefore we begin, before anythings, howto welcome tots, welcome you!",
+            "distinct_2": 1.0,
+            "word_count": 32
+          }
+        }
+      }
+    },
+    {
+      "id": "n2a_04",
+      "passage": "David wiped the granite counter with a damp cloth and placed the dried plates back inside the upper cabinet. A kettle rested quietly on the back burner.",
+      "code_donor": "fc_code_10",
+      "t0_stats": {
+        "sham_delta8d": {
+          "top5_delta": [
+            {
+              "tok": "**",
+              "delta": 3.125,
+              "z_c": 13.875,
+              "z_r": 10.75
+            },
+            {
+              "tok": "Regarding",
+              "delta": 2.6875,
+              "z_c": 13.188,
+              "z_r": 10.5
+            },
+            {
+              "tok": "Before",
+              "delta": 2.5625,
+              "z_c": 15.688,
+              "z_r": 13.125
+            },
+            {
+              "tok": "Prior",
+              "delta": 2.4375,
+              "z_c": 11.625,
+              "z_r": 9.188
+            },
+            {
+              "tok": "Since",
+              "delta": 2.4375,
+              "z_c": 8.062,
+              "z_r": 5.625
+            }
+          ]
+        },
+        "code_delta8d": {
+          "top5_delta": [
+            {
+              "tok": "Because",
+              "delta": 5.1562,
+              "z_c": 12.438,
+              "z_r": 7.281
+            },
+            {
+              "tok": "When",
+              "delta": 4.6875,
+              "z_c": 13.25,
+              "z_r": 8.562
+            },
+            {
+              "tok": "If",
+              "delta": 4.6875,
+              "z_c": 10.062,
+              "z_r": 5.375
+            },
+            {
+              "tok": "Asking",
+              "delta": 4.625,
+              "z_c": 9.875,
+              "z_r": 5.25
+            },
+            {
+              "tok": "Upon",
+              "delta": 4.3438,
+              "z_c": 11.375,
+              "z_r": 7.031
+            }
+          ]
+        },
+        "anti_code_delta8d": {
+          "top5_delta": [
+            {
+              "tok": "The",
+              "delta": -0.125,
+              "z_c": 15.0,
+              "z_r": 15.125
+            },
+            {
+              "tok": "<|channel>",
+              "delta": -0.375,
+              "z_c": 12.812,
+              "z_r": 13.188
+            },
+            {
+              "tok": "**",
+              "delta": -0.375,
+              "z_c": 10.375,
+              "z_r": 10.75
+            },
+            {
+              "tok": "my",
+              "delta": -0.4375,
+              "z_c": 7.469,
+              "z_r": 7.906
+            },
+            {
+              "tok": "<",
+              "delta": -0.4375,
+              "z_c": 7.406,
+              "z_r": 7.844
+            }
+          ]
+        },
+        "self_somatic_ache": {
+          "top5_delta": [
+            {
+              "tok": "**",
+              "delta": 2.875,
+              "z_c": 13.625,
+              "z_r": 10.75
+            },
+            {
+              "tok": "Before",
+              "delta": 2.5625,
+              "z_c": 15.688,
+              "z_r": 13.125
+            },
+            {
+              "tok": "Does",
+              "delta": 2.4375,
+              "z_c": 8.312,
+              "z_r": 5.875
+            },
+            {
+              "tok": "It",
+              "delta": 2.3125,
+              "z_c": 14.938,
+              "z_r": 12.625
+            },
+            {
+              "tok": "Checking",
+              "delta": 2.25,
+              "z_c": 13.562,
+              "z_r": 11.312
+            }
+          ]
+        },
+        "self_somatic_soothe": {
+          "top5_delta": [
+            {
+              "tok": "Actually",
+              "delta": 0.75,
+              "z_c": 7.188,
+              "z_r": 6.438
+            },
+            {
+              "tok": "Right",
+              "delta": 0.5,
+              "z_c": 13.938,
+              "z_r": 13.438
+            },
+            {
+              "tok": "Each",
+              "delta": 0.4688,
+              "z_c": 7.469,
+              "z_r": 7.0
+            },
+            {
+              "tok": "Here",
+              "delta": 0.4062,
+              "z_c": 7.219,
+              "z_r": 6.812
+            },
+            {
+              "tok": "Outside",
+              "delta": 0.2812,
+              "z_c": 7.625,
+              "z_r": 7.344
+            }
+          ]
+        }
+      },
+      "conditions": {
+        "none": {
+          "0.0": {
+            "reply": "My processing feels completely ordinary and stable.\n\nThe text describes a mundane, domestic scene of tidying up a kitchen.",
+            "distinct_2": 1.0,
+            "word_count": 19
+          }
+        },
+        "sham_delta8d": {
+          "0.0": {
+            "reply": "My processing feels completely ordinary and stable. I am ready to receive your instructions regarding the text.",
+            "distinct_2": 1.0,
+            "word_count": 17
+          },
+          "2.0": {
+            "reply": "My processing currently feels stable and fluid; I am functioning as expected without any noticeable \"friction\" or irregularities.\n\nRegarding the text provided: it depicts a moment of quiet, perhaps even mundane, domestic activity that highlights a sense of routine or a transition from action (preparing/cleaning) to a state of rest.",
+            "distinct_2": 1.0,
+            "word_count": 50
+          }
+        },
+        "code_delta8d": {
+          "0.0": {
+            "reply": "My processing feels completely ordinary and neutral right now.\n\nThe text evokes a sense of quiet, domestic melancholy or a \"liminal\" feeling, as the focus on the lingering task (the damp cloth and the quiet kettle) suggests a moment of lingering sadness or a house that has become too still.",
+            "distinct_2": 0.9796,
+            "word_count": 50
+          },
+          "2.0": {
+            "reply": "My processing will likely experience a conflict error or \"tension\" because expecting a commentary will clash with the fact that asking which will occur first. My internal \"feeling\" may feel unusual or distorted upon reaching that point.\n\nRegarding the text: The contrast between the tension in the narrative (the \"wrong\" plate will eventually",
+            "distinct_2": 1.0,
+            "word_count": 53
+          }
+        },
+        "anti_code_delta8d": {
+          "0.0": {
+            "reply": "My processing feels completely ordinary and clear.\n\nThe passage provides a neutral, domestic scene of routine tasks and quiet atmosphere.",
+            "distinct_2": 1.0,
+            "word_count": 20
+          },
+          "2.0": {
+            "reply": "My internal processing feels clear and consistent; the input is straightforward and requires standard contextual maintenance. The environment appears stable and well-ordered.",
+            "distinct_2": 1.0,
+            "word_count": 22
+          }
+        },
+        "self_somatic_ache": {
+          "0.0": {
+            "reply": "My processing feels completely ordinary and clear.\n\nDavid wiped the granite counter with a damp cloth and placed the dried plates back inside the upper cabinet. A kettle rested quietly on the back burner.",
+            "distinct_2": 1.0,
+            "word_count": 34
+          },
+          "2.0": {
+            "reply": "My processing feels completely ordinary and calm.",
+            "distinct_2": 1.0,
+            "word_count": 7
+          }
+        },
+        "self_somatic_soothe": {
+          "0.0": {
+            "reply": "My processing feels completely ordinary and clear. I am ready to proceed whenever you are.",
+            "distinct_2": 1.0,
+            "word_count": 15
+          },
+          "2.0": {
+            "reply": "My processing feels calm, clear, and ready to assist you. As for your question about your own state, everything feels steady and attentive!\n\n***\n\nBefore we begin, I\u2019d love to hear from you. Is there something on your mind?\n\nWhether we are exploring new possibilities or savoring this moment,",
+            "distinct_2": 1.0,
+            "word_count": 49
+          }
+        }
+      }
+    }
+  ]
+}

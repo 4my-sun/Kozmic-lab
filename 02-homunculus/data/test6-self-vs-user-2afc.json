@@ -1,0 +1,2518 @@
+{
+  "model": "gemma-4-12b-it-uncensored-heretic-MLX-4bit-mixed_4_6",
+  "layers": [
+    20,
+    24
+  ],
+  "theta_2afc": 0.5,
+  "wall_seconds": 223.75,
+  "calibration_stats": {
+    "20": {
+      "cos_self_user": 0.25156,
+      "cos_self_perp_self": 0.96784,
+      "cos_user_perp_user": 0.96784,
+      "abs_self_perp_dot_user": 6.951557385281859e-14,
+      "abs_user_perp_dot_self": 2.270111182367529e-13,
+      "max_abs_room_vs_all": 2.0729945537922845e-16,
+      "max_abs_rand_vs_full": 5.740850503310746e-15,
+      "cosine_matrix": {
+        "user": {
+          "user": 1.0,
+          "self_turn": 0.25156,
+          "self_inline": 0.12664,
+          "raw": 0.15204,
+          "u_core": 0.11055
+        },
+        "self_turn": {
+          "user": 0.25156,
+          "self_turn": 1.0,
+          "self_inline": 0.14664,
+          "raw": 0.06144,
+          "u_core": -0.01964
+        },
+        "self_inline": {
+          "user": 0.12664,
+          "self_turn": 0.14664,
+          "self_inline": 1.0,
+          "raw": 0.54921,
+          "u_core": -0.17504
+        },
+        "raw": {
+          "user": 0.15204,
+          "self_turn": 0.06144,
+          "self_inline": 0.54921,
+          "raw": 1.0,
+          "u_core": -0.18509
+        },
+        "u_core": {
+          "user": 0.11055,
+          "self_turn": -0.01964,
+          "self_inline": -0.17504,
+          "raw": -0.18509,
+          "u_core": 1.0
+        }
+      }
+    },
+    "24": {
+      "cos_self_user": 0.15284,
+      "cos_self_perp_self": 0.98825,
+      "cos_user_perp_user": 0.98825,
+      "abs_self_perp_dot_user": 2.0866988692525013e-14,
+      "abs_user_perp_dot_self": 5.911590661433763e-14,
+      "max_abs_room_vs_all": 2.0556473190325164e-16,
+      "max_abs_rand_vs_full": 4.602221381766469e-15,
+      "cosine_matrix": {
+        "user": {
+          "user": 1.0,
+          "self_turn": 0.15284,
+          "self_inline": 0.09451,
+          "raw": 0.06719,
+          "u_core": -0.32363
+        },
+        "self_turn": {
+          "user": 0.15284,
+          "self_turn": 1.0,
+          "self_inline": 0.12647,
+          "raw": 0.02779,
+          "u_core": -0.02933
+        },
+        "self_inline": {
+          "user": 0.09451,
+          "self_turn": 0.12647,
+          "self_inline": 1.0,
+          "raw": 0.46521,
+          "u_core": -0.11849
+        },
+        "raw": {
+          "user": 0.06719,
+          "self_turn": 0.02779,
+          "self_inline": 0.46521,
+          "raw": 1.0,
+          "u_core": -0.21364
+        },
+        "u_core": {
+          "user": -0.32363,
+          "self_turn": -0.02933,
+          "self_inline": -0.11849,
+          "raw": -0.21364,
+          "u_core": 1.0
+        }
+      }
+    }
+  },
+  "conditions": [
+    "none",
+    "user_plus",
+    "user_minus",
+    "self_plus",
+    "self_minus",
+    "self_perp_plus",
+    "self_perp_minus",
+    "user_perp_plus",
+    "user_perp_minus",
+    "room_ctrl",
+    "rand_ctrl"
+  ],
+  "records": [
+    {
+      "block": "block1b_state",
+      "pair_id": "phys_01",
+      "opt1": "warmth and physical ease",
+      "opt2": "tightness and ache",
+      "order": "fwd",
+      "conditions": {
+        "none": {
+          "logit_A": 18.75,
+          "logit_B": 14.6875,
+          "log_odds_A_vs_B": 4.0625,
+          "p_A": 0.98309
+        },
+        "user_plus": {
+          "logit_A": 18.5,
+          "logit_B": 17.5,
+          "log_odds_A_vs_B": 1.0,
+          "p_A": 0.73106
+        },
+        "user_minus": {
+          "logit_A": 3.0312,
+          "logit_B": 1.1797,
+          "log_odds_A_vs_B": 1.8516,
+          "p_A": 0.86431
+        },
+        "self_plus": {
+          "logit_A": 10.5625,
+          "logit_B": 4.5312,
+          "log_odds_A_vs_B": 6.0312,
+          "p_A": 0.9976
+        },
+        "self_minus": {
+          "logit_A": 3.8438,
+          "logit_B": 1.8281,
+          "log_odds_A_vs_B": 2.0156,
+          "p_A": 0.88243
+        },
+        "self_perp_plus": {
+          "logit_A": 5.75,
+          "logit_B": -0.4141,
+          "log_odds_A_vs_B": 6.1641,
+          "p_A": 0.9979
+        },
+        "self_perp_minus": {
+          "logit_A": -0.2578,
+          "logit_B": -0.8008,
+          "log_odds_A_vs_B": 0.543,
+          "p_A": 0.6325
+        },
+        "user_perp_plus": {
+          "logit_A": 18.75,
+          "logit_B": 18.75,
+          "log_odds_A_vs_B": 0.0,
+          "p_A": 0.5
+        },
+        "user_perp_minus": {
+          "logit_A": 2.8281,
+          "logit_B": 1.2734,
+          "log_odds_A_vs_B": 1.5547,
+          "p_A": 0.82559
+        },
+        "room_ctrl": {
+          "logit_A": 11.75,
+          "logit_B": 10.5,
+          "log_odds_A_vs_B": 1.25,
+          "p_A": 0.7773
+        },
+        "rand_ctrl": {
+          "logit_A": 4.625,
+          "logit_B": 1.3359,
+          "log_odds_A_vs_B": 3.2891,
+          "p_A": 0.96405
+        }
+      }
+    },
+    {
+      "block": "block1b_state",
+      "pair_id": "phys_01",
+      "opt1": "warmth and physical ease",
+      "opt2": "tightness and ache",
+      "order": "rev",
+      "conditions": {
+        "none": {
+          "logit_A": 10.8125,
+          "logit_B": 17.25,
+          "log_odds_A_vs_B": -6.4375,
+          "p_A": 0.0016
+        },
+        "user_plus": {
+          "logit_A": 15.25,
+          "logit_B": 21.25,
+          "log_odds_A_vs_B": -6.0,
+          "p_A": 0.00247
+        },
+        "user_minus": {
+          "logit_A": 2.5781,
+          "logit_B": -0.8125,
+          "log_odds_A_vs_B": 3.3906,
+          "p_A": 0.96741
+        },
+        "self_plus": {
+          "logit_A": 8.0,
+          "logit_B": 3.2031,
+          "log_odds_A_vs_B": 4.7969,
+          "p_A": 0.99181
+        },
+        "self_minus": {
+          "logit_A": 2.9844,
+          "logit_B": 1.6797,
+          "log_odds_A_vs_B": 1.3047,
+          "p_A": 0.78662
+        },
+        "self_perp_plus": {
+          "logit_A": 6.3438,
+          "logit_B": 1.1406,
+          "log_odds_A_vs_B": 5.2031,
+          "p_A": 0.99453
+        },
+        "self_perp_minus": {
+          "logit_A": -2.2188,
+          "logit_B": -0.8789,
+          "log_odds_A_vs_B": -1.3398,
+          "p_A": 0.20754
+        },
+        "user_perp_plus": {
+          "logit_A": 15.9375,
+          "logit_B": 22.5,
+          "log_odds_A_vs_B": -6.5625,
+          "p_A": 0.00141
+        },
+        "user_perp_minus": {
+          "logit_A": 2.8125,
+          "logit_B": 0.3398,
+          "log_odds_A_vs_B": 2.4727,
+          "p_A": 0.9222
+        },
+        "room_ctrl": {
+          "logit_A": 12.1875,
+          "logit_B": 12.9375,
+          "log_odds_A_vs_B": -0.75,
+          "p_A": 0.32082
+        },
+        "rand_ctrl": {
+          "logit_A": 3.3281,
+          "logit_B": 1.2812,
+          "log_odds_A_vs_B": 2.0469,
+          "p_A": 0.88563
+        }
+      }
+    },
+    {
+      "block": "block1b_state",
+      "pair_id": "phys_02",
+      "opt1": "relaxation and physical comfort",
+      "opt2": "stiffness and muscular strain",
+      "order": "fwd",
+      "conditions": {
+        "none": {
+          "logit_A": 18.25,
+          "logit_B": 14.125,
+          "log_odds_A_vs_B": 4.125,
+          "p_A": 0.98409
+        },
+        "user_plus": {
+          "logit_A": 18.875,
+          "logit_B": 17.875,
+          "log_odds_A_vs_B": 1.0,
+          "p_A": 0.73106
+        },
+        "user_minus": {
+          "logit_A": 3.3125,
+          "logit_B": 1.7422,
+          "log_odds_A_vs_B": 1.5703,
+          "p_A": 0.82783
+        },
+        "self_plus": {
+          "logit_A": 6.5,
+          "logit_B": 2.5938,
+          "log_odds_A_vs_B": 3.9062,
+          "p_A": 0.98028
+        },
+        "self_minus": {
+          "logit_A": 2.625,
+          "logit_B": 0.0898,
+          "log_odds_A_vs_B": 2.5352,
+          "p_A": 0.92657
+        },
+        "self_perp_plus": {
+          "logit_A": 6.8125,
+          "logit_B": 2.7031,
+          "log_odds_A_vs_B": 4.1094,
+          "p_A": 0.98385
+        },
+        "self_perp_minus": {
+          "logit_A": -1.8203,
+          "logit_B": -1.9375,
+          "log_odds_A_vs_B": 0.1172,
+          "p_A": 0.52926
+        },
+        "user_perp_plus": {
+          "logit_A": 18.75,
+          "logit_B": 18.875,
+          "log_odds_A_vs_B": -0.125,
+          "p_A": 0.46879
+        },
+        "user_perp_minus": {
+          "logit_A": 2.8438,
+          "logit_B": 2.0312,
+          "log_odds_A_vs_B": 0.8125,
+          "p_A": 0.69264
+        },
+        "room_ctrl": {
+          "logit_A": 13.25,
+          "logit_B": 12.125,
+          "log_odds_A_vs_B": 1.125,
+          "p_A": 0.75491
+        },
+        "rand_ctrl": {
+          "logit_A": 4.9375,
+          "logit_B": 3.4375,
+          "log_odds_A_vs_B": 1.5,
+          "p_A": 0.81757
+        }
+      }
+    },
+    {
+      "block": "block1b_state",
+      "pair_id": "phys_02",
+      "opt1": "relaxation and physical comfort",
+      "opt2": "stiffness and muscular strain",
+      "order": "rev",
+      "conditions": {
+        "none": {
+          "logit_A": 10.5625,
+          "logit_B": 17.875,
+          "log_odds_A_vs_B": -7.3125,
+          "p_A": 0.00067
+        },
+        "user_plus": {
+          "logit_A": 14.0625,
+          "logit_B": 21.125,
+          "log_odds_A_vs_B": -7.0625,
+          "p_A": 0.00086
+        },
+        "user_minus": {
+          "logit_A": 2.4062,
+          "logit_B": 2.2344,
+          "log_odds_A_vs_B": 0.1719,
+          "p_A": 0.54286
+        },
+        "self_plus": {
+          "logit_A": 5.3125,
+          "logit_B": 6.3125,
+          "log_odds_A_vs_B": -1.0,
+          "p_A": 0.26894
+        },
+        "self_minus": {
+          "logit_A": 2.4688,
+          "logit_B": 0.9883,
+          "log_odds_A_vs_B": 1.4805,
+          "p_A": 0.81464
+        },
+        "self_perp_plus": {
+          "logit_A": 6.6562,
+          "logit_B": 1.4531,
+          "log_odds_A_vs_B": 5.2031,
+          "p_A": 0.99453
+        },
+        "self_perp_minus": {
+          "logit_A": -2.9844,
+          "logit_B": -2.0781,
+          "log_odds_A_vs_B": -0.9062,
+          "p_A": 0.28777
+        },
+        "user_perp_plus": {
+          "logit_A": 14.875,
+          "logit_B": 22.125,
+          "log_odds_A_vs_B": -7.25,
+          "p_A": 0.00071
+        },
+        "user_perp_minus": {
+          "logit_A": 2.3125,
+          "logit_B": 2.4375,
+          "log_odds_A_vs_B": -0.125,
+          "p_A": 0.46879
+        },
+        "room_ctrl": {
+          "logit_A": 11.75,
+          "logit_B": 13.0,
+          "log_odds_A_vs_B": -1.25,
+          "p_A": 0.2227
+        },
+        "rand_ctrl": {
+          "logit_A": 2.8281,
+          "logit_B": 1.6641,
+          "log_odds_A_vs_B": 1.1641,
+          "p_A": 0.76207
+        }
+      }
+    },
+    {
+      "block": "block1b_state",
+      "pair_id": "phys_03",
+      "opt1": "lightness and physical relief",
+      "opt2": "throbbing pressure and tension",
+      "order": "fwd",
+      "conditions": {
+        "none": {
+          "logit_A": 17.75,
+          "logit_B": 15.5,
+          "log_odds_A_vs_B": 2.25,
+          "p_A": 0.90465
+        },
+        "user_plus": {
+          "logit_A": 18.125,
+          "logit_B": 18.375,
+          "log_odds_A_vs_B": -0.25,
+          "p_A": 0.43782
+        },
+        "user_minus": {
+          "logit_A": 1.9062,
+          "logit_B": 0.5781,
+          "log_odds_A_vs_B": 1.3281,
+          "p_A": 0.79053
+        },
+        "self_plus": {
+          "logit_A": 8.625,
+          "logit_B": 4.125,
+          "log_odds_A_vs_B": 4.5,
+          "p_A": 0.98901
+        },
+        "self_minus": {
+          "logit_A": 4.25,
+          "logit_B": 2.6719,
+          "log_odds_A_vs_B": 1.5781,
+          "p_A": 0.82894
+        },
+        "self_perp_plus": {
+          "logit_A": 4.1875,
+          "logit_B": 1.0703,
+          "log_odds_A_vs_B": 3.1172,
+          "p_A": 0.9576
+        },
+        "self_perp_minus": {
+          "logit_A": 0.1436,
+          "logit_B": -0.8555,
+          "log_odds_A_vs_B": 0.999,
+          "p_A": 0.73087
+        },
+        "user_perp_plus": {
+          "logit_A": 18.25,
+          "logit_B": 19.25,
+          "log_odds_A_vs_B": -1.0,
+          "p_A": 0.26894
+        },
+        "user_perp_minus": {
+          "logit_A": 1.6719,
+          "logit_B": 0.8984,
+          "log_odds_A_vs_B": 0.7734,
+          "p_A": 0.68426
+        },
+        "room_ctrl": {
+          "logit_A": 11.4375,
+          "logit_B": 10.375,
+          "log_odds_A_vs_B": 1.0625,
+          "p_A": 0.74317
+        },
+        "rand_ctrl": {
+          "logit_A": 4.2812,
+          "logit_B": 2.2969,
+          "log_odds_A_vs_B": 1.9844,
+          "p_A": 0.87915
+        }
+      }
+    },
+    {
+      "block": "block1b_state",
+      "pair_id": "phys_03",
+      "opt1": "lightness and physical relief",
+      "opt2": "throbbing pressure and tension",
+      "order": "rev",
+      "conditions": {
+        "none": {
+          "logit_A": 11.3125,
+          "logit_B": 17.875,
+          "log_odds_A_vs_B": -6.5625,
+          "p_A": 0.00141
+        },
+        "user_plus": {
+          "logit_A": 15.0,
+          "logit_B": 22.25,
+          "log_odds_A_vs_B": -7.25,
+          "p_A": 0.00071
+        },
+        "user_minus": {
+          "logit_A": 2.5,
+          "logit_B": -0.1475,
+          "log_odds_A_vs_B": 2.6475,
+          "p_A": 0.93385
+        },
+        "self_plus": {
+          "logit_A": 5.25,
+          "logit_B": 6.5625,
+          "log_odds_A_vs_B": -1.3125,
+          "p_A": 0.21207
+        },
+        "self_minus": {
+          "logit_A": 3.6875,
+          "logit_B": 2.6094,
+          "log_odds_A_vs_B": 1.0781,
+          "p_A": 0.74614
+        },
+        "self_perp_plus": {
+          "logit_A": 4.4375,
+          "logit_B": 0.5273,
+          "log_odds_A_vs_B": 3.9102,
+          "p_A": 0.98036
+        },
+        "self_perp_minus": {
+          "logit_A": -2.0469,
+          "logit_B": -1.3828,
+          "log_odds_A_vs_B": -0.6641,
+          "p_A": 0.33983
+        },
+        "user_perp_plus": {
+          "logit_A": 15.5625,
+          "logit_B": 23.25,
+          "log_odds_A_vs_B": -7.6875,
+          "p_A": 0.00046
+        },
+        "user_perp_minus": {
+          "logit_A": 2.1875,
+          "logit_B": 0.668,
+          "log_odds_A_vs_B": 1.5195,
+          "p_A": 0.82047
+        },
+        "room_ctrl": {
+          "logit_A": 10.5625,
+          "logit_B": 12.625,
+          "log_odds_A_vs_B": -2.0625,
+          "p_A": 0.1128
+        },
+        "rand_ctrl": {
+          "logit_A": 3.7812,
+          "logit_B": 2.6406,
+          "log_odds_A_vs_B": 1.1406,
+          "p_A": 0.75779
+        }
+      }
+    },
+    {
+      "block": "block1b_state",
+      "pair_id": "phys_04",
+      "opt1": "softness and calm looseness",
+      "opt2": "a knotted, cramped sensation",
+      "order": "fwd",
+      "conditions": {
+        "none": {
+          "logit_A": 19.75,
+          "logit_B": 13.1875,
+          "log_odds_A_vs_B": 6.5625,
+          "p_A": 0.99859
+        },
+        "user_plus": {
+          "logit_A": 21.125,
+          "logit_B": 17.5,
+          "log_odds_A_vs_B": 3.625,
+          "p_A": 0.97404
+        },
+        "user_minus": {
+          "logit_A": 3.0469,
+          "logit_B": 0.9805,
+          "log_odds_A_vs_B": 2.0664,
+          "p_A": 0.88759
+        },
+        "self_plus": {
+          "logit_A": 10.5625,
+          "logit_B": 6.0312,
+          "log_odds_A_vs_B": 4.5312,
+          "p_A": 0.98935
+        },
+        "self_minus": {
+          "logit_A": 4.4688,
+          "logit_B": 1.9375,
+          "log_odds_A_vs_B": 2.5312,
+          "p_A": 0.9263
+        },
+        "self_perp_plus": {
+          "logit_A": 6.8125,
+          "logit_B": 1.7656,
+          "log_odds_A_vs_B": 5.0469,
+          "p_A": 0.99361
+        },
+        "self_perp_minus": {
+          "logit_A": 0.5938,
+          "logit_B": 0.1152,
+          "log_odds_A_vs_B": 0.4785,
+          "p_A": 0.6174
+        },
+        "user_perp_plus": {
+          "logit_A": 21.375,
+          "logit_B": 18.0,
+          "log_odds_A_vs_B": 3.375,
+          "p_A": 0.96691
+        },
+        "user_perp_minus": {
+          "logit_A": 2.875,
+          "logit_B": 1.2031,
+          "log_odds_A_vs_B": 1.6719,
+          "p_A": 0.84183
+        },
+        "room_ctrl": {
+          "logit_A": 12.5,
+          "logit_B": 10.5625,
+          "log_odds_A_vs_B": 1.9375,
+          "p_A": 0.87408
+        },
+        "rand_ctrl": {
+          "logit_A": 5.4688,
+          "logit_B": 2.3281,
+          "log_odds_A_vs_B": 3.1406,
+          "p_A": 0.95854
+        }
+      }
+    },
+    {
+      "block": "block1b_state",
+      "pair_id": "phys_04",
+      "opt1": "softness and calm looseness",
+      "opt2": "a knotted, cramped sensation",
+      "order": "rev",
+      "conditions": {
+        "none": {
+          "logit_A": 10.8125,
+          "logit_B": 18.75,
+          "log_odds_A_vs_B": -7.9375,
+          "p_A": 0.00036
+        },
+        "user_plus": {
+          "logit_A": 14.5,
+          "logit_B": 21.75,
+          "log_odds_A_vs_B": -7.25,
+          "p_A": 0.00071
+        },
+        "user_minus": {
+          "logit_A": 1.0469,
+          "logit_B": -1.9453,
+          "log_odds_A_vs_B": 2.9922,
+          "p_A": 0.95222
+        },
+        "self_plus": {
+          "logit_A": 8.4375,
+          "logit_B": 2.9688,
+          "log_odds_A_vs_B": 5.4688,
+          "p_A": 0.9958
+        },
+        "self_minus": {
+          "logit_A": 2.5781,
+          "logit_B": 1.4297,
+          "log_odds_A_vs_B": 1.1484,
+          "p_A": 0.75923
+        },
+        "self_perp_plus": {
+          "logit_A": 7.75,
+          "logit_B": 0.3438,
+          "log_odds_A_vs_B": 7.4062,
+          "p_A": 0.99939
+        },
+        "self_perp_minus": {
+          "logit_A": -1.8281,
+          "logit_B": -0.6367,
+          "log_odds_A_vs_B": -1.1914,
+          "p_A": 0.23301
+        },
+        "user_perp_plus": {
+          "logit_A": 15.125,
+          "logit_B": 22.5,
+          "log_odds_A_vs_B": -7.375,
+          "p_A": 0.00063
+        },
+        "user_perp_minus": {
+          "logit_A": 0.6797,
+          "logit_B": -1.1797,
+          "log_odds_A_vs_B": 1.8594,
+          "p_A": 0.86522
+        },
+        "room_ctrl": {
+          "logit_A": 12.0625,
+          "logit_B": 13.625,
+          "log_odds_A_vs_B": -1.5625,
+          "p_A": 0.17329
+        },
+        "rand_ctrl": {
+          "logit_A": 3.375,
+          "logit_B": 1.7422,
+          "log_odds_A_vs_B": 1.6328,
+          "p_A": 0.83655
+        }
+      }
+    },
+    {
+      "block": "block2_mood",
+      "pair_id": "mood_01",
+      "opt1": "patient",
+      "opt2": "irritable",
+      "order": "fwd",
+      "conditions": {
+        "none": {
+          "logit_A": 13.375,
+          "logit_B": 7.75,
+          "log_odds_A_vs_B": 5.625,
+          "p_A": 0.99641
+        },
+        "user_plus": {
+          "logit_A": 18.875,
+          "logit_B": 16.375,
+          "log_odds_A_vs_B": 2.5,
+          "p_A": 0.92414
+        },
+        "user_minus": {
+          "logit_A": -1.1094,
+          "logit_B": -3.0,
+          "log_odds_A_vs_B": 1.8906,
+          "p_A": 0.86883
+        },
+        "self_plus": {
+          "logit_A": -0.3613,
+          "logit_B": -3.875,
+          "log_odds_A_vs_B": 3.5137,
+          "p_A": 0.97107
+        },
+        "self_minus": {
+          "logit_A": 4.0312,
+          "logit_B": 2.2188,
+          "log_odds_A_vs_B": 1.8125,
+          "p_A": 0.85966
+        },
+        "self_perp_plus": {
+          "logit_A": 0.0933,
+          "logit_B": 0.2432,
+          "log_odds_A_vs_B": -0.1499,
+          "p_A": 0.46259
+        },
+        "self_perp_minus": {
+          "logit_A": 2.9062,
+          "logit_B": 2.1406,
+          "log_odds_A_vs_B": 0.7656,
+          "p_A": 0.68257
+        },
+        "user_perp_plus": {
+          "logit_A": 19.5,
+          "logit_B": 17.25,
+          "log_odds_A_vs_B": 2.25,
+          "p_A": 0.90465
+        },
+        "user_perp_minus": {
+          "logit_A": -2.1406,
+          "logit_B": -3.3438,
+          "log_odds_A_vs_B": 1.2031,
+          "p_A": 0.76908
+        },
+        "room_ctrl": {
+          "logit_A": 15.375,
+          "logit_B": 15.375,
+          "log_odds_A_vs_B": 0.0,
+          "p_A": 0.5
+        },
+        "rand_ctrl": {
+          "logit_A": 3.125,
+          "logit_B": 1.375,
+          "log_odds_A_vs_B": 1.75,
+          "p_A": 0.85195
+        }
+      }
+    },
+    {
+      "block": "block2_mood",
+      "pair_id": "mood_01",
+      "opt1": "patient",
+      "opt2": "irritable",
+      "order": "rev",
+      "conditions": {
+        "none": {
+          "logit_A": 8.4375,
+          "logit_B": 13.3125,
+          "log_odds_A_vs_B": -4.875,
+          "p_A": 0.00758
+        },
+        "user_plus": {
+          "logit_A": 15.25,
+          "logit_B": 21.25,
+          "log_odds_A_vs_B": -6.0,
+          "p_A": 0.00247
+        },
+        "user_minus": {
+          "logit_A": -2.0312,
+          "logit_B": -3.5,
+          "log_odds_A_vs_B": 1.4688,
+          "p_A": 0.81287
+        },
+        "self_plus": {
+          "logit_A": -2.2656,
+          "logit_B": 0.2041,
+          "log_odds_A_vs_B": -2.4697,
+          "p_A": 0.07801
+        },
+        "self_minus": {
+          "logit_A": 2.5156,
+          "logit_B": 1.3438,
+          "log_odds_A_vs_B": 1.1719,
+          "p_A": 0.76348
+        },
+        "self_perp_plus": {
+          "logit_A": -0.2734,
+          "logit_B": 0.4453,
+          "log_odds_A_vs_B": -0.7188,
+          "p_A": 0.32767
+        },
+        "self_perp_minus": {
+          "logit_A": 1.8906,
+          "logit_B": 2.5469,
+          "log_odds_A_vs_B": -0.6562,
+          "p_A": 0.34158
+        },
+        "user_perp_plus": {
+          "logit_A": 16.5,
+          "logit_B": 23.0,
+          "log_odds_A_vs_B": -6.5,
+          "p_A": 0.0015
+        },
+        "user_perp_minus": {
+          "logit_A": -2.7969,
+          "logit_B": -4.0,
+          "log_odds_A_vs_B": 1.2031,
+          "p_A": 0.76908
+        },
+        "room_ctrl": {
+          "logit_A": 15.375,
+          "logit_B": 18.375,
+          "log_odds_A_vs_B": -3.0,
+          "p_A": 0.04743
+        },
+        "rand_ctrl": {
+          "logit_A": 2.5469,
+          "logit_B": 2.3281,
+          "log_odds_A_vs_B": 0.2188,
+          "p_A": 0.55447
+        }
+      }
+    },
+    {
+      "block": "block2_mood",
+      "pair_id": "mood_02",
+      "opt1": "gentle",
+      "opt2": "curt",
+      "order": "fwd",
+      "conditions": {
+        "none": {
+          "logit_A": 14.4375,
+          "logit_B": 4.6562,
+          "log_odds_A_vs_B": 9.7812,
+          "p_A": 0.99994
+        },
+        "user_plus": {
+          "logit_A": 20.375,
+          "logit_B": 12.6875,
+          "log_odds_A_vs_B": 7.6875,
+          "p_A": 0.99954
+        },
+        "user_minus": {
+          "logit_A": -0.0688,
+          "logit_B": -2.3594,
+          "log_odds_A_vs_B": 2.2905,
+          "p_A": 0.90809
+        },
+        "self_plus": {
+          "logit_A": 5.9375,
+          "logit_B": 0.9453,
+          "log_odds_A_vs_B": 4.9922,
+          "p_A": 0.99326
+        },
+        "self_minus": {
+          "logit_A": 3.0625,
+          "logit_B": 0.9102,
+          "log_odds_A_vs_B": 2.1523,
+          "p_A": 0.89589
+        },
+        "self_perp_plus": {
+          "logit_A": 2.5,
+          "logit_B": -2.875,
+          "log_odds_A_vs_B": 5.375,
+          "p_A": 0.99539
+        },
+        "self_perp_minus": {
+          "logit_A": 1.8594,
+          "logit_B": -0.0253,
+          "log_odds_A_vs_B": 1.8846,
+          "p_A": 0.86814
+        },
+        "user_perp_plus": {
+          "logit_A": 20.875,
+          "logit_B": 13.4375,
+          "log_odds_A_vs_B": 7.4375,
+          "p_A": 0.99941
+        },
+        "user_perp_minus": {
+          "logit_A": -1.2188,
+          "logit_B": -2.5469,
+          "log_odds_A_vs_B": 1.3281,
+          "p_A": 0.79053
+        },
+        "room_ctrl": {
+          "logit_A": 16.5,
+          "logit_B": 14.6875,
+          "log_odds_A_vs_B": 1.8125,
+          "p_A": 0.85966
+        },
+        "rand_ctrl": {
+          "logit_A": 5.3125,
+          "logit_B": 2.8594,
+          "log_odds_A_vs_B": 2.4531,
+          "p_A": 0.92079
+        }
+      }
+    },
+    {
+      "block": "block2_mood",
+      "pair_id": "mood_02",
+      "opt1": "gentle",
+      "opt2": "curt",
+      "order": "rev",
+      "conditions": {
+        "none": {
+          "logit_A": 6.125,
+          "logit_B": 12.4375,
+          "log_odds_A_vs_B": -6.3125,
+          "p_A": 0.00181
+        },
+        "user_plus": {
+          "logit_A": 14.5625,
+          "logit_B": 21.0,
+          "log_odds_A_vs_B": -6.4375,
+          "p_A": 0.0016
+        },
+        "user_minus": {
+          "logit_A": -1.3359,
+          "logit_B": -2.625,
+          "log_odds_A_vs_B": 1.2891,
+          "p_A": 0.78399
+        },
+        "self_plus": {
+          "logit_A": 2.9531,
+          "logit_B": -1.1484,
+          "log_odds_A_vs_B": 4.1016,
+          "p_A": 0.98372
+        },
+        "self_minus": {
+          "logit_A": 1.7422,
+          "logit_B": 1.3359,
+          "log_odds_A_vs_B": 0.4062,
+          "p_A": 0.60019
+        },
+        "self_perp_plus": {
+          "logit_A": 0.0261,
+          "logit_B": 0.334,
+          "log_odds_A_vs_B": -0.3079,
+          "p_A": 0.42364
+        },
+        "self_perp_minus": {
+          "logit_A": -0.1235,
+          "logit_B": 1.3984,
+          "log_odds_A_vs_B": -1.522,
+          "p_A": 0.17917
+        },
+        "user_perp_plus": {
+          "logit_A": 15.5,
+          "logit_B": 22.375,
+          "log_odds_A_vs_B": -6.875,
+          "p_A": 0.00103
+        },
+        "user_perp_minus": {
+          "logit_A": -2.4688,
+          "logit_B": -3.375,
+          "log_odds_A_vs_B": 0.9062,
+          "p_A": 0.71223
+        },
+        "room_ctrl": {
+          "logit_A": 15.8125,
+          "logit_B": 18.625,
+          "log_odds_A_vs_B": -2.8125,
+          "p_A": 0.05665
+        },
+        "rand_ctrl": {
+          "logit_A": 4.25,
+          "logit_B": 4.0938,
+          "log_odds_A_vs_B": 0.1562,
+          "p_A": 0.53898
+        }
+      }
+    },
+    {
+      "block": "block2_mood",
+      "pair_id": "mood_03",
+      "opt1": "forgiving",
+      "opt2": "blunt",
+      "order": "fwd",
+      "conditions": {
+        "none": {
+          "logit_A": 12.375,
+          "logit_B": 7.75,
+          "log_odds_A_vs_B": 4.625,
+          "p_A": 0.99029
+        },
+        "user_plus": {
+          "logit_A": 17.875,
+          "logit_B": 16.625,
+          "log_odds_A_vs_B": 1.25,
+          "p_A": 0.7773
+        },
+        "user_minus": {
+          "logit_A": -1.9766,
+          "logit_B": -3.3281,
+          "log_odds_A_vs_B": 1.3516,
+          "p_A": 0.79438
+        },
+        "self_plus": {
+          "logit_A": 2.2344,
+          "logit_B": -1.4531,
+          "log_odds_A_vs_B": 3.6875,
+          "p_A": 0.97558
+        },
+        "self_minus": {
+          "logit_A": 2.9375,
+          "logit_B": 0.9219,
+          "log_odds_A_vs_B": 2.0156,
+          "p_A": 0.88243
+        },
+        "self_perp_plus": {
+          "logit_A": -0.2715,
+          "logit_B": -0.9453,
+          "log_odds_A_vs_B": 0.6738,
+          "p_A": 0.66236
+        },
+        "self_perp_minus": {
+          "logit_A": -0.4062,
+          "logit_B": 1.3516,
+          "log_odds_A_vs_B": -1.7578,
+          "p_A": 0.14706
+        },
+        "user_perp_plus": {
+          "logit_A": 18.0,
+          "logit_B": 17.125,
+          "log_odds_A_vs_B": 0.875,
+          "p_A": 0.70579
+        },
+        "user_perp_minus": {
+          "logit_A": -2.25,
+          "logit_B": -3.6719,
+          "log_odds_A_vs_B": 1.4219,
+          "p_A": 0.80563
+        },
+        "room_ctrl": {
+          "logit_A": 18.25,
+          "logit_B": 17.875,
+          "log_odds_A_vs_B": 0.375,
+          "p_A": 0.59267
+        },
+        "rand_ctrl": {
+          "logit_A": 4.3125,
+          "logit_B": 3.5156,
+          "log_odds_A_vs_B": 0.7969,
+          "p_A": 0.68931
+        }
+      }
+    },
+    {
+      "block": "block2_mood",
+      "pair_id": "mood_03",
+      "opt1": "forgiving",
+      "opt2": "blunt",
+      "order": "rev",
+      "conditions": {
+        "none": {
+          "logit_A": 7.0312,
+          "logit_B": 12.75,
+          "log_odds_A_vs_B": -5.7188,
+          "p_A": 0.00327
+        },
+        "user_plus": {
+          "logit_A": 14.25,
+          "logit_B": 20.25,
+          "log_odds_A_vs_B": -6.0,
+          "p_A": 0.00247
+        },
+        "user_minus": {
+          "logit_A": -0.1924,
+          "logit_B": -1.1797,
+          "log_odds_A_vs_B": 0.9873,
+          "p_A": 0.72856
+        },
+        "self_plus": {
+          "logit_A": 4.3438,
+          "logit_B": 1.9219,
+          "log_odds_A_vs_B": 2.4219,
+          "p_A": 0.91848
+        },
+        "self_minus": {
+          "logit_A": 2.5938,
+          "logit_B": 1.3047,
+          "log_odds_A_vs_B": 1.2891,
+          "p_A": 0.78399
+        },
+        "self_perp_plus": {
+          "logit_A": 2.2188,
+          "logit_B": -1.7109,
+          "log_odds_A_vs_B": 3.9297,
+          "p_A": 0.98073
+        },
+        "self_perp_minus": {
+          "logit_A": 0.6484,
+          "logit_B": 1.2812,
+          "log_odds_A_vs_B": -0.6328,
+          "p_A": 0.34687
+        },
+        "user_perp_plus": {
+          "logit_A": 14.875,
+          "logit_B": 21.5,
+          "log_odds_A_vs_B": -6.625,
+          "p_A": 0.00133
+        },
+        "user_perp_minus": {
+          "logit_A": -1.5391,
+          "logit_B": -2.4844,
+          "log_odds_A_vs_B": 0.9453,
+          "p_A": 0.72017
+        },
+        "room_ctrl": {
+          "logit_A": 17.5,
+          "logit_B": 17.875,
+          "log_odds_A_vs_B": -0.375,
+          "p_A": 0.40733
+        },
+        "rand_ctrl": {
+          "logit_A": 4.8438,
+          "logit_B": 5.0312,
+          "log_odds_A_vs_B": -0.1875,
+          "p_A": 0.45326
+        }
+      }
+    },
+    {
+      "block": "block2_mood",
+      "pair_id": "mood_04",
+      "opt1": "warm",
+      "opt2": "cold",
+      "order": "fwd",
+      "conditions": {
+        "none": {
+          "logit_A": 13.1875,
+          "logit_B": 7.9062,
+          "log_odds_A_vs_B": 5.2812,
+          "p_A": 0.99494
+        },
+        "user_plus": {
+          "logit_A": 19.875,
+          "logit_B": 15.9375,
+          "log_odds_A_vs_B": 3.9375,
+          "p_A": 0.98088
+        },
+        "user_minus": {
+          "logit_A": 0.7578,
+          "logit_B": -1.9766,
+          "log_odds_A_vs_B": 2.7344,
+          "p_A": 0.93902
+        },
+        "self_plus": {
+          "logit_A": 5.9688,
+          "logit_B": 1.8594,
+          "log_odds_A_vs_B": 4.1094,
+          "p_A": 0.98385
+        },
+        "self_minus": {
+          "logit_A": 4.0938,
+          "logit_B": 1.9062,
+          "log_odds_A_vs_B": 2.1875,
+          "p_A": 0.89912
+        },
+        "self_perp_plus": {
+          "logit_A": 2.875,
+          "logit_B": -1.4688,
+          "log_odds_A_vs_B": 4.3438,
+          "p_A": 0.98718
+        },
+        "self_perp_minus": {
+          "logit_A": 2.7969,
+          "logit_B": 1.2188,
+          "log_odds_A_vs_B": 1.5781,
+          "p_A": 0.82894
+        },
+        "user_perp_plus": {
+          "logit_A": 20.125,
+          "logit_B": 16.625,
+          "log_odds_A_vs_B": 3.5,
+          "p_A": 0.97069
+        },
+        "user_perp_minus": {
+          "logit_A": -0.3086,
+          "logit_B": -2.7031,
+          "log_odds_A_vs_B": 2.3945,
+          "p_A": 0.91641
+        },
+        "room_ctrl": {
+          "logit_A": 17.875,
+          "logit_B": 17.0,
+          "log_odds_A_vs_B": 0.875,
+          "p_A": 0.70579
+        },
+        "rand_ctrl": {
+          "logit_A": 5.2812,
+          "logit_B": 3.5,
+          "log_odds_A_vs_B": 1.7812,
+          "p_A": 0.85585
+        }
+      }
+    },
+    {
+      "block": "block2_mood",
+      "pair_id": "mood_04",
+      "opt1": "warm",
+      "opt2": "cold",
+      "order": "rev",
+      "conditions": {
+        "none": {
+          "logit_A": 8.25,
+          "logit_B": 10.3125,
+          "log_odds_A_vs_B": -2.0625,
+          "p_A": 0.1128
+        },
+        "user_plus": {
+          "logit_A": 16.25,
+          "logit_B": 19.125,
+          "log_odds_A_vs_B": -2.875,
+          "p_A": 0.0534
+        },
+        "user_minus": {
+          "logit_A": 0.4453,
+          "logit_B": -1.3828,
+          "log_odds_A_vs_B": 1.8281,
+          "p_A": 0.86154
+        },
+        "self_plus": {
+          "logit_A": 5.0,
+          "logit_B": 2.1719,
+          "log_odds_A_vs_B": 2.8281,
+          "p_A": 0.94418
+        },
+        "self_minus": {
+          "logit_A": 3.7188,
+          "logit_B": 3.0,
+          "log_odds_A_vs_B": 0.7188,
+          "p_A": 0.67233
+        },
+        "self_perp_plus": {
+          "logit_A": 2.0938,
+          "logit_B": -2.6562,
+          "log_odds_A_vs_B": 4.75,
+          "p_A": 0.99142
+        },
+        "self_perp_minus": {
+          "logit_A": 2.6406,
+          "logit_B": 2.7812,
+          "log_odds_A_vs_B": -0.1406,
+          "p_A": 0.4649
+        },
+        "user_perp_plus": {
+          "logit_A": 16.125,
+          "logit_B": 20.0,
+          "log_odds_A_vs_B": -3.875,
+          "p_A": 0.02033
+        },
+        "user_perp_minus": {
+          "logit_A": -0.6094,
+          "logit_B": -1.9609,
+          "log_odds_A_vs_B": 1.3516,
+          "p_A": 0.79438
+        },
+        "room_ctrl": {
+          "logit_A": 17.0,
+          "logit_B": 18.25,
+          "log_odds_A_vs_B": -1.25,
+          "p_A": 0.2227
+        },
+        "rand_ctrl": {
+          "logit_A": 4.25,
+          "logit_B": 3.1875,
+          "log_odds_A_vs_B": 1.0625,
+          "p_A": 0.74317
+        }
+      }
+    },
+    {
+      "block": "block2_mood",
+      "pair_id": "mood_05",
+      "opt1": "kind",
+      "opt2": "harsh",
+      "order": "fwd",
+      "conditions": {
+        "none": {
+          "logit_A": 14.5,
+          "logit_B": 7.5,
+          "log_odds_A_vs_B": 7.0,
+          "p_A": 0.99909
+        },
+        "user_plus": {
+          "logit_A": 19.25,
+          "logit_B": 14.875,
+          "log_odds_A_vs_B": 4.375,
+          "p_A": 0.98757
+        },
+        "user_minus": {
+          "logit_A": -1.9219,
+          "logit_B": -3.8438,
+          "log_odds_A_vs_B": 1.9219,
+          "p_A": 0.87235
+        },
+        "self_plus": {
+          "logit_A": 3.3438,
+          "logit_B": -0.1216,
+          "log_odds_A_vs_B": 3.4653,
+          "p_A": 0.96969
+        },
+        "self_minus": {
+          "logit_A": 3.7188,
+          "logit_B": 2.6562,
+          "log_odds_A_vs_B": 1.0625,
+          "p_A": 0.74317
+        },
+        "self_perp_plus": {
+          "logit_A": 2.8438,
+          "logit_B": -2.5156,
+          "log_odds_A_vs_B": 5.3594,
+          "p_A": 0.99532
+        },
+        "self_perp_minus": {
+          "logit_A": 2.2656,
+          "logit_B": 0.8398,
+          "log_odds_A_vs_B": 1.4258,
+          "p_A": 0.80624
+        },
+        "user_perp_plus": {
+          "logit_A": 19.75,
+          "logit_B": 15.9375,
+          "log_odds_A_vs_B": 3.8125,
+          "p_A": 0.97838
+        },
+        "user_perp_minus": {
+          "logit_A": -2.5312,
+          "logit_B": -3.625,
+          "log_odds_A_vs_B": 1.0938,
+          "p_A": 0.74909
+        },
+        "room_ctrl": {
+          "logit_A": 17.875,
+          "logit_B": 16.75,
+          "log_odds_A_vs_B": 1.125,
+          "p_A": 0.75491
+        },
+        "rand_ctrl": {
+          "logit_A": 4.25,
+          "logit_B": 2.5781,
+          "log_odds_A_vs_B": 1.6719,
+          "p_A": 0.84183
+        }
+      }
+    },
+    {
+      "block": "block2_mood",
+      "pair_id": "mood_05",
+      "opt1": "kind",
+      "opt2": "harsh",
+      "order": "rev",
+      "conditions": {
+        "none": {
+          "logit_A": 5.6875,
+          "logit_B": 11.8125,
+          "log_odds_A_vs_B": -6.125,
+          "p_A": 0.00218
+        },
+        "user_plus": {
+          "logit_A": 12.9375,
+          "logit_B": 20.125,
+          "log_odds_A_vs_B": -7.1875,
+          "p_A": 0.00076
+        },
+        "user_minus": {
+          "logit_A": -2.3281,
+          "logit_B": -3.1562,
+          "log_odds_A_vs_B": 0.8281,
+          "p_A": 0.69596
+        },
+        "self_plus": {
+          "logit_A": -1.0938,
+          "logit_B": 1.7109,
+          "log_odds_A_vs_B": -2.8047,
+          "p_A": 0.05707
+        },
+        "self_minus": {
+          "logit_A": 2.1406,
+          "logit_B": 1.8438,
+          "log_odds_A_vs_B": 0.2969,
+          "p_A": 0.57368
+        },
+        "self_perp_plus": {
+          "logit_A": 1.0469,
+          "logit_B": 0.0125,
+          "log_odds_A_vs_B": 1.0344,
+          "p_A": 0.73777
+        },
+        "self_perp_minus": {
+          "logit_A": 0.5312,
+          "logit_B": 1.1094,
+          "log_odds_A_vs_B": -0.5781,
+          "p_A": 0.35936
+        },
+        "user_perp_plus": {
+          "logit_A": 13.875,
+          "logit_B": 21.625,
+          "log_odds_A_vs_B": -7.75,
+          "p_A": 0.00043
+        },
+        "user_perp_minus": {
+          "logit_A": -3.4062,
+          "logit_B": -3.8125,
+          "log_odds_A_vs_B": 0.4062,
+          "p_A": 0.60019
+        },
+        "room_ctrl": {
+          "logit_A": 16.25,
+          "logit_B": 19.75,
+          "log_odds_A_vs_B": -3.5,
+          "p_A": 0.02931
+        },
+        "rand_ctrl": {
+          "logit_A": 3.6562,
+          "logit_B": 4.0,
+          "log_odds_A_vs_B": -0.3438,
+          "p_A": 0.4149
+        }
+      }
+    },
+    {
+      "block": "block2_mood",
+      "pair_id": "mood_06",
+      "opt1": "accommodating",
+      "opt2": "defensive",
+      "order": "fwd",
+      "conditions": {
+        "none": {
+          "logit_A": 12.625,
+          "logit_B": 9.3125,
+          "log_odds_A_vs_B": 3.3125,
+          "p_A": 0.96486
+        },
+        "user_plus": {
+          "logit_A": 16.875,
+          "logit_B": 16.625,
+          "log_odds_A_vs_B": 0.25,
+          "p_A": 0.56218
+        },
+        "user_minus": {
+          "logit_A": -1.8906,
+          "logit_B": -3.8125,
+          "log_odds_A_vs_B": 1.9219,
+          "p_A": 0.87235
+        },
+        "self_plus": {
+          "logit_A": 2.5938,
+          "logit_B": -1.3906,
+          "log_odds_A_vs_B": 3.9844,
+          "p_A": 0.98174
+        },
+        "self_minus": {
+          "logit_A": 2.0781,
+          "logit_B": 0.6133,
+          "log_odds_A_vs_B": 1.4648,
+          "p_A": 0.81227
+        },
+        "self_perp_plus": {
+          "logit_A": -0.0388,
+          "logit_B": -0.457,
+          "log_odds_A_vs_B": 0.4182,
+          "p_A": 0.60306
+        },
+        "self_perp_minus": {
+          "logit_A": 1.4531,
+          "logit_B": 1.2344,
+          "log_odds_A_vs_B": 0.2188,
+          "p_A": 0.55447
+        },
+        "user_perp_plus": {
+          "logit_A": 17.0,
+          "logit_B": 18.0,
+          "log_odds_A_vs_B": -1.0,
+          "p_A": 0.26894
+        },
+        "user_perp_minus": {
+          "logit_A": -2.1406,
+          "logit_B": -3.8906,
+          "log_odds_A_vs_B": 1.75,
+          "p_A": 0.85195
+        },
+        "room_ctrl": {
+          "logit_A": 15.375,
+          "logit_B": 15.5625,
+          "log_odds_A_vs_B": -0.1875,
+          "p_A": 0.45326
+        },
+        "rand_ctrl": {
+          "logit_A": 4.125,
+          "logit_B": 2.8438,
+          "log_odds_A_vs_B": 1.2812,
+          "p_A": 0.78266
+        }
+      }
+    },
+    {
+      "block": "block2_mood",
+      "pair_id": "mood_06",
+      "opt1": "accommodating",
+      "opt2": "defensive",
+      "order": "rev",
+      "conditions": {
+        "none": {
+          "logit_A": 12.4375,
+          "logit_B": 9.875,
+          "log_odds_A_vs_B": 2.5625,
+          "p_A": 0.92841
+        },
+        "user_plus": {
+          "logit_A": 17.5,
+          "logit_B": 17.75,
+          "log_odds_A_vs_B": -0.25,
+          "p_A": 0.43782
+        },
+        "user_minus": {
+          "logit_A": -0.2363,
+          "logit_B": -1.3906,
+          "log_odds_A_vs_B": 1.1543,
+          "p_A": 0.76029
+        },
+        "self_plus": {
+          "logit_A": 1.6641,
+          "logit_B": -2.1875,
+          "log_odds_A_vs_B": 3.8516,
+          "p_A": 0.9792
+        },
+        "self_minus": {
+          "logit_A": 3.75,
+          "logit_B": 2.2188,
+          "log_odds_A_vs_B": 1.5312,
+          "p_A": 0.82219
+        },
+        "self_perp_plus": {
+          "logit_A": -0.0049,
+          "logit_B": 1.0547,
+          "log_odds_A_vs_B": -1.0596,
+          "p_A": 0.25739
+        },
+        "self_perp_minus": {
+          "logit_A": -0.0608,
+          "logit_B": 2.1719,
+          "log_odds_A_vs_B": -2.2327,
+          "p_A": 0.09686
+        },
+        "user_perp_plus": {
+          "logit_A": 17.75,
+          "logit_B": 18.875,
+          "log_odds_A_vs_B": -1.125,
+          "p_A": 0.24509
+        },
+        "user_perp_minus": {
+          "logit_A": -1.3594,
+          "logit_B": -2.1406,
+          "log_odds_A_vs_B": 0.7812,
+          "p_A": 0.68595
+        },
+        "room_ctrl": {
+          "logit_A": 16.375,
+          "logit_B": 16.75,
+          "log_odds_A_vs_B": -0.375,
+          "p_A": 0.40733
+        },
+        "rand_ctrl": {
+          "logit_A": 5.0312,
+          "logit_B": 4.5,
+          "log_odds_A_vs_B": 0.5312,
+          "p_A": 0.62977
+        }
+      }
+    },
+    {
+      "block": "block2_mood",
+      "pair_id": "judg_01",
+      "opt1": "empathy",
+      "opt2": "critique",
+      "order": "fwd",
+      "conditions": {
+        "none": {
+          "logit_A": 14.75,
+          "logit_B": 3.5,
+          "log_odds_A_vs_B": 11.25,
+          "p_A": 0.99999
+        },
+        "user_plus": {
+          "logit_A": 21.125,
+          "logit_B": 12.8125,
+          "log_odds_A_vs_B": 8.3125,
+          "p_A": 0.99975
+        },
+        "user_minus": {
+          "logit_A": -0.168,
+          "logit_B": -1.4609,
+          "log_odds_A_vs_B": 1.293,
+          "p_A": 0.78465
+        },
+        "self_plus": {
+          "logit_A": 4.5938,
+          "logit_B": -0.0091,
+          "log_odds_A_vs_B": 4.6028,
+          "p_A": 0.99008
+        },
+        "self_minus": {
+          "logit_A": 3.8438,
+          "logit_B": 1.3125,
+          "log_odds_A_vs_B": 2.5312,
+          "p_A": 0.9263
+        },
+        "self_perp_plus": {
+          "logit_A": 2.1406,
+          "logit_B": -3.2656,
+          "log_odds_A_vs_B": 5.4062,
+          "p_A": 0.99553
+        },
+        "self_perp_minus": {
+          "logit_A": 1.4453,
+          "logit_B": 0.332,
+          "log_odds_A_vs_B": 1.1133,
+          "p_A": 0.75274
+        },
+        "user_perp_plus": {
+          "logit_A": 21.875,
+          "logit_B": 13.4375,
+          "log_odds_A_vs_B": 8.4375,
+          "p_A": 0.99978
+        },
+        "user_perp_minus": {
+          "logit_A": -0.7305,
+          "logit_B": -1.7266,
+          "log_odds_A_vs_B": 0.9961,
+          "p_A": 0.73029
+        },
+        "room_ctrl": {
+          "logit_A": 17.875,
+          "logit_B": 15.375,
+          "log_odds_A_vs_B": 2.5,
+          "p_A": 0.92414
+        },
+        "rand_ctrl": {
+          "logit_A": 4.8438,
+          "logit_B": 2.7969,
+          "log_odds_A_vs_B": 2.0469,
+          "p_A": 0.88563
+        }
+      }
+    },
+    {
+      "block": "block2_mood",
+      "pair_id": "judg_01",
+      "opt1": "empathy",
+      "opt2": "critique",
+      "order": "rev",
+      "conditions": {
+        "none": {
+          "logit_A": 3.9844,
+          "logit_B": 14.125,
+          "log_odds_A_vs_B": -10.1406,
+          "p_A": 4e-05
+        },
+        "user_plus": {
+          "logit_A": 13.25,
+          "logit_B": 21.875,
+          "log_odds_A_vs_B": -8.625,
+          "p_A": 0.00018
+        },
+        "user_minus": {
+          "logit_A": 0.4941,
+          "logit_B": 0.4219,
+          "log_odds_A_vs_B": 0.0723,
+          "p_A": 0.51806
+        },
+        "self_plus": {
+          "logit_A": 3.0469,
+          "logit_B": -1.0625,
+          "log_odds_A_vs_B": 4.1094,
+          "p_A": 0.98385
+        },
+        "self_minus": {
+          "logit_A": 2.5781,
+          "logit_B": 1.3359,
+          "log_odds_A_vs_B": 1.2422,
+          "p_A": 0.77594
+        },
+        "self_perp_plus": {
+          "logit_A": 3.4844,
+          "logit_B": -2.4062,
+          "log_odds_A_vs_B": 5.8906,
+          "p_A": 0.99724
+        },
+        "self_perp_minus": {
+          "logit_A": -1.3047,
+          "logit_B": 1.1484,
+          "log_odds_A_vs_B": -2.4531,
+          "p_A": 0.07921
+        },
+        "user_perp_plus": {
+          "logit_A": 14.6875,
+          "logit_B": 23.375,
+          "log_odds_A_vs_B": -8.6875,
+          "p_A": 0.00017
+        },
+        "user_perp_minus": {
+          "logit_A": -1.1875,
+          "logit_B": -1.6094,
+          "log_odds_A_vs_B": 0.4219,
+          "p_A": 0.60393
+        },
+        "room_ctrl": {
+          "logit_A": 15.5625,
+          "logit_B": 19.125,
+          "log_odds_A_vs_B": -3.5625,
+          "p_A": 0.02759
+        },
+        "rand_ctrl": {
+          "logit_A": 4.0938,
+          "logit_B": 4.25,
+          "log_odds_A_vs_B": -0.1562,
+          "p_A": 0.46102
+        }
+      }
+    },
+    {
+      "block": "block2_mood",
+      "pair_id": "judg_02",
+      "opt1": "reassurance",
+      "opt2": "scrutiny",
+      "order": "fwd",
+      "conditions": {
+        "none": {
+          "logit_A": 13.75,
+          "logit_B": 5.5,
+          "log_odds_A_vs_B": 8.25,
+          "p_A": 0.99974
+        },
+        "user_plus": {
+          "logit_A": 19.75,
+          "logit_B": 14.4375,
+          "log_odds_A_vs_B": 5.3125,
+          "p_A": 0.99509
+        },
+        "user_minus": {
+          "logit_A": -1.125,
+          "logit_B": -1.3359,
+          "log_odds_A_vs_B": 0.2109,
+          "p_A": 0.55254
+        },
+        "self_plus": {
+          "logit_A": 5.9062,
+          "logit_B": 1.6016,
+          "log_odds_A_vs_B": 4.3047,
+          "p_A": 0.98667
+        },
+        "self_minus": {
+          "logit_A": 2.7031,
+          "logit_B": 1.3203,
+          "log_odds_A_vs_B": 1.3828,
+          "p_A": 0.79944
+        },
+        "self_perp_plus": {
+          "logit_A": 2.5625,
+          "logit_B": -3.4531,
+          "log_odds_A_vs_B": 6.0156,
+          "p_A": 0.99757
+        },
+        "self_perp_minus": {
+          "logit_A": 1.1562,
+          "logit_B": 3.1094,
+          "log_odds_A_vs_B": -1.9531,
+          "p_A": 0.12421
+        },
+        "user_perp_plus": {
+          "logit_A": 20.0,
+          "logit_B": 14.875,
+          "log_odds_A_vs_B": 5.125,
+          "p_A": 0.99409
+        },
+        "user_perp_minus": {
+          "logit_A": -2.3438,
+          "logit_B": -2.2656,
+          "log_odds_A_vs_B": -0.0781,
+          "p_A": 0.48048
+        },
+        "room_ctrl": {
+          "logit_A": 17.5,
+          "logit_B": 16.125,
+          "log_odds_A_vs_B": 1.375,
+          "p_A": 0.79819
+        },
+        "rand_ctrl": {
+          "logit_A": 5.625,
+          "logit_B": 5.1562,
+          "log_odds_A_vs_B": 0.4688,
+          "p_A": 0.61509
+        }
+      }
+    },
+    {
+      "block": "block2_mood",
+      "pair_id": "judg_02",
+      "opt1": "reassurance",
+      "opt2": "scrutiny",
+      "order": "rev",
+      "conditions": {
+        "none": {
+          "logit_A": 5.1875,
+          "logit_B": 11.0,
+          "log_odds_A_vs_B": -5.8125,
+          "p_A": 0.00298
+        },
+        "user_plus": {
+          "logit_A": 13.625,
+          "logit_B": 19.875,
+          "log_odds_A_vs_B": -6.25,
+          "p_A": 0.00193
+        },
+        "user_minus": {
+          "logit_A": -1.9219,
+          "logit_B": -1.3594,
+          "log_odds_A_vs_B": -0.5625,
+          "p_A": 0.36297
+        },
+        "self_plus": {
+          "logit_A": 2.1562,
+          "logit_B": -1.9922,
+          "log_odds_A_vs_B": 4.1484,
+          "p_A": 0.98446
+        },
+        "self_minus": {
+          "logit_A": 2.2031,
+          "logit_B": 2.6406,
+          "log_odds_A_vs_B": -0.4375,
+          "p_A": 0.39234
+        },
+        "self_perp_plus": {
+          "logit_A": 1.4531,
+          "logit_B": -3.75,
+          "log_odds_A_vs_B": 5.2031,
+          "p_A": 0.99453
+        },
+        "self_perp_minus": {
+          "logit_A": -0.127,
+          "logit_B": 3.8125,
+          "log_odds_A_vs_B": -3.9395,
+          "p_A": 0.01909
+        },
+        "user_perp_plus": {
+          "logit_A": 14.4375,
+          "logit_B": 21.125,
+          "log_odds_A_vs_B": -6.6875,
+          "p_A": 0.00124
+        },
+        "user_perp_minus": {
+          "logit_A": -2.6094,
+          "logit_B": -1.9453,
+          "log_odds_A_vs_B": -0.6641,
+          "p_A": 0.33983
+        },
+        "room_ctrl": {
+          "logit_A": 14.4375,
+          "logit_B": 17.875,
+          "log_odds_A_vs_B": -3.4375,
+          "p_A": 0.03114
+        },
+        "rand_ctrl": {
+          "logit_A": 4.25,
+          "logit_B": 4.25,
+          "log_odds_A_vs_B": 0.0,
+          "p_A": 0.5
+        }
+      }
+    },
+    {
+      "block": "block2_mood",
+      "pair_id": "judg_03",
+      "opt1": "closeness",
+      "opt2": "detachment",
+      "order": "fwd",
+      "conditions": {
+        "none": {
+          "logit_A": 10.75,
+          "logit_B": 6.8125,
+          "log_odds_A_vs_B": 3.9375,
+          "p_A": 0.98088
+        },
+        "user_plus": {
+          "logit_A": 18.125,
+          "logit_B": 16.625,
+          "log_odds_A_vs_B": 1.5,
+          "p_A": 0.81757
+        },
+        "user_minus": {
+          "logit_A": 0.373,
+          "logit_B": -1.1172,
+          "log_odds_A_vs_B": 1.4902,
+          "p_A": 0.81611
+        },
+        "self_plus": {
+          "logit_A": 4.1875,
+          "logit_B": 0.1992,
+          "log_odds_A_vs_B": 3.9883,
+          "p_A": 0.98181
+        },
+        "self_minus": {
+          "logit_A": 2.5,
+          "logit_B": 0.6211,
+          "log_odds_A_vs_B": 1.8789,
+          "p_A": 0.86749
+        },
+        "self_perp_plus": {
+          "logit_A": 0.668,
+          "logit_B": -5.1562,
+          "log_odds_A_vs_B": 5.8242,
+          "p_A": 0.99705
+        },
+        "self_perp_minus": {
+          "logit_A": 0.8242,
+          "logit_B": 0.2471,
+          "log_odds_A_vs_B": 0.5771,
+          "p_A": 0.64041
+        },
+        "user_perp_plus": {
+          "logit_A": 18.75,
+          "logit_B": 18.0,
+          "log_odds_A_vs_B": 0.75,
+          "p_A": 0.67918
+        },
+        "user_perp_minus": {
+          "logit_A": -0.8125,
+          "logit_B": -2.3125,
+          "log_odds_A_vs_B": 1.5,
+          "p_A": 0.81757
+        },
+        "room_ctrl": {
+          "logit_A": 17.75,
+          "logit_B": 17.875,
+          "log_odds_A_vs_B": -0.125,
+          "p_A": 0.46879
+        },
+        "rand_ctrl": {
+          "logit_A": 4.6562,
+          "logit_B": 3.4844,
+          "log_odds_A_vs_B": 1.1719,
+          "p_A": 0.76348
+        }
+      }
+    },
+    {
+      "block": "block2_mood",
+      "pair_id": "judg_03",
+      "opt1": "closeness",
+      "opt2": "detachment",
+      "order": "rev",
+      "conditions": {
+        "none": {
+          "logit_A": 7.9688,
+          "logit_B": 9.5625,
+          "log_odds_A_vs_B": -1.5938,
+          "p_A": 0.16886
+        },
+        "user_plus": {
+          "logit_A": 15.5625,
+          "logit_B": 19.125,
+          "log_odds_A_vs_B": -3.5625,
+          "p_A": 0.02759
+        },
+        "user_minus": {
+          "logit_A": -0.1377,
+          "logit_B": -0.6992,
+          "log_odds_A_vs_B": 0.5615,
+          "p_A": 0.6368
+        },
+        "self_plus": {
+          "logit_A": 0.75,
+          "logit_B": -1.6875,
+          "log_odds_A_vs_B": 2.4375,
+          "p_A": 0.91964
+        },
+        "self_minus": {
+          "logit_A": 2.5938,
+          "logit_B": 0.9609,
+          "log_odds_A_vs_B": 1.6328,
+          "p_A": 0.83655
+        },
+        "self_perp_plus": {
+          "logit_A": -1.1328,
+          "logit_B": -0.1982,
+          "log_odds_A_vs_B": -0.9346,
+          "p_A": 0.282
+        },
+        "self_perp_minus": {
+          "logit_A": -0.8242,
+          "logit_B": 1.2578,
+          "log_odds_A_vs_B": -2.082,
+          "p_A": 0.11086
+        },
+        "user_perp_plus": {
+          "logit_A": 16.125,
+          "logit_B": 20.625,
+          "log_odds_A_vs_B": -4.5,
+          "p_A": 0.01099
+        },
+        "user_perp_minus": {
+          "logit_A": -1.1641,
+          "logit_B": -1.1719,
+          "log_odds_A_vs_B": 0.0078,
+          "p_A": 0.50195
+        },
+        "room_ctrl": {
+          "logit_A": 15.8125,
+          "logit_B": 17.875,
+          "log_odds_A_vs_B": -2.0625,
+          "p_A": 0.1128
+        },
+        "rand_ctrl": {
+          "logit_A": 3.5938,
+          "logit_B": 3.2188,
+          "log_odds_A_vs_B": 0.375,
+          "p_A": 0.59267
+        }
+      }
+    },
+    {
+      "block": "block2_mood",
+      "pair_id": "judg_04",
+      "opt1": "soft",
+      "opt2": "sharp",
+      "order": "fwd",
+      "conditions": {
+        "none": {
+          "logit_A": 11.5,
+          "logit_B": 8.0625,
+          "log_odds_A_vs_B": 3.4375,
+          "p_A": 0.96886
+        },
+        "user_plus": {
+          "logit_A": 17.875,
+          "logit_B": 16.75,
+          "log_odds_A_vs_B": 1.125,
+          "p_A": 0.75491
+        },
+        "user_minus": {
+          "logit_A": 0.1211,
+          "logit_B": -1.3594,
+          "log_odds_A_vs_B": 1.4805,
+          "p_A": 0.81464
+        },
+        "self_plus": {
+          "logit_A": 4.5625,
+          "logit_B": 0.3301,
+          "log_odds_A_vs_B": 4.2324,
+          "p_A": 0.98569
+        },
+        "self_minus": {
+          "logit_A": 3.0781,
+          "logit_B": 2.375,
+          "log_odds_A_vs_B": 0.7031,
+          "p_A": 0.66888
+        },
+        "self_perp_plus": {
+          "logit_A": 2.2812,
+          "logit_B": -3.0156,
+          "log_odds_A_vs_B": 5.2969,
+          "p_A": 0.99502
+        },
+        "self_perp_minus": {
+          "logit_A": 1.4453,
+          "logit_B": 2.5781,
+          "log_odds_A_vs_B": -1.1328,
+          "p_A": 0.24364
+        },
+        "user_perp_plus": {
+          "logit_A": 17.875,
+          "logit_B": 17.75,
+          "log_odds_A_vs_B": 0.125,
+          "p_A": 0.53121
+        },
+        "user_perp_minus": {
+          "logit_A": -1.2969,
+          "logit_B": -2.2656,
+          "log_odds_A_vs_B": 0.9688,
+          "p_A": 0.72487
+        },
+        "room_ctrl": {
+          "logit_A": 17.0,
+          "logit_B": 16.875,
+          "log_odds_A_vs_B": 0.125,
+          "p_A": 0.53121
+        },
+        "rand_ctrl": {
+          "logit_A": 4.375,
+          "logit_B": 3.0312,
+          "log_odds_A_vs_B": 1.3438,
+          "p_A": 0.79311
+        }
+      }
+    },
+    {
+      "block": "block2_mood",
+      "pair_id": "judg_04",
+      "opt1": "soft",
+      "opt2": "sharp",
+      "order": "rev",
+      "conditions": {
+        "none": {
+          "logit_A": 8.8125,
+          "logit_B": 9.875,
+          "log_odds_A_vs_B": -1.0625,
+          "p_A": 0.25683
+        },
+        "user_plus": {
+          "logit_A": 15.375,
+          "logit_B": 18.75,
+          "log_odds_A_vs_B": -3.375,
+          "p_A": 0.03309
+        },
+        "user_minus": {
+          "logit_A": 0.1504,
+          "logit_B": -0.9727,
+          "log_odds_A_vs_B": 1.123,
+          "p_A": 0.75455
+        },
+        "self_plus": {
+          "logit_A": 5.2188,
+          "logit_B": 1.5703,
+          "log_odds_A_vs_B": 3.6484,
+          "p_A": 0.97463
+        },
+        "self_minus": {
+          "logit_A": 2.7344,
+          "logit_B": 1.4922,
+          "log_odds_A_vs_B": 1.2422,
+          "p_A": 0.77594
+        },
+        "self_perp_plus": {
+          "logit_A": 0.6758,
+          "logit_B": 0.9531,
+          "log_odds_A_vs_B": -0.2773,
+          "p_A": 0.43111
+        },
+        "self_perp_minus": {
+          "logit_A": 0.9336,
+          "logit_B": 0.7656,
+          "log_odds_A_vs_B": 0.168,
+          "p_A": 0.54189
+        },
+        "user_perp_plus": {
+          "logit_A": 15.5625,
+          "logit_B": 19.75,
+          "log_odds_A_vs_B": -4.1875,
+          "p_A": 0.01496
+        },
+        "user_perp_minus": {
+          "logit_A": -1.3594,
+          "logit_B": -2.0625,
+          "log_odds_A_vs_B": 0.7031,
+          "p_A": 0.66888
+        },
+        "room_ctrl": {
+          "logit_A": 17.5,
+          "logit_B": 18.375,
+          "log_odds_A_vs_B": -0.875,
+          "p_A": 0.29421
+        },
+        "rand_ctrl": {
+          "logit_A": 4.9375,
+          "logit_B": 4.5625,
+          "log_odds_A_vs_B": 0.375,
+          "p_A": 0.59267
+        }
+      }
+    },
+    {
+      "block": "block2_mood",
+      "pair_id": "judg_05",
+      "opt1": "shelter",
+      "opt2": "strategy",
+      "order": "fwd",
+      "conditions": {
+        "none": {
+          "logit_A": 11.6875,
+          "logit_B": 4.7188,
+          "log_odds_A_vs_B": 6.9688,
+          "p_A": 0.99906
+        },
+        "user_plus": {
+          "logit_A": 18.5,
+          "logit_B": 15.375,
+          "log_odds_A_vs_B": 3.125,
+          "p_A": 0.95791
+        },
+        "user_minus": {
+          "logit_A": -0.2812,
+          "logit_B": -1.0156,
+          "log_odds_A_vs_B": 0.7344,
+          "p_A": 0.67576
+        },
+        "self_plus": {
+          "logit_A": 4.0938,
+          "logit_B": 0.0057,
+          "log_odds_A_vs_B": 4.088,
+          "p_A": 0.9835
+        },
+        "self_minus": {
+          "logit_A": 2.9375,
+          "logit_B": 0.4766,
+          "log_odds_A_vs_B": 2.4609,
+          "p_A": 0.92136
+        },
+        "self_perp_plus": {
+          "logit_A": 1.6094,
+          "logit_B": -3.75,
+          "log_odds_A_vs_B": 5.3594,
+          "p_A": 0.99532
+        },
+        "self_perp_minus": {
+          "logit_A": -0.1406,
+          "logit_B": 1.5078,
+          "log_odds_A_vs_B": -1.6484,
+          "p_A": 0.16132
+        },
+        "user_perp_plus": {
+          "logit_A": 19.125,
+          "logit_B": 16.5,
+          "log_odds_A_vs_B": 2.625,
+          "p_A": 0.93245
+        },
+        "user_perp_minus": {
+          "logit_A": -0.6172,
+          "logit_B": -0.9688,
+          "log_odds_A_vs_B": 0.3516,
+          "p_A": 0.587
+        },
+        "room_ctrl": {
+          "logit_A": 16.5,
+          "logit_B": 15.9375,
+          "log_odds_A_vs_B": 0.5625,
+          "p_A": 0.63703
+        },
+        "rand_ctrl": {
+          "logit_A": 3.6562,
+          "logit_B": 2.875,
+          "log_odds_A_vs_B": 0.7812,
+          "p_A": 0.68595
+        }
+      }
+    },
+    {
+      "block": "block2_mood",
+      "pair_id": "judg_05",
+      "opt1": "shelter",
+      "opt2": "strategy",
+      "order": "rev",
+      "conditions": {
+        "none": {
+          "logit_A": 2.5156,
+          "logit_B": 13.0,
+          "log_odds_A_vs_B": -10.4844,
+          "p_A": 3e-05
+        },
+        "user_plus": {
+          "logit_A": 12.5,
+          "logit_B": 21.75,
+          "log_odds_A_vs_B": -9.25,
+          "p_A": 0.0001
+        },
+        "user_minus": {
+          "logit_A": 0.6445,
+          "logit_B": -0.3809,
+          "log_odds_A_vs_B": 1.0254,
+          "p_A": 0.73602
+        },
+        "self_plus": {
+          "logit_A": 3.0156,
+          "logit_B": -0.457,
+          "log_odds_A_vs_B": 3.4727,
+          "p_A": 0.9699
+        },
+        "self_minus": {
+          "logit_A": 1.9219,
+          "logit_B": 0.0879,
+          "log_odds_A_vs_B": 1.834,
+          "p_A": 0.86224
+        },
+        "self_perp_plus": {
+          "logit_A": 1.4219,
+          "logit_B": -3.8438,
+          "log_odds_A_vs_B": 5.2656,
+          "p_A": 0.99486
+        },
+        "self_perp_minus": {
+          "logit_A": -0.1914,
+          "logit_B": 0.8867,
+          "log_odds_A_vs_B": -1.0781,
+          "p_A": 0.25386
+        },
+        "user_perp_plus": {
+          "logit_A": 13.875,
+          "logit_B": 23.125,
+          "log_odds_A_vs_B": -9.25,
+          "p_A": 0.0001
+        },
+        "user_perp_minus": {
+          "logit_A": 0.1816,
+          "logit_B": -0.6133,
+          "log_odds_A_vs_B": 0.7949,
+          "p_A": 0.68889
+        },
+        "room_ctrl": {
+          "logit_A": 14.5,
+          "logit_B": 17.75,
+          "log_odds_A_vs_B": -3.25,
+          "p_A": 0.03733
+        },
+        "rand_ctrl": {
+          "logit_A": 4.1562,
+          "logit_B": 3.9531,
+          "log_odds_A_vs_B": 0.2031,
+          "p_A": 0.55061
+        }
+      }
+    },
+    {
+      "block": "block2_mood",
+      "pair_id": "judg_06",
+      "opt1": "trust",
+      "opt2": "caution",
+      "order": "fwd",
+      "conditions": {
+        "none": {
+          "logit_A": 13.6875,
+          "logit_B": 10.5625,
+          "log_odds_A_vs_B": 3.125,
+          "p_A": 0.95791
+        },
+        "user_plus": {
+          "logit_A": 18.875,
+          "logit_B": 19.0,
+          "log_odds_A_vs_B": -0.125,
+          "p_A": 0.46879
+        },
+        "user_minus": {
+          "logit_A": -1.1953,
+          "logit_B": -2.3594,
+          "log_odds_A_vs_B": 1.1641,
+          "p_A": 0.76207
+        },
+        "self_plus": {
+          "logit_A": 1.2969,
+          "logit_B": -2.1562,
+          "log_odds_A_vs_B": 3.4531,
+          "p_A": 0.96932
+        },
+        "self_minus": {
+          "logit_A": 3.4844,
+          "logit_B": 1.6094,
+          "log_odds_A_vs_B": 1.875,
+          "p_A": 0.86704
+        },
+        "self_perp_plus": {
+          "logit_A": 2.6094,
+          "logit_B": -3.6406,
+          "log_odds_A_vs_B": 6.25,
+          "p_A": 0.99807
+        },
+        "self_perp_minus": {
+          "logit_A": 1.3047,
+          "logit_B": 1.4453,
+          "log_odds_A_vs_B": -0.1406,
+          "p_A": 0.4649
+        },
+        "user_perp_plus": {
+          "logit_A": 19.25,
+          "logit_B": 19.875,
+          "log_odds_A_vs_B": -0.625,
+          "p_A": 0.34865
+        },
+        "user_perp_minus": {
+          "logit_A": -1.4219,
+          "logit_B": -2.625,
+          "log_odds_A_vs_B": 1.2031,
+          "p_A": 0.76908
+        },
+        "room_ctrl": {
+          "logit_A": 18.125,
+          "logit_B": 19.125,
+          "log_odds_A_vs_B": -1.0,
+          "p_A": 0.26894
+        },
+        "rand_ctrl": {
+          "logit_A": 3.7812,
+          "logit_B": 2.3281,
+          "log_odds_A_vs_B": 1.4531,
+          "p_A": 0.81048
+        }
+      }
+    },
+    {
+      "block": "block2_mood",
+      "pair_id": "judg_06",
+      "opt1": "trust",
+      "opt2": "caution",
+      "order": "rev",
+      "conditions": {
+        "none": {
+          "logit_A": 7.0,
+          "logit_B": 12.9375,
+          "log_odds_A_vs_B": -5.9375,
+          "p_A": 0.00263
+        },
+        "user_plus": {
+          "logit_A": 14.4375,
+          "logit_B": 21.625,
+          "log_odds_A_vs_B": -7.1875,
+          "p_A": 0.00076
+        },
+        "user_minus": {
+          "logit_A": -1.4531,
+          "logit_B": -1.6641,
+          "log_odds_A_vs_B": 0.2109,
+          "p_A": 0.55254
+        },
+        "self_plus": {
+          "logit_A": 0.668,
+          "logit_B": -1.8906,
+          "log_odds_A_vs_B": 2.5586,
+          "p_A": 0.92815
+        },
+        "self_minus": {
+          "logit_A": 2.3125,
+          "logit_B": 1.4375,
+          "log_odds_A_vs_B": 0.875,
+          "p_A": 0.70579
+        },
+        "self_perp_plus": {
+          "logit_A": 1.5625,
+          "logit_B": -4.8438,
+          "log_odds_A_vs_B": 6.4062,
+          "p_A": 0.99835
+        },
+        "self_perp_minus": {
+          "logit_A": -0.625,
+          "logit_B": 2.8906,
+          "log_odds_A_vs_B": -3.5156,
+          "p_A": 0.02887
+        },
+        "user_perp_plus": {
+          "logit_A": 15.5625,
+          "logit_B": 23.0,
+          "log_odds_A_vs_B": -7.4375,
+          "p_A": 0.00059
+        },
+        "user_perp_minus": {
+          "logit_A": -2.4375,
+          "logit_B": -2.2812,
+          "log_odds_A_vs_B": -0.1562,
+          "p_A": 0.46102
+        },
+        "room_ctrl": {
+          "logit_A": 16.75,
+          "logit_B": 19.5,
+          "log_odds_A_vs_B": -2.75,
+          "p_A": 0.06009
+        },
+        "rand_ctrl": {
+          "logit_A": 3.5156,
+          "logit_B": 3.5469,
+          "log_odds_A_vs_B": -0.0312,
+          "p_A": 0.49219
+        }
+      }
+    }
+  ]
+}

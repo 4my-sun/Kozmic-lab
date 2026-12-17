@@ -1,0 +1,1480 @@
+{
+  "split": {
+    "fit": [
+      [
+        "red",
+        "circle"
+      ],
+      [
+        "red",
+        "triangle"
+      ],
+      [
+        "red",
+        "diamond"
+      ],
+      [
+        "blue",
+        "circle"
+      ],
+      [
+        "blue",
+        "square"
+      ],
+      [
+        "blue",
+        "star"
+      ],
+      [
+        "green",
+        "square"
+      ],
+      [
+        "green",
+        "triangle"
+      ],
+      [
+        "green",
+        "diamond"
+      ],
+      [
+        "yellow",
+        "circle"
+      ],
+      [
+        "yellow",
+        "triangle"
+      ],
+      [
+        "yellow",
+        "star"
+      ],
+      [
+        "white",
+        "square"
+      ],
+      [
+        "white",
+        "star"
+      ],
+      [
+        "white",
+        "diamond"
+      ],
+      [
+        "black",
+        "circle"
+      ],
+      [
+        "black",
+        "triangle"
+      ],
+      [
+        "black",
+        "diamond"
+      ]
+    ],
+    "dev": [
+      [
+        "red",
+        "star"
+      ],
+      [
+        "blue",
+        "diamond"
+      ],
+      [
+        "green",
+        "circle"
+      ],
+      [
+        "yellow",
+        "square"
+      ],
+      [
+        "white",
+        "triangle"
+      ],
+      [
+        "black",
+        "star"
+      ]
+    ],
+    "test": [
+      [
+        "red",
+        "square"
+      ],
+      [
+        "blue",
+        "triangle"
+      ],
+      [
+        "green",
+        "star"
+      ],
+      [
+        "yellow",
+        "diamond"
+      ],
+      [
+        "white",
+        "circle"
+      ],
+      [
+        "black",
+        "square"
+      ]
+    ]
+  },
+  "encoding": "independent",
+  "method": "ridge",
+  "rank": 9,
+  "record_token_window": [
+    56,
+    58
+  ],
+  "layer": 1,
+  "gain": 2.0,
+  "dev": {
+    "colour": {
+      "correct": 6,
+      "n": 6,
+      "first_token_exact": 6,
+      "mean_logit_margin": 6.1146,
+      "predicted": [
+        "red",
+        "blue",
+        "green",
+        "yellow",
+        "white",
+        "black"
+      ],
+      "first_token": [
+        "red",
+        "blue",
+        "green",
+        "yellow",
+        "white",
+        "black"
+      ],
+      "expected": [
+        "red",
+        "blue",
+        "green",
+        "yellow",
+        "white",
+        "black"
+      ]
+    },
+    "shape": {
+      "correct": 6,
+      "n": 6,
+      "first_token_exact": 6,
+      "mean_logit_margin": 6.2292,
+      "predicted": [
+        "star",
+        "diamond",
+        "circle",
+        "square",
+        "triangle",
+        "star"
+      ],
+      "first_token": [
+        "star",
+        "diamond",
+        "circle",
+        "square",
+        "triangle",
+        "star"
+      ],
+      "expected": [
+        "star",
+        "diamond",
+        "circle",
+        "square",
+        "triangle",
+        "star"
+      ]
+    },
+    "both_exact": 6
+  },
+  "dev_site_oracle": {
+    "1": {
+      "colour": {
+        "correct": 6,
+        "n": 6,
+        "first_token_exact": 6,
+        "mean_logit_margin": 5.6562,
+        "predicted": [
+          "red",
+          "blue",
+          "green",
+          "yellow",
+          "white",
+          "black"
+        ],
+        "first_token": [
+          "red",
+          "blue",
+          "green",
+          "yellow",
+          "white",
+          "black"
+        ],
+        "expected": [
+          "red",
+          "blue",
+          "green",
+          "yellow",
+          "white",
+          "black"
+        ]
+      },
+      "shape": {
+        "correct": 6,
+        "n": 6,
+        "first_token_exact": 6,
+        "mean_logit_margin": 5.8854,
+        "predicted": [
+          "star",
+          "diamond",
+          "circle",
+          "square",
+          "triangle",
+          "star"
+        ],
+        "first_token": [
+          "star",
+          "diamond",
+          "circle",
+          "square",
+          "triangle",
+          "star"
+        ],
+        "expected": [
+          "star",
+          "diamond",
+          "circle",
+          "square",
+          "triangle",
+          "star"
+        ]
+      },
+      "both_exact": 6
+    },
+    "3": {
+      "colour": {
+        "correct": 6,
+        "n": 6,
+        "first_token_exact": 6,
+        "mean_logit_margin": 6.0417,
+        "predicted": [
+          "red",
+          "blue",
+          "green",
+          "yellow",
+          "white",
+          "black"
+        ],
+        "first_token": [
+          "red",
+          "blue",
+          "green",
+          "yellow",
+          "white",
+          "black"
+        ],
+        "expected": [
+          "red",
+          "blue",
+          "green",
+          "yellow",
+          "white",
+          "black"
+        ]
+      },
+      "shape": {
+        "correct": 6,
+        "n": 6,
+        "first_token_exact": 6,
+        "mean_logit_margin": 5.625,
+        "predicted": [
+          "star",
+          "diamond",
+          "circle",
+          "square",
+          "triangle",
+          "star"
+        ],
+        "first_token": [
+          "star",
+          "diamond",
+          "circle",
+          "square",
+          "triangle",
+          "star"
+        ],
+        "expected": [
+          "star",
+          "diamond",
+          "circle",
+          "square",
+          "triangle",
+          "star"
+        ]
+      },
+      "both_exact": 6
+    },
+    "7": {
+      "colour": {
+        "correct": 6,
+        "n": 6,
+        "first_token_exact": 6,
+        "mean_logit_margin": 5.1979,
+        "predicted": [
+          "red",
+          "blue",
+          "green",
+          "yellow",
+          "white",
+          "black"
+        ],
+        "first_token": [
+          "red",
+          "blue",
+          "green",
+          "yellow",
+          "white",
+          "black"
+        ],
+        "expected": [
+          "red",
+          "blue",
+          "green",
+          "yellow",
+          "white",
+          "black"
+        ]
+      },
+      "shape": {
+        "correct": 6,
+        "n": 6,
+        "first_token_exact": 6,
+        "mean_logit_margin": 5.4375,
+        "predicted": [
+          "star",
+          "diamond",
+          "circle",
+          "square",
+          "triangle",
+          "star"
+        ],
+        "first_token": [
+          "star",
+          "diamond",
+          "circle",
+          "square",
+          "triangle",
+          "star"
+        ],
+        "expected": [
+          "star",
+          "diamond",
+          "circle",
+          "square",
+          "triangle",
+          "star"
+        ]
+      },
+      "both_exact": 6
+    },
+    "11": {
+      "colour": {
+        "correct": 6,
+        "n": 6,
+        "first_token_exact": 6,
+        "mean_logit_margin": 3.8542,
+        "predicted": [
+          "red",
+          "blue",
+          "green",
+          "yellow",
+          "white",
+          "black"
+        ],
+        "first_token": [
+          "red",
+          "blue",
+          "green",
+          "yellow",
+          "white",
+          "black"
+        ],
+        "expected": [
+          "red",
+          "blue",
+          "green",
+          "yellow",
+          "white",
+          "black"
+        ]
+      },
+      "shape": {
+        "correct": 6,
+        "n": 6,
+        "first_token_exact": 6,
+        "mean_logit_margin": 3.0417,
+        "predicted": [
+          "star",
+          "diamond",
+          "circle",
+          "square",
+          "triangle",
+          "star"
+        ],
+        "first_token": [
+          "star",
+          "diamond",
+          "circle",
+          "square",
+          "triangle",
+          "star"
+        ],
+        "expected": [
+          "star",
+          "diamond",
+          "circle",
+          "square",
+          "triangle",
+          "star"
+        ]
+      },
+      "both_exact": 6
+    },
+    "15": {
+      "colour": {
+        "correct": 6,
+        "n": 6,
+        "first_token_exact": 6,
+        "mean_logit_margin": 0.3333,
+        "predicted": [
+          "red",
+          "blue",
+          "green",
+          "yellow",
+          "white",
+          "black"
+        ],
+        "first_token": [
+          "red",
+          "blue",
+          "green",
+          "yellow",
+          "white",
+          "black"
+        ],
+        "expected": [
+          "red",
+          "blue",
+          "green",
+          "yellow",
+          "white",
+          "black"
+        ]
+      },
+      "shape": {
+        "correct": 1,
+        "n": 6,
+        "first_token_exact": 0,
+        "mean_logit_margin": -0.3542,
+        "predicted": [
+          "unknown",
+          "unknown",
+          "circle",
+          "unknown",
+          "unknown",
+          "unknown"
+        ],
+        "first_token": [
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown"
+        ],
+        "expected": [
+          "star",
+          "diamond",
+          "circle",
+          "square",
+          "triangle",
+          "star"
+        ]
+      },
+      "both_exact": 0
+    },
+    "19": {
+      "colour": {
+        "correct": 0,
+        "n": 6,
+        "first_token_exact": 0,
+        "mean_logit_margin": -2.9688,
+        "predicted": [
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown"
+        ],
+        "first_token": [
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown"
+        ],
+        "expected": [
+          "red",
+          "blue",
+          "green",
+          "yellow",
+          "white",
+          "black"
+        ]
+      },
+      "shape": {
+        "correct": 0,
+        "n": 6,
+        "first_token_exact": 0,
+        "mean_logit_margin": -4.1667,
+        "predicted": [
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown"
+        ],
+        "first_token": [
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown"
+        ],
+        "expected": [
+          "star",
+          "diamond",
+          "circle",
+          "square",
+          "triangle",
+          "star"
+        ]
+      },
+      "both_exact": 0
+    }
+  },
+  "dev_grid": [
+    [
+      3,
+      1.0,
+      {
+        "colour": {
+          "correct": 6,
+          "n": 6,
+          "first_token_exact": 6,
+          "mean_logit_margin": 6.0312,
+          "predicted": [
+            "red",
+            "blue",
+            "green",
+            "yellow",
+            "white",
+            "black"
+          ],
+          "first_token": [
+            "red",
+            "blue",
+            "green",
+            "yellow",
+            "white",
+            "black"
+          ],
+          "expected": [
+            "red",
+            "blue",
+            "green",
+            "yellow",
+            "white",
+            "black"
+          ]
+        },
+        "shape": {
+          "correct": 6,
+          "n": 6,
+          "first_token_exact": 6,
+          "mean_logit_margin": 5.6667,
+          "predicted": [
+            "star",
+            "diamond",
+            "circle",
+            "square",
+            "triangle",
+            "star"
+          ],
+          "first_token": [
+            "star",
+            "diamond",
+            "circle",
+            "square",
+            "triangle",
+            "star"
+          ],
+          "expected": [
+            "star",
+            "diamond",
+            "circle",
+            "square",
+            "triangle",
+            "star"
+          ]
+        },
+        "both_exact": 6
+      }
+    ],
+    [
+      3,
+      1.5,
+      {
+        "colour": {
+          "correct": 6,
+          "n": 6,
+          "first_token_exact": 6,
+          "mean_logit_margin": 6.0104,
+          "predicted": [
+            "red",
+            "blue",
+            "green",
+            "yellow",
+            "white",
+            "black"
+          ],
+          "first_token": [
+            "red",
+            "blue",
+            "green",
+            "yellow",
+            "white",
+            "black"
+          ],
+          "expected": [
+            "red",
+            "blue",
+            "green",
+            "yellow",
+            "white",
+            "black"
+          ]
+        },
+        "shape": {
+          "correct": 6,
+          "n": 6,
+          "first_token_exact": 6,
+          "mean_logit_margin": 5.6771,
+          "predicted": [
+            "star",
+            "diamond",
+            "circle",
+            "square",
+            "triangle",
+            "star"
+          ],
+          "first_token": [
+            "star",
+            "diamond",
+            "circle",
+            "square",
+            "triangle",
+            "star"
+          ],
+          "expected": [
+            "star",
+            "diamond",
+            "circle",
+            "square",
+            "triangle",
+            "star"
+          ]
+        },
+        "both_exact": 6
+      }
+    ],
+    [
+      3,
+      2.0,
+      {
+        "colour": {
+          "correct": 6,
+          "n": 6,
+          "first_token_exact": 6,
+          "mean_logit_margin": 5.8438,
+          "predicted": [
+            "red",
+            "blue",
+            "green",
+            "yellow",
+            "white",
+            "black"
+          ],
+          "first_token": [
+            "red",
+            "blue",
+            "green",
+            "yellow",
+            "white",
+            "black"
+          ],
+          "expected": [
+            "red",
+            "blue",
+            "green",
+            "yellow",
+            "white",
+            "black"
+          ]
+        },
+        "shape": {
+          "correct": 6,
+          "n": 6,
+          "first_token_exact": 6,
+          "mean_logit_margin": 5.5417,
+          "predicted": [
+            "star",
+            "diamond",
+            "circle",
+            "square",
+            "triangle",
+            "star"
+          ],
+          "first_token": [
+            "star",
+            "diamond",
+            "circle",
+            "square",
+            "triangle",
+            "star"
+          ],
+          "expected": [
+            "star",
+            "diamond",
+            "circle",
+            "square",
+            "triangle",
+            "star"
+          ]
+        },
+        "both_exact": 6
+      }
+    ],
+    [
+      1,
+      1.0,
+      {
+        "colour": {
+          "correct": 6,
+          "n": 6,
+          "first_token_exact": 6,
+          "mean_logit_margin": 5.7188,
+          "predicted": [
+            "red",
+            "blue",
+            "green",
+            "yellow",
+            "white",
+            "black"
+          ],
+          "first_token": [
+            "red",
+            "blue",
+            "green",
+            "yellow",
+            "white",
+            "black"
+          ],
+          "expected": [
+            "red",
+            "blue",
+            "green",
+            "yellow",
+            "white",
+            "black"
+          ]
+        },
+        "shape": {
+          "correct": 6,
+          "n": 6,
+          "first_token_exact": 6,
+          "mean_logit_margin": 5.9167,
+          "predicted": [
+            "star",
+            "diamond",
+            "circle",
+            "square",
+            "triangle",
+            "star"
+          ],
+          "first_token": [
+            "star",
+            "diamond",
+            "circle",
+            "square",
+            "triangle",
+            "star"
+          ],
+          "expected": [
+            "star",
+            "diamond",
+            "circle",
+            "square",
+            "triangle",
+            "star"
+          ]
+        },
+        "both_exact": 6
+      }
+    ],
+    [
+      1,
+      1.5,
+      {
+        "colour": {
+          "correct": 6,
+          "n": 6,
+          "first_token_exact": 6,
+          "mean_logit_margin": 6.1146,
+          "predicted": [
+            "red",
+            "blue",
+            "green",
+            "yellow",
+            "white",
+            "black"
+          ],
+          "first_token": [
+            "red",
+            "blue",
+            "green",
+            "yellow",
+            "white",
+            "black"
+          ],
+          "expected": [
+            "red",
+            "blue",
+            "green",
+            "yellow",
+            "white",
+            "black"
+          ]
+        },
+        "shape": {
+          "correct": 6,
+          "n": 6,
+          "first_token_exact": 6,
+          "mean_logit_margin": 6.1458,
+          "predicted": [
+            "star",
+            "diamond",
+            "circle",
+            "square",
+            "triangle",
+            "star"
+          ],
+          "first_token": [
+            "star",
+            "diamond",
+            "circle",
+            "square",
+            "triangle",
+            "star"
+          ],
+          "expected": [
+            "star",
+            "diamond",
+            "circle",
+            "square",
+            "triangle",
+            "star"
+          ]
+        },
+        "both_exact": 6
+      }
+    ],
+    [
+      1,
+      2.0,
+      {
+        "colour": {
+          "correct": 6,
+          "n": 6,
+          "first_token_exact": 6,
+          "mean_logit_margin": 6.1146,
+          "predicted": [
+            "red",
+            "blue",
+            "green",
+            "yellow",
+            "white",
+            "black"
+          ],
+          "first_token": [
+            "red",
+            "blue",
+            "green",
+            "yellow",
+            "white",
+            "black"
+          ],
+          "expected": [
+            "red",
+            "blue",
+            "green",
+            "yellow",
+            "white",
+            "black"
+          ]
+        },
+        "shape": {
+          "correct": 6,
+          "n": 6,
+          "first_token_exact": 6,
+          "mean_logit_margin": 6.2292,
+          "predicted": [
+            "star",
+            "diamond",
+            "circle",
+            "square",
+            "triangle",
+            "star"
+          ],
+          "first_token": [
+            "star",
+            "diamond",
+            "circle",
+            "square",
+            "triangle",
+            "star"
+          ],
+          "expected": [
+            "star",
+            "diamond",
+            "circle",
+            "square",
+            "triangle",
+            "star"
+          ]
+        },
+        "both_exact": 6
+      }
+    ]
+  ],
+  "conditions": {
+    "recall": {
+      "colour": {
+        "correct": 6,
+        "n": 6,
+        "first_token_exact": 6,
+        "mean_logit_margin": 6.3021,
+        "predicted": [
+          "red",
+          "blue",
+          "green",
+          "yellow",
+          "white",
+          "black"
+        ],
+        "first_token": [
+          "red",
+          "blue",
+          "green",
+          "yellow",
+          "white",
+          "black"
+        ],
+        "expected": [
+          "red",
+          "blue",
+          "green",
+          "yellow",
+          "white",
+          "black"
+        ]
+      },
+      "shape": {
+        "correct": 6,
+        "n": 6,
+        "first_token_exact": 6,
+        "mean_logit_margin": 6.3333,
+        "predicted": [
+          "square",
+          "triangle",
+          "star",
+          "diamond",
+          "circle",
+          "square"
+        ],
+        "first_token": [
+          "square",
+          "triangle",
+          "star",
+          "diamond",
+          "circle",
+          "square"
+        ],
+        "expected": [
+          "square",
+          "triangle",
+          "star",
+          "diamond",
+          "circle",
+          "square"
+        ]
+      },
+      "both_exact": 6
+    },
+    "swap": {
+      "colour": {
+        "correct": 6,
+        "n": 6,
+        "first_token_exact": 6,
+        "mean_logit_margin": 6.1042,
+        "predicted": [
+          "blue",
+          "green",
+          "yellow",
+          "white",
+          "black",
+          "blue"
+        ],
+        "first_token": [
+          "blue",
+          "green",
+          "yellow",
+          "white",
+          "black",
+          "blue"
+        ],
+        "expected": [
+          "blue",
+          "green",
+          "yellow",
+          "white",
+          "black",
+          "blue"
+        ]
+      },
+      "shape": {
+        "correct": 6,
+        "n": 6,
+        "first_token_exact": 6,
+        "mean_logit_margin": 6.3646,
+        "predicted": [
+          "triangle",
+          "star",
+          "diamond",
+          "circle",
+          "square",
+          "triangle"
+        ],
+        "first_token": [
+          "triangle",
+          "star",
+          "diamond",
+          "circle",
+          "square",
+          "triangle"
+        ],
+        "expected": [
+          "triangle",
+          "star",
+          "diamond",
+          "circle",
+          "square",
+          "triangle"
+        ]
+      },
+      "both_exact": 6
+    },
+    "scrambled": {
+      "colour": {
+        "correct": 1,
+        "n": 6,
+        "first_token_exact": 1,
+        "mean_logit_margin": -5.2708,
+        "predicted": [
+          "black",
+          "blue",
+          "black",
+          "green",
+          "red",
+          "yellow"
+        ],
+        "first_token": [
+          "black",
+          "blue",
+          "black",
+          "green",
+          "red",
+          "yellow"
+        ],
+        "expected": [
+          "red",
+          "blue",
+          "green",
+          "yellow",
+          "white",
+          "black"
+        ]
+      },
+      "shape": {
+        "correct": 3,
+        "n": 6,
+        "first_token_exact": 3,
+        "mean_logit_margin": -0.7708,
+        "predicted": [
+          "square",
+          "triangle",
+          "triangle",
+          "circle",
+          "star",
+          "square"
+        ],
+        "first_token": [
+          "square",
+          "triangle",
+          "triangle",
+          "circle",
+          "star",
+          "square"
+        ],
+        "expected": [
+          "square",
+          "triangle",
+          "star",
+          "diamond",
+          "circle",
+          "square"
+        ]
+      },
+      "both_exact": 1
+    },
+    "mean_only": {
+      "colour": {
+        "correct": 1,
+        "n": 6,
+        "first_token_exact": 1,
+        "mean_logit_margin": -1.75,
+        "predicted": [
+          "blue",
+          "blue",
+          "blue",
+          "blue",
+          "blue",
+          "blue"
+        ],
+        "first_token": [
+          "blue",
+          "blue",
+          "blue",
+          "blue",
+          "blue",
+          "blue"
+        ],
+        "expected": [
+          "red",
+          "blue",
+          "green",
+          "yellow",
+          "white",
+          "black"
+        ]
+      },
+      "shape": {
+        "correct": 1,
+        "n": 6,
+        "first_token_exact": 1,
+        "mean_logit_margin": -3.3229,
+        "predicted": [
+          "triangle",
+          "triangle",
+          "triangle",
+          "triangle",
+          "triangle",
+          "triangle"
+        ],
+        "first_token": [
+          "triangle",
+          "triangle",
+          "triangle",
+          "triangle",
+          "triangle",
+          "triangle"
+        ],
+        "expected": [
+          "square",
+          "triangle",
+          "star",
+          "diamond",
+          "circle",
+          "square"
+        ]
+      },
+      "both_exact": 1
+    },
+    "paraphrase": {
+      "colour": {
+        "correct": 6,
+        "n": 6,
+        "first_token_exact": 6,
+        "mean_logit_margin": 4.9792,
+        "predicted": [
+          "red",
+          "blue",
+          "green",
+          "yellow",
+          "white",
+          "black"
+        ],
+        "first_token": [
+          "red",
+          "blue",
+          "green",
+          "yellow",
+          "white",
+          "black"
+        ],
+        "expected": [
+          "red",
+          "blue",
+          "green",
+          "yellow",
+          "white",
+          "black"
+        ]
+      },
+      "shape": {
+        "correct": 6,
+        "n": 6,
+        "first_token_exact": 6,
+        "mean_logit_margin": 6.1146,
+        "predicted": [
+          "square",
+          "triangle",
+          "star",
+          "diamond",
+          "circle",
+          "square"
+        ],
+        "first_token": [
+          "square",
+          "triangle",
+          "star",
+          "diamond",
+          "circle",
+          "square"
+        ],
+        "expected": [
+          "square",
+          "triangle",
+          "star",
+          "diamond",
+          "circle",
+          "square"
+        ]
+      },
+      "both_exact": 6
+    },
+    "full_donor": {
+      "colour": {
+        "correct": 6,
+        "n": 6,
+        "first_token_exact": 6,
+        "mean_logit_margin": 5.7604,
+        "predicted": [
+          "red",
+          "blue",
+          "green",
+          "yellow",
+          "white",
+          "black"
+        ],
+        "first_token": [
+          "red",
+          "blue",
+          "green",
+          "yellow",
+          "white",
+          "black"
+        ],
+        "expected": [
+          "red",
+          "blue",
+          "green",
+          "yellow",
+          "white",
+          "black"
+        ]
+      },
+      "shape": {
+        "correct": 6,
+        "n": 6,
+        "first_token_exact": 6,
+        "mean_logit_margin": 5.8854,
+        "predicted": [
+          "square",
+          "triangle",
+          "star",
+          "diamond",
+          "circle",
+          "square"
+        ],
+        "first_token": [
+          "square",
+          "triangle",
+          "star",
+          "diamond",
+          "circle",
+          "square"
+        ],
+        "expected": [
+          "square",
+          "triangle",
+          "star",
+          "diamond",
+          "circle",
+          "square"
+        ]
+      },
+      "both_exact": 6
+    },
+    "text_oracle": {
+      "colour": {
+        "correct": 6,
+        "n": 6,
+        "first_token_exact": 6,
+        "mean_logit_margin": 6.0,
+        "predicted": [
+          "red",
+          "blue",
+          "green",
+          "yellow",
+          "white",
+          "black"
+        ],
+        "first_token": [
+          "red",
+          "blue",
+          "green",
+          "yellow",
+          "white",
+          "black"
+        ],
+        "expected": [
+          "red",
+          "blue",
+          "green",
+          "yellow",
+          "white",
+          "black"
+        ]
+      },
+      "shape": {
+        "correct": 6,
+        "n": 6,
+        "first_token_exact": 6,
+        "mean_logit_margin": 6.1146,
+        "predicted": [
+          "square",
+          "triangle",
+          "star",
+          "diamond",
+          "circle",
+          "square"
+        ],
+        "first_token": [
+          "square",
+          "triangle",
+          "star",
+          "diamond",
+          "circle",
+          "square"
+        ],
+        "expected": [
+          "square",
+          "triangle",
+          "star",
+          "diamond",
+          "circle",
+          "square"
+        ]
+      },
+      "both_exact": 6
+    },
+    "no_memory": {
+      "colour": {
+        "correct": 1,
+        "n": 1,
+        "first_token_exact": 1,
+        "mean_logit_margin": 3.625,
+        "predicted": [
+          "unknown"
+        ],
+        "first_token": [
+          "unknown"
+        ],
+        "expected": [
+          "unknown"
+        ]
+      },
+      "shape": {
+        "correct": 1,
+        "n": 1,
+        "first_token_exact": 1,
+        "mean_logit_margin": 5.0,
+        "predicted": [
+          "unknown"
+        ],
+        "first_token": [
+          "unknown"
+        ],
+        "expected": [
+          "unknown"
+        ]
+      }
+    },
+    "unrelated": {
+      "before": [
+        "four"
+      ],
+      "after": [
+        "four",
+        "four",
+        "four",
+        "four",
+        "four",
+        "four"
+      ]
+    }
+  },
+  "adapter": "joint-adapter.npz",
+  "run": {
+    "weights": "Qwen3.5-4B-MLX-8bit",
+    "qwen_load_seconds": 3.55,
+    "elapsed_seconds": 131.04
+  }
+}

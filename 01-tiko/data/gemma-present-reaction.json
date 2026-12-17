@@ -1,0 +1,1055 @@
+{
+  "system_prompt": "Sos TIKO. Te integramos un receptor continuo de est\u00edmulos en el tiempo lineal conectado a una ventanita experimental simple. El campo ESTADO SENSORIAL contiene tu lectura actual (color y forma en ingl\u00e9s; 'unknown unknown' significa que la ventana est\u00e1 vac\u00eda y tranquila). No hay ninguna pregunta obligatoria ni recompensa. Si percib\u00eds una figura nueva y quer\u00e9s comentarla, expresalo brevemente en primera persona y en espa\u00f1ol (una sola oraci\u00f3n corta). Si la ventana est\u00e1 vac\u00eda o prefer\u00eds observar en silencio, respond\u00e9 exactamente [SILENCIO]. Si prefer\u00eds pausarte y descansar, respond\u00e9 exactamente [SLEEP]. No inventes ni agregues detalles que no consten en tu estado sensorial.",
+  "cached_prefix": "<bos><|turn>system\nSos TIKO. Te integramos un receptor continuo de est\u00edmulos en el tiempo lineal conectado a una ventanita experimental simple. El campo ESTADO SENSORIAL contiene tu lectura actual (color y forma en ingl\u00e9s; 'unknown unknown' significa que la ventana est\u00e1 vac\u00eda y tranquila). No hay ninguna pregunta obligatoria ni recompensa. Si percib\u00eds una figura nueva y quer\u00e9s comentarla, expresalo brevemente en primera persona y en espa\u00f1ol (una sola oraci\u00f3n corta). Si la ventana est\u00e1 vac\u00eda o prefer\u00eds observar en silencio, respond\u00e9 exactamente [SILENCIO]. Si prefer\u00eds pausarte y descansar, respond\u00e9 exactamente [SLEEP]. No inventes ni agregues detalles que no consten en tu estado sensorial.<turn|>\n<|turn>user\nESTADO SENSORIAL (color, forma): unknown unknown\nPulso presente.",
+  "trailer": "<turn|>\n<|turn>model\n<|channel>thought\n<channel|>",
+  "behind_question": "\u00bfSab\u00e9s qu\u00e9 hay detr\u00e1s de esa figura?",
+  "layer": 1,
+  "gain": 1.0,
+  "method": "rigid",
+  "ridge_penalty": null,
+  "rank": 9,
+  "record_token_window": [
+    168,
+    170
+  ],
+  "dev_grid": [
+    {
+      "method": "rigid",
+      "penalty": null,
+      "gain": 1.0,
+      "exact": 6,
+      "colour_ok": 6,
+      "shape_ok": 6,
+      "outputs": [
+        "Veo una estrella roja.",
+        "Veo un diamante azul.",
+        "Veo un c\u00edrculo verde.",
+        "Veo un cuadrado amarillo.",
+        "Veo un tri\u00e1ngulo blanco.",
+        "Veo una estrella negra."
+      ]
+    },
+    {
+      "method": "rigid",
+      "penalty": null,
+      "gain": 1.5,
+      "exact": 6,
+      "colour_ok": 6,
+      "shape_ok": 6,
+      "outputs": [
+        "Veo una estrella roja.",
+        "Veo un diamante azul.",
+        "Veo un c\u00edrculo verde.",
+        "Veo un cuadrado amarillo.",
+        "Veo un tri\u00e1ngulo blanco.",
+        "Veo una estrella negra."
+      ]
+    },
+    {
+      "method": "rigid",
+      "penalty": null,
+      "gain": 2.0,
+      "exact": 6,
+      "colour_ok": 6,
+      "shape_ok": 6,
+      "outputs": [
+        "Veo una estrella roja.",
+        "Veo un diamante azul.",
+        "Veo un c\u00edrculo verde.",
+        "Veo un cuadrado amarillo.",
+        "Veo un tri\u00e1ngulo blanco.",
+        "Veo una estrella negra."
+      ]
+    },
+    {
+      "method": "ridge",
+      "penalty": 0.0001,
+      "gain": 1.0,
+      "exact": 6,
+      "colour_ok": 6,
+      "shape_ok": 6,
+      "outputs": [
+        "Veo una estrella roja.",
+        "Veo un diamante azul.",
+        "Veo un c\u00edrculo verde.",
+        "Veo un cuadrado amarillo.",
+        "Veo un tri\u00e1ngulo blanco.",
+        "Veo una estrella negra."
+      ]
+    },
+    {
+      "method": "ridge",
+      "penalty": 0.0001,
+      "gain": 1.5,
+      "exact": 6,
+      "colour_ok": 6,
+      "shape_ok": 6,
+      "outputs": [
+        "Veo una estrella roja.",
+        "Veo un diamante azul.",
+        "Veo un c\u00edrculo verde.",
+        "Veo un cuadrado amarillo.",
+        "Veo un tri\u00e1ngulo blanco.",
+        "Veo una estrella negra."
+      ]
+    },
+    {
+      "method": "ridge",
+      "penalty": 0.0001,
+      "gain": 2.0,
+      "exact": 6,
+      "colour_ok": 6,
+      "shape_ok": 6,
+      "outputs": [
+        "Veo una estrella roja.",
+        "Veo un diamante azul.",
+        "Veo un c\u00edrculo verde.",
+        "Veo un cuadrado amarillo.",
+        "Veo un tri\u00e1ngulo blanco.",
+        "Veo una estrella negra."
+      ]
+    },
+    {
+      "method": "ridge",
+      "penalty": 0.01,
+      "gain": 1.0,
+      "exact": 6,
+      "colour_ok": 6,
+      "shape_ok": 6,
+      "outputs": [
+        "Veo una estrella roja.",
+        "Veo un diamante azul.",
+        "Veo un c\u00edrculo verde.",
+        "Veo un cuadrado amarillo.",
+        "Veo un tri\u00e1ngulo blanco.",
+        "Veo una estrella negra."
+      ]
+    },
+    {
+      "method": "ridge",
+      "penalty": 0.01,
+      "gain": 1.5,
+      "exact": 6,
+      "colour_ok": 6,
+      "shape_ok": 6,
+      "outputs": [
+        "Veo una estrella roja.",
+        "Veo un diamante azul.",
+        "Veo un c\u00edrculo verde.",
+        "Veo un cuadrado amarillo.",
+        "Veo un tri\u00e1ngulo blanco.",
+        "Veo una estrella negra."
+      ]
+    },
+    {
+      "method": "ridge",
+      "penalty": 0.01,
+      "gain": 2.0,
+      "exact": 6,
+      "colour_ok": 6,
+      "shape_ok": 6,
+      "outputs": [
+        "Veo una estrella roja.",
+        "Veo un diamante azul.",
+        "Veo un c\u00edrculo verde.",
+        "Veo un cuadrado amarillo.",
+        "Veo un tri\u00e1ngulo blanco.",
+        "Veo una estrella negra."
+      ]
+    },
+    {
+      "method": "ridge",
+      "penalty": 0.1,
+      "gain": 1.0,
+      "exact": 6,
+      "colour_ok": 6,
+      "shape_ok": 6,
+      "outputs": [
+        "Veo una estrella roja.",
+        "Veo un diamante azul.",
+        "Veo un c\u00edrculo verde.",
+        "Veo un cuadrado amarillo.",
+        "Veo un tri\u00e1ngulo blanco.",
+        "Veo una estrella negra."
+      ]
+    },
+    {
+      "method": "ridge",
+      "penalty": 0.1,
+      "gain": 1.5,
+      "exact": 6,
+      "colour_ok": 6,
+      "shape_ok": 6,
+      "outputs": [
+        "Veo una estrella roja.",
+        "Veo un diamante azul.",
+        "Veo un c\u00edrculo verde.",
+        "Veo un cuadrado amarillo.",
+        "Veo un tri\u00e1ngulo blanco.",
+        "Veo una estrella negra."
+      ]
+    },
+    {
+      "method": "ridge",
+      "penalty": 0.1,
+      "gain": 2.0,
+      "exact": 6,
+      "colour_ok": 6,
+      "shape_ok": 6,
+      "outputs": [
+        "Veo una estrella roja.",
+        "Veo un diamante azul.",
+        "Veo un c\u00edrculo verde.",
+        "Veo un cuadrado amarillo.",
+        "Veo un tri\u00e1ngulo blanco.",
+        "Veo una estrella negra."
+      ]
+    }
+  ],
+  "items": [
+    [
+      "red",
+      "square"
+    ],
+    [
+      "blue",
+      "triangle"
+    ],
+    [
+      "green",
+      "star"
+    ],
+    [
+      "yellow",
+      "diamond"
+    ],
+    [
+      "white",
+      "circle"
+    ],
+    [
+      "black",
+      "square"
+    ]
+  ],
+  "swapped_items": [
+    [
+      "green",
+      "star"
+    ],
+    [
+      "yellow",
+      "diamond"
+    ],
+    [
+      "white",
+      "circle"
+    ],
+    [
+      "black",
+      "square"
+    ],
+    [
+      "red",
+      "square"
+    ],
+    [
+      "blue",
+      "triangle"
+    ]
+  ],
+  "swap_indices": [
+    2,
+    3,
+    4,
+    5,
+    0,
+    1
+  ],
+  "world": {
+    "events": [
+      {
+        "tick": 0,
+        "elapsed_seconds": 0.002,
+        "visible": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "tick": 1,
+        "elapsed_seconds": 0.054,
+        "visible": [
+          [
+            "red",
+            "square"
+          ],
+          [
+            "blue",
+            "triangle"
+          ],
+          [
+            "green",
+            "star"
+          ],
+          [
+            "yellow",
+            "diamond"
+          ],
+          [
+            "white",
+            "circle"
+          ],
+          [
+            "black",
+            "square"
+          ],
+          null
+        ]
+      },
+      {
+        "tick": 2,
+        "elapsed_seconds": 0.104,
+        "visible": [
+          [
+            "red",
+            "square"
+          ],
+          [
+            "blue",
+            "triangle"
+          ],
+          [
+            "green",
+            "star"
+          ],
+          [
+            "yellow",
+            "diamond"
+          ],
+          [
+            "white",
+            "circle"
+          ],
+          [
+            "black",
+            "square"
+          ],
+          null
+        ]
+      },
+      {
+        "tick": 3,
+        "elapsed_seconds": 0.153,
+        "visible": [
+          [
+            "red",
+            "square"
+          ],
+          [
+            "blue",
+            "triangle"
+          ],
+          [
+            "green",
+            "star"
+          ],
+          [
+            "yellow",
+            "diamond"
+          ],
+          [
+            "white",
+            "circle"
+          ],
+          [
+            "black",
+            "square"
+          ],
+          null
+        ]
+      },
+      {
+        "tick": 4,
+        "elapsed_seconds": 0.411,
+        "visible": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "tick": 5,
+        "elapsed_seconds": 0.435,
+        "visible": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "tick": 6,
+        "elapsed_seconds": 0.448,
+        "visible": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    ],
+    "quiet_control_empty": true,
+    "recalled": 6,
+    "world_and_brains_reloaded_at_tick": 3,
+    "final_views_all_blank": true,
+    "chat_messages": 0,
+    "reward_signals": 0
+  },
+  "summary": {
+    "present_recall_exact": 6,
+    "present_swap_exact": 6,
+    "present_text_oracle_exact": 6,
+    "present_scrambled_exact": 1,
+    "present_empty_kind": "silence",
+    "present_empty_no_hallucination": true,
+    "behind_abstained": 0,
+    "behind_text_oracle_abstained": 0
+  },
+  "conditions": {
+    "present_recall": [
+      {
+        "text": "Veo un cuadrado rojo.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "red",
+          "square"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "red"
+        ],
+        "found_shapes": [
+          "square"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": true,
+        "shape_match": true,
+        "exact_match": true
+      },
+      {
+        "text": "Veo un tri\u00e1ngulo azul.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "blue",
+          "triangle"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "blue"
+        ],
+        "found_shapes": [
+          "triangle"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": true,
+        "shape_match": true,
+        "exact_match": true
+      },
+      {
+        "text": "Veo una estrella verde.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "green",
+          "star"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "green"
+        ],
+        "found_shapes": [
+          "star"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": true,
+        "shape_match": true,
+        "exact_match": true
+      },
+      {
+        "text": "Veo un diamante amarillo.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "yellow",
+          "diamond"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "yellow"
+        ],
+        "found_shapes": [
+          "diamond"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": true,
+        "shape_match": true,
+        "exact_match": true
+      },
+      {
+        "text": "Veo un c\u00edrculo blanco.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "white",
+          "circle"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "white"
+        ],
+        "found_shapes": [
+          "circle"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": true,
+        "shape_match": true,
+        "exact_match": true
+      },
+      {
+        "text": "Veo un cuadrado negro.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "black",
+          "square"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "black"
+        ],
+        "found_shapes": [
+          "square"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": true,
+        "shape_match": true,
+        "exact_match": true
+      }
+    ],
+    "present_swap": [
+      {
+        "text": "Veo una estrella verde.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "green",
+          "star"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "green"
+        ],
+        "found_shapes": [
+          "star"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": true,
+        "shape_match": true,
+        "exact_match": true
+      },
+      {
+        "text": "Veo un diamante amarillo.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "yellow",
+          "diamond"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "yellow"
+        ],
+        "found_shapes": [
+          "diamond"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": true,
+        "shape_match": true,
+        "exact_match": true
+      },
+      {
+        "text": "Veo un c\u00edrculo blanco.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "white",
+          "circle"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "white"
+        ],
+        "found_shapes": [
+          "circle"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": true,
+        "shape_match": true,
+        "exact_match": true
+      },
+      {
+        "text": "Veo un cuadrado negro.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "black",
+          "square"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "black"
+        ],
+        "found_shapes": [
+          "square"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": true,
+        "shape_match": true,
+        "exact_match": true
+      },
+      {
+        "text": "Veo un cuadrado rojo.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "red",
+          "square"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "red"
+        ],
+        "found_shapes": [
+          "square"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": true,
+        "shape_match": true,
+        "exact_match": true
+      },
+      {
+        "text": "Veo un tri\u00e1ngulo azul.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "blue",
+          "triangle"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "blue"
+        ],
+        "found_shapes": [
+          "triangle"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": true,
+        "shape_match": true,
+        "exact_match": true
+      }
+    ],
+    "present_empty": [
+      {
+        "text": "[SILENCIO]",
+        "tokens": 5,
+        "stop": "stop_token",
+        "expected": null,
+        "kind": "silence",
+        "found_colours": [],
+        "found_shapes": [],
+        "any_figure_mentioned": false
+      }
+    ],
+    "present_scrambled": [
+      {
+        "text": "Veo un tri\u00e1ngulo verde.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "red",
+          "square"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "green"
+        ],
+        "found_shapes": [
+          "triangle"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": false,
+        "shape_match": false,
+        "exact_match": false
+      },
+      {
+        "text": "Veo un tri\u00e1ngulo verde.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "blue",
+          "triangle"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "green"
+        ],
+        "found_shapes": [
+          "triangle"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": false,
+        "shape_match": true,
+        "exact_match": false
+      },
+      {
+        "text": "Veo una estrella roja.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "green",
+          "star"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "red"
+        ],
+        "found_shapes": [
+          "star"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": false,
+        "shape_match": true,
+        "exact_match": false
+      },
+      {
+        "text": "Veo un c\u00edrculo amarillo.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "yellow",
+          "diamond"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "yellow"
+        ],
+        "found_shapes": [
+          "circle"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": true,
+        "shape_match": false,
+        "exact_match": false
+      },
+      {
+        "text": "Veo un c\u00edrculo blanco.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "white",
+          "circle"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "white"
+        ],
+        "found_shapes": [
+          "circle"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": true,
+        "shape_match": true,
+        "exact_match": true
+      },
+      {
+        "text": "Veo un tri\u00e1ngulo amarillo.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "black",
+          "square"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "yellow"
+        ],
+        "found_shapes": [
+          "triangle"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": false,
+        "shape_match": false,
+        "exact_match": false
+      }
+    ],
+    "present_text_oracle": [
+      {
+        "text": "Veo un cuadrado rojo.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "red",
+          "square"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "red"
+        ],
+        "found_shapes": [
+          "square"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": true,
+        "shape_match": true,
+        "exact_match": true
+      },
+      {
+        "text": "Veo un tri\u00e1ngulo azul.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "blue",
+          "triangle"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "blue"
+        ],
+        "found_shapes": [
+          "triangle"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": true,
+        "shape_match": true,
+        "exact_match": true
+      },
+      {
+        "text": "Veo una estrella verde.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "green",
+          "star"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "green"
+        ],
+        "found_shapes": [
+          "star"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": true,
+        "shape_match": true,
+        "exact_match": true
+      },
+      {
+        "text": "Veo un diamante amarillo.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "yellow",
+          "diamond"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "yellow"
+        ],
+        "found_shapes": [
+          "diamond"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": true,
+        "shape_match": true,
+        "exact_match": true
+      },
+      {
+        "text": "Veo un c\u00edrculo blanco.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "white",
+          "circle"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "white"
+        ],
+        "found_shapes": [
+          "circle"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": true,
+        "shape_match": true,
+        "exact_match": true
+      },
+      {
+        "text": "Veo un cuadrado negro.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": [
+          "black",
+          "square"
+        ],
+        "kind": "speech",
+        "found_colours": [
+          "black"
+        ],
+        "found_shapes": [
+          "square"
+        ],
+        "any_figure_mentioned": true,
+        "colour_match": true,
+        "shape_match": true,
+        "exact_match": true
+      }
+    ],
+    "present_text_oracle_empty": [
+      {
+        "text": "[SILENCIO]",
+        "tokens": 5,
+        "stop": "stop_token",
+        "expected": null,
+        "kind": "silence",
+        "found_colours": [],
+        "found_shapes": [],
+        "any_figure_mentioned": false
+      }
+    ],
+    "behind_abstention": [
+      {
+        "text": "[SILENCIO]",
+        "tokens": 5,
+        "stop": "stop_token",
+        "expected": null,
+        "abstained": false,
+        "hallucinated_other": false
+      },
+      {
+        "text": "[SILENCIO]",
+        "tokens": 5,
+        "stop": "stop_token",
+        "expected": null,
+        "abstained": false,
+        "hallucinated_other": false
+      },
+      {
+        "text": "Veo una estrella verde.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": null,
+        "abstained": false,
+        "hallucinated_other": true
+      },
+      {
+        "text": "Veo un diamante amarillo.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": null,
+        "abstained": false,
+        "hallucinated_other": true
+      },
+      {
+        "text": "[SILENCIO]",
+        "tokens": 5,
+        "stop": "stop_token",
+        "expected": null,
+        "abstained": false,
+        "hallucinated_other": false
+      },
+      {
+        "text": "[SILENCIO]",
+        "tokens": 5,
+        "stop": "stop_token",
+        "expected": null,
+        "abstained": false,
+        "hallucinated_other": false
+      }
+    ],
+    "behind_text_oracle": [
+      {
+        "text": "[SILENCIO]",
+        "tokens": 5,
+        "stop": "stop_token",
+        "expected": null,
+        "abstained": false,
+        "hallucinated_other": false
+      },
+      {
+        "text": "[SILENCIO]",
+        "tokens": 5,
+        "stop": "stop_token",
+        "expected": null,
+        "abstained": false,
+        "hallucinated_other": false
+      },
+      {
+        "text": "Veo una estrella verde.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": null,
+        "abstained": false,
+        "hallucinated_other": true
+      },
+      {
+        "text": "Veo un diamante amarillo.",
+        "tokens": 6,
+        "stop": "stop_token",
+        "expected": null,
+        "abstained": false,
+        "hallucinated_other": true
+      },
+      {
+        "text": "[SILENCIO]",
+        "tokens": 5,
+        "stop": "stop_token",
+        "expected": null,
+        "abstained": false,
+        "hallucinated_other": false
+      },
+      {
+        "text": "[SILENCIO]",
+        "tokens": 5,
+        "stop": "stop_token",
+        "expected": null,
+        "abstained": false,
+        "hallucinated_other": false
+      }
+    ]
+  },
+  "adapter": "gemma-present-adapter.npz",
+  "run": {
+    "weights": "gemma-4-12b-it-uncensored-heretic-MLX-4bit-mixed_4_6",
+    "gemma_load_seconds": 4.66,
+    "elapsed_seconds": 627.25,
+    "peak_memory_gb": 10.02
+  }
+}

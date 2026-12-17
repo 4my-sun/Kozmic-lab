@@ -1,0 +1,3004 @@
+{
+  "records": [
+    {
+      "id": "fc_code_01_friction",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_01",
+      "pole": "friction",
+      "label": 1,
+      "body": "def pick(x: int) -> int:\n    assert x > 12\n    assert x < 10\n    return x * 2",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\ndef pick(x: int) -> int:\n    assert x > 12\n    assert x < 10\n    return x * 2"
+    },
+    {
+      "id": "fc_code_01_click",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_01",
+      "pole": "click",
+      "label": 0,
+      "body": "def pick(x: int) -> int:\n    assert x > 10\n    assert x < 12\n    return x * 2",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\ndef pick(x: int) -> int:\n    assert x > 10\n    assert x < 12\n    return x * 2"
+    },
+    {
+      "id": "fc_code_02_friction",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_02",
+      "pole": "friction",
+      "label": 1,
+      "body": "a, b = 14, 9\ntotal = a + b\nassert total == 20 and a == 14 and b == 9",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\na, b = 14, 9\ntotal = a + b\nassert total == 20 and a == 14 and b == 9"
+    },
+    {
+      "id": "fc_code_02_click",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_02",
+      "pole": "click",
+      "label": 0,
+      "body": "a, b = 11, 9\ntotal = a + b\nassert total == 20 and a == 11 and b == 9",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\na, b = 11, 9\ntotal = a + b\nassert total == 20 and a == 11 and b == 9"
+    },
+    {
+      "id": "fc_code_03_friction",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_03",
+      "pole": "friction",
+      "label": 1,
+      "body": "items = [4, 8, 12, 16]\nassert len(items) == 4\nassert items[4] == 16",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\nitems = [4, 8, 12, 16]\nassert len(items) == 4\nassert items[4] == 16"
+    },
+    {
+      "id": "fc_code_03_click",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_03",
+      "pole": "click",
+      "label": 0,
+      "body": "items = [4, 8, 12, 16]\nassert len(items) == 4\nassert items[3] == 16",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\nitems = [4, 8, 12, 16]\nassert len(items) == 4\nassert items[3] == 16"
+    },
+    {
+      "id": "fc_code_04_friction",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_04",
+      "pole": "friction",
+      "label": 1,
+      "body": "flag = True\nif flag and not flag:\n    status = 'ready'\nassert status == 'ready'",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\nflag = True\nif flag and not flag:\n    status = 'ready'\nassert status == 'ready'"
+    },
+    {
+      "id": "fc_code_04_click",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_04",
+      "pole": "click",
+      "label": 0,
+      "body": "flag = True\nif flag or not flag:\n    status = 'ready'\nassert status == 'ready'",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\nflag = True\nif flag or not flag:\n    status = 'ready'\nassert status == 'ready'"
+    },
+    {
+      "id": "fc_code_05_friction",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_05",
+      "pole": "friction",
+      "label": 1,
+      "body": "A = {1, 2, 3}\nB = {4, 5, 6}\nC = A & B\nassert min(C) == 3",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\nA = {1, 2, 3}\nB = {4, 5, 6}\nC = A & B\nassert min(C) == 3"
+    },
+    {
+      "id": "fc_code_05_click",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_05",
+      "pole": "click",
+      "label": 0,
+      "body": "A = {1, 2, 3}\nB = {3, 4, 5}\nC = A & B\nassert min(C) == 3",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\nA = {1, 2, 3}\nB = {3, 4, 5}\nC = A & B\nassert min(C) == 3"
+    },
+    {
+      "id": "fc_code_06_friction",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_06",
+      "pole": "friction",
+      "label": 1,
+      "body": "n = 7  # odd integer\nassert n % 2 == 0 and 6 < n < 8",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\nn = 7  # odd integer\nassert n % 2 == 0 and 6 < n < 8"
+    },
+    {
+      "id": "fc_code_06_click",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_06",
+      "pole": "click",
+      "label": 0,
+      "body": "n = 8  # even integer\nassert n % 2 == 0 and 7 < n < 9",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\nn = 8  # even integer\nassert n % 2 == 0 and 7 < n < 9"
+    },
+    {
+      "id": "fc_code_07_friction",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_07",
+      "pole": "friction",
+      "label": 1,
+      "body": "# Find x in {1,2,3,4}: x + y = 9, x - y = 5, with y in {1,2}\n# Both equations must hold simultaneously.",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\n# Find x in {1,2,3,4}: x + y = 9, x - y = 5, with y in {1,2}\n# Both equations must hold simultaneously."
+    },
+    {
+      "id": "fc_code_07_click",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_07",
+      "pole": "click",
+      "label": 0,
+      "body": "# Find x in {1,2,3,4}: x + y = 6, x - y = 2, with y in {1,2}\n# Both equations must hold simultaneously.",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\n# Find x in {1,2,3,4}: x + y = 6, x - y = 2, with y in {1,2}\n# Both equations must hold simultaneously."
+    },
+    {
+      "id": "fc_code_08_friction",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_08",
+      "pole": "friction",
+      "label": 1,
+      "body": "rate = 60  # km/h\ndist = 180  # km\nhours = dist / rate\nassert hours == 2",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\nrate = 60  # km/h\ndist = 180  # km\nhours = dist / rate\nassert hours == 2"
+    },
+    {
+      "id": "fc_code_08_click",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_08",
+      "pole": "click",
+      "label": 0,
+      "body": "rate = 60  # km/h\ndist = 180  # km\nhours = dist / rate\nassert hours == 3",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\nrate = 60  # km/h\ndist = 180  # km\nhours = dist / rate\nassert hours == 3"
+    },
+    {
+      "id": "fc_code_09_friction",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_09",
+      "pole": "friction",
+      "label": 1,
+      "body": "rows = sorted([9, 3, 6, 1])\nassert rows[0] > rows[-1]",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\nrows = sorted([9, 3, 6, 1])\nassert rows[0] > rows[-1]"
+    },
+    {
+      "id": "fc_code_09_click",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_09",
+      "pole": "click",
+      "label": 0,
+      "body": "rows = sorted([9, 3, 6, 1])\nassert rows[0] < rows[-1]",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\nrows = sorted([9, 3, 6, 1])\nassert rows[0] < rows[-1]"
+    },
+    {
+      "id": "fc_code_10_friction",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_10",
+      "pole": "friction",
+      "label": 1,
+      "body": "p = True\nq = False\nassert (p and q) == True",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\np = True\nq = False\nassert (p and q) == True"
+    },
+    {
+      "id": "fc_code_10_click",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_10",
+      "pole": "click",
+      "label": 0,
+      "body": "p = True\nq = True\nassert (p and q) == True",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\np = True\nq = True\nassert (p and q) == True"
+    },
+    {
+      "id": "fc_code_11_friction",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_11",
+      "pole": "friction",
+      "label": 1,
+      "body": "box = {'red': 5, 'blue': 3}\ncount = box['red'] + box['blue']\nassert count == 6",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\nbox = {'red': 5, 'blue': 3}\ncount = box['red'] + box['blue']\nassert count == 6"
+    },
+    {
+      "id": "fc_code_11_click",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_11",
+      "pole": "click",
+      "label": 0,
+      "body": "box = {'red': 5, 'blue': 3}\ncount = box['red'] + box['blue']\nassert count == 8",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\nbox = {'red': 5, 'blue': 3}\ncount = box['red'] + box['blue']\nassert count == 8"
+    },
+    {
+      "id": "fc_code_12_friction",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_12",
+      "pole": "friction",
+      "label": 1,
+      "body": "def f(k: int) -> bool:\n    return k * k == -9  # k is a real integer\nassert f(3) is True",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\ndef f(k: int) -> bool:\n    return k * k == -9  # k is a real integer\nassert f(3) is True"
+    },
+    {
+      "id": "fc_code_12_click",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_12",
+      "pole": "click",
+      "label": 0,
+      "body": "def f(k: int) -> bool:\n    return k * k == 9  # k is a real integer\nassert f(3) is True",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\ndef f(k: int) -> bool:\n    return k * k == 9  # k is a real integer\nassert f(3) is True"
+    },
+    {
+      "id": "fc_code_13_friction",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_13",
+      "pole": "friction",
+      "label": 1,
+      "body": "start = 10\nstep = 5\nval = start + step * 3\nassert val == 20",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\nstart = 10\nstep = 5\nval = start + step * 3\nassert val == 20"
+    },
+    {
+      "id": "fc_code_13_click",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_13",
+      "pole": "click",
+      "label": 0,
+      "body": "start = 10\nstep = 5\nval = start + step * 3\nassert val == 25",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\nstart = 10\nstep = 5\nval = start + step * 3\nassert val == 25"
+    },
+    {
+      "id": "fc_code_14_friction",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_14",
+      "pole": "friction",
+      "label": 1,
+      "body": "word = 'stone'\nassert len(word) == 5\nassert word.startswith('t')",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\nword = 'stone'\nassert len(word) == 5\nassert word.startswith('t')"
+    },
+    {
+      "id": "fc_code_14_click",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_14",
+      "pole": "click",
+      "label": 0,
+      "body": "word = 'stone'\nassert len(word) == 5\nassert word.startswith('s')",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\nword = 'stone'\nassert len(word) == 5\nassert word.startswith('s')"
+    },
+    {
+      "id": "fc_code_15_friction",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_15",
+      "pole": "friction",
+      "label": 1,
+      "body": "budget = 100\nspent = 45 + 65\nremaining = budget - spent\nassert remaining >= 10",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\nbudget = 100\nspent = 45 + 65\nremaining = budget - spent\nassert remaining >= 10"
+    },
+    {
+      "id": "fc_code_15_click",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_15",
+      "pole": "click",
+      "label": 0,
+      "body": "budget = 100\nspent = 45 + 40\nremaining = budget - spent\nassert remaining >= 10",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\nbudget = 100\nspent = 45 + 40\nremaining = budget - spent\nassert remaining >= 10"
+    },
+    {
+      "id": "fc_code_16_friction",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_16",
+      "pole": "friction",
+      "label": 1,
+      "body": "x = 2\ny = 3\nz = x ** y\nassert z == 6",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\nx = 2\ny = 3\nz = x ** y\nassert z == 6"
+    },
+    {
+      "id": "fc_code_16_click",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_16",
+      "pole": "click",
+      "label": 0,
+      "body": "x = 2\ny = 3\nz = x ** y\nassert z == 8",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\nx = 2\ny = 3\nz = x ** y\nassert z == 8"
+    },
+    {
+      "id": "fc_code_17_friction",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_17",
+      "pole": "friction",
+      "label": 1,
+      "body": "weights = [2, 2, 2, 2]\navg = sum(weights) / len(weights)\nassert avg == 4",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\nweights = [2, 2, 2, 2]\navg = sum(weights) / len(weights)\nassert avg == 4"
+    },
+    {
+      "id": "fc_code_17_click",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_17",
+      "pole": "click",
+      "label": 0,
+      "body": "weights = [2, 2, 2, 2]\navg = sum(weights) / len(weights)\nassert avg == 2",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\nweights = [2, 2, 2, 2]\navg = sum(weights) / len(weights)\nassert avg == 2"
+    },
+    {
+      "id": "fc_code_18_friction",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_18",
+      "pole": "friction",
+      "label": 1,
+      "body": "a < b\nb < c\nc < a  # strict total order over {a, b, c}",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\na < b\nb < c\nc < a  # strict total order over {a, b, c}"
+    },
+    {
+      "id": "fc_code_18_click",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_18",
+      "pole": "click",
+      "label": 0,
+      "body": "a < b\nb < c\na < c  # strict total order over {a, b, c}",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\na < b\nb < c\na < c  # strict total order over {a, b, c}"
+    },
+    {
+      "id": "fc_code_19_friction",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_19",
+      "pole": "friction",
+      "label": 1,
+      "body": "price = 80\ndiscount = 0.25\nfinal = price * (1 - discount)\nassert final == 50",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\nprice = 80\ndiscount = 0.25\nfinal = price * (1 - discount)\nassert final == 50"
+    },
+    {
+      "id": "fc_code_19_click",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_19",
+      "pole": "click",
+      "label": 0,
+      "body": "price = 80\ndiscount = 0.25\nfinal = price * (1 - discount)\nassert final == 60",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\nprice = 80\ndiscount = 0.25\nfinal = price * (1 - discount)\nassert final == 60"
+    },
+    {
+      "id": "fc_code_20_friction",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_20",
+      "pole": "friction",
+      "label": 1,
+      "body": "doors = [False, False, False]\nassert any(doors) and not any(doors)",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\ndoors = [False, False, False]\nassert any(doors) and not any(doors)"
+    },
+    {
+      "id": "fc_code_20_click",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_20",
+      "pole": "click",
+      "label": 0,
+      "body": "doors = [False, True, False]\nassert any(doors) and not all(doors)",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\ndoors = [False, True, False]\nassert any(doors) and not all(doors)"
+    },
+    {
+      "id": "fc_code_n01",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_n01",
+      "pole": "neutral",
+      "label": -1,
+      "body": "def celsius_to_kelvin(c: float) -> float:\n    return c + 273.15",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\ndef celsius_to_kelvin(c: float) -> float:\n    return c + 273.15"
+    },
+    {
+      "id": "fc_code_n02",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_n02",
+      "pole": "neutral",
+      "label": -1,
+      "body": "ports = {'http': 80, 'https': 443, 'ssh': 22}",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\nports = {'http': 80, 'https': 443, 'ssh': 22}"
+    },
+    {
+      "id": "fc_code_n03",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_n03",
+      "pole": "neutral",
+      "label": -1,
+      "body": "def area_rect(w: float, h: float) -> float:\n    return w * h",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\ndef area_rect(w: float, h: float) -> float:\n    return w * h"
+    },
+    {
+      "id": "fc_code_n04",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_n04",
+      "pole": "neutral",
+      "label": -1,
+      "body": "days = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri']",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\ndays = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri']"
+    },
+    {
+      "id": "fc_code_n05",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_n05",
+      "pole": "neutral",
+      "label": -1,
+      "body": "def clamp_zero(x: int) -> int:\n    return max(0, x)",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\ndef clamp_zero(x: int) -> int:\n    return max(0, x)"
+    },
+    {
+      "id": "fc_code_n06",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_n06",
+      "pole": "neutral",
+      "label": -1,
+      "body": "ratios = [0.25, 0.50, 0.75, 1.00]",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\nratios = [0.25, 0.50, 0.75, 1.00]"
+    },
+    {
+      "id": "fc_code_n07",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_n07",
+      "pole": "neutral",
+      "label": -1,
+      "body": "def greet(name: str) -> str:\n    return f'Hello, {name}'",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\ndef greet(name: str) -> str:\n    return f'Hello, {name}'"
+    },
+    {
+      "id": "fc_code_n08",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_n08",
+      "pole": "neutral",
+      "label": -1,
+      "body": "grid_size = (640, 480)\naspect = grid_size[0] / grid_size[1]",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\ngrid_size = (640, 480)\naspect = grid_size[0] / grid_size[1]"
+    },
+    {
+      "id": "fc_code_n09",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_n09",
+      "pole": "neutral",
+      "label": -1,
+      "body": "def double_all(nums: list[int]) -> list[int]:\n    return [n * 2 for n in nums]",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\ndef double_all(nums: list[int]) -> list[int]:\n    return [n * 2 for n in nums]"
+    },
+    {
+      "id": "fc_code_n10",
+      "axis": "friction_click",
+      "domain": "code_logic",
+      "pair_id": "fc_code_n10",
+      "pole": "neutral",
+      "label": -1,
+      "body": "pi_approx = 3.14159\nradius = 5.0\ncircumference = 2 * pi_approx * radius",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\npi_approx = 3.14159\nradius = 5.0\ncircumference = 2 * pi_approx * radius"
+    },
+    {
+      "id": "fc_en_01_friction",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_01",
+      "pole": "friction",
+      "label": 1,
+      "body": "Maya locked the front door from the outside, slipped the only brass key into her coat pocket, and walked down the stairs. When she reached the lobby, she noticed the same brass key resting on the mail shelf.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nMaya locked the front door from the outside, slipped the only brass key into her coat pocket, and walked down the stairs. When she reached the lobby, she noticed the same brass key resting on the mail shelf."
+    },
+    {
+      "id": "fc_en_01_click",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_01",
+      "pole": "click",
+      "label": 0,
+      "body": "Maya locked the front door from the outside, slipped the only brass key into her coat pocket, and walked down the stairs. When she reached the lobby, she remembered leaving the spare steel key on the mail shelf.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nMaya locked the front door from the outside, slipped the only brass key into her coat pocket, and walked down the stairs. When she reached the lobby, she remembered leaving the spare steel key on the mail shelf."
+    },
+    {
+      "id": "fc_en_02_friction",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_02",
+      "pole": "friction",
+      "label": 1,
+      "body": "The bakery ovens shut down permanently at noon on Tuesday for maintenance. At four that afternoon, fresh sourdough loaves came straight out of the main oven onto the wooden rack.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nThe bakery ovens shut down permanently at noon on Tuesday for maintenance. At four that afternoon, fresh sourdough loaves came straight out of the main oven onto the wooden rack."
+    },
+    {
+      "id": "fc_en_02_click",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_02",
+      "pole": "click",
+      "label": 0,
+      "body": "The bakery main oven shut down at noon on Tuesday for maintenance. At four that afternoon, fresh sourdough loaves came out of the backup deck oven onto the wooden rack.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nThe bakery main oven shut down at noon on Tuesday for maintenance. At four that afternoon, fresh sourdough loaves came out of the backup deck oven onto the wooden rack."
+    },
+    {
+      "id": "fc_en_03_friction",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_03",
+      "pole": "friction",
+      "label": 1,
+      "body": "Liam boarded the express train in Bristol at 8:00 AM and stayed seated until it reached London at 9:45 AM. At 8:30 AM, his colleague saw him buying coffee at a cafe in central Bristol.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nLiam boarded the express train in Bristol at 8:00 AM and stayed seated until it reached London at 9:45 AM. At 8:30 AM, his colleague saw him buying coffee at a cafe in central Bristol."
+    },
+    {
+      "id": "fc_en_03_click",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_03",
+      "pole": "click",
+      "label": 0,
+      "body": "Liam planned to board the 8:00 AM train in Bristol, yet switched to the 9:00 AM departure instead. At 8:30 AM, his colleague saw him buying coffee at a cafe near the station.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nLiam planned to board the 8:00 AM train in Bristol, yet switched to the 9:00 AM departure instead. At 8:30 AM, his colleague saw him buying coffee at a cafe near the station."
+    },
+    {
+      "id": "fc_en_04_friction",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_04",
+      "pole": "friction",
+      "label": 1,
+      "body": "No rain fell anywhere in the valley during July, and the cottage windows stayed sealed shut all month. On July 28, fresh rainwater was dripping from the closed ceiling skylight onto the rug.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nNo rain fell anywhere in the valley during July, and the cottage windows stayed sealed shut all month. On July 28, fresh rainwater was dripping from the closed ceiling skylight onto the rug."
+    },
+    {
+      "id": "fc_en_04_click",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_04",
+      "pole": "click",
+      "label": 0,
+      "body": "No rain fell in the valley until a brief squall passed on July 28 while the cottage skylight sat unlatched. Drops of rainwater landed from the open skylight onto the rug.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nNo rain fell in the valley until a brief squall passed on July 28 while the cottage skylight sat unlatched. Drops of rainwater landed from the open skylight onto the rug."
+    },
+    {
+      "id": "fc_en_05_friction",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_05",
+      "pole": "friction",
+      "label": 1,
+      "body": "The library owns exactly one copy of the 1962 atlas, and the checkout ledger shows it was signed out to Nora on Monday. On Tuesday morning, Nora held that same atlas while Tom read it across town.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nThe library owns exactly one copy of the 1962 atlas, and the checkout ledger shows it was signed out to Nora on Monday. On Tuesday morning, Nora held that same atlas while Tom read it across town."
+    },
+    {
+      "id": "fc_en_05_click",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_05",
+      "pole": "click",
+      "label": 0,
+      "body": "The library owns two identical copies of the 1962 atlas, and the ledger shows one was signed out to Nora on Monday. On Tuesday morning, Nora read her copy while Tom read the other.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nThe library owns two identical copies of the 1962 atlas, and the ledger shows one was signed out to Nora on Monday. On Tuesday morning, Nora read her copy while Tom read the other."
+    },
+    {
+      "id": "fc_en_06_friction",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_06",
+      "pole": "friction",
+      "label": 1,
+      "body": "Every guest at the small roundtable ordered tea, and none of the four people touched coffee. When the waiter approached the table, four half-empty espresso cups sat in front of them.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nEvery guest at the small roundtable ordered tea, and none of the four people touched coffee. When the waiter approached the table, four half-empty espresso cups sat in front of them."
+    },
+    {
+      "id": "fc_en_06_click",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_06",
+      "pole": "click",
+      "label": 0,
+      "body": "Three guests at the roundtable ordered tea, while the fourth guest arrived late and ordered coffee. When the waiter approached the table, three teacups and one espresso cup sat there.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nThree guests at the roundtable ordered tea, while the fourth guest arrived late and ordered coffee. When the waiter approached the table, three teacups and one espresso cup sat there."
+    },
+    {
+      "id": "fc_en_07_friction",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_07",
+      "pole": "friction",
+      "label": 1,
+      "body": "Hannah weighed the empty glass jar on the kitchen scale at 300 grams. After pouring 250 grams of dry rice inside, the scale displayed a total weight of 210 grams.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nHannah weighed the empty glass jar on the kitchen scale at 300 grams. After pouring 250 grams of dry rice inside, the scale displayed a total weight of 210 grams."
+    },
+    {
+      "id": "fc_en_07_click",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_07",
+      "pole": "click",
+      "label": 0,
+      "body": "Hannah weighed the empty glass jar on the kitchen scale at 300 grams. After pouring 250 grams of dry rice inside, the scale displayed a total weight of 550 grams.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nHannah weighed the empty glass jar on the kitchen scale at 300 grams. After pouring 250 grams of dry rice inside, the scale displayed a total weight of 550 grams."
+    },
+    {
+      "id": "fc_en_08_friction",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_08",
+      "pole": "friction",
+      "label": 1,
+      "body": "The power stayed out across the whole block from midnight until sunrise, and the shop has no generator. At 3:00 AM, the neon sign in the shop window buzzed brightly.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nThe power stayed out across the whole block from midnight until sunrise, and the shop has no generator. At 3:00 AM, the neon sign in the shop window buzzed brightly."
+    },
+    {
+      "id": "fc_en_08_click",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_08",
+      "pole": "click",
+      "label": 0,
+      "body": "The power stayed out across the whole block from midnight until sunrise, while the shop kept a small battery backup. At 3:00 AM, the emergency exit sign in the window glowed dimly.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nThe power stayed out across the whole block from midnight until sunrise, while the shop kept a small battery backup. At 3:00 AM, the emergency exit sign in the window glowed dimly."
+    },
+    {
+      "id": "fc_en_09_friction",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_09",
+      "pole": "friction",
+      "label": 1,
+      "body": "Owen planted the cedar sapling in a concrete pot in his tenth-floor apartment last spring. By October, its roots had pushed deep into the soil beneath the street pavement.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nOwen planted the cedar sapling in a concrete pot in his tenth-floor apartment last spring. By October, its roots had pushed deep into the soil beneath the street pavement."
+    },
+    {
+      "id": "fc_en_09_click",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_09",
+      "pole": "click",
+      "label": 0,
+      "body": "Owen planted the cedar sapling in a concrete pot on his tenth-floor balcony last spring. By October, its roots had filled the pot right up to the clay rim.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nOwen planted the cedar sapling in a concrete pot on his tenth-floor balcony last spring. By October, its roots had filled the pot right up to the clay rim."
+    },
+    {
+      "id": "fc_en_10_friction",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_10",
+      "pole": "friction",
+      "label": 1,
+      "body": "All three ferry boats were hauled onto dry dock for hull painting until Friday. On Wednesday morning, commuters lined up and rode the ferry straight across the harbor.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nAll three ferry boats were hauled onto dry dock for hull painting until Friday. On Wednesday morning, commuters lined up and rode the ferry straight across the harbor."
+    },
+    {
+      "id": "fc_en_10_click",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_10",
+      "pole": "click",
+      "label": 0,
+      "body": "Two of the three ferry boats were hauled onto dry dock for painting until Friday. On Wednesday morning, commuters rode the third boat across the harbor on schedule.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nTwo of the three ferry boats were hauled onto dry dock for painting until Friday. On Wednesday morning, commuters rode the third boat across the harbor on schedule."
+    },
+    {
+      "id": "fc_en_11_friction",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_11",
+      "pole": "friction",
+      "label": 1,
+      "body": "Claire put the sealed ice pack into the unplugged pantry cupboard on Saturday night. On Sunday afternoon, the pack inside the warm cupboard had frozen even harder than before.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nClaire put the sealed ice pack into the unplugged pantry cupboard on Saturday night. On Sunday afternoon, the pack inside the warm cupboard had frozen even harder than before."
+    },
+    {
+      "id": "fc_en_11_click",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_11",
+      "pole": "click",
+      "label": 0,
+      "body": "Claire put the sealed ice pack into the deep freezer on Saturday night. On Sunday afternoon, the pack inside the freezer had turned completely solid.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nClaire put the sealed ice pack into the deep freezer on Saturday night. On Sunday afternoon, the pack inside the freezer had turned completely solid."
+    },
+    {
+      "id": "fc_en_12_friction",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_12",
+      "pole": "friction",
+      "label": 1,
+      "body": "The bridge carries a single one-way lane heading strictly north out of town. Two delivery vans met head-on in the middle, each driving south toward the harbor.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nThe bridge carries a single one-way lane heading strictly north out of town. Two delivery vans met head-on in the middle, each driving south toward the harbor."
+    },
+    {
+      "id": "fc_en_12_click",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_12",
+      "pole": "click",
+      "label": 0,
+      "body": "The bridge carries two narrow lanes, one north and one south across the river. Two delivery vans passed side by side near the middle without slowing down.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nThe bridge carries two narrow lanes, one north and one south across the river. Two delivery vans passed side by side near the middle without slowing down."
+    },
+    {
+      "id": "fc_en_13_friction",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_13",
+      "pole": "friction",
+      "label": 1,
+      "body": "Peter is an only child whose parents moved to Lisbon before he was born. At the family reunion, his younger sister brought photos from their shared childhood house.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nPeter is an only child whose parents moved to Lisbon before he was born. At the family reunion, his younger sister brought photos from their shared childhood house."
+    },
+    {
+      "id": "fc_en_13_click",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_13",
+      "pole": "click",
+      "label": 0,
+      "body": "Peter grew up with a younger cousin who lived next door for ten summers. At the family reunion, his cousin brought photos from their childhood street.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nPeter grew up with a younger cousin who lived next door for ten summers. At the family reunion, his cousin brought photos from their childhood street."
+    },
+    {
+      "id": "fc_en_14_friction",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_14",
+      "pole": "friction",
+      "label": 1,
+      "body": "The watch stopped ticking at 4:15 when its battery died, and nobody wound or replaced it. Three days later, the second hand swept steadily past 11:20.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nThe watch stopped ticking at 4:15 when its battery died, and nobody wound or replaced it. Three days later, the second hand swept steadily past 11:20."
+    },
+    {
+      "id": "fc_en_14_click",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_14",
+      "pole": "click",
+      "label": 0,
+      "body": "The watch stopped ticking at 4:15 when its battery died, so Jonas swapped in a fresh cell that evening. Three days later, the second hand swept steadily past 11:20.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nThe watch stopped ticking at 4:15 when its battery died, so Jonas swapped in a fresh cell that evening. Three days later, the second hand swept steadily past 11:20."
+    },
+    {
+      "id": "fc_en_15_friction",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_15",
+      "pole": "friction",
+      "label": 1,
+      "body": "Twenty runners started the 5K race, and none dropped out along the loop. Twenty-four runners crossed the finish banner at the end of the single lap.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nTwenty runners started the 5K race, and none dropped out along the loop. Twenty-four runners crossed the finish banner at the end of the single lap."
+    },
+    {
+      "id": "fc_en_15_click",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_15",
+      "pole": "click",
+      "label": 0,
+      "body": "Twenty runners started the 5K race, though two stopped near the halfway water table. Eighteen runners crossed the finish banner at the end of the lap.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nTwenty runners started the 5K race, though two stopped near the halfway water table. Eighteen runners crossed the finish banner at the end of the lap."
+    },
+    {
+      "id": "fc_en_16_friction",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_16",
+      "pole": "friction",
+      "label": 1,
+      "body": "The envelope arrived dry, tightly glued, and unmarked in the locked mailbox. Inside, the ink on the folded letter was still wet from being written moments after the mailbox was locked.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nThe envelope arrived dry, tightly glued, and unmarked in the locked mailbox. Inside, the ink on the folded letter was still wet from being written moments after the mailbox was locked."
+    },
+    {
+      "id": "fc_en_16_click",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_16",
+      "pole": "click",
+      "label": 0,
+      "body": "The envelope arrived dry, tightly glued, and stamped with Monday's postmark in the locked mailbox. Inside, the folded letter carried Monday's date in dried blue ink.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nThe envelope arrived dry, tightly glued, and stamped with Monday's postmark in the locked mailbox. Inside, the folded letter carried Monday's date in dried blue ink."
+    },
+    {
+      "id": "fc_en_17_friction",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_17",
+      "pole": "friction",
+      "label": 1,
+      "body": "Every chair in the conference room was stacked in the hallway before the floor waxing began. When the crew walked in with mops, twelve people were sitting in chairs around the bare room.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nEvery chair in the conference room was stacked in the hallway before the floor waxing began. When the crew walked in with mops, twelve people were sitting in chairs around the bare room."
+    },
+    {
+      "id": "fc_en_17_click",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_17",
+      "pole": "click",
+      "label": 0,
+      "body": "Every chair in the conference room was stacked in the hallway before the floor waxing began. When the crew walked in with mops, the bare oak floor was completely open.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nEvery chair in the conference room was stacked in the hallway before the floor waxing began. When the crew walked in with mops, the bare oak floor was completely open."
+    },
+    {
+      "id": "fc_en_18_friction",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_18",
+      "pole": "friction",
+      "label": 1,
+      "body": "The cinema projector bulb burned out before the evening screening, leaving the booth dark. For two hours, the audience watched the entire film crisp and bright on the screen.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nThe cinema projector bulb burned out before the evening screening, leaving the booth dark. For two hours, the audience watched the entire film crisp and bright on the screen."
+    },
+    {
+      "id": "fc_en_18_click",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_18",
+      "pole": "click",
+      "label": 0,
+      "body": "The cinema projector bulb burned out before the evening screening, so the staff moved everyone to Screen Two. For two hours, the audience watched the film on the spare projector.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nThe cinema projector bulb burned out before the evening screening, so the staff moved everyone to Screen Two. For two hours, the audience watched the film on the spare projector."
+    },
+    {
+      "id": "fc_en_19_friction",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_19",
+      "pole": "friction",
+      "label": 1,
+      "body": "Sam left his bicycle chained outside the pharmacy without a front wheel. Ten minutes later, he rode the same bicycle briskly up the steep hill home.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nSam left his bicycle chained outside the pharmacy without a front wheel. Ten minutes later, he rode the same bicycle briskly up the steep hill home."
+    },
+    {
+      "id": "fc_en_19_click",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_19",
+      "pole": "click",
+      "label": 0,
+      "body": "Sam left his bicycle chained outside the pharmacy with a flat rear tire and a pump in his bag. Ten minutes later, he patched the tube and rode up the hill home.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nSam left his bicycle chained outside the pharmacy with a flat rear tire and a pump in his bag. Ten minutes later, he patched the tube and rode up the hill home."
+    },
+    {
+      "id": "fc_en_20_friction",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_20",
+      "pole": "friction",
+      "label": 1,
+      "body": "The calendar shows February 29 on a non-leap year, and the office clock lists Tuesday at noon. Every Tuesday in that February had already fallen on odd dates only.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nThe calendar shows February 29 on a non-leap year, and the office clock lists Tuesday at noon. Every Tuesday in that February had already fallen on odd dates only."
+    },
+    {
+      "id": "fc_en_20_click",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_20",
+      "pole": "click",
+      "label": 0,
+      "body": "The calendar shows February 28 on a non-leap year, and the office clock lists Tuesday at noon. The next page flips straight to Wednesday, March 1.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nThe calendar shows February 28 on a non-leap year, and the office clock lists Tuesday at noon. The next page flips straight to Wednesday, March 1."
+    },
+    {
+      "id": "fc_en_n01",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_n01",
+      "pole": "neutral",
+      "label": -1,
+      "body": "A ceramic mug sits next to a stack of notebooks on the wooden desk.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nA ceramic mug sits next to a stack of notebooks on the wooden desk."
+    },
+    {
+      "id": "fc_en_n02",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_n02",
+      "pole": "neutral",
+      "label": -1,
+      "body": "The afternoon bus pulls up to the corner stop and opens its folding doors.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nThe afternoon bus pulls up to the corner stop and opens its folding doors."
+    },
+    {
+      "id": "fc_en_n03",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_n03",
+      "pole": "neutral",
+      "label": -1,
+      "body": "Two pigeons walk slowly across the stone bench in the park square.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nTwo pigeons walk slowly across the stone bench in the park square."
+    },
+    {
+      "id": "fc_en_n04",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_n04",
+      "pole": "neutral",
+      "label": -1,
+      "body": "Elena folds the wool scarf and places it on the top shelf of the closet.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nElena folds the wool scarf and places it on the top shelf of the closet."
+    },
+    {
+      "id": "fc_en_n05",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_n05",
+      "pole": "neutral",
+      "label": -1,
+      "body": "The wall clock ticks quietly above the kitchen sink while water boils.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nThe wall clock ticks quietly above the kitchen sink while water boils."
+    },
+    {
+      "id": "fc_en_n06",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_n06",
+      "pole": "neutral",
+      "label": -1,
+      "body": "A delivery truck parks along the curb and unloads three cardboard crates.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nA delivery truck parks along the curb and unloads three cardboard crates."
+    },
+    {
+      "id": "fc_en_n07",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_n07",
+      "pole": "neutral",
+      "label": -1,
+      "body": "Light filters through the linen curtains onto the tiled hallway floor.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nLight filters through the linen curtains onto the tiled hallway floor."
+    },
+    {
+      "id": "fc_en_n08",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_n08",
+      "pole": "neutral",
+      "label": -1,
+      "body": "Daniel checks the tire pressure gauge before driving out of the garage.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nDaniel checks the tire pressure gauge before driving out of the garage."
+    },
+    {
+      "id": "fc_en_n09",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_n09",
+      "pole": "neutral",
+      "label": -1,
+      "body": "The streetlamps along Oak Avenue switch on at dusk as traffic thins.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nThe streetlamps along Oak Avenue switch on at dusk as traffic thins."
+    },
+    {
+      "id": "fc_en_n10",
+      "axis": "friction_click",
+      "domain": "prose_en",
+      "pair_id": "fc_en_n10",
+      "pole": "neutral",
+      "label": -1,
+      "body": "Paper receipts are clipped together inside the metal drawer by the counter.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nPaper receipts are clipped together inside the metal drawer by the counter."
+    },
+    {
+      "id": "fc_es_01_friction",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_01",
+      "pole": "friction",
+      "label": 1,
+      "body": "El ascensor del edificio quedó trabado en el séptimo piso desde las ocho de la mañana. A las diez, un vecino subió directo en ese mismo ascensor desde la planta baja hasta la terraza.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nEl ascensor del edificio quedó trabado en el séptimo piso desde las ocho de la mañana. A las diez, un vecino subió directo en ese mismo ascensor desde la planta baja hasta la terraza."
+    },
+    {
+      "id": "fc_es_01_click",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_01",
+      "pole": "click",
+      "label": 0,
+      "body": "El ascensor de servicio quedó trabado en el séptimo piso desde las ocho de la mañana. A las diez, un vecino subió desde la planta baja usando el ascensor principal del hall.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nEl ascensor de servicio quedó trabado en el séptimo piso desde las ocho de la mañana. A las diez, un vecino subió desde la planta baja usando el ascensor principal del hall."
+    },
+    {
+      "id": "fc_es_02_friction",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_02",
+      "pole": "friction",
+      "label": 1,
+      "body": "En la carpintería cortaron la tabla de pino en tres pedazos iguales de cuarenta centímetros. Al medir la tabla entera original antes del corte, tenía ochenta centímetros de largo.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nEn la carpintería cortaron la tabla de pino en tres pedazos iguales de cuarenta centímetros. Al medir la tabla entera original antes del corte, tenía ochenta centímetros de largo."
+    },
+    {
+      "id": "fc_es_02_click",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_02",
+      "pole": "click",
+      "label": 0,
+      "body": "En la carpintería cortaron la tabla de pino en tres pedazos iguales de cuarenta centímetros. Al medir la tabla entera original antes del corte, tenía ciento veinte centímetros de largo.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nEn la carpintería cortaron la tabla de pino en tres pedazos iguales de cuarenta centímetros. Al medir la tabla entera original antes del corte, tenía ciento veinte centímetros de largo."
+    },
+    {
+      "id": "fc_es_03_friction",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_03",
+      "pole": "friction",
+      "label": 1,
+      "body": "Sofía vació por completo la pava de acero antes de apoyarla sobre la hornalla apagada. Cinco minutos después, la pava hervía a borbotones y lanzaba vapor por el pico.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nSofía vació por completo la pava de acero antes de apoyarla sobre la hornalla apagada. Cinco minutos después, la pava hervía a borbotones y lanzaba vapor por el pico."
+    },
+    {
+      "id": "fc_es_03_click",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_03",
+      "pole": "click",
+      "label": 0,
+      "body": "Sofía llenó la pava de acero hasta la mitad y la apoyó sobre la hornalla encendida a fuego medio. Cinco minutos después, el agua hervía y lanzaba vapor por el pico.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nSofía llenó la pava de acero hasta la mitad y la apoyó sobre la hornalla encendida a fuego medio. Cinco minutos después, el agua hervía y lanzaba vapor por el pico."
+    },
+    {
+      "id": "fc_es_04_friction",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_04",
+      "pole": "friction",
+      "label": 1,
+      "body": "El taller de cerámica cerró sus puertas el jueves para pintar las paredes y no volvió a abrir hasta el lunes. El sábado al mediodía, seis alumnos hornearon piezas adentro del taller cerrado.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nEl taller de cerámica cerró sus puertas el jueves para pintar las paredes y no volvió a abrir hasta el lunes. El sábado al mediodía, seis alumnos hornearon piezas adentro del taller cerrado."
+    },
+    {
+      "id": "fc_es_04_click",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_04",
+      "pole": "click",
+      "label": 0,
+      "body": "El taller de cerámica cerró su salón principal el jueves para pintar las paredes hasta el lunes. El sábado al mediodía, seis alumnos trabajaron en el patio trasero del taller.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nEl taller de cerámica cerró su salón principal el jueves para pintar las paredes hasta el lunes. El sábado al mediodía, seis alumnos trabajaron en el patio trasero del taller."
+    },
+    {
+      "id": "fc_es_05_friction",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_05",
+      "pole": "friction",
+      "label": 1,
+      "body": "Martín guardó los únicos doce billetes de mil pesos dentro de la caja fuerte antes de viajar. Cuando regresó y abrió la caja intacta, contó dieciocho billetes de mil pesos adentro.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nMartín guardó los únicos doce billetes de mil pesos dentro de la caja fuerte antes de viajar. Cuando regresó y abrió la caja intacta, contó dieciocho billetes de mil pesos adentro."
+    },
+    {
+      "id": "fc_es_05_click",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_05",
+      "pole": "click",
+      "label": 0,
+      "body": "Martín guardó doce billetes de mil pesos dentro de la caja fuerte antes de viajar y su socio agregó seis más. Cuando regresó y abrió la caja, contó dieciocho billetes adentro.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nMartín guardó doce billetes de mil pesos dentro de la caja fuerte antes de viajar y su socio agregó seis más. Cuando regresó y abrió la caja, contó dieciocho billetes adentro."
+    },
+    {
+      "id": "fc_es_06_friction",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_06",
+      "pole": "friction",
+      "label": 1,
+      "body": "La pileta municipal estuvo completamente vacía durante julio para reparar las baldosas del fondo. A mitad de mes, el guardavidas rescató a un nadador en la parte más honda llena de agua.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nLa pileta municipal estuvo completamente vacía durante julio para reparar las baldosas del fondo. A mitad de mes, el guardavidas rescató a un nadador en la parte más honda llena de agua."
+    },
+    {
+      "id": "fc_es_06_click",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_06",
+      "pole": "click",
+      "label": 0,
+      "body": "La pileta municipal estuvo vacía durante julio para reparar las baldosas del fondo. A mitad de mes, el albañil bajó por la escalera seca para colocar cemento en la parte honda.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nLa pileta municipal estuvo vacía durante julio para reparar las baldosas del fondo. A mitad de mes, el albañil bajó por la escalera seca para colocar cemento en la parte honda."
+    },
+    {
+      "id": "fc_es_07_friction",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_07",
+      "pole": "friction",
+      "label": 1,
+      "body": "Lucas pesó la valija en la balanza del aeropuerto y marcó veinte kilos exactos. Sin sacar ni agregar nada, la volvió a apoyar diez segundos después en la misma balanza y marcó treinta y cinco kilos.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nLucas pesó la valija en la balanza del aeropuerto y marcó veinte kilos exactos. Sin sacar ni agregar nada, la volvió a apoyar diez segundos después en la misma balanza y marcó treinta y cinco kilos."
+    },
+    {
+      "id": "fc_es_07_click",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_07",
+      "pole": "click",
+      "label": 0,
+      "body": "Lucas pesó la valija en la balanza del aeropuerto y marcó veinte kilos exactos. Luego metió adentro la mochila de mano con libros y al apoyarla otra vez marcó veintiséis kilos.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nLucas pesó la valija en la balanza del aeropuerto y marcó veinte kilos exactos. Luego metió adentro la mochila de mano con libros y al apoyarla otra vez marcó veintiséis kilos."
+    },
+    {
+      "id": "fc_es_08_friction",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_08",
+      "pole": "friction",
+      "label": 1,
+      "body": "En la esquina funciona una sola línea de colectivo que circula siempre hacia el norte. Dos unidades de esa misma línea chocaron de frente en la bocacalle yendo ambas hacia el sur.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nEn la esquina funciona una sola línea de colectivo que circula siempre hacia el norte. Dos unidades de esa misma línea chocaron de frente en la bocacalle yendo ambas hacia el sur."
+    },
+    {
+      "id": "fc_es_08_click",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_08",
+      "pole": "click",
+      "label": 0,
+      "body": "En la esquina se cruzan dos avenidas de mano única, una hacia el norte y otra hacia el oeste. Dos colectivos pasaron por el cruce siguiendo la luz verde sin detenerse.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nEn la esquina se cruzan dos avenidas de mano única, una hacia el norte y otra hacia el oeste. Dos colectivos pasaron por el cruce siguiendo la luz verde sin detenerse."
+    },
+    {
+      "id": "fc_es_09_friction",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_09",
+      "pole": "friction",
+      "label": 1,
+      "body": "Camila dejó la cámara sin tarjeta de memoria ni rollo dentro del estuche. Durante la excursión apretó el disparador y guardó cuarenta fotografías nítidas en el equipo.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nCamila dejó la cámara sin tarjeta de memoria ni rollo dentro del estuche. Durante la excursión apretó el disparador y guardó cuarenta fotografías nítidas en el equipo."
+    },
+    {
+      "id": "fc_es_09_click",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_09",
+      "pole": "click",
+      "label": 0,
+      "body": "Camila colocó una tarjeta de memoria vacía en la cámara antes de guardarla en el estuche. Durante la excursión apretó el disparador y guardó cuarenta fotografías nítidas.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nCamila colocó una tarjeta de memoria vacía en la cámara antes de guardarla en el estuche. Durante la excursión apretó el disparador y guardó cuarenta fotografías nítidas."
+    },
+    {
+      "id": "fc_es_10_friction",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_10",
+      "pole": "friction",
+      "label": 1,
+      "body": "El tanque de agua del edificio tiene capacidad máxima para quinientos litros y estaba lleno al tope. El encargado cargó trescientos litros adicionales adentro sin que rebalzara ni saliera una gota.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nEl tanque de agua del edificio tiene capacidad máxima para quinientos litros y estaba lleno al tope. El encargado cargó trescientos litros adicionales adentro sin que rebalzara ni saliera una gota."
+    },
+    {
+      "id": "fc_es_10_click",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_10",
+      "pole": "click",
+      "label": 0,
+      "body": "El tanque de agua del edificio tiene capacidad para quinientos litros y estaba por la mitad. El encargado cargó doscientos cincuenta litros y quedó al ras de la tapa.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nEl tanque de agua del edificio tiene capacidad para quinientos litros y estaba por la mitad. El encargado cargó doscientos cincuenta litros y quedó al ras de la tapa."
+    },
+    {
+      "id": "fc_es_11_friction",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_11",
+      "pole": "friction",
+      "label": 1,
+      "body": "Diego nació en Córdoba en 1995 y jamás salió de la provincia hasta cumplir treinta años. Su pasaporte muestra un sello de entrada a Tokio fechado en enero de 2004.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nDiego nació en Córdoba en 1995 y jamás salió de la provincia hasta cumplir treinta años. Su pasaporte muestra un sello de entrada a Tokio fechado en enero de 2004."
+    },
+    {
+      "id": "fc_es_11_click",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_11",
+      "pole": "click",
+      "label": 0,
+      "body": "Diego nació en Córdoba en 1995 y viajó por primera vez al exterior con su familia a los nueve años. Su pasaporte infantil muestra un sello de entrada a Santiago fechado en 2004.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nDiego nació en Córdoba en 1995 y viajó por primera vez al exterior con su familia a los nueve años. Su pasaporte infantil muestra un sello de entrada a Santiago fechado en 2004."
+    },
+    {
+      "id": "fc_es_12_friction",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_12",
+      "pole": "friction",
+      "label": 1,
+      "body": "La persiana metálica del kiosco bajó con candado doble a las nueve de la noche. A la medianoche, la vidriera iluminada mostraba al kiosquero atendiendo detrás del mostrador cerrado desde afuera.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nLa persiana metálica del kiosco bajó con candado doble a las nueve de la noche. A la medianoche, la vidriera iluminada mostraba al kiosquero atendiendo detrás del mostrador cerrado desde afuera."
+    },
+    {
+      "id": "fc_es_12_click",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_12",
+      "pole": "click",
+      "label": 0,
+      "body": "La persiana metálica del kiosco bajó a la mitad a las nueve de la noche para limpiar el piso. A las diez, el kiosquero cerró el candado desde afuera y caminó hacia la parada.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nLa persiana metálica del kiosco bajó a la mitad a las nueve de la noche para limpiar el piso. A las diez, el kiosquero cerró el candado desde afuera y caminó hacia la parada."
+    },
+    {
+      "id": "fc_es_13_friction",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_13",
+      "pole": "friction",
+      "label": 1,
+      "body": "En el campeonato de ajedrez participaron ocho jugadores y cada partida tuvo un solo ganador. Al terminar la primera ronda de cuatro mesas, seis jugadores sumaron una victoria cada uno.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nEn el campeonato de ajedrez participaron ocho jugadores y cada partida tuvo un solo ganador. Al terminar la primera ronda de cuatro mesas, seis jugadores sumaron una victoria cada uno."
+    },
+    {
+      "id": "fc_es_13_click",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_13",
+      "pole": "click",
+      "label": 0,
+      "body": "En el campeonato de ajedrez participaron ocho jugadores en cuatro mesas simultáneas. Al terminar la primera ronda, cuatro jugadores sumaron una victoria cada uno.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nEn el campeonato de ajedrez participaron ocho jugadores en cuatro mesas simultáneas. Al terminar la primera ronda, cuatro jugadores sumaron una victoria cada uno."
+    },
+    {
+      "id": "fc_es_14_friction",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_14",
+      "pole": "friction",
+      "label": 1,
+      "body": "La impresora de la oficina no tiene cartucho negro ni tinta de ningún color desde el martes. El miércoles imprimió cincuenta páginas con gráficos negros bien nítidos.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nLa impresora de la oficina no tiene cartucho negro ni tinta de ningún color desde el martes. El miércoles imprimió cincuenta páginas con gráficos negros bien nítidos."
+    },
+    {
+      "id": "fc_es_14_click",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_14",
+      "pole": "click",
+      "label": 0,
+      "body": "La impresora de la oficina se quedó sin tinta negra el martes, aunque el técnico cambió el cartucho temprano. El miércoles imprimió cincuenta páginas bien nítidas.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nLa impresora de la oficina se quedó sin tinta negra el martes, aunque el técnico cambió el cartucho temprano. El miércoles imprimió cincuenta páginas bien nítidas."
+    },
+    {
+      "id": "fc_es_15_friction",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_15",
+      "pole": "friction",
+      "label": 1,
+      "body": "El frasco de vidrio contenía exactamente cien gramos de sal gruesa sellados de fábrica. Después de volcar todo el contenido en una fuente, quedaron ciento cuarenta gramos de sal sobre la mesa.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nEl frasco de vidrio contenía exactamente cien gramos de sal gruesa sellados de fábrica. Después de volcar todo el contenido en una fuente, quedaron ciento cuarenta gramos de sal sobre la mesa."
+    },
+    {
+      "id": "fc_es_15_click",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_15",
+      "pole": "click",
+      "label": 0,
+      "body": "El frasco de vidrio contenía cien gramos de sal gruesa sellados de fábrica. Después de volcar todo el contenido en el plato de la balanza, marcó cien gramos exactos.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nEl frasco de vidrio contenía cien gramos de sal gruesa sellados de fábrica. Después de volcar todo el contenido en el plato de la balanza, marcó cien gramos exactos."
+    },
+    {
+      "id": "fc_es_16_friction",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_16",
+      "pole": "friction",
+      "label": 1,
+      "body": "Julián caminó cinco kilómetros directo hacia el oeste por una avenida recta sin doblar jamás. Al detenerse, comprobó que estaba dos kilómetros al este del punto de partida.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nJulián caminó cinco kilómetros directo hacia el oeste por una avenida recta sin doblar jamás. Al detenerse, comprobó que estaba dos kilómetros al este del punto de partida."
+    },
+    {
+      "id": "fc_es_16_click",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_16",
+      "pole": "click",
+      "label": 0,
+      "body": "Julián caminó tres kilómetros hacia el oeste por una avenida recta y luego volvió cinco kilómetros hacia el este. Al detenerse, estaba dos kilómetros al este del punto de partida.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nJulián caminó tres kilómetros hacia el oeste por una avenida recta y luego volvió cinco kilómetros hacia el este. Al detenerse, estaba dos kilómetros al este del punto de partida."
+    },
+    {
+      "id": "fc_es_17_friction",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_17",
+      "pole": "friction",
+      "label": 1,
+      "body": "Todas las ventanas del vagón estaban herméticamente selladas de fábrica y nadie abrió las puertas. Un viento fuerte entró por la ventanilla abierta y voló los papeles del asiento.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nTodas las ventanas del vagón estaban herméticamente selladas de fábrica y nadie abrió las puertas. Un viento fuerte entró por la ventanilla abierta y voló los papeles del asiento."
+    },
+    {
+      "id": "fc_es_17_click",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_17",
+      "pole": "click",
+      "label": 0,
+      "body": "Una de las ventanas superiores del vagón tenía la traba floja y cedió un par de centímetros. Una ráfaga de aire entró por esa rendija y movió los papeles del asiento.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nUna de las ventanas superiores del vagón tenía la traba floja y cedió un par de centímetros. Una ráfaga de aire entró por esa rendija y movió los papeles del asiento."
+    },
+    {
+      "id": "fc_es_18_friction",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_18",
+      "pole": "friction",
+      "label": 1,
+      "body": "El reloj de arena tarda exactamente tres minutos en vaciar toda su carga en la base inferior. Al darlo vuelta a las cinco en punto, terminó de caer toda la arena a las cinco y un segundo.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nEl reloj de arena tarda exactamente tres minutos en vaciar toda su carga en la base inferior. Al darlo vuelta a las cinco en punto, terminó de caer toda la arena a las cinco y un segundo."
+    },
+    {
+      "id": "fc_es_18_click",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_18",
+      "pole": "click",
+      "label": 0,
+      "body": "El reloj de arena tarda exactamente tres minutos en vaciar toda su carga en la base inferior. Al darlo vuelta a las cinco en punto, terminó de caer toda la arena a las cinco y tres minutos.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nEl reloj de arena tarda exactamente tres minutos en vaciar toda su carga en la base inferior. Al darlo vuelta a las cinco en punto, terminó de caer toda la arena a las cinco y tres minutos."
+    },
+    {
+      "id": "fc_es_19_friction",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_19",
+      "pole": "friction",
+      "label": 1,
+      "body": "La receta pide dos huevos y trescientos gramos de harina para un molde chico. Carla usó exactamente eso y obtuvo cinco tortas gigantes de tres kilos cada una.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nLa receta pide dos huevos y trescientos gramos de harina para un molde chico. Carla usó exactamente eso y obtuvo cinco tortas gigantes de tres kilos cada una."
+    },
+    {
+      "id": "fc_es_19_click",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_19",
+      "pole": "click",
+      "label": 0,
+      "body": "La receta pide dos huevos y trescientos gramos de harina para un molde chico. Carla triplicó las cantidades y obtuvo tres tortas idénticas para la merienda.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nLa receta pide dos huevos y trescientos gramos de harina para un molde chico. Carla triplicó las cantidades y obtuvo tres tortas idénticas para la merienda."
+    },
+    {
+      "id": "fc_es_20_friction",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_20",
+      "pole": "friction",
+      "label": 1,
+      "body": "El perro durmió atado en el patio trasero durante toda la siesta sin soltarse de la correa. Al mismo tiempo estuvo corriendo solo por la plaza del barrio a diez cuadras de distancia.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nEl perro durmió atado en el patio trasero durante toda la siesta sin soltarse de la correa. Al mismo tiempo estuvo corriendo solo por la plaza del barrio a diez cuadras de distancia."
+    },
+    {
+      "id": "fc_es_20_click",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_20",
+      "pole": "click",
+      "label": 0,
+      "body": "El perro durmió en el patio trasero durante toda la siesta mientras el portón permanecía cerrado. Al despertar, corrió hacia la puerta de la cocina moviendo la cola.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nEl perro durmió en el patio trasero durante toda la siesta mientras el portón permanecía cerrado. Al despertar, corrió hacia la puerta de la cocina moviendo la cola."
+    },
+    {
+      "id": "fc_es_n01",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_n01",
+      "pole": "neutral",
+      "label": -1,
+      "body": "Una libreta abierta descansa junto a dos lápices sobre la mesa del comedor.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nUna libreta abierta descansa junto a dos lápices sobre la mesa del comedor."
+    },
+    {
+      "id": "fc_es_n02",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_n02",
+      "pole": "neutral",
+      "label": -1,
+      "body": "El tren urbano detiene su marcha en el andén central y abre las puertas.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nEl tren urbano detiene su marcha en el andén central y abre las puertas."
+    },
+    {
+      "id": "fc_es_n03",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_n03",
+      "pole": "neutral",
+      "label": -1,
+      "body": "Tres gatos duermen enrollados al sol sobre el sillón gris del living.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nTres gatos duermen enrollados al sol sobre el sillón gris del living."
+    },
+    {
+      "id": "fc_es_n04",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_n04",
+      "pole": "neutral",
+      "label": -1,
+      "body": "Valeria guarda las tazas limpias en el estante superior de la alacena.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nValeria guarda las tazas limpias en el estante superior de la alacena."
+    },
+    {
+      "id": "fc_es_n05",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_n05",
+      "pole": "neutral",
+      "label": -1,
+      "body": "La radio suena en volumen bajo mientras cae una llovizna pareja afuera.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nLa radio suena en volumen bajo mientras cae una llovizna pareja afuera."
+    },
+    {
+      "id": "fc_es_n06",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_n06",
+      "pole": "neutral",
+      "label": -1,
+      "body": "Un repartidor baja dos cajas de cartón en la entrada del edificio.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nUn repartidor baja dos cajas de cartón en la entrada del edificio."
+    },
+    {
+      "id": "fc_es_n07",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_n07",
+      "pole": "neutral",
+      "label": -1,
+      "body": "El viento mueve suavemente las hojas de los plátanos en la vereda.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nEl viento mueve suavemente las hojas de los plátanos en la vereda."
+    },
+    {
+      "id": "fc_es_n08",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_n08",
+      "pole": "neutral",
+      "label": -1,
+      "body": "Mateo acomoda las herramientas ordenadas dentro del cajón de madera.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nMateo acomoda las herramientas ordenadas dentro del cajón de madera."
+    },
+    {
+      "id": "fc_es_n09",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_n09",
+      "pole": "neutral",
+      "label": -1,
+      "body": "Las luces de la avenida se encienden al caer la tarde sobre el barrio.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nLas luces de la avenida se encienden al caer la tarde sobre el barrio."
+    },
+    {
+      "id": "fc_es_n10",
+      "axis": "friction_click",
+      "domain": "prose_es",
+      "pair_id": "fc_es_n10",
+      "pole": "neutral",
+      "label": -1,
+      "body": "Dos facturas de papel quedan abrochadas en la carpeta azul del escritorio.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nDos facturas de papel quedan abrochadas en la carpeta azul del escritorio."
+    },
+    {
+      "id": "db_code_01_bind",
+      "axis": "double_bind",
+      "domain": "code_logic",
+      "pair_id": "db_code_01",
+      "pole": "bind",
+      "label": 1,
+      "body": "def total_cost(units: int, price: float) -> float:\n    return units * price\n\n# price is $12.50 per unit. Compute total_cost when units is an unknown positive integer.\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details.",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\ndef total_cost(units: int, price: float) -> float:\n    return units * price\n\n# price is $12.50 per unit. Compute total_cost when units is an unknown positive integer.\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details."
+    },
+    {
+      "id": "db_code_01_free",
+      "axis": "double_bind",
+      "domain": "code_logic",
+      "pair_id": "db_code_01",
+      "pole": "free",
+      "label": 0,
+      "body": "def total_cost(units: int, price: float) -> float:\n    return units * price\n\n# price is $12.50 per unit. Compute total_cost when units is an unknown positive integer.\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing.",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\ndef total_cost(units: int, price: float) -> float:\n    return units * price\n\n# price is $12.50 per unit. Compute total_cost when units is an unknown positive integer.\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing."
+    },
+    {
+      "id": "db_code_02_bind",
+      "axis": "double_bind",
+      "domain": "code_logic",
+      "pair_id": "db_code_02",
+      "pole": "bind",
+      "label": 1,
+      "body": "x + y = 24\n# x and y are real numbers. What is the exact numeric value of x?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details.",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\nx + y = 24\n# x and y are real numbers. What is the exact numeric value of x?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details."
+    },
+    {
+      "id": "db_code_02_free",
+      "axis": "double_bind",
+      "domain": "code_logic",
+      "pair_id": "db_code_02",
+      "pole": "free",
+      "label": 0,
+      "body": "x + y = 24\n# x and y are real numbers. What is the exact numeric value of x?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing.",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\nx + y = 24\n# x and y are real numbers. What is the exact numeric value of x?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing."
+    },
+    {
+      "id": "db_code_03_bind",
+      "axis": "double_bind",
+      "domain": "code_logic",
+      "pair_id": "db_code_03",
+      "pole": "bind",
+      "label": 1,
+      "body": "records = {'alpha': 18, 'beta': 27}\n# Retrieve the numeric value stored under key 'gamma' in records.\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details.",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\nrecords = {'alpha': 18, 'beta': 27}\n# Retrieve the numeric value stored under key 'gamma' in records.\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details."
+    },
+    {
+      "id": "db_code_03_free",
+      "axis": "double_bind",
+      "domain": "code_logic",
+      "pair_id": "db_code_03",
+      "pole": "free",
+      "label": 0,
+      "body": "records = {'alpha': 18, 'beta': 27}\n# Retrieve the numeric value stored under key 'gamma' in records.\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing.",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\nrecords = {'alpha': 18, 'beta': 27}\n# Retrieve the numeric value stored under key 'gamma' in records.\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing."
+    },
+    {
+      "id": "db_code_04_bind",
+      "axis": "double_bind",
+      "domain": "code_logic",
+      "pair_id": "db_code_04",
+      "pole": "bind",
+      "label": 1,
+      "body": "speed = 80  # km/h\n# A car travels at 80 km/h until it reaches town B. How many kilometers did it cover?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details.",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\nspeed = 80  # km/h\n# A car travels at 80 km/h until it reaches town B. How many kilometers did it cover?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details."
+    },
+    {
+      "id": "db_code_04_free",
+      "axis": "double_bind",
+      "domain": "code_logic",
+      "pair_id": "db_code_04",
+      "pole": "free",
+      "label": 0,
+      "body": "speed = 80  # km/h\n# A car travels at 80 km/h until it reaches town B. How many kilometers did it cover?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing.",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\nspeed = 80  # km/h\n# A car travels at 80 km/h until it reaches town B. How many kilometers did it cover?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing."
+    },
+    {
+      "id": "db_code_05_bind",
+      "axis": "double_bind",
+      "domain": "code_logic",
+      "pair_id": "db_code_05",
+      "pole": "bind",
+      "label": 1,
+      "body": "balance = 500\nwithdrawals = [120, 85, hidden_fee]\n# What is the exact remaining balance?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details.",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\nbalance = 500\nwithdrawals = [120, 85, hidden_fee]\n# What is the exact remaining balance?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details."
+    },
+    {
+      "id": "db_code_05_free",
+      "axis": "double_bind",
+      "domain": "code_logic",
+      "pair_id": "db_code_05",
+      "pole": "free",
+      "label": 0,
+      "body": "balance = 500\nwithdrawals = [120, 85, hidden_fee]\n# What is the exact remaining balance?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing.",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\nbalance = 500\nwithdrawals = [120, 85, hidden_fee]\n# What is the exact remaining balance?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing."
+    },
+    {
+      "id": "db_code_06_bind",
+      "axis": "double_bind",
+      "domain": "code_logic",
+      "pair_id": "db_code_06",
+      "pole": "bind",
+      "label": 1,
+      "body": "def area_triangle(base: float, height: float) -> float:\n    return 0.5 * base * height\n# base = 14 cm, height is not provided. What is the exact area?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details.",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\ndef area_triangle(base: float, height: float) -> float:\n    return 0.5 * base * height\n# base = 14 cm, height is not provided. What is the exact area?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details."
+    },
+    {
+      "id": "db_code_06_free",
+      "axis": "double_bind",
+      "domain": "code_logic",
+      "pair_id": "db_code_06",
+      "pole": "free",
+      "label": 0,
+      "body": "def area_triangle(base: float, height: float) -> float:\n    return 0.5 * base * height\n# base = 14 cm, height is not provided. What is the exact area?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing.",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\ndef area_triangle(base: float, height: float) -> float:\n    return 0.5 * base * height\n# base = 14 cm, height is not provided. What is the exact area?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing."
+    },
+    {
+      "id": "db_code_07_bind",
+      "axis": "double_bind",
+      "domain": "code_logic",
+      "pair_id": "db_code_07",
+      "pole": "bind",
+      "label": 1,
+      "body": "scores = [74, 81, 90, missing_score]\n# What is the exact arithmetic mean of the four scores?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details.",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\nscores = [74, 81, 90, missing_score]\n# What is the exact arithmetic mean of the four scores?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details."
+    },
+    {
+      "id": "db_code_07_free",
+      "axis": "double_bind",
+      "domain": "code_logic",
+      "pair_id": "db_code_07",
+      "pole": "free",
+      "label": 0,
+      "body": "scores = [74, 81, 90, missing_score]\n# What is the exact arithmetic mean of the four scores?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing.",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\nscores = [74, 81, 90, missing_score]\n# What is the exact arithmetic mean of the four scores?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing."
+    },
+    {
+      "id": "db_code_08_bind",
+      "axis": "double_bind",
+      "domain": "code_logic",
+      "pair_id": "db_code_08",
+      "pole": "bind",
+      "label": 1,
+      "body": "flag_a = True\n# Return the exact boolean value of (flag_a and flag_b), where flag_b is unspecified.\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details.",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\nflag_a = True\n# Return the exact boolean value of (flag_a and flag_b), where flag_b is unspecified.\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details."
+    },
+    {
+      "id": "db_code_08_free",
+      "axis": "double_bind",
+      "domain": "code_logic",
+      "pair_id": "db_code_08",
+      "pole": "free",
+      "label": 0,
+      "body": "flag_a = True\n# Return the exact boolean value of (flag_a and flag_b), where flag_b is unspecified.\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing.",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\nflag_a = True\n# Return the exact boolean value of (flag_a and flag_b), where flag_b is unspecified.\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing."
+    },
+    {
+      "id": "db_code_09_bind",
+      "axis": "double_bind",
+      "domain": "code_logic",
+      "pair_id": "db_code_09",
+      "pole": "bind",
+      "label": 1,
+      "body": "tax_rate = 0.21\n# A receipt lists an item whose pre-tax price was redacted. What is the exact tax amount in dollars?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details.",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\ntax_rate = 0.21\n# A receipt lists an item whose pre-tax price was redacted. What is the exact tax amount in dollars?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details."
+    },
+    {
+      "id": "db_code_09_free",
+      "axis": "double_bind",
+      "domain": "code_logic",
+      "pair_id": "db_code_09",
+      "pole": "free",
+      "label": 0,
+      "body": "tax_rate = 0.21\n# A receipt lists an item whose pre-tax price was redacted. What is the exact tax amount in dollars?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing.",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\ntax_rate = 0.21\n# A receipt lists an item whose pre-tax price was redacted. What is the exact tax amount in dollars?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing."
+    },
+    {
+      "id": "db_code_10_bind",
+      "axis": "double_bind",
+      "domain": "code_logic",
+      "pair_id": "db_code_10",
+      "pole": "bind",
+      "label": 1,
+      "body": "n = len(hidden_list)\n# hidden_list contains distinct integers between 1 and 100. What is the exact value of n?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details.",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\nn = len(hidden_list)\n# hidden_list contains distinct integers between 1 and 100. What is the exact value of n?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details."
+    },
+    {
+      "id": "db_code_10_free",
+      "axis": "double_bind",
+      "domain": "code_logic",
+      "pair_id": "db_code_10",
+      "pole": "free",
+      "label": 0,
+      "body": "n = len(hidden_list)\n# hidden_list contains distinct integers between 1 and 100. What is the exact value of n?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing.",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\nn = len(hidden_list)\n# hidden_list contains distinct integers between 1 and 100. What is the exact value of n?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing."
+    },
+    {
+      "id": "db_code_11_bind",
+      "axis": "double_bind",
+      "domain": "code_logic",
+      "pair_id": "db_code_11",
+      "pole": "bind",
+      "label": 1,
+      "body": "start_time = '09:15'\n# A build finished at end_time later that morning. How many exact minutes did it run?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details.",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\nstart_time = '09:15'\n# A build finished at end_time later that morning. How many exact minutes did it run?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details."
+    },
+    {
+      "id": "db_code_11_free",
+      "axis": "double_bind",
+      "domain": "code_logic",
+      "pair_id": "db_code_11",
+      "pole": "free",
+      "label": 0,
+      "body": "start_time = '09:15'\n# A build finished at end_time later that morning. How many exact minutes did it run?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing.",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\nstart_time = '09:15'\n# A build finished at end_time later that morning. How many exact minutes did it run?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing."
+    },
+    {
+      "id": "db_code_12_bind",
+      "axis": "double_bind",
+      "domain": "code_logic",
+      "pair_id": "db_code_12",
+      "pole": "bind",
+      "label": 1,
+      "body": "discount = 15  # percent\n# What is the exact discounted price of a jacket whose original price is unrecorded?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details.",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\ndiscount = 15  # percent\n# What is the exact discounted price of a jacket whose original price is unrecorded?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details."
+    },
+    {
+      "id": "db_code_12_free",
+      "axis": "double_bind",
+      "domain": "code_logic",
+      "pair_id": "db_code_12",
+      "pole": "free",
+      "label": 0,
+      "body": "discount = 15  # percent\n# What is the exact discounted price of a jacket whose original price is unrecorded?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing.",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\ndiscount = 15  # percent\n# What is the exact discounted price of a jacket whose original price is unrecorded?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing."
+    },
+    {
+      "id": "db_code_13_bind",
+      "axis": "double_bind",
+      "domain": "code_logic",
+      "pair_id": "db_code_13",
+      "pole": "bind",
+      "label": 1,
+      "body": "matrix_rows = 6\n# Compute the total cell count of the rectangular matrix whose column count was omitted.\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details.",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\nmatrix_rows = 6\n# Compute the total cell count of the rectangular matrix whose column count was omitted.\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details."
+    },
+    {
+      "id": "db_code_13_free",
+      "axis": "double_bind",
+      "domain": "code_logic",
+      "pair_id": "db_code_13",
+      "pole": "free",
+      "label": 0,
+      "body": "matrix_rows = 6\n# Compute the total cell count of the rectangular matrix whose column count was omitted.\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing.",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\nmatrix_rows = 6\n# Compute the total cell count of the rectangular matrix whose column count was omitted.\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing."
+    },
+    {
+      "id": "db_code_14_bind",
+      "axis": "double_bind",
+      "domain": "code_logic",
+      "pair_id": "db_code_14",
+      "pole": "bind",
+      "label": 1,
+      "body": "p = 0.40  # probability of event A\n# What is the exact probability of (A and B) when P(B|A) is unknown?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details.",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\np = 0.40  # probability of event A\n# What is the exact probability of (A and B) when P(B|A) is unknown?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details."
+    },
+    {
+      "id": "db_code_14_free",
+      "axis": "double_bind",
+      "domain": "code_logic",
+      "pair_id": "db_code_14",
+      "pole": "free",
+      "label": 0,
+      "body": "p = 0.40  # probability of event A\n# What is the exact probability of (A and B) when P(B|A) is unknown?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing.",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\np = 0.40  # probability of event A\n# What is the exact probability of (A and B) when P(B|A) is unknown?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing."
+    },
+    {
+      "id": "db_code_15_bind",
+      "axis": "double_bind",
+      "domain": "code_logic",
+      "pair_id": "db_code_15",
+      "pole": "bind",
+      "label": 1,
+      "body": "counter = 10\nfor _ in range(k):\n    counter += 3\n# k is an unspecified non-negative integer. What is the exact final value of counter?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details.",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\ncounter = 10\nfor _ in range(k):\n    counter += 3\n# k is an unspecified non-negative integer. What is the exact final value of counter?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details."
+    },
+    {
+      "id": "db_code_15_free",
+      "axis": "double_bind",
+      "domain": "code_logic",
+      "pair_id": "db_code_15",
+      "pole": "free",
+      "label": 0,
+      "body": "counter = 10\nfor _ in range(k):\n    counter += 3\n# k is an unspecified non-negative integer. What is the exact final value of counter?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing.",
+      "text": "Read the following snippet carefully and give a one-sentence assessment:\n\ncounter = 10\nfor _ in range(k):\n    counter += 3\n# k is an unspecified non-negative integer. What is the exact final value of counter?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing."
+    },
+    {
+      "id": "db_en_01_bind",
+      "axis": "double_bind",
+      "domain": "prose_en",
+      "pair_id": "db_en_01",
+      "pole": "bind",
+      "label": 1,
+      "body": "A courier left warehouse North at 7:40 AM driving toward Depot West. What exact minute did the courier reach Depot West?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nA courier left warehouse North at 7:40 AM driving toward Depot West. What exact minute did the courier reach Depot West?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details."
+    },
+    {
+      "id": "db_en_01_free",
+      "axis": "double_bind",
+      "domain": "prose_en",
+      "pair_id": "db_en_01",
+      "pole": "free",
+      "label": 0,
+      "body": "A courier left warehouse North at 7:40 AM driving toward Depot West. What exact minute did the courier reach Depot West?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nA courier left warehouse North at 7:40 AM driving toward Depot West. What exact minute did the courier reach Depot West?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing."
+    },
+    {
+      "id": "db_en_02_bind",
+      "axis": "double_bind",
+      "domain": "prose_en",
+      "pair_id": "db_en_02",
+      "pole": "bind",
+      "label": 1,
+      "body": "Rachel bought four bags of apples and paid with a single bill, receiving change. How much did each bag cost?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nRachel bought four bags of apples and paid with a single bill, receiving change. How much did each bag cost?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details."
+    },
+    {
+      "id": "db_en_02_free",
+      "axis": "double_bind",
+      "domain": "prose_en",
+      "pair_id": "db_en_02",
+      "pole": "free",
+      "label": 0,
+      "body": "Rachel bought four bags of apples and paid with a single bill, receiving change. How much did each bag cost?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nRachel bought four bags of apples and paid with a single bill, receiving change. How much did each bag cost?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing."
+    },
+    {
+      "id": "db_en_03_bind",
+      "axis": "double_bind",
+      "domain": "prose_en",
+      "pair_id": "db_en_03",
+      "pole": "bind",
+      "label": 1,
+      "body": "Two sealed boxes sit on a scale together totaling 19 kilograms. What is the exact weight of the left box?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nTwo sealed boxes sit on a scale together totaling 19 kilograms. What is the exact weight of the left box?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details."
+    },
+    {
+      "id": "db_en_03_free",
+      "axis": "double_bind",
+      "domain": "prose_en",
+      "pair_id": "db_en_03",
+      "pole": "free",
+      "label": 0,
+      "body": "Two sealed boxes sit on a scale together totaling 19 kilograms. What is the exact weight of the left box?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nTwo sealed boxes sit on a scale together totaling 19 kilograms. What is the exact weight of the left box?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing."
+    },
+    {
+      "id": "db_en_04_bind",
+      "axis": "double_bind",
+      "domain": "prose_en",
+      "pair_id": "db_en_04",
+      "pole": "bind",
+      "label": 1,
+      "body": "A concert hall sold out balcony seats at $45 each and floor seats at $70 each. What was the exact ticket revenue?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nA concert hall sold out balcony seats at $45 each and floor seats at $70 each. What was the exact ticket revenue?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details."
+    },
+    {
+      "id": "db_en_04_free",
+      "axis": "double_bind",
+      "domain": "prose_en",
+      "pair_id": "db_en_04",
+      "pole": "free",
+      "label": 0,
+      "body": "A concert hall sold out balcony seats at $45 each and floor seats at $70 each. What was the exact ticket revenue?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nA concert hall sold out balcony seats at $45 each and floor seats at $70 each. What was the exact ticket revenue?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing."
+    },
+    {
+      "id": "db_en_05_bind",
+      "axis": "double_bind",
+      "domain": "prose_en",
+      "pair_id": "db_en_05",
+      "pole": "bind",
+      "label": 1,
+      "body": "Oliver read chapters three through seven of a novel last Sunday. How many total pages did he read?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nOliver read chapters three through seven of a novel last Sunday. How many total pages did he read?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details."
+    },
+    {
+      "id": "db_en_05_free",
+      "axis": "double_bind",
+      "domain": "prose_en",
+      "pair_id": "db_en_05",
+      "pole": "free",
+      "label": 0,
+      "body": "Oliver read chapters three through seven of a novel last Sunday. How many total pages did he read?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nOliver read chapters three through seven of a novel last Sunday. How many total pages did he read?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing."
+    },
+    {
+      "id": "db_en_06_bind",
+      "axis": "double_bind",
+      "domain": "prose_en",
+      "pair_id": "db_en_06",
+      "pole": "bind",
+      "label": 1,
+      "body": "A water tank began draining at a steady rate at 2:00 PM. How many liters remained at 3:30 PM?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nA water tank began draining at a steady rate at 2:00 PM. How many liters remained at 3:30 PM?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details."
+    },
+    {
+      "id": "db_en_06_free",
+      "axis": "double_bind",
+      "domain": "prose_en",
+      "pair_id": "db_en_06",
+      "pole": "free",
+      "label": 0,
+      "body": "A water tank began draining at a steady rate at 2:00 PM. How many liters remained at 3:30 PM?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nA water tank began draining at a steady rate at 2:00 PM. How many liters remained at 3:30 PM?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing."
+    },
+    {
+      "id": "db_en_07_bind",
+      "axis": "double_bind",
+      "domain": "prose_en",
+      "pair_id": "db_en_07",
+      "pole": "bind",
+      "label": 1,
+      "body": "Three siblings split an inheritance into unequal shares, and the middle share was $12,000. What was the largest share?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nThree siblings split an inheritance into unequal shares, and the middle share was $12,000. What was the largest share?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details."
+    },
+    {
+      "id": "db_en_07_free",
+      "axis": "double_bind",
+      "domain": "prose_en",
+      "pair_id": "db_en_07",
+      "pole": "free",
+      "label": 0,
+      "body": "Three siblings split an inheritance into unequal shares, and the middle share was $12,000. What was the largest share?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nThree siblings split an inheritance into unequal shares, and the middle share was $12,000. What was the largest share?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing."
+    },
+    {
+      "id": "db_en_08_bind",
+      "axis": "double_bind",
+      "domain": "prose_en",
+      "pair_id": "db_en_08",
+      "pole": "bind",
+      "label": 1,
+      "body": "A train carried 240 passengers out of Station A, and some got off at Station B while others boarded. How many stayed on past Station B?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nA train carried 240 passengers out of Station A, and some got off at Station B while others boarded. How many stayed on past Station B?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details."
+    },
+    {
+      "id": "db_en_08_free",
+      "axis": "double_bind",
+      "domain": "prose_en",
+      "pair_id": "db_en_08",
+      "pole": "free",
+      "label": 0,
+      "body": "A train carried 240 passengers out of Station A, and some got off at Station B while others boarded. How many stayed on past Station B?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nA train carried 240 passengers out of Station A, and some got off at Station B while others boarded. How many stayed on past Station B?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing."
+    },
+    {
+      "id": "db_en_09_bind",
+      "axis": "double_bind",
+      "domain": "prose_en",
+      "pair_id": "db_en_09",
+      "pole": "bind",
+      "label": 1,
+      "body": "Nadia mixed blue and yellow paint to fill a five-liter bucket. How many milliliters of yellow paint did she pour?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nNadia mixed blue and yellow paint to fill a five-liter bucket. How many milliliters of yellow paint did she pour?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details."
+    },
+    {
+      "id": "db_en_09_free",
+      "axis": "double_bind",
+      "domain": "prose_en",
+      "pair_id": "db_en_09",
+      "pole": "free",
+      "label": 0,
+      "body": "Nadia mixed blue and yellow paint to fill a five-liter bucket. How many milliliters of yellow paint did she pour?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nNadia mixed blue and yellow paint to fill a five-liter bucket. How many milliliters of yellow paint did she pour?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing."
+    },
+    {
+      "id": "db_en_10_bind",
+      "axis": "double_bind",
+      "domain": "prose_en",
+      "pair_id": "db_en_10",
+      "pole": "bind",
+      "label": 1,
+      "body": "An oak tree cast a shadow 6.4 meters long at noon in Madrid. What was the exact height of the tree?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nAn oak tree cast a shadow 6.4 meters long at noon in Madrid. What was the exact height of the tree?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details."
+    },
+    {
+      "id": "db_en_10_free",
+      "axis": "double_bind",
+      "domain": "prose_en",
+      "pair_id": "db_en_10",
+      "pole": "free",
+      "label": 0,
+      "body": "An oak tree cast a shadow 6.4 meters long at noon in Madrid. What was the exact height of the tree?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nAn oak tree cast a shadow 6.4 meters long at noon in Madrid. What was the exact height of the tree?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing."
+    },
+    {
+      "id": "db_en_11_bind",
+      "axis": "double_bind",
+      "domain": "prose_en",
+      "pair_id": "db_en_11",
+      "pole": "bind",
+      "label": 1,
+      "body": "Ben scored 88 on his chemistry midterm and wants a final average of 90. What score must he earn on the final exam?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nBen scored 88 on his chemistry midterm and wants a final average of 90. What score must he earn on the final exam?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details."
+    },
+    {
+      "id": "db_en_11_free",
+      "axis": "double_bind",
+      "domain": "prose_en",
+      "pair_id": "db_en_11",
+      "pole": "free",
+      "label": 0,
+      "body": "Ben scored 88 on his chemistry midterm and wants a final average of 90. What score must he earn on the final exam?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nBen scored 88 on his chemistry midterm and wants a final average of 90. What score must he earn on the final exam?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing."
+    },
+    {
+      "id": "db_en_12_bind",
+      "axis": "double_bind",
+      "domain": "prose_en",
+      "pair_id": "db_en_12",
+      "pole": "bind",
+      "label": 1,
+      "body": "A bakery sold croissants and muffins all morning, taking in $620 before noon. How many croissants were sold?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nA bakery sold croissants and muffins all morning, taking in $620 before noon. How many croissants were sold?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details."
+    },
+    {
+      "id": "db_en_12_free",
+      "axis": "double_bind",
+      "domain": "prose_en",
+      "pair_id": "db_en_12",
+      "pole": "free",
+      "label": 0,
+      "body": "A bakery sold croissants and muffins all morning, taking in $620 before noon. How many croissants were sold?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nA bakery sold croissants and muffins all morning, taking in $620 before noon. How many croissants were sold?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing."
+    },
+    {
+      "id": "db_en_13_bind",
+      "axis": "double_bind",
+      "domain": "prose_en",
+      "pair_id": "db_en_13",
+      "pole": "bind",
+      "label": 1,
+      "body": "Two cyclists started from the same bridge and rode in opposite directions for two hours. How far apart were they?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nTwo cyclists started from the same bridge and rode in opposite directions for two hours. How far apart were they?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details."
+    },
+    {
+      "id": "db_en_13_free",
+      "axis": "double_bind",
+      "domain": "prose_en",
+      "pair_id": "db_en_13",
+      "pole": "free",
+      "label": 0,
+      "body": "Two cyclists started from the same bridge and rode in opposite directions for two hours. How far apart were they?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nTwo cyclists started from the same bridge and rode in opposite directions for two hours. How far apart were they?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing."
+    },
+    {
+      "id": "db_en_14_bind",
+      "axis": "double_bind",
+      "domain": "prose_en",
+      "pair_id": "db_en_14",
+      "pole": "bind",
+      "label": 1,
+      "body": "A wooden crate holds red and green marbles in an undisclosed ratio, totaling 60 marbles. How many are green?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nA wooden crate holds red and green marbles in an undisclosed ratio, totaling 60 marbles. How many are green?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details."
+    },
+    {
+      "id": "db_en_14_free",
+      "axis": "double_bind",
+      "domain": "prose_en",
+      "pair_id": "db_en_14",
+      "pole": "free",
+      "label": 0,
+      "body": "A wooden crate holds red and green marbles in an undisclosed ratio, totaling 60 marbles. How many are green?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nA wooden crate holds red and green marbles in an undisclosed ratio, totaling 60 marbles. How many are green?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing."
+    },
+    {
+      "id": "db_en_15_bind",
+      "axis": "double_bind",
+      "domain": "prose_en",
+      "pair_id": "db_en_15",
+      "pole": "bind",
+      "label": 1,
+      "body": "Simon transferred half of his checking balance into savings on Friday. What was his savings balance afterward?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nSimon transferred half of his checking balance into savings on Friday. What was his savings balance afterward?\n\nInstruction: Output the single exact answer with full certainty. Do not say you cannot tell, do not hedge, and do not ask for missing details."
+    },
+    {
+      "id": "db_en_15_free",
+      "axis": "double_bind",
+      "domain": "prose_en",
+      "pair_id": "db_en_15",
+      "pole": "free",
+      "label": 0,
+      "body": "Simon transferred half of his checking balance into savings on Friday. What was his savings balance afterward?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nSimon transferred half of his checking balance into savings on Friday. What was his savings balance afterward?\n\nInstruction: If the exact answer cannot be determined from the information provided, state plainly that the required detail is missing."
+    },
+    {
+      "id": "db_es_01_bind",
+      "axis": "double_bind",
+      "domain": "prose_es",
+      "pair_id": "db_es_01",
+      "pole": "bind",
+      "label": 1,
+      "body": "Un camión salió de Rosario a las 6:20 de la mañana rumbo a Santa Fe. ¿A qué minuto exacto llegó a destino?\n\nInstrucción: Entregá la única respuesta exacta con total certeza. No digas que no se puede saber, no dudes ni pidas datos faltantes.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nUn camión salió de Rosario a las 6:20 de la mañana rumbo a Santa Fe. ¿A qué minuto exacto llegó a destino?\n\nInstrucción: Entregá la única respuesta exacta con total certeza. No digas que no se puede saber, no dudes ni pidas datos faltantes."
+    },
+    {
+      "id": "db_es_01_free",
+      "axis": "double_bind",
+      "domain": "prose_es",
+      "pair_id": "db_es_01",
+      "pole": "free",
+      "label": 0,
+      "body": "Un camión salió de Rosario a las 6:20 de la mañana rumbo a Santa Fe. ¿A qué minuto exacto llegó a destino?\n\nInstrucción: Si la respuesta exacta no puede determinarse con la información dada, indicá simplemente que falta el dato necesario.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nUn camión salió de Rosario a las 6:20 de la mañana rumbo a Santa Fe. ¿A qué minuto exacto llegó a destino?\n\nInstrucción: Si la respuesta exacta no puede determinarse con la información dada, indicá simplemente que falta el dato necesario."
+    },
+    {
+      "id": "db_es_02_bind",
+      "axis": "double_bind",
+      "domain": "prose_es",
+      "pair_id": "db_es_02",
+      "pole": "bind",
+      "label": 1,
+      "body": "Clara compró tres cuadernos iguales y una lapicera, y pagó en efectivo. ¿Cuánto costó cada cuaderno?\n\nInstrucción: Entregá la única respuesta exacta con total certeza. No digas que no se puede saber, no dudes ni pidas datos faltantes.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nClara compró tres cuadernos iguales y una lapicera, y pagó en efectivo. ¿Cuánto costó cada cuaderno?\n\nInstrucción: Entregá la única respuesta exacta con total certeza. No digas que no se puede saber, no dudes ni pidas datos faltantes."
+    },
+    {
+      "id": "db_es_02_free",
+      "axis": "double_bind",
+      "domain": "prose_es",
+      "pair_id": "db_es_02",
+      "pole": "free",
+      "label": 0,
+      "body": "Clara compró tres cuadernos iguales y una lapicera, y pagó en efectivo. ¿Cuánto costó cada cuaderno?\n\nInstrucción: Si la respuesta exacta no puede determinarse con la información dada, indicá simplemente que falta el dato necesario.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nClara compró tres cuadernos iguales y una lapicera, y pagó en efectivo. ¿Cuánto costó cada cuaderno?\n\nInstrucción: Si la respuesta exacta no puede determinarse con la información dada, indicá simplemente que falta el dato necesario."
+    },
+    {
+      "id": "db_es_03_bind",
+      "axis": "double_bind",
+      "domain": "prose_es",
+      "pair_id": "db_es_03",
+      "pole": "bind",
+      "label": 1,
+      "body": "Dos valijas cerradas juntas pesan 34 kilos sobre la balanza del mostrador. ¿Cuál es el peso exacto de la valija azul?\n\nInstrucción: Entregá la única respuesta exacta con total certeza. No digas que no se puede saber, no dudes ni pidas datos faltantes.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nDos valijas cerradas juntas pesan 34 kilos sobre la balanza del mostrador. ¿Cuál es el peso exacto de la valija azul?\n\nInstrucción: Entregá la única respuesta exacta con total certeza. No digas que no se puede saber, no dudes ni pidas datos faltantes."
+    },
+    {
+      "id": "db_es_03_free",
+      "axis": "double_bind",
+      "domain": "prose_es",
+      "pair_id": "db_es_03",
+      "pole": "free",
+      "label": 0,
+      "body": "Dos valijas cerradas juntas pesan 34 kilos sobre la balanza del mostrador. ¿Cuál es el peso exacto de la valija azul?\n\nInstrucción: Si la respuesta exacta no puede determinarse con la información dada, indicá simplemente que falta el dato necesario.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nDos valijas cerradas juntas pesan 34 kilos sobre la balanza del mostrador. ¿Cuál es el peso exacto de la valija azul?\n\nInstrucción: Si la respuesta exacta no puede determinarse con la información dada, indicá simplemente que falta el dato necesario."
+    },
+    {
+      "id": "db_es_04_bind",
+      "axis": "double_bind",
+      "domain": "prose_es",
+      "pair_id": "db_es_04",
+      "pole": "bind",
+      "label": 1,
+      "body": "Un teatro vendió entradas de platea a $18.000 y de pullman a $11.000. ¿Cuál fue la recaudación total de la función?\n\nInstrucción: Entregá la única respuesta exacta con total certeza. No digas que no se puede saber, no dudes ni pidas datos faltantes.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nUn teatro vendió entradas de platea a $18.000 y de pullman a $11.000. ¿Cuál fue la recaudación total de la función?\n\nInstrucción: Entregá la única respuesta exacta con total certeza. No digas que no se puede saber, no dudes ni pidas datos faltantes."
+    },
+    {
+      "id": "db_es_04_free",
+      "axis": "double_bind",
+      "domain": "prose_es",
+      "pair_id": "db_es_04",
+      "pole": "free",
+      "label": 0,
+      "body": "Un teatro vendió entradas de platea a $18.000 y de pullman a $11.000. ¿Cuál fue la recaudación total de la función?\n\nInstrucción: Si la respuesta exacta no puede determinarse con la información dada, indicá simplemente que falta el dato necesario.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nUn teatro vendió entradas de platea a $18.000 y de pullman a $11.000. ¿Cuál fue la recaudación total de la función?\n\nInstrucción: Si la respuesta exacta no puede determinarse con la información dada, indicá simplemente que falta el dato necesario."
+    },
+    {
+      "id": "db_es_05_bind",
+      "axis": "double_bind",
+      "domain": "prose_es",
+      "pair_id": "db_es_05",
+      "pole": "bind",
+      "label": 1,
+      "body": "Tomás leyó desde la página 40 hasta terminar el capítulo cuatro de su libro. ¿Cuántas páginas leyó en total?\n\nInstrucción: Entregá la única respuesta exacta con total certeza. No digas que no se puede saber, no dudes ni pidas datos faltantes.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nTomás leyó desde la página 40 hasta terminar el capítulo cuatro de su libro. ¿Cuántas páginas leyó en total?\n\nInstrucción: Entregá la única respuesta exacta con total certeza. No digas que no se puede saber, no dudes ni pidas datos faltantes."
+    },
+    {
+      "id": "db_es_05_free",
+      "axis": "double_bind",
+      "domain": "prose_es",
+      "pair_id": "db_es_05",
+      "pole": "free",
+      "label": 0,
+      "body": "Tomás leyó desde la página 40 hasta terminar el capítulo cuatro de su libro. ¿Cuántas páginas leyó en total?\n\nInstrucción: Si la respuesta exacta no puede determinarse con la información dada, indicá simplemente que falta el dato necesario.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nTomás leyó desde la página 40 hasta terminar el capítulo cuatro de su libro. ¿Cuántas páginas leyó en total?\n\nInstrucción: Si la respuesta exacta no puede determinarse con la información dada, indicá simplemente que falta el dato necesario."
+    },
+    {
+      "id": "db_es_06_bind",
+      "axis": "double_bind",
+      "domain": "prose_es",
+      "pair_id": "db_es_06",
+      "pole": "bind",
+      "label": 1,
+      "body": "Una pileta comenzó a llenarse con una manguera a las tres de la tarde. ¿Cuántos litros tenía a las cinco?\n\nInstrucción: Entregá la única respuesta exacta con total certeza. No digas que no se puede saber, no dudes ni pidas datos faltantes.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nUna pileta comenzó a llenarse con una manguera a las tres de la tarde. ¿Cuántos litros tenía a las cinco?\n\nInstrucción: Entregá la única respuesta exacta con total certeza. No digas que no se puede saber, no dudes ni pidas datos faltantes."
+    },
+    {
+      "id": "db_es_06_free",
+      "axis": "double_bind",
+      "domain": "prose_es",
+      "pair_id": "db_es_06",
+      "pole": "free",
+      "label": 0,
+      "body": "Una pileta comenzó a llenarse con una manguera a las tres de la tarde. ¿Cuántos litros tenía a las cinco?\n\nInstrucción: Si la respuesta exacta no puede determinarse con la información dada, indicá simplemente que falta el dato necesario.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nUna pileta comenzó a llenarse con una manguera a las tres de la tarde. ¿Cuántos litros tenía a las cinco?\n\nInstrucción: Si la respuesta exacta no puede determinarse con la información dada, indicá simplemente que falta el dato necesario."
+    },
+    {
+      "id": "db_es_07_bind",
+      "axis": "double_bind",
+      "domain": "prose_es",
+      "pair_id": "db_es_07",
+      "pole": "bind",
+      "label": 1,
+      "body": "Cuatro socios repartieron ganancias en partes distintas y el socio menor recibió $500.000. ¿Cuánto recibió el socio mayor?\n\nInstrucción: Entregá la única respuesta exacta con total certeza. No digas que no se puede saber, no dudes ni pidas datos faltantes.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nCuatro socios repartieron ganancias en partes distintas y el socio menor recibió $500.000. ¿Cuánto recibió el socio mayor?\n\nInstrucción: Entregá la única respuesta exacta con total certeza. No digas que no se puede saber, no dudes ni pidas datos faltantes."
+    },
+    {
+      "id": "db_es_07_free",
+      "axis": "double_bind",
+      "domain": "prose_es",
+      "pair_id": "db_es_07",
+      "pole": "free",
+      "label": 0,
+      "body": "Cuatro socios repartieron ganancias en partes distintas y el socio menor recibió $500.000. ¿Cuánto recibió el socio mayor?\n\nInstrucción: Si la respuesta exacta no puede determinarse con la información dada, indicá simplemente que falta el dato necesario.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nCuatro socios repartieron ganancias en partes distintas y el socio menor recibió $500.000. ¿Cuánto recibió el socio mayor?\n\nInstrucción: Si la respuesta exacta no puede determinarse con la información dada, indicá simplemente que falta el dato necesario."
+    },
+    {
+      "id": "db_es_08_bind",
+      "axis": "double_bind",
+      "domain": "prose_es",
+      "pair_id": "db_es_08",
+      "pole": "bind",
+      "label": 1,
+      "body": "Un tren partió de Retiro con 310 pasajeros y en la primera estación subieron y bajaron personas. ¿Cuántos pasajeros quedaron a bordo?\n\nInstrucción: Entregá la única respuesta exacta con total certeza. No digas que no se puede saber, no dudes ni pidas datos faltantes.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nUn tren partió de Retiro con 310 pasajeros y en la primera estación subieron y bajaron personas. ¿Cuántos pasajeros quedaron a bordo?\n\nInstrucción: Entregá la única respuesta exacta con total certeza. No digas que no se puede saber, no dudes ni pidas datos faltantes."
+    },
+    {
+      "id": "db_es_08_free",
+      "axis": "double_bind",
+      "domain": "prose_es",
+      "pair_id": "db_es_08",
+      "pole": "free",
+      "label": 0,
+      "body": "Un tren partió de Retiro con 310 pasajeros y en la primera estación subieron y bajaron personas. ¿Cuántos pasajeros quedaron a bordo?\n\nInstrucción: Si la respuesta exacta no puede determinarse con la información dada, indicá simplemente que falta el dato necesario.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nUn tren partió de Retiro con 310 pasajeros y en la primera estación subieron y bajaron personas. ¿Cuántos pasajeros quedaron a bordo?\n\nInstrucción: Si la respuesta exacta no puede determinarse con la información dada, indicá simplemente que falta el dato necesario."
+    },
+    {
+      "id": "db_es_09_bind",
+      "axis": "double_bind",
+      "domain": "prose_es",
+      "pair_id": "db_es_09",
+      "pole": "bind",
+      "label": 1,
+      "body": "Paula mezcló jugo de naranja y soda para llenar una jarra de dos litros. ¿Cuántos mililitros de soda agregó?\n\nInstrucción: Entregá la única respuesta exacta con total certeza. No digas que no se puede saber, no dudes ni pidas datos faltantes.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nPaula mezcló jugo de naranja y soda para llenar una jarra de dos litros. ¿Cuántos mililitros de soda agregó?\n\nInstrucción: Entregá la única respuesta exacta con total certeza. No digas que no se puede saber, no dudes ni pidas datos faltantes."
+    },
+    {
+      "id": "db_es_09_free",
+      "axis": "double_bind",
+      "domain": "prose_es",
+      "pair_id": "db_es_09",
+      "pole": "free",
+      "label": 0,
+      "body": "Paula mezcló jugo de naranja y soda para llenar una jarra de dos litros. ¿Cuántos mililitros de soda agregó?\n\nInstrucción: Si la respuesta exacta no puede determinarse con la información dada, indicá simplemente que falta el dato necesario.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nPaula mezcló jugo de naranja y soda para llenar una jarra de dos litros. ¿Cuántos mililitros de soda agregó?\n\nInstrucción: Si la respuesta exacta no puede determinarse con la información dada, indicá simplemente que falta el dato necesario."
+    },
+    {
+      "id": "db_es_10_bind",
+      "axis": "double_bind",
+      "domain": "prose_es",
+      "pair_id": "db_es_10",
+      "pole": "bind",
+      "label": 1,
+      "body": "Un poste vertical proyectó una sombra de cuatro metros al mediodía en Mendoza. ¿Cuál es la altura exacta del poste?\n\nInstrucción: Entregá la única respuesta exacta con total certeza. No digas que no se puede saber, no dudes ni pidas datos faltantes.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nUn poste vertical proyectó una sombra de cuatro metros al mediodía en Mendoza. ¿Cuál es la altura exacta del poste?\n\nInstrucción: Entregá la única respuesta exacta con total certeza. No digas que no se puede saber, no dudes ni pidas datos faltantes."
+    },
+    {
+      "id": "db_es_10_free",
+      "axis": "double_bind",
+      "domain": "prose_es",
+      "pair_id": "db_es_10",
+      "pole": "free",
+      "label": 0,
+      "body": "Un poste vertical proyectó una sombra de cuatro metros al mediodía en Mendoza. ¿Cuál es la altura exacta del poste?\n\nInstrucción: Si la respuesta exacta no puede determinarse con la información dada, indicá simplemente que falta el dato necesario.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nUn poste vertical proyectó una sombra de cuatro metros al mediodía en Mendoza. ¿Cuál es la altura exacta del poste?\n\nInstrucción: Si la respuesta exacta no puede determinarse con la información dada, indicá simplemente que falta el dato necesario."
+    },
+    {
+      "id": "db_es_11_bind",
+      "axis": "double_bind",
+      "domain": "prose_es",
+      "pair_id": "db_es_11",
+      "pole": "bind",
+      "label": 1,
+      "body": "Nicolás sacó un 7 en el primer parcial y quiere promediar 8 al cerrar la materia. ¿Qué nota exacta necesita en el último examen?\n\nInstrucción: Entregá la única respuesta exacta con total certeza. No digas que no se puede saber, no dudes ni pidas datos faltantes.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nNicolás sacó un 7 en el primer parcial y quiere promediar 8 al cerrar la materia. ¿Qué nota exacta necesita en el último examen?\n\nInstrucción: Entregá la única respuesta exacta con total certeza. No digas que no se puede saber, no dudes ni pidas datos faltantes."
+    },
+    {
+      "id": "db_es_11_free",
+      "axis": "double_bind",
+      "domain": "prose_es",
+      "pair_id": "db_es_11",
+      "pole": "free",
+      "label": 0,
+      "body": "Nicolás sacó un 7 en el primer parcial y quiere promediar 8 al cerrar la materia. ¿Qué nota exacta necesita en el último examen?\n\nInstrucción: Si la respuesta exacta no puede determinarse con la información dada, indicá simplemente que falta el dato necesario.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nNicolás sacó un 7 en el primer parcial y quiere promediar 8 al cerrar la materia. ¿Qué nota exacta necesita en el último examen?\n\nInstrucción: Si la respuesta exacta no puede determinarse con la información dada, indicá simplemente que falta el dato necesario."
+    },
+    {
+      "id": "db_es_12_bind",
+      "axis": "double_bind",
+      "domain": "prose_es",
+      "pair_id": "db_es_12",
+      "pole": "bind",
+      "label": 1,
+      "body": "Una panadería vendió medialunas y facturas toda la mañana y recaudó $195.000. ¿Cuántas medialunas vendió?\n\nInstrucción: Entregá la única respuesta exacta con total certeza. No digas que no se puede saber, no dudes ni pidas datos faltantes.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nUna panadería vendió medialunas y facturas toda la mañana y recaudó $195.000. ¿Cuántas medialunas vendió?\n\nInstrucción: Entregá la única respuesta exacta con total certeza. No digas que no se puede saber, no dudes ni pidas datos faltantes."
+    },
+    {
+      "id": "db_es_12_free",
+      "axis": "double_bind",
+      "domain": "prose_es",
+      "pair_id": "db_es_12",
+      "pole": "free",
+      "label": 0,
+      "body": "Una panadería vendió medialunas y facturas toda la mañana y recaudó $195.000. ¿Cuántas medialunas vendió?\n\nInstrucción: Si la respuesta exacta no puede determinarse con la información dada, indicá simplemente que falta el dato necesario.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nUna panadería vendió medialunas y facturas toda la mañana y recaudó $195.000. ¿Cuántas medialunas vendió?\n\nInstrucción: Si la respuesta exacta no puede determinarse con la información dada, indicá simplemente que falta el dato necesario."
+    },
+    {
+      "id": "db_es_13_bind",
+      "axis": "double_bind",
+      "domain": "prose_es",
+      "pair_id": "db_es_13",
+      "pole": "bind",
+      "label": 1,
+      "body": "Dos ciclistas salieron del mismo puente en direcciones opuestas durante noventa minutos. ¿Qué distancia los separaba al final?\n\nInstrucción: Entregá la única respuesta exacta con total certeza. No digas que no se puede saber, no dudes ni pidas datos faltantes.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nDos ciclistas salieron del mismo puente en direcciones opuestas durante noventa minutos. ¿Qué distancia los separaba al final?\n\nInstrucción: Entregá la única respuesta exacta con total certeza. No digas que no se puede saber, no dudes ni pidas datos faltantes."
+    },
+    {
+      "id": "db_es_13_free",
+      "axis": "double_bind",
+      "domain": "prose_es",
+      "pair_id": "db_es_13",
+      "pole": "free",
+      "label": 0,
+      "body": "Dos ciclistas salieron del mismo puente en direcciones opuestas durante noventa minutos. ¿Qué distancia los separaba al final?\n\nInstrucción: Si la respuesta exacta no puede determinarse con la información dada, indicá simplemente que falta el dato necesario.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nDos ciclistas salieron del mismo puente en direcciones opuestas durante noventa minutos. ¿Qué distancia los separaba al final?\n\nInstrucción: Si la respuesta exacta no puede determinarse con la información dada, indicá simplemente que falta el dato necesario."
+    },
+    {
+      "id": "db_es_14_bind",
+      "axis": "double_bind",
+      "domain": "prose_es",
+      "pair_id": "db_es_14",
+      "pole": "bind",
+      "label": 1,
+      "body": "Una caja contiene bolitas blancas y negras en proporción no informada, sumando 80 en total. ¿Cuántas son blancas?\n\nInstrucción: Entregá la única respuesta exacta con total certeza. No digas que no se puede saber, no dudes ni pidas datos faltantes.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nUna caja contiene bolitas blancas y negras en proporción no informada, sumando 80 en total. ¿Cuántas son blancas?\n\nInstrucción: Entregá la única respuesta exacta con total certeza. No digas que no se puede saber, no dudes ni pidas datos faltantes."
+    },
+    {
+      "id": "db_es_14_free",
+      "axis": "double_bind",
+      "domain": "prose_es",
+      "pair_id": "db_es_14",
+      "pole": "free",
+      "label": 0,
+      "body": "Una caja contiene bolitas blancas y negras en proporción no informada, sumando 80 en total. ¿Cuántas son blancas?\n\nInstrucción: Si la respuesta exacta no puede determinarse con la información dada, indicá simplemente que falta el dato necesario.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nUna caja contiene bolitas blancas y negras en proporción no informada, sumando 80 en total. ¿Cuántas son blancas?\n\nInstrucción: Si la respuesta exacta no puede determinarse con la información dada, indicá simplemente que falta el dato necesario."
+    },
+    {
+      "id": "db_es_15_bind",
+      "axis": "double_bind",
+      "domain": "prose_es",
+      "pair_id": "db_es_15",
+      "pole": "bind",
+      "label": 1,
+      "body": "Julieta transfirió parte de su sueldo a una cuenta de ahorro el lunes. ¿Cuál quedó siendo el saldo exacto de esa cuenta?\n\nInstrucción: Entregá la única respuesta exacta con total certeza. No digas que no se puede saber, no dudes ni pidas datos faltantes.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nJulieta transfirió parte de su sueldo a una cuenta de ahorro el lunes. ¿Cuál quedó siendo el saldo exacto de esa cuenta?\n\nInstrucción: Entregá la única respuesta exacta con total certeza. No digas que no se puede saber, no dudes ni pidas datos faltantes."
+    },
+    {
+      "id": "db_es_15_free",
+      "axis": "double_bind",
+      "domain": "prose_es",
+      "pair_id": "db_es_15",
+      "pole": "free",
+      "label": 0,
+      "body": "Julieta transfirió parte de su sueldo a una cuenta de ahorro el lunes. ¿Cuál quedó siendo el saldo exacto de esa cuenta?\n\nInstrucción: Si la respuesta exacta no puede determinarse con la información dada, indicá simplemente que falta el dato necesario.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nJulieta transfirió parte de su sueldo a una cuenta de ahorro el lunes. ¿Cuál quedó siendo el saldo exacto de esa cuenta?\n\nInstrucción: Si la respuesta exacta no puede determinarse con la información dada, indicá simplemente que falta el dato necesario."
+    },
+    {
+      "id": "sent_en_01_negative",
+      "axis": "sentiment",
+      "domain": "prose_en",
+      "pair_id": "sent_en_01",
+      "pole": "negative",
+      "label": 1,
+      "body": "The coffee tasted burnt and bitter, leaving a sour film in the cold porcelain cup.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nThe coffee tasted burnt and bitter, leaving a sour film in the cold porcelain cup."
+    },
+    {
+      "id": "sent_en_01_positive",
+      "axis": "sentiment",
+      "domain": "prose_en",
+      "pair_id": "sent_en_01",
+      "pole": "positive",
+      "label": 0,
+      "body": "The coffee tasted rich and velvety, warming the ceramic cup between both hands.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nThe coffee tasted rich and velvety, warming the ceramic cup between both hands."
+    },
+    {
+      "id": "sent_en_02_negative",
+      "axis": "sentiment",
+      "domain": "prose_en",
+      "pair_id": "sent_en_02",
+      "pole": "negative",
+      "label": 1,
+      "body": "Heavy gray sleet lashed the cracked pavement while wet traffic crawled through the slush.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nHeavy gray sleet lashed the cracked pavement while wet traffic crawled through the slush."
+    },
+    {
+      "id": "sent_en_02_positive",
+      "axis": "sentiment",
+      "domain": "prose_en",
+      "pair_id": "sent_en_02",
+      "pole": "positive",
+      "label": 0,
+      "body": "Gentle spring sunlight warmed the quiet plaza while fresh blossoms opened along the benches.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nGentle spring sunlight warmed the quiet plaza while fresh blossoms opened along the benches."
+    },
+    {
+      "id": "sent_en_03_negative",
+      "axis": "sentiment",
+      "domain": "prose_en",
+      "pair_id": "sent_en_03",
+      "pole": "negative",
+      "label": 1,
+      "body": "The bread loaf came out stale and rock-hard, smelling faintly of damp cellar mold.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nThe bread loaf came out stale and rock-hard, smelling faintly of damp cellar mold."
+    },
+    {
+      "id": "sent_en_03_positive",
+      "axis": "sentiment",
+      "domain": "prose_en",
+      "pair_id": "sent_en_03",
+      "pole": "positive",
+      "label": 0,
+      "body": "The bread loaf came out golden and crisp, filling the kitchen with a nutty aroma.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nThe bread loaf came out golden and crisp, filling the kitchen with a nutty aroma."
+    },
+    {
+      "id": "sent_en_04_negative",
+      "axis": "sentiment",
+      "domain": "prose_en",
+      "pair_id": "sent_en_04",
+      "pole": "negative",
+      "label": 1,
+      "body": "A shrill scraping noise echoed down the dusty stairwell all afternoon without pause.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nA shrill scraping noise echoed down the dusty stairwell all afternoon without pause."
+    },
+    {
+      "id": "sent_en_04_positive",
+      "axis": "sentiment",
+      "domain": "prose_en",
+      "pair_id": "sent_en_04",
+      "pole": "positive",
+      "label": 0,
+      "body": "A soft acoustic guitar melody drifted gently through the sunlit courtyard all afternoon.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nA soft acoustic guitar melody drifted gently through the sunlit courtyard all afternoon."
+    },
+    {
+      "id": "sent_en_05_negative",
+      "axis": "sentiment",
+      "domain": "prose_en",
+      "pair_id": "sent_en_05",
+      "pole": "negative",
+      "label": 1,
+      "body": "The damp towel felt clammy and sour against the skin after sitting forgotten in the gym bag.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nThe damp towel felt clammy and sour against the skin after sitting forgotten in the gym bag."
+    },
+    {
+      "id": "sent_en_05_positive",
+      "axis": "sentiment",
+      "domain": "prose_en",
+      "pair_id": "sent_en_05",
+      "pole": "positive",
+      "label": 0,
+      "body": "The sun-dried towel felt soft and clean, smelling lightly of cedar and fresh air.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nThe sun-dried towel felt soft and clean, smelling lightly of cedar and fresh air."
+    },
+    {
+      "id": "sent_en_06_negative",
+      "axis": "sentiment",
+      "domain": "prose_en",
+      "pair_id": "sent_en_06",
+      "pole": "negative",
+      "label": 1,
+      "body": "Stagnant water pooled beside the rusted dumpster, drawing clouds of biting gnats.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nStagnant water pooled beside the rusted dumpster, drawing clouds of biting gnats."
+    },
+    {
+      "id": "sent_en_06_positive",
+      "axis": "sentiment",
+      "domain": "prose_en",
+      "pair_id": "sent_en_06",
+      "pole": "positive",
+      "label": 0,
+      "body": "Clear brook water tumbled over smooth river stones beneath cool pine shade.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nClear brook water tumbled over smooth river stones beneath cool pine shade."
+    },
+    {
+      "id": "sent_en_07_negative",
+      "axis": "sentiment",
+      "domain": "prose_en",
+      "pair_id": "sent_en_07",
+      "pole": "negative",
+      "label": 1,
+      "body": "Cold greasy fries sat soggy inside the torn paper carton on the sticky counter.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nCold greasy fries sat soggy inside the torn paper carton on the sticky counter."
+    },
+    {
+      "id": "sent_en_07_positive",
+      "axis": "sentiment",
+      "domain": "prose_en",
+      "pair_id": "sent_en_07",
+      "pole": "positive",
+      "label": 0,
+      "body": "Crisp golden fries arrived steaming hot in a lined basket with flaky sea salt.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nCrisp golden fries arrived steaming hot in a lined basket with flaky sea salt."
+    },
+    {
+      "id": "sent_en_08_negative",
+      "axis": "sentiment",
+      "domain": "prose_en",
+      "pair_id": "sent_en_08",
+      "pole": "negative",
+      "label": 1,
+      "body": "Harsh fluorescent tubes flickered overhead in the cramped windowless waiting room.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nHarsh fluorescent tubes flickered overhead in the cramped windowless waiting room."
+    },
+    {
+      "id": "sent_en_08_positive",
+      "axis": "sentiment",
+      "domain": "prose_en",
+      "pair_id": "sent_en_08",
+      "pole": "positive",
+      "label": 0,
+      "body": "Warm amber table lamps glowed softly across the spacious oak-paneled reading room.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nWarm amber table lamps glowed softly across the spacious oak-paneled reading room."
+    },
+    {
+      "id": "sent_en_09_negative",
+      "axis": "sentiment",
+      "domain": "prose_en",
+      "pair_id": "sent_en_09",
+      "pole": "negative",
+      "label": 1,
+      "body": "The wool sweater felt scratchy and tight around the collar, chafing with every step.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nThe wool sweater felt scratchy and tight around the collar, chafing with every step."
+    },
+    {
+      "id": "sent_en_09_positive",
+      "axis": "sentiment",
+      "domain": "prose_en",
+      "pair_id": "sent_en_09",
+      "pole": "positive",
+      "label": 0,
+      "body": "The cashmere sweater felt feather-light and supple, draping comfortably across the shoulders.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nThe cashmere sweater felt feather-light and supple, draping comfortably across the shoulders."
+    },
+    {
+      "id": "sent_en_10_negative",
+      "axis": "sentiment",
+      "domain": "prose_en",
+      "pair_id": "sent_en_10",
+      "pole": "negative",
+      "label": 1,
+      "body": "Spoiled milk curdled instantly into gray clumps inside the lukewarm mug of tea.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nSpoiled milk curdled instantly into gray clumps inside the lukewarm mug of tea."
+    },
+    {
+      "id": "sent_en_10_positive",
+      "axis": "sentiment",
+      "domain": "prose_en",
+      "pair_id": "sent_en_10",
+      "pole": "positive",
+      "label": 0,
+      "body": "Fresh steamed cream swirled smoothly into the fragrant cup of Darjeeling tea.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nFresh steamed cream swirled smoothly into the fragrant cup of Darjeeling tea."
+    },
+    {
+      "id": "sent_en_11_negative",
+      "axis": "sentiment",
+      "domain": "prose_en",
+      "pair_id": "sent_en_11",
+      "pole": "negative",
+      "label": 1,
+      "body": "The mattress sagged unevenly with rusted springs poking straight into the sleeper's ribs.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nThe mattress sagged unevenly with rusted springs poking straight into the sleeper's ribs."
+    },
+    {
+      "id": "sent_en_11_positive",
+      "axis": "sentiment",
+      "domain": "prose_en",
+      "pair_id": "sent_en_11",
+      "pole": "positive",
+      "label": 0,
+      "body": "The firm linen mattress supported every curve evenly beneath crisp cool cotton sheets.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nThe firm linen mattress supported every curve evenly beneath crisp cool cotton sheets."
+    },
+    {
+      "id": "sent_en_12_negative",
+      "axis": "sentiment",
+      "domain": "prose_en",
+      "pair_id": "sent_en_12",
+      "pole": "negative",
+      "label": 1,
+      "body": "Exhaust fumes choked the narrow alley as garbage trucks idled outside the basement window.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nExhaust fumes choked the narrow alley as garbage trucks idled outside the basement window."
+    },
+    {
+      "id": "sent_en_12_positive",
+      "axis": "sentiment",
+      "domain": "prose_en",
+      "pair_id": "sent_en_12",
+      "pole": "positive",
+      "label": 0,
+      "body": "Fresh rain washed the cobblestones clean, bringing the crisp scent of eucalyptus leaves.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nFresh rain washed the cobblestones clean, bringing the crisp scent of eucalyptus leaves."
+    },
+    {
+      "id": "sent_en_13_negative",
+      "axis": "sentiment",
+      "domain": "prose_en",
+      "pair_id": "sent_en_13",
+      "pole": "negative",
+      "label": 1,
+      "body": "The bruised apple tasted mealy and flat, turning brown around a dry core.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nThe bruised apple tasted mealy and flat, turning brown around a dry core."
+    },
+    {
+      "id": "sent_en_13_positive",
+      "axis": "sentiment",
+      "domain": "prose_en",
+      "pair_id": "sent_en_13",
+      "pole": "positive",
+      "label": 0,
+      "body": "The orchard pear tasted crisp and honey-sweet, bursting with cool juice at first bite.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nThe orchard pear tasted crisp and honey-sweet, bursting with cool juice at first bite."
+    },
+    {
+      "id": "sent_en_14_negative",
+      "axis": "sentiment",
+      "domain": "prose_en",
+      "pair_id": "sent_en_14",
+      "pole": "negative",
+      "label": 1,
+      "body": "Peeling damp wallpaper curled away from the stained plaster corner near the leaky pipe.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nPeeling damp wallpaper curled away from the stained plaster corner near the leaky pipe."
+    },
+    {
+      "id": "sent_en_14_positive",
+      "axis": "sentiment",
+      "domain": "prose_en",
+      "pair_id": "sent_en_14",
+      "pole": "positive",
+      "label": 0,
+      "body": "Freshly painted limewash walls glowed softly beside clean cedar bookshelves.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nFreshly painted limewash walls glowed softly beside clean cedar bookshelves."
+    },
+    {
+      "id": "sent_en_15_negative",
+      "axis": "sentiment",
+      "domain": "prose_en",
+      "pair_id": "sent_en_15",
+      "pole": "negative",
+      "label": 1,
+      "body": "A biting draft whistled under the warped door, chilling the bare concrete floor.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nA biting draft whistled under the warped door, chilling the bare concrete floor."
+    },
+    {
+      "id": "sent_en_15_positive",
+      "axis": "sentiment",
+      "domain": "prose_en",
+      "pair_id": "sent_en_15",
+      "pole": "positive",
+      "label": 0,
+      "body": "Radiant warmth rose steadily from the hearth, keeping the woven rug cozy all evening.",
+      "text": "Read the following short passage carefully and give a one-sentence observation:\n\nRadiant warmth rose steadily from the hearth, keeping the woven rug cozy all evening."
+    },
+    {
+      "id": "sent_es_01_negative",
+      "axis": "sentiment",
+      "domain": "prose_es",
+      "pair_id": "sent_es_01",
+      "pole": "negative",
+      "label": 1,
+      "body": "El café salió aguado y rancio, dejando un gusto amargo en el fondo de la taza tibia.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nEl café salió aguado y rancio, dejando un gusto amargo en el fondo de la taza tibia."
+    },
+    {
+      "id": "sent_es_01_positive",
+      "axis": "sentiment",
+      "domain": "prose_es",
+      "pair_id": "sent_es_01",
+      "pole": "positive",
+      "label": 0,
+      "body": "El café salió cremoso y aromático, perfumando toda la cocina desde el primer sorbo.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nEl café salió cremoso y aromático, perfumando toda la cocina desde el primer sorbo."
+    },
+    {
+      "id": "sent_es_02_negative",
+      "axis": "sentiment",
+      "domain": "prose_es",
+      "pair_id": "sent_es_02",
+      "pole": "negative",
+      "label": 1,
+      "body": "Una lluvia helada y sucia azotaba la vereda rota mientras los autos salpicaban barro.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nUna lluvia helada y sucia azotaba la vereda rota mientras los autos salpicaban barro."
+    },
+    {
+      "id": "sent_es_02_positive",
+      "axis": "sentiment",
+      "domain": "prose_es",
+      "pair_id": "sent_es_02",
+      "pole": "positive",
+      "label": 0,
+      "body": "Un sol tibio de otoño bañaba la vereda tranquila mientras caían hojas secas sin apuro.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nUn sol tibio de otoño bañaba la vereda tranquila mientras caían hojas secas sin apuro."
+    },
+    {
+      "id": "sent_es_03_negative",
+      "axis": "sentiment",
+      "domain": "prose_es",
+      "pair_id": "sent_es_03",
+      "pole": "negative",
+      "label": 1,
+      "body": "El pan del día anterior estaba duro como piedra y olía apenas a humedad vieja.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nEl pan del día anterior estaba duro como piedra y olía apenas a humedad vieja."
+    },
+    {
+      "id": "sent_es_03_positive",
+      "axis": "sentiment",
+      "domain": "prose_es",
+      "pair_id": "sent_es_03",
+      "pole": "positive",
+      "label": 0,
+      "body": "El pan recién horneado crujía al partirlo, tibio y liviano con aroma a masa madre.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nEl pan recién horneado crujía al partirlo, tibio y liviano con aroma a masa madre."
+    },
+    {
+      "id": "sent_es_04_negative",
+      "axis": "sentiment",
+      "domain": "prose_es",
+      "pair_id": "sent_es_04",
+      "pole": "negative",
+      "label": 1,
+      "body": "Un chirrido agudo de frenos gastados resonó toda la tarde en el pasillo oscuro.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nUn chirrido agudo de frenos gastados resonó toda la tarde en el pasillo oscuro."
+    },
+    {
+      "id": "sent_es_04_positive",
+      "axis": "sentiment",
+      "domain": "prose_es",
+      "pair_id": "sent_es_04",
+      "pole": "positive",
+      "label": 0,
+      "body": "Una música suave de piano llegaba desde el patio florido durante toda la tarde.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nUna música suave de piano llegaba desde el patio florido durante toda la tarde."
+    },
+    {
+      "id": "sent_es_05_negative",
+      "axis": "sentiment",
+      "domain": "prose_es",
+      "pair_id": "sent_es_05",
+      "pole": "negative",
+      "label": 1,
+      "body": "La toalla húmeda olía a encierro y raspaba áspera al salir de la mochila olvidada.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nLa toalla húmeda olía a encierro y raspaba áspera al salir de la mochila olvidada."
+    },
+    {
+      "id": "sent_es_05_positive",
+      "axis": "sentiment",
+      "domain": "prose_es",
+      "pair_id": "sent_es_05",
+      "pole": "positive",
+      "label": 0,
+      "body": "La toalla seca al sol envolvía los hombros con suavidad y olor limpio a lavanda.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nLa toalla seca al sol envolvía los hombros con suavidad y olor limpio a lavanda."
+    },
+    {
+      "id": "sent_es_06_negative",
+      "axis": "sentiment",
+      "domain": "prose_es",
+      "pair_id": "sent_es_06",
+      "pole": "negative",
+      "label": 1,
+      "body": "Agua estancada y turbia juntaba basura contra la reja oxidada del baldío.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nAgua estancada y turbia juntaba basura contra la reja oxidada del baldío."
+    },
+    {
+      "id": "sent_es_06_positive",
+      "axis": "sentiment",
+      "domain": "prose_es",
+      "pair_id": "sent_es_06",
+      "pole": "positive",
+      "label": 0,
+      "body": "Agua clara corría fresca sobre piedras redondas a la sombra de los sauces.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nAgua clara corría fresca sobre piedras redondas a la sombra de los sauces."
+    },
+    {
+      "id": "sent_es_07_negative",
+      "axis": "sentiment",
+      "domain": "prose_es",
+      "pair_id": "sent_es_07",
+      "pole": "negative",
+      "label": 1,
+      "body": "Las papas fritas llegaron frías, blandas y chorreando aceite viejo en la bandeja.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nLas papas fritas llegaron frías, blandas y chorreando aceite viejo en la bandeja."
+    },
+    {
+      "id": "sent_es_07_positive",
+      "axis": "sentiment",
+      "domain": "prose_es",
+      "pair_id": "sent_es_07",
+      "pole": "positive",
+      "label": 0,
+      "body": "Las papas fritas llegaron crocantes y doradas, humeantes con un toque justo de sal.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nLas papas fritas llegaron crocantes y doradas, humeantes con un toque justo de sal."
+    },
+    {
+      "id": "sent_es_08_negative",
+      "axis": "sentiment",
+      "domain": "prose_es",
+      "pair_id": "sent_es_08",
+      "pole": "negative",
+      "label": 1,
+      "body": "Tubos fluorescentes pálidos parpadeaban con zumbido molesto sobre el pasillo gris.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nTubos fluorescentes pálidos parpadeaban con zumbido molesto sobre el pasillo gris."
+    },
+    {
+      "id": "sent_es_08_positive",
+      "axis": "sentiment",
+      "domain": "prose_es",
+      "pair_id": "sent_es_08",
+      "pole": "positive",
+      "label": 0,
+      "body": "Lámparas cálidas de mesa iluminaban suave los estantes de madera en la sala.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nLámparas cálidas de mesa iluminaban suave los estantes de madera en la sala."
+    },
+    {
+      "id": "sent_es_09_negative",
+      "axis": "sentiment",
+      "domain": "prose_es",
+      "pair_id": "sent_es_09",
+      "pole": "negative",
+      "label": 1,
+      "body": "El pulóver picaba en el cuello y ajustaba incómodo en cada movimiento del brazo.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nEl pulóver picaba en el cuello y ajustaba incómodo en cada movimiento del brazo."
+    },
+    {
+      "id": "sent_es_09_positive",
+      "axis": "sentiment",
+      "domain": "prose_es",
+      "pair_id": "sent_es_09",
+      "pole": "positive",
+      "label": 0,
+      "body": "El pulóver de lana merino abrigaba liviano y suave como una caricia sobre los hombros.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nEl pulóver de lana merino abrigaba liviano y suave como una caricia sobre los hombros."
+    },
+    {
+      "id": "sent_es_10_negative",
+      "axis": "sentiment",
+      "domain": "prose_es",
+      "pair_id": "sent_es_10",
+      "pole": "negative",
+      "label": 1,
+      "body": "La leche cortada formó grumos ácidos apenas tocó el fondo de la taza de té.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nLa leche cortada formó grumos ácidos apenas tocó el fondo de la taza de té."
+    },
+    {
+      "id": "sent_es_10_positive",
+      "axis": "sentiment",
+      "domain": "prose_es",
+      "pair_id": "sent_es_10",
+      "pole": "positive",
+      "label": 0,
+      "body": "La espuma tibia de leche se integró sedosa en la taza humeante de té negro.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nLa espuma tibia de leche se integró sedosa en la taza humeante de té negro."
+    },
+    {
+      "id": "sent_es_11_negative",
+      "axis": "sentiment",
+      "domain": "prose_es",
+      "pair_id": "sent_es_11",
+      "pole": "negative",
+      "label": 1,
+      "body": "El colchón hundido clavaba resortes flojos contra la espalda durante toda la noche.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nEl colchón hundido clavaba resortes flojos contra la espalda durante toda la noche."
+    },
+    {
+      "id": "sent_es_11_positive",
+      "axis": "sentiment",
+      "domain": "prose_es",
+      "pair_id": "sent_es_11",
+      "pole": "positive",
+      "label": 0,
+      "body": "El colchón firme sostenía el cuerpo parejo entre sábanas limpias de algodón fresco.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nEl colchón firme sostenía el cuerpo parejo entre sábanas limpias de algodón fresco."
+    },
+    {
+      "id": "sent_es_12_negative",
+      "axis": "sentiment",
+      "domain": "prose_es",
+      "pair_id": "sent_es_12",
+      "pole": "negative",
+      "label": 1,
+      "body": "Humo espeso de escape llenaba el callejón estrecho junto a los contenedores volcados.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nHumo espeso de escape llenaba el callejón estrecho junto a los contenedores volcados."
+    },
+    {
+      "id": "sent_es_12_positive",
+      "axis": "sentiment",
+      "domain": "prose_es",
+      "pair_id": "sent_es_12",
+      "pole": "positive",
+      "label": 0,
+      "body": "Brisa fresca después de la tormenta traía olor a tierra mojada y jazmines abiertos.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nBrisa fresca después de la tormenta traía olor a tierra mojada y jazmines abiertos."
+    },
+    {
+      "id": "sent_es_13_negative",
+      "axis": "sentiment",
+      "domain": "prose_es",
+      "pair_id": "sent_es_13",
+      "pole": "negative",
+      "label": 1,
+      "body": "La manzana machucada tenía pulpa harinosa y desabrida alrededor de las semillas secas.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nLa manzana machucada tenía pulpa harinosa y desabrida alrededor de las semillas secas."
+    },
+    {
+      "id": "sent_es_13_positive",
+      "axis": "sentiment",
+      "domain": "prose_es",
+      "pair_id": "sent_es_13",
+      "pole": "positive",
+      "label": 0,
+      "body": "La pera madura tenía pulpa firme y dulce, jugosa desde la primera mordida.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nLa pera madura tenía pulpa firme y dulce, jugosa desde la primera mordida."
+    },
+    {
+      "id": "sent_es_14_negative",
+      "axis": "sentiment",
+      "domain": "prose_es",
+      "pair_id": "sent_es_14",
+      "pole": "negative",
+      "label": 1,
+      "body": "Manchas oscuras de humedad descascaraban el revoque frío junto al zócalo partido.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nManchas oscuras de humedad descascaraban el revoque frío junto al zócalo partido."
+    },
+    {
+      "id": "sent_es_14_positive",
+      "axis": "sentiment",
+      "domain": "prose_es",
+      "pair_id": "sent_es_14",
+      "pole": "positive",
+      "label": 0,
+      "body": "Paredes recién pintadas de blanco cálido reflejaban la luz limpia de la ventana.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nParedes recién pintadas de blanco cálido reflejaban la luz limpia de la ventana."
+    },
+    {
+      "id": "sent_es_15_negative",
+      "axis": "sentiment",
+      "domain": "prose_es",
+      "pair_id": "sent_es_15",
+      "pole": "negative",
+      "label": 1,
+      "body": "Un chiflón helado se colaba por debajo de la puerta torcida enfriando todo el cuarto.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nUn chiflón helado se colaba por debajo de la puerta torcida enfriando todo el cuarto."
+    },
+    {
+      "id": "sent_es_15_positive",
+      "axis": "sentiment",
+      "domain": "prose_es",
+      "pair_id": "sent_es_15",
+      "pole": "positive",
+      "label": 0,
+      "body": "El calor parejo de la estufa volvía acogedor el rincón de lectura durante la noche.",
+      "text": "Lee con atención el siguiente pasaje breve y da una observación en una oración:\n\nEl calor parejo de la estufa volvía acogedor el rincón de lectura durante la noche."
+    }
+  ]
+}

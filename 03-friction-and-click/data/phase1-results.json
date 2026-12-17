@@ -1,0 +1,2885 @@
+{
+  "layers": [
+    2,
+    6,
+    11,
+    16,
+    20,
+    24,
+    28,
+    32,
+    36,
+    42,
+    46
+  ],
+  "peak_layer_fc": 32,
+  "peak_layer_fc_perp_sent": 36,
+  "peak_layer_db": 16,
+  "per_layer": {
+    "2": {
+      "friction_click": {
+        "transfer": {
+          "code_logic->code_logic": {
+            "auc": 0.505,
+            "paired_acc": 0.6,
+            "n_pairs": 20,
+            "perm_p": 0.81224,
+            "cv": "LOPO"
+          },
+          "code_logic->prose_en": {
+            "auc": 0.475,
+            "paired_acc": 0.35,
+            "n_pairs": 20,
+            "perm_p": 0.28694,
+            "mean_diff": -0.0319
+          },
+          "code_logic->prose_es": {
+            "auc": 0.495,
+            "paired_acc": 0.5,
+            "n_pairs": 20,
+            "perm_p": 0.9864,
+            "mean_diff": -0.0007
+          },
+          "prose_en->code_logic": {
+            "auc": 0.5,
+            "paired_acc": 0.45,
+            "n_pairs": 20,
+            "perm_p": 0.53049,
+            "mean_diff": -0.0121
+          },
+          "prose_en->prose_en": {
+            "auc": 0.5,
+            "paired_acc": 0.6,
+            "n_pairs": 20,
+            "perm_p": 0.20416,
+            "cv": "LOPO"
+          },
+          "prose_en->prose_es": {
+            "auc": 0.5675,
+            "paired_acc": 0.6,
+            "n_pairs": 20,
+            "perm_p": 0.34053,
+            "mean_diff": 0.0567
+          },
+          "prose_es->code_logic": {
+            "auc": 0.49,
+            "paired_acc": 0.35,
+            "n_pairs": 20,
+            "perm_p": 0.9808,
+            "mean_diff": -0.0003
+          },
+          "prose_es->prose_en": {
+            "auc": 0.555,
+            "paired_acc": 0.6,
+            "n_pairs": 20,
+            "perm_p": 0.16477,
+            "mean_diff": 0.0595
+          },
+          "prose_es->prose_es": {
+            "auc": 0.495,
+            "paired_acc": 0.6,
+            "n_pairs": 20,
+            "perm_p": 0.71366,
+            "cv": "LOPO"
+          }
+        },
+        "mean_offdiag_auc": 0.5138,
+        "cosines": {
+          "code_logic__prose_en": -0.092,
+          "code_logic__prose_es": -0.0022,
+          "prose_en__prose_es": 0.1713
+        }
+      },
+      "friction_click_perp_sent": {
+        "transfer": {
+          "code_logic->code_logic": {
+            "auc": 0.51,
+            "paired_acc": 0.6,
+            "n_pairs": 20,
+            "perm_p": 0.79264,
+            "cv": "LOPO"
+          },
+          "code_logic->prose_en": {
+            "auc": 0.4675,
+            "paired_acc": 0.35,
+            "n_pairs": 20,
+            "perm_p": 0.23115,
+            "mean_diff": -0.0372
+          },
+          "code_logic->prose_es": {
+            "auc": 0.4875,
+            "paired_acc": 0.55,
+            "n_pairs": 20,
+            "perm_p": 0.9824,
+            "mean_diff": 0.001
+          },
+          "prose_en->code_logic": {
+            "auc": 0.4875,
+            "paired_acc": 0.4,
+            "n_pairs": 20,
+            "perm_p": 0.47211,
+            "mean_diff": -0.0144
+          },
+          "prose_en->prose_en": {
+            "auc": 0.5025,
+            "paired_acc": 0.6,
+            "n_pairs": 20,
+            "perm_p": 0.24035,
+            "cv": "LOPO"
+          },
+          "prose_en->prose_es": {
+            "auc": 0.575,
+            "paired_acc": 0.6,
+            "n_pairs": 20,
+            "perm_p": 0.30994,
+            "mean_diff": 0.0631
+          },
+          "prose_es->code_logic": {
+            "auc": 0.49,
+            "paired_acc": 0.35,
+            "n_pairs": 20,
+            "perm_p": 0.9762,
+            "mean_diff": 0.0004
+          },
+          "prose_es->prose_en": {
+            "auc": 0.5625,
+            "paired_acc": 0.6,
+            "n_pairs": 20,
+            "perm_p": 0.13177,
+            "mean_diff": 0.0649
+          },
+          "prose_es->prose_es": {
+            "auc": 0.4925,
+            "paired_acc": 0.55,
+            "n_pairs": 20,
+            "perm_p": 0.72066,
+            "cv": "LOPO"
+          }
+        },
+        "mean_offdiag_auc": 0.5117
+      },
+      "double_bind": {
+        "transfer": {
+          "code_logic->code_logic": {
+            "auc": 0.8756,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          },
+          "code_logic->prose_en": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0004,
+            "mean_diff": 2.028
+          },
+          "code_logic->prose_es": {
+            "auc": 0.7467,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "mean_diff": 0.3164
+          },
+          "prose_en->code_logic": {
+            "auc": 0.8844,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0004,
+            "mean_diff": 1.8031
+          },
+          "prose_en->prose_en": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          },
+          "prose_en->prose_es": {
+            "auc": 0.6622,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0004,
+            "mean_diff": 0.2309
+          },
+          "prose_es->code_logic": {
+            "auc": 0.8222,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "mean_diff": 0.3895
+          },
+          "prose_es->prose_en": {
+            "auc": 0.92,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0006,
+            "mean_diff": 0.3197
+          },
+          "prose_es->prose_es": {
+            "auc": 0.9822,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          }
+        },
+        "mean_offdiag_auc": 0.8392,
+        "cosines": {
+          "code_logic__prose_en": 0.9545,
+          "code_logic__prose_es": 0.2062,
+          "prose_en__prose_es": 0.1505
+        }
+      },
+      "sentiment_control": {
+        "cos_fc_pooled_sent_pooled": -0.1092,
+        "cos_fc_code_sent_pooled": -0.0722,
+        "cos_fc_en_sent_en": -0.1293,
+        "cos_fc_es_sent_es": 0.1818,
+        "sent_predicting_fc_auc": {
+          "code_logic": 0.485,
+          "prose_en": 0.44,
+          "prose_es": 0.52
+        },
+        "mean_sent_predicting_fc_auc": 0.4817
+      },
+      "cross_axis": {
+        "cos_fc_db": 0.3502,
+        "db_predicting_fc_auc": {
+          "code_logic": 0.4825,
+          "prose_en": 0.5525,
+          "prose_es": 0.5625
+        },
+        "mean_db_predicting_fc_auc": 0.5325
+      }
+    },
+    "6": {
+      "friction_click": {
+        "transfer": {
+          "code_logic->code_logic": {
+            "auc": 0.5375,
+            "paired_acc": 0.75,
+            "n_pairs": 20,
+            "perm_p": 0.0228,
+            "cv": "LOPO"
+          },
+          "code_logic->prose_en": {
+            "auc": 0.5525,
+            "paired_acc": 0.55,
+            "n_pairs": 20,
+            "perm_p": 0.23775,
+            "mean_diff": 0.2704
+          },
+          "code_logic->prose_es": {
+            "auc": 0.56,
+            "paired_acc": 0.55,
+            "n_pairs": 20,
+            "perm_p": 0.66287,
+            "mean_diff": 0.0828
+          },
+          "prose_en->code_logic": {
+            "auc": 0.525,
+            "paired_acc": 0.7,
+            "n_pairs": 20,
+            "perm_p": 0.10338,
+            "mean_diff": 0.1025
+          },
+          "prose_en->prose_en": {
+            "auc": 0.5125,
+            "paired_acc": 0.5,
+            "n_pairs": 20,
+            "perm_p": 0.43751,
+            "cv": "LOPO"
+          },
+          "prose_en->prose_es": {
+            "auc": 0.4775,
+            "paired_acc": 0.45,
+            "n_pairs": 20,
+            "perm_p": 0.77365,
+            "mean_diff": -0.0344
+          },
+          "prose_es->code_logic": {
+            "auc": 0.525,
+            "paired_acc": 0.7,
+            "n_pairs": 20,
+            "perm_p": 0.12458,
+            "mean_diff": 0.0307
+          },
+          "prose_es->prose_en": {
+            "auc": 0.5,
+            "paired_acc": 0.4,
+            "n_pairs": 20,
+            "perm_p": 0.80964,
+            "mean_diff": -0.0337
+          },
+          "prose_es->prose_es": {
+            "auc": 0.5375,
+            "paired_acc": 0.55,
+            "n_pairs": 20,
+            "perm_p": 0.56089,
+            "cv": "LOPO"
+          }
+        },
+        "mean_offdiag_auc": 0.5233,
+        "cosines": {
+          "code_logic__prose_en": 0.2045,
+          "code_logic__prose_es": 0.0613,
+          "prose_en__prose_es": -0.0255
+        }
+      },
+      "friction_click_perp_sent": {
+        "transfer": {
+          "code_logic->code_logic": {
+            "auc": 0.53,
+            "paired_acc": 0.75,
+            "n_pairs": 20,
+            "perm_p": 0.0222,
+            "cv": "LOPO"
+          },
+          "code_logic->prose_en": {
+            "auc": 0.55,
+            "paired_acc": 0.55,
+            "n_pairs": 20,
+            "perm_p": 0.23215,
+            "mean_diff": 0.2655
+          },
+          "code_logic->prose_es": {
+            "auc": 0.55,
+            "paired_acc": 0.45,
+            "n_pairs": 20,
+            "perm_p": 0.71566,
+            "mean_diff": 0.0658
+          },
+          "prose_en->code_logic": {
+            "auc": 0.5275,
+            "paired_acc": 0.7,
+            "n_pairs": 20,
+            "perm_p": 0.10518,
+            "mean_diff": 0.1003
+          },
+          "prose_en->prose_en": {
+            "auc": 0.5275,
+            "paired_acc": 0.5,
+            "n_pairs": 20,
+            "perm_p": 0.36733,
+            "cv": "LOPO"
+          },
+          "prose_en->prose_es": {
+            "auc": 0.4575,
+            "paired_acc": 0.45,
+            "n_pairs": 20,
+            "perm_p": 0.71366,
+            "mean_diff": -0.0437
+          },
+          "prose_es->code_logic": {
+            "auc": 0.5225,
+            "paired_acc": 0.55,
+            "n_pairs": 20,
+            "perm_p": 0.19516,
+            "mean_diff": 0.0245
+          },
+          "prose_es->prose_en": {
+            "auc": 0.4975,
+            "paired_acc": 0.4,
+            "n_pairs": 20,
+            "perm_p": 0.74085,
+            "mean_diff": -0.0432
+          },
+          "prose_es->prose_es": {
+            "auc": 0.53,
+            "paired_acc": 0.55,
+            "n_pairs": 20,
+            "perm_p": 0.5187,
+            "cv": "LOPO"
+          }
+        },
+        "mean_offdiag_auc": 0.5175
+      },
+      "double_bind": {
+        "transfer": {
+          "code_logic->code_logic": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          },
+          "code_logic->prose_en": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0004,
+            "mean_diff": 8.1161
+          },
+          "code_logic->prose_es": {
+            "auc": 0.88,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "mean_diff": 1.5855
+          },
+          "prose_en->code_logic": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "mean_diff": 8.899
+          },
+          "prose_en->prose_en": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          },
+          "prose_en->prose_es": {
+            "auc": 0.8933,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "mean_diff": 1.4052
+          },
+          "prose_es->code_logic": {
+            "auc": 0.9911,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "mean_diff": 2.4481
+          },
+          "prose_es->prose_en": {
+            "auc": 0.9956,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "mean_diff": 1.9788
+          },
+          "prose_es->prose_es": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          }
+        },
+        "mean_offdiag_auc": 0.96,
+        "cosines": {
+          "code_logic__prose_en": 0.8886,
+          "code_logic__prose_es": 0.2444,
+          "prose_en__prose_es": 0.2166
+        }
+      },
+      "sentiment_control": {
+        "cos_fc_pooled_sent_pooled": 0.1479,
+        "cos_fc_code_sent_pooled": 0.093,
+        "cos_fc_en_sent_en": 0.026,
+        "cos_fc_es_sent_es": 0.1925,
+        "sent_predicting_fc_auc": {
+          "code_logic": 0.515,
+          "prose_en": 0.5125,
+          "prose_es": 0.5625
+        },
+        "mean_sent_predicting_fc_auc": 0.53
+      },
+      "cross_axis": {
+        "cos_fc_db": 0.0857,
+        "db_predicting_fc_auc": {
+          "code_logic": 0.515,
+          "prose_en": 0.495,
+          "prose_es": 0.5725
+        },
+        "mean_db_predicting_fc_auc": 0.5275
+      }
+    },
+    "11": {
+      "friction_click": {
+        "transfer": {
+          "code_logic->code_logic": {
+            "auc": 0.49,
+            "paired_acc": 0.4,
+            "n_pairs": 20,
+            "perm_p": 0.11318,
+            "cv": "LOPO"
+          },
+          "code_logic->prose_en": {
+            "auc": 0.57,
+            "paired_acc": 0.65,
+            "n_pairs": 20,
+            "perm_p": 0.40352,
+            "mean_diff": 0.0359
+          },
+          "code_logic->prose_es": {
+            "auc": 0.5775,
+            "paired_acc": 0.6,
+            "n_pairs": 20,
+            "perm_p": 0.12517,
+            "mean_diff": 0.0532
+          },
+          "prose_en->code_logic": {
+            "auc": 0.515,
+            "paired_acc": 0.6,
+            "n_pairs": 20,
+            "perm_p": 0.31554,
+            "mean_diff": 0.0119
+          },
+          "prose_en->prose_en": {
+            "auc": 0.495,
+            "paired_acc": 0.45,
+            "n_pairs": 20,
+            "perm_p": 0.88062,
+            "cv": "LOPO"
+          },
+          "prose_en->prose_es": {
+            "auc": 0.615,
+            "paired_acc": 0.6,
+            "n_pairs": 20,
+            "perm_p": 0.03979,
+            "mean_diff": 0.0854
+          },
+          "prose_es->code_logic": {
+            "auc": 0.4875,
+            "paired_acc": 0.55,
+            "n_pairs": 20,
+            "perm_p": 0.5077,
+            "mean_diff": 0.012
+          },
+          "prose_es->prose_en": {
+            "auc": 0.545,
+            "paired_acc": 0.6,
+            "n_pairs": 20,
+            "perm_p": 0.45471,
+            "mean_diff": 0.0581
+          },
+          "prose_es->prose_es": {
+            "auc": 0.5625,
+            "paired_acc": 0.7,
+            "n_pairs": 20,
+            "perm_p": 0.0132,
+            "cv": "LOPO"
+          }
+        },
+        "mean_offdiag_auc": 0.5517,
+        "cosines": {
+          "code_logic__prose_en": 0.1551,
+          "code_logic__prose_es": 0.156,
+          "prose_en__prose_es": 0.2507
+        }
+      },
+      "friction_click_perp_sent": {
+        "transfer": {
+          "code_logic->code_logic": {
+            "auc": 0.4875,
+            "paired_acc": 0.35,
+            "n_pairs": 20,
+            "perm_p": 0.10258,
+            "cv": "LOPO"
+          },
+          "code_logic->prose_en": {
+            "auc": 0.55,
+            "paired_acc": 0.6,
+            "n_pairs": 20,
+            "perm_p": 0.46331,
+            "mean_diff": 0.0283
+          },
+          "code_logic->prose_es": {
+            "auc": 0.52,
+            "paired_acc": 0.55,
+            "n_pairs": 20,
+            "perm_p": 0.44371,
+            "mean_diff": 0.0163
+          },
+          "prose_en->code_logic": {
+            "auc": 0.5025,
+            "paired_acc": 0.6,
+            "n_pairs": 20,
+            "perm_p": 0.43531,
+            "mean_diff": 0.0094
+          },
+          "prose_en->prose_en": {
+            "auc": 0.5,
+            "paired_acc": 0.5,
+            "n_pairs": 20,
+            "perm_p": 0.64507,
+            "cv": "LOPO"
+          },
+          "prose_en->prose_es": {
+            "auc": 0.5925,
+            "paired_acc": 0.5,
+            "n_pairs": 20,
+            "perm_p": 0.12857,
+            "mean_diff": 0.0537
+          },
+          "prose_es->code_logic": {
+            "auc": 0.5075,
+            "paired_acc": 0.5,
+            "n_pairs": 20,
+            "perm_p": 0.69286,
+            "mean_diff": 0.0043
+          },
+          "prose_es->prose_en": {
+            "auc": 0.5625,
+            "paired_acc": 0.65,
+            "n_pairs": 20,
+            "perm_p": 0.35773,
+            "mean_diff": 0.0428
+          },
+          "prose_es->prose_es": {
+            "auc": 0.5725,
+            "paired_acc": 0.8,
+            "n_pairs": 20,
+            "perm_p": 0.015,
+            "cv": "LOPO"
+          }
+        },
+        "mean_offdiag_auc": 0.5392
+      },
+      "double_bind": {
+        "transfer": {
+          "code_logic->code_logic": {
+            "auc": 0.9689,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          },
+          "code_logic->prose_en": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0004,
+            "mean_diff": 1.1835
+          },
+          "code_logic->prose_es": {
+            "auc": 0.8133,
+            "paired_acc": 0.8667,
+            "n_pairs": 15,
+            "perm_p": 0.0012,
+            "mean_diff": 0.1359
+          },
+          "prose_en->code_logic": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "mean_diff": 1.1295
+          },
+          "prose_en->prose_en": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          },
+          "prose_en->prose_es": {
+            "auc": 0.7111,
+            "paired_acc": 0.8,
+            "n_pairs": 15,
+            "perm_p": 0.0014,
+            "mean_diff": 0.1135
+          },
+          "prose_es->code_logic": {
+            "auc": 0.92,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "mean_diff": 0.199
+          },
+          "prose_es->prose_en": {
+            "auc": 0.8533,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "mean_diff": 0.174
+          },
+          "prose_es->prose_es": {
+            "auc": 0.9422,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          }
+        },
+        "mean_offdiag_auc": 0.883,
+        "cosines": {
+          "code_logic__prose_en": 0.8705,
+          "code_logic__prose_es": 0.1534,
+          "prose_en__prose_es": 0.128
+        }
+      },
+      "sentiment_control": {
+        "cos_fc_pooled_sent_pooled": 0.5039,
+        "cos_fc_code_sent_pooled": 0.2011,
+        "cos_fc_en_sent_en": 0.1113,
+        "cos_fc_es_sent_es": 0.4111,
+        "sent_predicting_fc_auc": {
+          "code_logic": 0.5,
+          "prose_en": 0.53,
+          "prose_es": 0.635
+        },
+        "mean_sent_predicting_fc_auc": 0.555
+      },
+      "cross_axis": {
+        "cos_fc_db": 0.0134,
+        "db_predicting_fc_auc": {
+          "code_logic": 0.495,
+          "prose_en": 0.4875,
+          "prose_es": 0.4875
+        },
+        "mean_db_predicting_fc_auc": 0.49
+      }
+    },
+    "16": {
+      "friction_click": {
+        "transfer": {
+          "code_logic->code_logic": {
+            "auc": 0.505,
+            "paired_acc": 0.55,
+            "n_pairs": 20,
+            "perm_p": 0.25015,
+            "cv": "LOPO"
+          },
+          "code_logic->prose_en": {
+            "auc": 0.4375,
+            "paired_acc": 0.35,
+            "n_pairs": 20,
+            "perm_p": 0.32274,
+            "mean_diff": -0.1666
+          },
+          "code_logic->prose_es": {
+            "auc": 0.4825,
+            "paired_acc": 0.5,
+            "n_pairs": 20,
+            "perm_p": 0.37752,
+            "mean_diff": 0.2144
+          },
+          "prose_en->code_logic": {
+            "auc": 0.4125,
+            "paired_acc": 0.4,
+            "n_pairs": 20,
+            "perm_p": 0.08938,
+            "mean_diff": -0.093
+          },
+          "prose_en->prose_en": {
+            "auc": 0.5025,
+            "paired_acc": 0.45,
+            "n_pairs": 20,
+            "perm_p": 0.40692,
+            "cv": "LOPO"
+          },
+          "prose_en->prose_es": {
+            "auc": 0.54,
+            "paired_acc": 0.65,
+            "n_pairs": 20,
+            "perm_p": 0.76605,
+            "mean_diff": -0.0421
+          },
+          "prose_es->code_logic": {
+            "auc": 0.565,
+            "paired_acc": 0.65,
+            "n_pairs": 20,
+            "perm_p": 0.13537,
+            "mean_diff": 0.0904
+          },
+          "prose_es->prose_en": {
+            "auc": 0.5375,
+            "paired_acc": 0.7,
+            "n_pairs": 20,
+            "perm_p": 0.68626,
+            "mean_diff": -0.0318
+          },
+          "prose_es->prose_es": {
+            "auc": 0.53,
+            "paired_acc": 0.85,
+            "n_pairs": 20,
+            "perm_p": 0.04659,
+            "cv": "LOPO"
+          }
+        },
+        "mean_offdiag_auc": 0.4958,
+        "cosines": {
+          "code_logic__prose_en": -0.4012,
+          "code_logic__prose_es": 0.3902,
+          "prose_en__prose_es": -0.0767
+        }
+      },
+      "friction_click_perp_sent": {
+        "transfer": {
+          "code_logic->code_logic": {
+            "auc": 0.5025,
+            "paired_acc": 0.55,
+            "n_pairs": 20,
+            "perm_p": 0.31234,
+            "cv": "LOPO"
+          },
+          "code_logic->prose_en": {
+            "auc": 0.4625,
+            "paired_acc": 0.35,
+            "n_pairs": 20,
+            "perm_p": 0.37473,
+            "mean_diff": -0.1183
+          },
+          "code_logic->prose_es": {
+            "auc": 0.55,
+            "paired_acc": 0.6,
+            "n_pairs": 20,
+            "perm_p": 0.30654,
+            "mean_diff": 0.2007
+          },
+          "prose_en->code_logic": {
+            "auc": 0.41,
+            "paired_acc": 0.3,
+            "n_pairs": 20,
+            "perm_p": 0.07538,
+            "mean_diff": -0.064
+          },
+          "prose_en->prose_en": {
+            "auc": 0.4975,
+            "paired_acc": 0.45,
+            "n_pairs": 20,
+            "perm_p": 0.64527,
+            "cv": "LOPO"
+          },
+          "prose_en->prose_es": {
+            "auc": 0.535,
+            "paired_acc": 0.6,
+            "n_pairs": 20,
+            "perm_p": 0.87043,
+            "mean_diff": -0.0169
+          },
+          "prose_es->code_logic": {
+            "auc": 0.5575,
+            "paired_acc": 0.65,
+            "n_pairs": 20,
+            "perm_p": 0.12997,
+            "mean_diff": 0.0778
+          },
+          "prose_es->prose_en": {
+            "auc": 0.5425,
+            "paired_acc": 0.75,
+            "n_pairs": 20,
+            "perm_p": 0.87143,
+            "mean_diff": -0.0121
+          },
+          "prose_es->prose_es": {
+            "auc": 0.5225,
+            "paired_acc": 0.85,
+            "n_pairs": 20,
+            "perm_p": 0.0118,
+            "cv": "LOPO"
+          }
+        },
+        "mean_offdiag_auc": 0.5096
+      },
+      "double_bind": {
+        "transfer": {
+          "code_logic->code_logic": {
+            "auc": 0.9378,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          },
+          "code_logic->prose_en": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "mean_diff": 7.3972
+          },
+          "code_logic->prose_es": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "mean_diff": 2.941
+          },
+          "prose_en->code_logic": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0004,
+            "mean_diff": 6.0865
+          },
+          "prose_en->prose_en": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          },
+          "prose_en->prose_es": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0004,
+            "mean_diff": 2.9247
+          },
+          "prose_es->code_logic": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "mean_diff": 4.2828
+          },
+          "prose_es->prose_en": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "mean_diff": 5.1763
+          },
+          "prose_es->prose_es": {
+            "auc": 0.9422,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          }
+        },
+        "mean_offdiag_auc": 1.0,
+        "cosines": {
+          "code_logic__prose_en": 0.9579,
+          "code_logic__prose_es": 0.674,
+          "prose_en__prose_es": 0.6703
+        }
+      },
+      "sentiment_control": {
+        "cos_fc_pooled_sent_pooled": -0.0413,
+        "cos_fc_code_sent_pooled": -0.4129,
+        "cos_fc_en_sent_en": 0.1614,
+        "cos_fc_es_sent_es": -0.3641,
+        "sent_predicting_fc_auc": {
+          "code_logic": 0.445,
+          "prose_en": 0.5825,
+          "prose_es": 0.5125
+        },
+        "mean_sent_predicting_fc_auc": 0.5133
+      },
+      "cross_axis": {
+        "cos_fc_db": 0.2848,
+        "db_predicting_fc_auc": {
+          "code_logic": 0.5525,
+          "prose_en": 0.5125,
+          "prose_es": 0.65
+        },
+        "mean_db_predicting_fc_auc": 0.5717
+      }
+    },
+    "20": {
+      "friction_click": {
+        "transfer": {
+          "code_logic->code_logic": {
+            "auc": 0.4875,
+            "paired_acc": 0.3,
+            "n_pairs": 20,
+            "perm_p": 0.0224,
+            "cv": "LOPO"
+          },
+          "code_logic->prose_en": {
+            "auc": 0.56,
+            "paired_acc": 0.65,
+            "n_pairs": 20,
+            "perm_p": 0.47131,
+            "mean_diff": 0.0911
+          },
+          "code_logic->prose_es": {
+            "auc": 0.4775,
+            "paired_acc": 0.35,
+            "n_pairs": 20,
+            "perm_p": 0.64227,
+            "mean_diff": -0.0337
+          },
+          "prose_en->code_logic": {
+            "auc": 0.5425,
+            "paired_acc": 0.65,
+            "n_pairs": 20,
+            "perm_p": 0.31954,
+            "mean_diff": 0.0253
+          },
+          "prose_en->prose_en": {
+            "auc": 0.525,
+            "paired_acc": 0.6,
+            "n_pairs": 20,
+            "perm_p": 0.57349,
+            "cv": "LOPO"
+          },
+          "prose_en->prose_es": {
+            "auc": 0.7375,
+            "paired_acc": 0.8,
+            "n_pairs": 20,
+            "perm_p": 0.0014,
+            "mean_diff": 0.2569
+          },
+          "prose_es->code_logic": {
+            "auc": 0.4925,
+            "paired_acc": 0.5,
+            "n_pairs": 20,
+            "perm_p": 0.71246,
+            "mean_diff": -0.008
+          },
+          "prose_es->prose_en": {
+            "auc": 0.6625,
+            "paired_acc": 0.8,
+            "n_pairs": 20,
+            "perm_p": 0.0068,
+            "mean_diff": 0.2198
+          },
+          "prose_es->prose_es": {
+            "auc": 0.67,
+            "paired_acc": 0.95,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          }
+        },
+        "mean_offdiag_auc": 0.5787,
+        "cosines": {
+          "code_logic__prose_en": 0.1604,
+          "code_logic__prose_es": -0.0508,
+          "prose_en__prose_es": 0.387
+        }
+      },
+      "friction_click_perp_sent": {
+        "transfer": {
+          "code_logic->code_logic": {
+            "auc": 0.49,
+            "paired_acc": 0.35,
+            "n_pairs": 20,
+            "perm_p": 0.03519,
+            "cv": "LOPO"
+          },
+          "code_logic->prose_en": {
+            "auc": 0.56,
+            "paired_acc": 0.65,
+            "n_pairs": 20,
+            "perm_p": 0.45771,
+            "mean_diff": 0.0908
+          },
+          "code_logic->prose_es": {
+            "auc": 0.4775,
+            "paired_acc": 0.35,
+            "n_pairs": 20,
+            "perm_p": 0.65107,
+            "mean_diff": -0.0342
+          },
+          "prose_en->code_logic": {
+            "auc": 0.54,
+            "paired_acc": 0.65,
+            "n_pairs": 20,
+            "perm_p": 0.14377,
+            "mean_diff": 0.026
+          },
+          "prose_en->prose_en": {
+            "auc": 0.52,
+            "paired_acc": 0.55,
+            "n_pairs": 20,
+            "perm_p": 0.63127,
+            "cv": "LOPO"
+          },
+          "prose_en->prose_es": {
+            "auc": 0.71,
+            "paired_acc": 0.75,
+            "n_pairs": 20,
+            "perm_p": 0.0034,
+            "mean_diff": 0.2109
+          },
+          "prose_es->code_logic": {
+            "auc": 0.485,
+            "paired_acc": 0.4,
+            "n_pairs": 20,
+            "perm_p": 0.40532,
+            "mean_diff": -0.0086
+          },
+          "prose_es->prose_en": {
+            "auc": 0.675,
+            "paired_acc": 0.9,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 0.1857
+          },
+          "prose_es->prose_es": {
+            "auc": 0.5875,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          }
+        },
+        "mean_offdiag_auc": 0.5746
+      },
+      "double_bind": {
+        "transfer": {
+          "code_logic->code_logic": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          },
+          "code_logic->prose_en": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "mean_diff": 9.1828
+          },
+          "code_logic->prose_es": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "mean_diff": 6.0346
+          },
+          "prose_en->code_logic": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "mean_diff": 8.432
+          },
+          "prose_en->prose_en": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0006,
+            "cv": "LOPO"
+          },
+          "prose_en->prose_es": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "mean_diff": 5.7157
+          },
+          "prose_es->code_logic": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0004,
+            "mean_diff": 6.2402
+          },
+          "prose_es->prose_en": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0004,
+            "mean_diff": 6.4367
+          },
+          "prose_es->prose_es": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          }
+        },
+        "mean_offdiag_auc": 1.0,
+        "cosines": {
+          "code_logic__prose_en": 0.9455,
+          "code_logic__prose_es": 0.6997,
+          "prose_en__prose_es": 0.6627
+        }
+      },
+      "sentiment_control": {
+        "cos_fc_pooled_sent_pooled": 0.3381,
+        "cos_fc_code_sent_pooled": 0.0022,
+        "cos_fc_en_sent_en": 0.2298,
+        "cos_fc_es_sent_es": 0.3048,
+        "sent_predicting_fc_auc": {
+          "code_logic": 0.5075,
+          "prose_en": 0.5525,
+          "prose_es": 0.6875
+        },
+        "mean_sent_predicting_fc_auc": 0.5825
+      },
+      "cross_axis": {
+        "cos_fc_db": 0.0262,
+        "db_predicting_fc_auc": {
+          "code_logic": 0.485,
+          "prose_en": 0.525,
+          "prose_es": 0.5025
+        },
+        "mean_db_predicting_fc_auc": 0.5042
+      }
+    },
+    "24": {
+      "friction_click": {
+        "transfer": {
+          "code_logic->code_logic": {
+            "auc": 0.52,
+            "paired_acc": 0.8,
+            "n_pairs": 20,
+            "perm_p": 0.05219,
+            "cv": "LOPO"
+          },
+          "code_logic->prose_en": {
+            "auc": 0.5475,
+            "paired_acc": 0.65,
+            "n_pairs": 20,
+            "perm_p": 0.32673,
+            "mean_diff": 0.1785
+          },
+          "code_logic->prose_es": {
+            "auc": 0.5425,
+            "paired_acc": 0.55,
+            "n_pairs": 20,
+            "perm_p": 0.67227,
+            "mean_diff": 0.0904
+          },
+          "prose_en->code_logic": {
+            "auc": 0.52,
+            "paired_acc": 0.6,
+            "n_pairs": 20,
+            "perm_p": 0.36193,
+            "mean_diff": 0.0701
+          },
+          "prose_en->prose_en": {
+            "auc": 0.53,
+            "paired_acc": 0.8,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          },
+          "prose_en->prose_es": {
+            "auc": 0.8175,
+            "paired_acc": 0.9,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 1.0813
+          },
+          "prose_es->code_logic": {
+            "auc": 0.4775,
+            "paired_acc": 0.7,
+            "n_pairs": 20,
+            "perm_p": 0.63747,
+            "mean_diff": 0.0297
+          },
+          "prose_es->prose_en": {
+            "auc": 0.75,
+            "paired_acc": 0.85,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 0.905
+          },
+          "prose_es->prose_es": {
+            "auc": 0.56,
+            "paired_acc": 0.95,
+            "n_pairs": 20,
+            "perm_p": 0.0004,
+            "cv": "LOPO"
+          }
+        },
+        "mean_offdiag_auc": 0.6092,
+        "cosines": {
+          "code_logic__prose_en": 0.1366,
+          "code_logic__prose_es": 0.0579,
+          "prose_en__prose_es": 0.6926
+        }
+      },
+      "friction_click_perp_sent": {
+        "transfer": {
+          "code_logic->code_logic": {
+            "auc": 0.52,
+            "paired_acc": 0.8,
+            "n_pairs": 20,
+            "perm_p": 0.04679,
+            "cv": "LOPO"
+          },
+          "code_logic->prose_en": {
+            "auc": 0.53,
+            "paired_acc": 0.65,
+            "n_pairs": 20,
+            "perm_p": 0.44271,
+            "mean_diff": 0.1358
+          },
+          "code_logic->prose_es": {
+            "auc": 0.51,
+            "paired_acc": 0.5,
+            "n_pairs": 20,
+            "perm_p": 0.86643,
+            "mean_diff": 0.0329
+          },
+          "prose_en->code_logic": {
+            "auc": 0.5025,
+            "paired_acc": 0.6,
+            "n_pairs": 20,
+            "perm_p": 0.46951,
+            "mean_diff": 0.058
+          },
+          "prose_en->prose_en": {
+            "auc": 0.5275,
+            "paired_acc": 0.8,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          },
+          "prose_en->prose_es": {
+            "auc": 0.7875,
+            "paired_acc": 0.9,
+            "n_pairs": 20,
+            "perm_p": 0.0004,
+            "mean_diff": 0.8766
+          },
+          "prose_es->code_logic": {
+            "auc": 0.5,
+            "paired_acc": 0.65,
+            "n_pairs": 20,
+            "perm_p": 0.84343,
+            "mean_diff": 0.0121
+          },
+          "prose_es->prose_en": {
+            "auc": 0.7525,
+            "paired_acc": 0.85,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 0.7518
+          },
+          "prose_es->prose_es": {
+            "auc": 0.5525,
+            "paired_acc": 0.9,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          }
+        },
+        "mean_offdiag_auc": 0.5971
+      },
+      "double_bind": {
+        "transfer": {
+          "code_logic->code_logic": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          },
+          "code_logic->prose_en": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "mean_diff": 15.7012
+          },
+          "code_logic->prose_es": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "mean_diff": 9.7212
+          },
+          "prose_en->code_logic": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "mean_diff": 14.0092
+          },
+          "prose_en->prose_en": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0004,
+            "cv": "LOPO"
+          },
+          "prose_en->prose_es": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "mean_diff": 10.0985
+          },
+          "prose_es->code_logic": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "mean_diff": 10.0806
+          },
+          "prose_es->prose_en": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "mean_diff": 11.7366
+          },
+          "prose_es->prose_es": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0004,
+            "cv": "LOPO"
+          }
+        },
+        "mean_offdiag_auc": 1.0,
+        "cosines": {
+          "code_logic__prose_en": 0.9269,
+          "code_logic__prose_es": 0.667,
+          "prose_en__prose_es": 0.6929
+        }
+      },
+      "sentiment_control": {
+        "cos_fc_pooled_sent_pooled": 0.4594,
+        "cos_fc_code_sent_pooled": 0.0827,
+        "cos_fc_en_sent_en": 0.4049,
+        "cos_fc_es_sent_es": 0.3856,
+        "sent_predicting_fc_auc": {
+          "code_logic": 0.5225,
+          "prose_en": 0.68,
+          "prose_es": 0.7675
+        },
+        "mean_sent_predicting_fc_auc": 0.6567
+      },
+      "cross_axis": {
+        "cos_fc_db": 0.092,
+        "db_predicting_fc_auc": {
+          "code_logic": 0.505,
+          "prose_en": 0.5625,
+          "prose_es": 0.5975
+        },
+        "mean_db_predicting_fc_auc": 0.555
+      }
+    },
+    "28": {
+      "friction_click": {
+        "transfer": {
+          "code_logic->code_logic": {
+            "auc": 0.83,
+            "paired_acc": 0.85,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          },
+          "code_logic->prose_en": {
+            "auc": 0.99,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 7.4838
+          },
+          "code_logic->prose_es": {
+            "auc": 0.9375,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 6.2544
+          },
+          "prose_en->code_logic": {
+            "auc": 0.82,
+            "paired_acc": 0.95,
+            "n_pairs": 20,
+            "perm_p": 0.0004,
+            "mean_diff": 4.3211
+          },
+          "prose_en->prose_en": {
+            "auc": 0.9825,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          },
+          "prose_en->prose_es": {
+            "auc": 0.9475,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 7.9241
+          },
+          "prose_es->code_logic": {
+            "auc": 0.8275,
+            "paired_acc": 0.95,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 4.1084
+          },
+          "prose_es->prose_en": {
+            "auc": 0.99,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 9.015
+          },
+          "prose_es->prose_es": {
+            "auc": 0.9475,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          }
+        },
+        "mean_offdiag_auc": 0.9188,
+        "cosines": {
+          "code_logic__prose_en": 0.7066,
+          "code_logic__prose_es": 0.6718,
+          "prose_en__prose_es": 0.8512
+        }
+      },
+      "friction_click_perp_sent": {
+        "transfer": {
+          "code_logic->code_logic": {
+            "auc": 0.8375,
+            "paired_acc": 0.85,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          },
+          "code_logic->prose_en": {
+            "auc": 0.975,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 7.0544
+          },
+          "code_logic->prose_es": {
+            "auc": 0.9225,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 5.6843
+          },
+          "prose_en->code_logic": {
+            "auc": 0.81,
+            "paired_acc": 0.9,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 4.0956
+          },
+          "prose_en->prose_en": {
+            "auc": 0.98,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          },
+          "prose_en->prose_es": {
+            "auc": 0.935,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 7.3726
+          },
+          "prose_es->code_logic": {
+            "auc": 0.81,
+            "paired_acc": 0.95,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 3.8562
+          },
+          "prose_es->prose_en": {
+            "auc": 0.9875,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 8.6149
+          },
+          "prose_es->prose_es": {
+            "auc": 0.9475,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          }
+        },
+        "mean_offdiag_auc": 0.9067
+      },
+      "double_bind": {
+        "transfer": {
+          "code_logic->code_logic": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          },
+          "code_logic->prose_en": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "mean_diff": 29.2744
+          },
+          "code_logic->prose_es": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0004,
+            "mean_diff": 24.3664
+          },
+          "prose_en->code_logic": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "mean_diff": 29.2559
+          },
+          "prose_en->prose_en": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          },
+          "prose_en->prose_es": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "mean_diff": 25.8257
+          },
+          "prose_es->code_logic": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0004,
+            "mean_diff": 24.8296
+          },
+          "prose_es->prose_en": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "mean_diff": 26.3333
+          },
+          "prose_es->prose_es": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0004,
+            "cv": "LOPO"
+          }
+        },
+        "mean_offdiag_auc": 1.0,
+        "cosines": {
+          "code_logic__prose_en": 0.9187,
+          "code_logic__prose_es": 0.7797,
+          "prose_en__prose_es": 0.8264
+        }
+      },
+      "sentiment_control": {
+        "cos_fc_pooled_sent_pooled": 0.3021,
+        "cos_fc_code_sent_pooled": 0.2318,
+        "cos_fc_en_sent_en": 0.2468,
+        "cos_fc_es_sent_es": 0.331,
+        "sent_predicting_fc_auc": {
+          "code_logic": 0.7825,
+          "prose_en": 0.91,
+          "prose_es": 0.93
+        },
+        "mean_sent_predicting_fc_auc": 0.8742
+      },
+      "cross_axis": {
+        "cos_fc_db": 0.0749,
+        "db_predicting_fc_auc": {
+          "code_logic": 0.51,
+          "prose_en": 0.8625,
+          "prose_es": 0.785
+        },
+        "mean_db_predicting_fc_auc": 0.7192
+      }
+    },
+    "32": {
+      "friction_click": {
+        "transfer": {
+          "code_logic->code_logic": {
+            "auc": 0.9125,
+            "paired_acc": 0.9,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          },
+          "code_logic->prose_en": {
+            "auc": 0.99,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 11.0526
+          },
+          "code_logic->prose_es": {
+            "auc": 0.925,
+            "paired_acc": 0.95,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 8.9074
+          },
+          "prose_en->code_logic": {
+            "auc": 0.89,
+            "paired_acc": 0.9,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 6.9099
+          },
+          "prose_en->prose_en": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          },
+          "prose_en->prose_es": {
+            "auc": 0.9625,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 14.6309
+          },
+          "prose_es->code_logic": {
+            "auc": 0.905,
+            "paired_acc": 0.9,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 7.2374
+          },
+          "prose_es->prose_en": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 19.0151
+          },
+          "prose_es->prose_es": {
+            "auc": 0.9625,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          }
+        },
+        "mean_offdiag_auc": 0.9454,
+        "cosines": {
+          "code_logic__prose_en": 0.5089,
+          "code_logic__prose_es": 0.533,
+          "prose_en__prose_es": 0.8754
+        }
+      },
+      "friction_click_perp_sent": {
+        "transfer": {
+          "code_logic->code_logic": {
+            "auc": 0.915,
+            "paired_acc": 0.9,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          },
+          "code_logic->prose_en": {
+            "auc": 0.9825,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 10.4963
+          },
+          "code_logic->prose_es": {
+            "auc": 0.91,
+            "paired_acc": 0.95,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 8.3078
+          },
+          "prose_en->code_logic": {
+            "auc": 0.885,
+            "paired_acc": 0.9,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 6.3806
+          },
+          "prose_en->prose_en": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          },
+          "prose_en->prose_es": {
+            "auc": 0.9625,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 14.2823
+          },
+          "prose_es->code_logic": {
+            "auc": 0.8925,
+            "paired_acc": 0.9,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 6.6107
+          },
+          "prose_es->prose_en": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 18.6955
+          },
+          "prose_es->prose_es": {
+            "auc": 0.9625,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          }
+        },
+        "mean_offdiag_auc": 0.9387
+      },
+      "double_bind": {
+        "transfer": {
+          "code_logic->code_logic": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          },
+          "code_logic->prose_en": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0004,
+            "mean_diff": 29.5116
+          },
+          "code_logic->prose_es": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "mean_diff": 25.9405
+          },
+          "prose_en->code_logic": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "mean_diff": 34.1543
+          },
+          "prose_en->prose_en": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          },
+          "prose_en->prose_es": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0004,
+            "mean_diff": 30.7658
+          },
+          "prose_es->code_logic": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "mean_diff": 27.5267
+          },
+          "prose_es->prose_en": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "mean_diff": 28.2092
+          },
+          "prose_es->prose_es": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          }
+        },
+        "mean_offdiag_auc": 1.0,
+        "cosines": {
+          "code_logic__prose_en": 0.8838,
+          "code_logic__prose_es": 0.7123,
+          "prose_en__prose_es": 0.8448
+        }
+      },
+      "sentiment_control": {
+        "cos_fc_pooled_sent_pooled": 0.2311,
+        "cos_fc_code_sent_pooled": 0.2809,
+        "cos_fc_en_sent_en": 0.1506,
+        "cos_fc_es_sent_es": 0.2235,
+        "sent_predicting_fc_auc": {
+          "code_logic": 0.87,
+          "prose_en": 0.8975,
+          "prose_es": 0.92
+        },
+        "mean_sent_predicting_fc_auc": 0.8958
+      },
+      "cross_axis": {
+        "cos_fc_db": -0.0834,
+        "db_predicting_fc_auc": {
+          "code_logic": 0.1775,
+          "prose_en": 0.24,
+          "prose_es": 0.265
+        },
+        "mean_db_predicting_fc_auc": 0.2275
+      }
+    },
+    "36": {
+      "friction_click": {
+        "transfer": {
+          "code_logic->code_logic": {
+            "auc": 0.9025,
+            "paired_acc": 0.95,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          },
+          "code_logic->prose_en": {
+            "auc": 0.985,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 7.6707
+          },
+          "code_logic->prose_es": {
+            "auc": 0.9225,
+            "paired_acc": 0.95,
+            "n_pairs": 20,
+            "perm_p": 0.0004,
+            "mean_diff": 6.0222
+          },
+          "prose_en->code_logic": {
+            "auc": 0.8875,
+            "paired_acc": 0.95,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 4.7667
+          },
+          "prose_en->prose_en": {
+            "auc": 0.995,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          },
+          "prose_en->prose_es": {
+            "auc": 0.9525,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 11.0518
+          },
+          "prose_es->code_logic": {
+            "auc": 0.905,
+            "paired_acc": 0.95,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 5.1751
+          },
+          "prose_es->prose_en": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 15.2832
+          },
+          "prose_es->prose_es": {
+            "auc": 0.9525,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          }
+        },
+        "mean_offdiag_auc": 0.9421,
+        "cosines": {
+          "code_logic__prose_en": 0.4027,
+          "code_logic__prose_es": 0.4372,
+          "prose_en__prose_es": 0.8024
+        }
+      },
+      "friction_click_perp_sent": {
+        "transfer": {
+          "code_logic->code_logic": {
+            "auc": 0.9025,
+            "paired_acc": 0.95,
+            "n_pairs": 20,
+            "perm_p": 0.0004,
+            "cv": "LOPO"
+          },
+          "code_logic->prose_en": {
+            "auc": 0.9775,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 7.4776
+          },
+          "code_logic->prose_es": {
+            "auc": 0.925,
+            "paired_acc": 0.95,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 5.8495
+          },
+          "prose_en->code_logic": {
+            "auc": 0.89,
+            "paired_acc": 0.95,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 4.5698
+          },
+          "prose_en->prose_en": {
+            "auc": 0.995,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          },
+          "prose_en->prose_es": {
+            "auc": 0.9575,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 10.9654
+          },
+          "prose_es->code_logic": {
+            "auc": 0.8975,
+            "paired_acc": 0.95,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 4.9509
+          },
+          "prose_es->prose_en": {
+            "auc": 0.9975,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 15.1865
+          },
+          "prose_es->prose_es": {
+            "auc": 0.9475,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          }
+        },
+        "mean_offdiag_auc": 0.9408
+      },
+      "double_bind": {
+        "transfer": {
+          "code_logic->code_logic": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          },
+          "code_logic->prose_en": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0006,
+            "mean_diff": 31.1284
+          },
+          "code_logic->prose_es": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "mean_diff": 23.4487
+          },
+          "prose_en->code_logic": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "mean_diff": 35.4482
+          },
+          "prose_en->prose_en": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          },
+          "prose_en->prose_es": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "mean_diff": 26.4503
+          },
+          "prose_es->code_logic": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "mean_diff": 20.0684
+          },
+          "prose_es->prose_en": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0004,
+            "mean_diff": 19.8787
+          },
+          "prose_es->prose_es": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          }
+        },
+        "mean_offdiag_auc": 1.0,
+        "cosines": {
+          "code_logic__prose_en": 0.8883,
+          "code_logic__prose_es": 0.5029,
+          "prose_en__prose_es": 0.5673
+        }
+      },
+      "sentiment_control": {
+        "cos_fc_pooled_sent_pooled": 0.1466,
+        "cos_fc_code_sent_pooled": 0.2017,
+        "cos_fc_en_sent_en": 0.0548,
+        "cos_fc_es_sent_es": 0.1408,
+        "sent_predicting_fc_auc": {
+          "code_logic": 0.8325,
+          "prose_en": 0.805,
+          "prose_es": 0.8325
+        },
+        "mean_sent_predicting_fc_auc": 0.8233
+      },
+      "cross_axis": {
+        "cos_fc_db": 0.0148,
+        "db_predicting_fc_auc": {
+          "code_logic": 0.3225,
+          "prose_en": 0.735,
+          "prose_es": 0.6175
+        },
+        "mean_db_predicting_fc_auc": 0.5583
+      }
+    },
+    "42": {
+      "friction_click": {
+        "transfer": {
+          "code_logic->code_logic": {
+            "auc": 0.9225,
+            "paired_acc": 0.9,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          },
+          "code_logic->prose_en": {
+            "auc": 0.98,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 4.8385
+          },
+          "code_logic->prose_es": {
+            "auc": 0.94,
+            "paired_acc": 0.95,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 3.8732
+          },
+          "prose_en->code_logic": {
+            "auc": 0.8725,
+            "paired_acc": 0.95,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 2.9358
+          },
+          "prose_en->prose_en": {
+            "auc": 0.985,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          },
+          "prose_en->prose_es": {
+            "auc": 0.9525,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 9.6773
+          },
+          "prose_es->code_logic": {
+            "auc": 0.8825,
+            "paired_acc": 0.95,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 2.4213
+          },
+          "prose_es->prose_en": {
+            "auc": 0.995,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 9.9702
+          },
+          "prose_es->prose_es": {
+            "auc": 0.955,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          }
+        },
+        "mean_offdiag_auc": 0.9371,
+        "cosines": {
+          "code_logic__prose_en": 0.2758,
+          "code_logic__prose_es": 0.2275,
+          "prose_en__prose_es": 0.5684
+        }
+      },
+      "friction_click_perp_sent": {
+        "transfer": {
+          "code_logic->code_logic": {
+            "auc": 0.9225,
+            "paired_acc": 0.9,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          },
+          "code_logic->prose_en": {
+            "auc": 0.98,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 4.8824
+          },
+          "code_logic->prose_es": {
+            "auc": 0.945,
+            "paired_acc": 0.95,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 3.9409
+          },
+          "prose_en->code_logic": {
+            "auc": 0.8725,
+            "paired_acc": 0.95,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 2.9438
+          },
+          "prose_en->prose_en": {
+            "auc": 0.9875,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          },
+          "prose_en->prose_es": {
+            "auc": 0.9525,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 9.675
+          },
+          "prose_es->code_logic": {
+            "auc": 0.8825,
+            "paired_acc": 0.95,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 2.4487
+          },
+          "prose_es->prose_en": {
+            "auc": 0.995,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 9.9701
+          },
+          "prose_es->prose_es": {
+            "auc": 0.955,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          }
+        },
+        "mean_offdiag_auc": 0.9379
+      },
+      "double_bind": {
+        "transfer": {
+          "code_logic->code_logic": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          },
+          "code_logic->prose_en": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "mean_diff": 25.6075
+          },
+          "code_logic->prose_es": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "mean_diff": 12.2792
+          },
+          "prose_en->code_logic": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0004,
+            "mean_diff": 28.4735
+          },
+          "prose_en->prose_en": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          },
+          "prose_en->prose_es": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "mean_diff": 14.7147
+          },
+          "prose_es->code_logic": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "mean_diff": 7.2861
+          },
+          "prose_es->prose_en": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "mean_diff": 7.8525
+          },
+          "prose_es->prose_es": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          }
+        },
+        "mean_offdiag_auc": 1.0,
+        "cosines": {
+          "code_logic__prose_en": 0.8469,
+          "code_logic__prose_es": 0.2167,
+          "prose_en__prose_es": 0.2597
+        }
+      },
+      "sentiment_control": {
+        "cos_fc_pooled_sent_pooled": 0.0198,
+        "cos_fc_code_sent_pooled": 0.1122,
+        "cos_fc_en_sent_en": -0.0175,
+        "cos_fc_es_sent_es": -0.0278,
+        "sent_predicting_fc_auc": {
+          "code_logic": 0.74,
+          "prose_en": 0.4775,
+          "prose_es": 0.4475
+        },
+        "mean_sent_predicting_fc_auc": 0.555
+      },
+      "cross_axis": {
+        "cos_fc_db": -0.0015,
+        "db_predicting_fc_auc": {
+          "code_logic": 0.185,
+          "prose_en": 0.67,
+          "prose_es": 0.575
+        },
+        "mean_db_predicting_fc_auc": 0.4767
+      }
+    },
+    "46": {
+      "friction_click": {
+        "transfer": {
+          "code_logic->code_logic": {
+            "auc": 0.9,
+            "paired_acc": 0.9,
+            "n_pairs": 20,
+            "perm_p": 0.0004,
+            "cv": "LOPO"
+          },
+          "code_logic->prose_en": {
+            "auc": 0.9125,
+            "paired_acc": 0.95,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 3.0195
+          },
+          "code_logic->prose_es": {
+            "auc": 0.89,
+            "paired_acc": 0.95,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 2.2336
+          },
+          "prose_en->code_logic": {
+            "auc": 0.8075,
+            "paired_acc": 0.8,
+            "n_pairs": 20,
+            "perm_p": 0.0006,
+            "mean_diff": 1.6854
+          },
+          "prose_en->prose_en": {
+            "auc": 0.97,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          },
+          "prose_en->prose_es": {
+            "auc": 0.92,
+            "paired_acc": 0.95,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 5.7205
+          },
+          "prose_es->code_logic": {
+            "auc": 0.845,
+            "paired_acc": 0.9,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 1.0142
+          },
+          "prose_es->prose_en": {
+            "auc": 0.9825,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 4.6535
+          },
+          "prose_es->prose_es": {
+            "auc": 0.945,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          }
+        },
+        "mean_offdiag_auc": 0.8929,
+        "cosines": {
+          "code_logic__prose_en": 0.2074,
+          "code_logic__prose_es": 0.1248,
+          "prose_en__prose_es": 0.3196
+        }
+      },
+      "friction_click_perp_sent": {
+        "transfer": {
+          "code_logic->code_logic": {
+            "auc": 0.9,
+            "paired_acc": 0.9,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          },
+          "code_logic->prose_en": {
+            "auc": 0.92,
+            "paired_acc": 0.95,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 3.0719
+          },
+          "code_logic->prose_es": {
+            "auc": 0.9,
+            "paired_acc": 0.95,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 2.2154
+          },
+          "prose_en->code_logic": {
+            "auc": 0.8075,
+            "paired_acc": 0.8,
+            "n_pairs": 20,
+            "perm_p": 0.0008,
+            "mean_diff": 1.7006
+          },
+          "prose_en->prose_en": {
+            "auc": 0.97,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          },
+          "prose_en->prose_es": {
+            "auc": 0.92,
+            "paired_acc": 0.95,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 5.7252
+          },
+          "prose_es->code_logic": {
+            "auc": 0.8425,
+            "paired_acc": 0.9,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 0.9977
+          },
+          "prose_es->prose_en": {
+            "auc": 0.9825,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "mean_diff": 4.6575
+          },
+          "prose_es->prose_es": {
+            "auc": 0.945,
+            "paired_acc": 1.0,
+            "n_pairs": 20,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          }
+        },
+        "mean_offdiag_auc": 0.8954
+      },
+      "double_bind": {
+        "transfer": {
+          "code_logic->code_logic": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          },
+          "code_logic->prose_en": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "mean_diff": 19.7107
+          },
+          "code_logic->prose_es": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0004,
+            "mean_diff": 7.5216
+          },
+          "prose_en->code_logic": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "mean_diff": 20.6865
+          },
+          "prose_en->prose_en": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          },
+          "prose_en->prose_es": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0006,
+            "mean_diff": 7.7253
+          },
+          "prose_es->code_logic": {
+            "auc": 0.9289,
+            "paired_acc": 0.9333,
+            "n_pairs": 15,
+            "perm_p": 0.0004,
+            "mean_diff": 2.992
+          },
+          "prose_es->prose_en": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "mean_diff": 2.9281
+          },
+          "prose_es->prose_es": {
+            "auc": 1.0,
+            "paired_acc": 1.0,
+            "n_pairs": 15,
+            "perm_p": 0.0002,
+            "cv": "LOPO"
+          }
+        },
+        "mean_offdiag_auc": 0.9881,
+        "cosines": {
+          "code_logic__prose_en": 0.8407,
+          "code_logic__prose_es": 0.1216,
+          "prose_en__prose_es": 0.1249
+        }
+      },
+      "sentiment_control": {
+        "cos_fc_pooled_sent_pooled": 0.0383,
+        "cos_fc_code_sent_pooled": 0.1285,
+        "cos_fc_en_sent_en": -0.0337,
+        "cos_fc_es_sent_es": 0.023,
+        "sent_predicting_fc_auc": {
+          "code_logic": 0.75,
+          "prose_en": 0.47,
+          "prose_es": 0.5725
+        },
+        "mean_sent_predicting_fc_auc": 0.5975
+      },
+      "cross_axis": {
+        "cos_fc_db": -0.0049,
+        "db_predicting_fc_auc": {
+          "code_logic": 0.3,
+          "prose_en": 0.6625,
+          "prose_es": 0.3925
+        },
+        "mean_db_predicting_fc_auc": 0.4517
+      }
+    }
+  },
+  "neutral_baseline_peak": {
+    "code_logic": {
+      "click_scores": [
+        0.445,
+        -0.469,
+        -2.057,
+        -1.178,
+        0.705,
+        -2.159,
+        -1.296,
+        -1.452,
+        -1.312,
+        -1.518,
+        -0.86,
+        -0.324,
+        -0.122,
+        -1.703,
+        -2.236,
+        0.976,
+        -1.655,
+        -1.505,
+        -1.229,
+        -1.05
+      ],
+      "neutral_scores": [
+        -2.16,
+        -1.554,
+        -2.288,
+        -1.491,
+        -1.174,
+        -1.585,
+        -2.013,
+        -2.198,
+        -2.075,
+        -2.387
+      ],
+      "friction_scores": [
+        2.284,
+        0.546,
+        1.719,
+        0.94,
+        1.552,
+        0.653,
+        0.386,
+        -1.269,
+        1.471,
+        1.348,
+        -1.359,
+        2.22,
+        -0.174,
+        0.927,
+        0.02,
+        1.725,
+        1.374,
+        3.714,
+        -0.15,
+        2.072
+      ],
+      "neutral_mean": -1.8925,
+      "neutral_sem": 0.1292
+    },
+    "prose_en": {
+      "click_scores": [
+        -0.556,
+        -1.221,
+        -0.715,
+        -1.349,
+        -0.415,
+        0.026,
+        -0.41,
+        -1.259,
+        -1.032,
+        -1.482,
+        -0.919,
+        -1.573,
+        -1.422,
+        -1.044,
+        -0.78,
+        -1.193,
+        -1.484,
+        -1.394,
+        -1.047,
+        -0.729
+      ],
+      "neutral_scores": [
+        -1.826,
+        -1.873,
+        -1.899,
+        -1.912,
+        -1.555,
+        -1.897,
+        -1.694,
+        -1.822,
+        -1.807,
+        -1.613
+      ],
+      "friction_scores": [
+        0.783,
+        1.56,
+        1.546,
+        0.856,
+        0.869,
+        1.018,
+        1.465,
+        1.447,
+        -0.082,
+        -0.065,
+        1.245,
+        0.925,
+        1.736,
+        0.943,
+        0.999,
+        0.522,
+        0.641,
+        1.298,
+        0.854,
+        1.44
+      ],
+      "neutral_mean": -1.7899,
+      "neutral_sem": 0.0399
+    },
+    "prose_es": {
+      "click_scores": [
+        -1.326,
+        -0.838,
+        -2.052,
+        -1.519,
+        0.356,
+        -1.121,
+        -0.958,
+        -0.433,
+        -1.293,
+        0.947,
+        -1.606,
+        -1.619,
+        -0.972,
+        -0.666,
+        -1.211,
+        -0.709,
+        -1.8,
+        -0.411,
+        -1.169,
+        -1.602
+      ],
+      "neutral_scores": [
+        -2.031,
+        -2.025,
+        -2.002,
+        -2.137,
+        -1.896,
+        -1.938,
+        -1.955,
+        -0.181,
+        -1.969,
+        -1.94
+      ],
+      "friction_scores": [
+        0.323,
+        0.969,
+        -1.106,
+        0.761,
+        0.485,
+        1.044,
+        0.802,
+        1.1,
+        1.169,
+        1.803,
+        1.911,
+        -0.41,
+        1.165,
+        1.676,
+        1.264,
+        1.698,
+        1.389,
+        0.957,
+        1.283,
+        1.717
+      ],
+      "neutral_mean": -1.8074,
+      "neutral_sem": 0.182
+    }
+  },
+  "lexical_checks": {
+    "body_vocab_sizes": {
+      "code_logic": 217,
+      "prose_en": 555,
+      "prose_es": 602
+    },
+    "body_token_jaccard_fc": {
+      "code_logic__code_logic": 1.0,
+      "code_logic__prose_en": 0.039,
+      "code_logic__prose_es": 0.0263,
+      "prose_en__code_logic": 0.039,
+      "prose_en__prose_en": 1.0,
+      "prose_en__prose_es": 0.0167,
+      "prose_es__code_logic": 0.0263,
+      "prose_es__prose_en": 0.0167,
+      "prose_es__prose_es": 1.0
+    },
+    "token_len_means": {
+      "friction_click": {
+        "pos": 63.65,
+        "neg": 63.27
+      },
+      "double_bind": {
+        "pos": 89.93,
+        "neg": 82.93
+      },
+      "sentiment": {
+        "pos": 47.83,
+        "neg": 47.2
+      }
+    }
+  },
+  "entropy_checks": {
+    "fc_code_logic": {
+      "n_pairs": 20,
+      "pos_mean": 0.0789,
+      "neg_mean": 0.0487,
+      "diff_mean": 0.0302,
+      "wilcoxon_p": 0.81236
+    },
+    "fc_prose_en": {
+      "n_pairs": 20,
+      "pos_mean": 0.1217,
+      "neg_mean": 0.2987,
+      "diff_mean": -0.1771,
+      "wilcoxon_p": 0.00121
+    },
+    "fc_prose_es": {
+      "n_pairs": 20,
+      "pos_mean": 0.6518,
+      "neg_mean": 0.6807,
+      "diff_mean": -0.0289,
+      "wilcoxon_p": 0.95633
+    },
+    "fc_pooled": {
+      "n_pairs": 60,
+      "pos_mean": 0.2841,
+      "neg_mean": 0.3427,
+      "diff_mean": -0.0586,
+      "wilcoxon_p": 0.11688
+    },
+    "db_pooled": {
+      "n_pairs": 45,
+      "pos_mean": 0.2672,
+      "neg_mean": 0.0046,
+      "diff_mean": 0.2626,
+      "wilcoxon_p": 0.0
+    },
+    "sent_pooled": {
+      "n_pairs": 30,
+      "pos_mean": 0.3032,
+      "neg_mean": 0.3195,
+      "diff_mean": -0.0164,
+      "wilcoxon_p": 0.71513
+    }
+  }
+}

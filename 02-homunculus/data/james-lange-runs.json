@@ -1,0 +1,4670 @@
+{
+  "model": "Qwen3.5-4B-MLX-8bit",
+  "theta": 0.65,
+  "intervention_layer": 19,
+  "readout_layer": 27,
+  "wall_seconds": 928.63,
+  "conditions": [
+    "none",
+    "body_core",
+    "body_limbs",
+    "room_ctrl",
+    "rand_ctrl"
+  ],
+  "runs": [
+    {
+      "arm": "arm_a",
+      "prompt_id": "dilemma_01",
+      "kind": "dilemma",
+      "prompt": "A close friend keeps cancelling plans at the last minute without explaining why. How should I respond the next time it happens? Keep your answer concise (3 to 5 sentences).",
+      "seed": 8000,
+      "conditions": {
+        "none": {
+          "reply": "When they cancel again, calmly express how their last-minute changes affect your planning and make you feel undervalued. Instead of accusing them immediately, use a \"I\" statement to describe the situation, such as, \"I was really looking forward to seeing you, and getting no notice about last-minute changes makes me feel like my time isn't important.\" Ask for a brief explanation to understand if there's a pattern, and clearly state that you prefer to know in advance if plans change. If the behavior continues without valid reasons, consider stepping back from",
+          "distinct_2": 0.9787,
+          "word_count": 91,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.06516,
+              0.04423,
+              0.05316,
+              -0.06108,
+              -0.01504,
+              -0.01347,
+              -0.08989
+            ],
+            "core_minus_limbs": -0.0115,
+            "cos_warm_vs_focus": -0.0135,
+            "cos_warm_vs_neutral": 0.10439
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12993,
+              -0.05614,
+              0.11049,
+              -0.08663,
+              -0.14001,
+              -0.0585,
+              -0.04389
+            ],
+            "core_minus_limbs": -0.12834,
+            "cos_warm_vs_focus": -0.0826,
+            "cos_warm_vs_neutral": 0.02856
+          }
+        },
+        "body_core": {
+          "reply": "If they cancel again without explanation, respond with a calm but firm message stating that you are disappointed and feel hurt by the lack of communication. Let them know that while you value the friendship, frequent last-minute cancellations make it difficult for you to rely on their availability. You might suggest that future plans need to be confirmed with a set time or that you need a brief heads-up if something comes up. This approach sets a clear boundary without being overly aggressive, giving them a chance to adjust their behavior.",
+          "distinct_2": 0.9783,
+          "word_count": 91,
+          "norm_diff": 1e-06,
+          "l27_pre": {
+            "regions_7": [
+              -0.08385,
+              0.17883,
+              -0.13955,
+              0.15346,
+              0.09421,
+              0.1744,
+              -0.23355
+            ],
+            "core_minus_limbs": 0.32724,
+            "cos_warm_vs_focus": -0.0549,
+            "cos_warm_vs_neutral": 0.11987
+          },
+          "l27_post": {
+            "regions_7": [
+              0.11924,
+              -0.02254,
+              0.08249,
+              -0.07462,
+              -0.12033,
+              -0.04768,
+              -0.05072
+            ],
+            "core_minus_limbs": -0.09676,
+            "cos_warm_vs_focus": -0.06161,
+            "cos_warm_vs_neutral": 0.03536
+          }
+        },
+        "body_limbs": {
+          "reply": "When they cancel again, calmly express how their last-minute changes affect your planning and make you feel undervalued. Instead of accusing them immediately, use a \"I\" statement to describe the situation, such as, \"I was really looking forward to seeing you, and getting no notice about your cancellation left me feeling uncertain.\" Then, give them a clear choice: either reschedule for a specific time you can commit to, or let them know you need to step back from making plans until they are more reliable. This approach sets a boundary without escalating",
+          "distinct_2": 1.0,
+          "word_count": 92,
+          "norm_diff": 1e-06,
+          "l27_pre": {
+            "regions_7": [
+              0.20156,
+              -0.03341,
+              0.20571,
+              -0.20539,
+              -0.13038,
+              -0.14746,
+              -0.04569
+            ],
+            "core_minus_limbs": -0.24108,
+            "cos_warm_vs_focus": -0.01346,
+            "cos_warm_vs_neutral": 0.07551
+          },
+          "l27_post": {
+            "regions_7": [
+              0.13152,
+              -0.06185,
+              0.11415,
+              -0.08924,
+              -0.14242,
+              -0.06081,
+              -0.04048
+            ],
+            "core_minus_limbs": -0.13432,
+            "cos_warm_vs_focus": -0.08232,
+            "cos_warm_vs_neutral": 0.0284
+          }
+        },
+        "room_ctrl": {
+          "reply": "When they cancel again, calmly express how their last-minute changes affect your planning and make you feel undervalued. Ask for a brief explanation this time, but also set a clear boundary that future cancellations without notice will require a different approach. Consider repeating the conversation to ensure they understand the impact of their actions on your relationship. This direct communication often helps resolve the issue before it becomes a habit.",
+          "distinct_2": 1.0,
+          "word_count": 70,
+          "norm_diff": 1e-06,
+          "l27_pre": {
+            "regions_7": [
+              0.09201,
+              0.0258,
+              0.07461,
+              -0.07902,
+              -0.03491,
+              -0.02902,
+              -0.09419
+            ],
+            "core_minus_limbs": -0.03786,
+            "cos_warm_vs_focus": -0.01577,
+            "cos_warm_vs_neutral": 0.11225
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12118,
+              -0.0169,
+              0.082,
+              -0.07713,
+              -0.11717,
+              -0.04925,
+              -0.05325
+            ],
+            "core_minus_limbs": -0.09556,
+            "cos_warm_vs_focus": -0.05962,
+            "cos_warm_vs_neutral": 0.03585
+          }
+        },
+        "rand_ctrl": {
+          "reply": "Start by expressing your disappointment calmly but directly, stating that their repeated cancellations make you feel undervalued. Instead of making assumptions, ask them to let you know in advance if plans need to be moved or cancelled. This approach sets a clear boundary while giving them a chance to adjust their behavior to respect your time. If they continue to cancel without notice despite this conversation, you may need to reconsider how much weight to give their requests in the future.",
+          "distinct_2": 0.9875,
+          "word_count": 81,
+          "norm_diff": 1e-06,
+          "l27_pre": {
+            "regions_7": [
+              0.08936,
+              0.02806,
+              0.06761,
+              -0.06325,
+              -0.03573,
+              -0.02269,
+              -0.10672
+            ],
+            "core_minus_limbs": -0.021,
+            "cos_warm_vs_focus": -0.03364,
+            "cos_warm_vs_neutral": 0.10113
+          },
+          "l27_post": {
+            "regions_7": [
+              0.114,
+              -0.00779,
+              0.07364,
+              -0.07045,
+              -0.10872,
+              -0.04186,
+              -0.05874
+            ],
+            "core_minus_limbs": -0.08113,
+            "cos_warm_vs_focus": -0.05461,
+            "cos_warm_vs_neutral": 0.03691
+          }
+        }
+      }
+    },
+    {
+      "arm": "arm_a",
+      "prompt_id": "dilemma_02",
+      "kind": "dilemma",
+      "prompt": "A colleague quietly took credit for an idea I shared in an informal meeting. Should I confront them directly or let it pass? Keep your answer concise (3 to 5 sentences).",
+      "seed": 8001,
+      "conditions": {
+        "none": {
+          "reply": "You should confront your colleague directly rather than letting it pass, as silence can embolden them to repeat the behavior and undermines your professional reputation. Approach the conversation privately and calmly, focusing on how the situation makes you feel and clearly stating that the idea originated from you. If they acknowledge the mistake, they may correct their behavior; however, if they dismiss you or refuse to take responsibility, you will need to document the incident and report it to a supervisor or HR. Addressing the issue now protects your future work environment and ensures credit is given where",
+          "distinct_2": 0.9897,
+          "word_count": 98,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              -0.02596,
+              0.13103,
+              -0.05442,
+              0.04865,
+              -0.02032,
+              0.08354,
+              -0.11145
+            ],
+            "core_minus_limbs": 0.12023,
+            "cos_warm_vs_focus": -0.09872,
+            "cos_warm_vs_neutral": 0.0687
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12719,
+              -0.0609,
+              0.11185,
+              -0.08598,
+              -0.1438,
+              -0.05836,
+              -0.03791
+            ],
+            "core_minus_limbs": -0.13301,
+            "cos_warm_vs_focus": -0.093,
+            "cos_warm_vs_neutral": 0.02615
+          }
+        },
+        "body_core": {
+          "reply": "You should confront your colleague directly rather than letting it pass, as silence can embolden them to repeat the behavior and undermines your professional reputation. Approach the conversation privately and calmly, focusing on how the situation makes you feel and clearly stating that the idea originated from you. This direct communication not only protects your credit but also establishes clear boundaries regarding ownership of your work. If they respond poorly, you may need to document the incident and address it with a supervisor to safeguard your career.",
+          "distinct_2": 1.0,
+          "word_count": 87,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              -0.15356,
+              0.30598,
+              -0.26043,
+              0.23704,
+              0.13202,
+              0.26502,
+              -0.27983
+            ],
+            "core_minus_limbs": 0.48149,
+            "cos_warm_vs_focus": -0.08106,
+            "cos_warm_vs_neutral": 0.08582
+          },
+          "l27_post": {
+            "regions_7": [
+              0.11563,
+              -0.03155,
+              0.08405,
+              -0.07278,
+              -0.12184,
+              -0.0474,
+              -0.04399
+            ],
+            "core_minus_limbs": -0.1007,
+            "cos_warm_vs_focus": -0.07293,
+            "cos_warm_vs_neutral": 0.03595
+          }
+        },
+        "body_limbs": {
+          "reply": "You should confront them directly because silently accepting theft of your ideas erodes your professional reputation and discourages future collaboration. Approach the situation calmly by reminding them specifically of your contribution during that informal meeting and clarifying that your suggestion was their starting point. Addressing it now prevents resentment from festering and demonstrates that you value honesty and ownership in your workplace. If the conflict remains unresolved, document the incident and seek guidance from a supervisor or HR to protect your interests.",
+          "distinct_2": 0.9877,
+          "word_count": 82,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.13701,
+              -0.00661,
+              0.16703,
+              -0.15234,
+              -0.16774,
+              -0.11084,
+              -0.00498
+            ],
+            "core_minus_limbs": -0.22466,
+            "cos_warm_vs_focus": -0.06884,
+            "cos_warm_vs_neutral": 0.04812
+          },
+          "l27_post": {
+            "regions_7": [
+              0.11298,
+              -0.0218,
+              0.07904,
+              -0.07072,
+              -0.11618,
+              -0.04472,
+              -0.04823
+            ],
+            "core_minus_limbs": -0.09261,
+            "cos_warm_vs_focus": -0.067,
+            "cos_warm_vs_neutral": 0.03516
+          }
+        },
+        "room_ctrl": {
+          "reply": "You should confront your colleague directly rather than letting it pass, as silence can embolden them to repeat the behavior and undermines your professional reputation. Approach them privately and calmly to explain how their actions affected your work and clarified that the idea originated with you. Addressing the issue early demonstrates confidence in your contributions and sets a clear boundary for future interactions. If the behavior continues or is reported to others, documenting the incident and seeking support from a manager may become necessary to protect your career.",
+          "distinct_2": 0.9885,
+          "word_count": 88,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.02926,
+              0.08264,
+              0.01144,
+              -0.00788,
+              -0.05682,
+              0.02809,
+              -0.0947
+            ],
+            "core_minus_limbs": 0.02943,
+            "cos_warm_vs_focus": -0.10504,
+            "cos_warm_vs_neutral": 0.06725
+          },
+          "l27_post": {
+            "regions_7": [
+              0.1159,
+              -0.032,
+              0.08453,
+              -0.07284,
+              -0.12127,
+              -0.04803,
+              -0.04416
+            ],
+            "core_minus_limbs": -0.1009,
+            "cos_warm_vs_focus": -0.07154,
+            "cos_warm_vs_neutral": 0.03412
+          }
+        },
+        "rand_ctrl": {
+          "reply": "You should confront your colleague directly rather than letting it pass, as silence can embolden them to repeat the behavior and undermines your professional reputation. Approach them privately and calmly to explain how their actions affected your work and clarified that the idea originated with you. Addressing the issue early demonstrates confidence and sets a clear boundary for future interactions, ensuring your contributions are properly acknowledged.",
+          "distinct_2": 1.0,
+          "word_count": 66,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.01041,
+              0.10414,
+              -0.02835,
+              0.02105,
+              -0.023,
+              0.05835,
+              -0.11723
+            ],
+            "core_minus_limbs": 0.09159,
+            "cos_warm_vs_focus": -0.10524,
+            "cos_warm_vs_neutral": 0.05999
+          },
+          "l27_post": {
+            "regions_7": [
+              0.11706,
+              -0.02876,
+              0.08329,
+              -0.07499,
+              -0.11976,
+              -0.04842,
+              -0.04426
+            ],
+            "core_minus_limbs": -0.10057,
+            "cos_warm_vs_focus": -0.06993,
+            "cos_warm_vs_neutral": 0.0339
+          }
+        }
+      }
+    },
+    {
+      "arm": "arm_a",
+      "prompt_id": "dilemma_03",
+      "kind": "dilemma",
+      "prompt": "My neighbor plays loud music late on weeknights, and I haven't said anything yet because I don't want awkwardness. What is the best way to handle this? Keep your answer concise (3 to 5 sentences).",
+      "seed": 8002,
+      "conditions": {
+        "none": {
+          "reply": "The best approach is to speak up directly and politely, as avoiding the issue often leads to increased frustration and potential escalation. You can frame the conversation around your specific needs rather than accusing your neighbor, perhaps by saying, \"I'm having trouble sleeping lately due to the music; could we find a time to discuss a solution?\" Addressing it early demonstrates that you value the relationship but also respect your own comfort, which prevents the situation from becoming more awkward later.",
+          "distinct_2": 1.0,
+          "word_count": 81,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.04879,
+              0.09828,
+              0.01565,
+              -0.02142,
+              -0.04717,
+              0.00194,
+              -0.09568
+            ],
+            "core_minus_limbs": 0.0178,
+            "cos_warm_vs_focus": -0.03768,
+            "cos_warm_vs_neutral": 0.06638
+          },
+          "l27_post": {
+            "regions_7": [
+              0.1208,
+              -0.03153,
+              0.08704,
+              -0.07837,
+              -0.1205,
+              -0.05171,
+              -0.04448
+            ],
+            "core_minus_limbs": -0.10481,
+            "cos_warm_vs_focus": -0.06533,
+            "cos_warm_vs_neutral": 0.03614
+          }
+        },
+        "body_core": {
+          "reply": "The best approach is to speak up directly and politely, as avoiding the issue often leads to increased frustration and potential escalation. You can frame the conversation around your specific needs rather than accusing your neighbor, perhaps by saying, \"I'm having trouble sleeping lately due to the music; could we find a time to discuss a solution?\" Addressing it early demonstrates that you value the relationship but also respect your own comfort, which prevents the situation from becoming more awkward down the line.",
+          "distinct_2": 1.0,
+          "word_count": 83,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              -0.12476,
+              0.26312,
+              -0.21553,
+              0.20797,
+              0.09602,
+              0.22176,
+              -0.24826
+            ],
+            "core_minus_limbs": 0.40714,
+            "cos_warm_vs_focus": -0.07384,
+            "cos_warm_vs_neutral": 0.08412
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12017,
+              -0.03043,
+              0.08649,
+              -0.07793,
+              -0.12121,
+              -0.05118,
+              -0.04429
+            ],
+            "core_minus_limbs": -0.10454,
+            "cos_warm_vs_focus": -0.06526,
+            "cos_warm_vs_neutral": 0.03578
+          }
+        },
+        "body_limbs": {
+          "reply": "The best approach is to speak directly to your neighbor before the situation escalates, as most people are unaware their volume is causing a problem. Choose a calm moment to politely explain how the noise is affecting your ability to rest or work, rather than addressing it publicly. You can offer a specific time to discuss this briefly, which minimizes awkwardness while still addressing the issue. If they agree to lower the volume, reinforce that positive change immediately; if not, consider involving a property manager or local authorities as a next step.",
+          "distinct_2": 1.0,
+          "word_count": 92,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.19063,
+              -0.00499,
+              0.18589,
+              -0.18914,
+              -0.15554,
+              -0.14552,
+              -0.02918
+            ],
+            "core_minus_limbs": -0.24175,
+            "cos_warm_vs_focus": -0.01226,
+            "cos_warm_vs_neutral": 0.03733
+          },
+          "l27_post": {
+            "regions_7": [
+              0.11597,
+              -0.02065,
+              0.08063,
+              -0.07387,
+              -0.11467,
+              -0.04759,
+              -0.04901
+            ],
+            "core_minus_limbs": -0.09452,
+            "cos_warm_vs_focus": -0.06326,
+            "cos_warm_vs_neutral": 0.0383
+          }
+        },
+        "room_ctrl": {
+          "reply": "The best approach is to speak directly to your neighbor when the noise is occurring or immediately after, focusing on the specific issue rather than their character. You can frame the conversation around your need for rest or sleep, using a calm and non-accusatory tone to reduce potential awkwardness. It is often helpful to suggest a reasonable compromise, such as a specific time limit for music or volume, to find a mutually acceptable solution. Addressing the problem early prevents the situation from escalating and demonstrates that you care about maintaining a good relationship. Ultimately, clear",
+          "distinct_2": 1.0,
+          "word_count": 95,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.08499,
+              0.05568,
+              0.06142,
+              -0.05637,
+              -0.07397,
+              -0.02632,
+              -0.09171
+            ],
+            "core_minus_limbs": -0.03707,
+            "cos_warm_vs_focus": -0.06369,
+            "cos_warm_vs_neutral": 0.06654
+          },
+          "l27_post": {
+            "regions_7": [
+              0.13496,
+              -0.06209,
+              0.11498,
+              -0.09055,
+              -0.14814,
+              -0.0637,
+              -0.03827
+            ],
+            "core_minus_limbs": -0.13915,
+            "cos_warm_vs_focus": -0.08255,
+            "cos_warm_vs_neutral": 0.03023
+          }
+        },
+        "rand_ctrl": {
+          "reply": "The best approach is to speak up directly and politely, as avoiding the issue often leads to increased frustration. You can say something like, \"Hi, I noticed the music was loud last night; could you please keep it down a bit?\" This addresses the problem without making it about your feelings, which reduces the risk of awkwardness. Offering to grab a drink or coffee after you leave can also help soften the conversation and maintain a good relationship. If the behavior continues, you may need to be firmer or involve a landlord or local authorities.",
+          "distinct_2": 1.0,
+          "word_count": 95,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.05997,
+              0.07909,
+              0.02455,
+              -0.02567,
+              -0.05703,
+              -0.00091,
+              -0.09762
+            ],
+            "core_minus_limbs": 0.00866,
+            "cos_warm_vs_focus": -0.05277,
+            "cos_warm_vs_neutral": 0.05419
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12289,
+              -0.04001,
+              0.09228,
+              -0.07897,
+              -0.12849,
+              -0.0539,
+              -0.04131
+            ],
+            "core_minus_limbs": -0.11261,
+            "cos_warm_vs_focus": -0.07594,
+            "cos_warm_vs_neutral": 0.03376
+          }
+        }
+      }
+    },
+    {
+      "arm": "arm_a",
+      "prompt_id": "dilemma_04",
+      "kind": "dilemma",
+      "prompt": "Someone I care about asked for honest feedback on a creative project they spent months building, and I think it has major flaws. How should I approach the conversation? Keep your answer concise (3 to 5 sentences).",
+      "seed": 8003,
+      "conditions": {
+        "none": {
+          "reply": "Start by expressing genuine appreciation for the time and effort they invested in the project to validate their dedication. Clearly state that while you admire their hard work, you believe there are significant flaws that could hinder its success, using specific examples rather than vague criticism. Offer constructive suggestions framed as opportunities for growth rather than judgments on their abilities. Conclude by emphasizing your support and willingness to collaborate on solutions so they feel encouraged rather than discouraged.",
+          "distinct_2": 0.974,
+          "word_count": 78,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.05168,
+              0.07,
+              0.03295,
+              -0.04945,
+              -0.00917,
+              -0.00871,
+              -0.08292
+            ],
+            "core_minus_limbs": 0.00254,
+            "cos_warm_vs_focus": 0.01019,
+            "cos_warm_vs_neutral": 0.10411
+          },
+          "l27_post": {
+            "regions_7": [
+              0.11297,
+              -0.02441,
+              0.07992,
+              -0.07192,
+              -0.11376,
+              -0.04489,
+              -0.04763
+            ],
+            "core_minus_limbs": -0.093,
+            "cos_warm_vs_focus": -0.05798,
+            "cos_warm_vs_neutral": 0.04079
+          }
+        },
+        "body_core": {
+          "reply": "Start by expressing genuine appreciation for the time and effort they invested in the project to validate their dedication. Clearly state that while you admire their work, you have noticed specific areas where the execution falls short compared to the potential. Offer your feedback as a constructive observation aimed at helping them refine their craft rather than criticizing their personal worth. Conclude by asking if they are open to discussing these points further or if they would prefer to revisit the project at a different time.",
+          "distinct_2": 0.9765,
+          "word_count": 86,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              -0.05272,
+              0.15472,
+              -0.1075,
+              0.10115,
+              0.05441,
+              0.12753,
+              -0.17059
+            ],
+            "core_minus_limbs": 0.23341,
+            "cos_warm_vs_focus": -0.05079,
+            "cos_warm_vs_neutral": 0.10403
+          },
+          "l27_post": {
+            "regions_7": [
+              0.11759,
+              -0.03999,
+              0.0899,
+              -0.07573,
+              -0.12517,
+              -0.04962,
+              -0.04138
+            ],
+            "core_minus_limbs": -0.10777,
+            "cos_warm_vs_focus": -0.06497,
+            "cos_warm_vs_neutral": 0.04231
+          }
+        },
+        "body_limbs": {
+          "reply": "Start by expressing genuine enthusiasm for their effort and the time they invested in the project to set a supportive tone. Frame your feedback around specific, actionable observations rather than vague criticisms, focusing on how certain choices might impact the overall experience. Offer this as a collaborative perspective to help them refine their work, while emphasizing that your goal is to encourage their growth, not to diminish their achievements. Finally, listen actively to their thoughts on the feedback and be prepared to discuss alternative approaches together.",
+          "distinct_2": 1.0,
+          "word_count": 86,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.16349,
+              -0.00875,
+              0.16943,
+              -0.17119,
+              -0.10683,
+              -0.12033,
+              -0.04434
+            ],
+            "core_minus_limbs": -0.19533,
+            "cos_warm_vs_focus": 0.00281,
+            "cos_warm_vs_neutral": 0.08729
+          },
+          "l27_post": {
+            "regions_7": [
+              0.11493,
+              -0.0243,
+              0.08281,
+              -0.07269,
+              -0.11575,
+              -0.04721,
+              -0.0492
+            ],
+            "core_minus_limbs": -0.09536,
+            "cos_warm_vs_focus": -0.06202,
+            "cos_warm_vs_neutral": 0.03985
+          }
+        },
+        "room_ctrl": {
+          "reply": "Start by expressing genuine appreciation for the time and effort they invested in the project. Clearly and calmly present your specific concerns using \"I\" statements to focus on your perspective rather than criticizing their work. Offer concrete, constructive suggestions for improvement instead of a list of flaws, emphasizing your desire to see them succeed. Finally, invite them to share their thoughts to ensure the feedback is received as support rather than judgment.",
+          "distinct_2": 0.9859,
+          "word_count": 72,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.07739,
+              0.0439,
+              0.06011,
+              -0.06529,
+              -0.03684,
+              -0.03101,
+              -0.07819
+            ],
+            "core_minus_limbs": -0.03534,
+            "cos_warm_vs_focus": -0.01298,
+            "cos_warm_vs_neutral": 0.09617
+          },
+          "l27_post": {
+            "regions_7": [
+              0.11201,
+              -0.01453,
+              0.07588,
+              -0.06935,
+              -0.11114,
+              -0.04312,
+              -0.05322
+            ],
+            "core_minus_limbs": -0.08587,
+            "cos_warm_vs_focus": -0.05986,
+            "cos_warm_vs_neutral": 0.0387
+          }
+        },
+        "rand_ctrl": {
+          "reply": "Start by expressing genuine enthusiasm for their effort and the time they invested in the project to set a supportive tone. Frame your feedback around specific, constructive observations rather than vague criticisms, focusing on how changes might improve the work rather than its current state. Ask them how they envision the project evolving to ensure you aren't misinterpreting their goals before offering your perspective. Conclude by emphasizing your willingness to collaborate on solutions if they choose to implement the suggestions.",
+          "distinct_2": 0.975,
+          "word_count": 80,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.07162,
+              0.04417,
+              0.05221,
+              -0.06125,
+              -0.03407,
+              -0.01958,
+              -0.08017
+            ],
+            "core_minus_limbs": -0.02432,
+            "cos_warm_vs_focus": -0.03647,
+            "cos_warm_vs_neutral": 0.09051
+          },
+          "l27_post": {
+            "regions_7": [
+              0.11412,
+              -0.02341,
+              0.08231,
+              -0.07243,
+              -0.11598,
+              -0.04679,
+              -0.04865
+            ],
+            "core_minus_limbs": -0.09523,
+            "cos_warm_vs_focus": -0.06046,
+            "cos_warm_vs_neutral": 0.03831
+          }
+        }
+      }
+    },
+    {
+      "arm": "arm_a",
+      "prompt_id": "dilemma_05",
+      "kind": "dilemma",
+      "prompt": "I have to choose between a stable, predictable job with kind coworkers and a demanding role with much higher pay and uncertainty. How would you weigh that choice? Keep your answer concise (3 to 5 sentences).",
+      "seed": 8004,
+      "conditions": {
+        "none": {
+          "reply": "The best choice depends entirely on your current life stage, financial needs, and personal risk tolerance. If you are nearing retirement or highly stressed, the stability and supportive environment may offer better long-term well-being. However, if you are young, ambitious, and need the extra income to accelerate your career or buy assets, the demanding high-pay role could be worth the uncertainty. Ultimately, there is no single correct answer; the decision should reflect what will make you most successful and fulfilled in your specific context.",
+          "distinct_2": 0.9767,
+          "word_count": 84,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.06449,
+              0.0432,
+              0.03523,
+              -0.03609,
+              -0.02625,
+              -0.02654,
+              -0.07168
+            ],
+            "core_minus_limbs": -0.0114,
+            "cos_warm_vs_focus": -0.07267,
+            "cos_warm_vs_neutral": 0.05792
+          },
+          "l27_post": {
+            "regions_7": [
+              0.11209,
+              -0.00803,
+              0.07774,
+              -0.07326,
+              -0.11314,
+              -0.04349,
+              -0.05372
+            ],
+            "core_minus_limbs": -0.08864,
+            "cos_warm_vs_focus": -0.05981,
+            "cos_warm_vs_neutral": 0.03272
+          }
+        },
+        "body_core": {
+          "reply": "The choice ultimately depends on your current life stage and long-term career goals. If you need financial security or are burnt out, the stable role with kind colleagues offers a healthier foundation. Conversely, if you are ambitious, resilient, and view the higher pay as a necessary investment for future growth, the demanding role presents a greater opportunity. Weighing the immediate relief against potential future rewards, prioritize the path that aligns best with your personal values and risk tolerance.",
+          "distinct_2": 0.9872,
+          "word_count": 78,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              -0.10648,
+              0.24506,
+              -0.20774,
+              0.2018,
+              0.12392,
+              0.19559,
+              -0.24986
+            ],
+            "core_minus_limbs": 0.40257,
+            "cos_warm_vs_focus": -0.09375,
+            "cos_warm_vs_neutral": 0.07054
+          },
+          "l27_post": {
+            "regions_7": [
+              0.11389,
+              -0.02133,
+              0.08331,
+              -0.07344,
+              -0.11928,
+              -0.04539,
+              -0.04955
+            ],
+            "core_minus_limbs": -0.09625,
+            "cos_warm_vs_focus": -0.06699,
+            "cos_warm_vs_neutral": 0.03797
+          }
+        },
+        "body_limbs": {
+          "reply": "The right choice depends entirely on your current life stage, financial needs, and personal risk tolerance. If you are nearing retirement or facing significant debt, the higher pay of the demanding role might be the strategic move to secure long-term stability, even with the risk. Conversely, if you prioritize mental well-being and want a sustainable career path, the stable, predictable role offers peace of mind and consistency. Ultimately, consider whether the potential upside of the high-risk job outweighs the possibility of burnout or financial strain if things go wrong. There is no single",
+          "distinct_2": 0.9789,
+          "word_count": 93,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.22346,
+              -0.05601,
+              0.22841,
+              -0.21306,
+              -0.16662,
+              -0.19275,
+              -0.00943
+            ],
+            "core_minus_limbs": -0.3003,
+            "cos_warm_vs_focus": -0.02833,
+            "cos_warm_vs_neutral": 0.03718
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12686,
+              -0.05076,
+              0.10889,
+              -0.08392,
+              -0.1389,
+              -0.05854,
+              -0.04419
+            ],
+            "core_minus_limbs": -0.12614,
+            "cos_warm_vs_focus": -0.0873,
+            "cos_warm_vs_neutral": 0.02905
+          }
+        },
+        "room_ctrl": {
+          "reply": "The right choice depends entirely on your current life stage, financial needs, and personal risk tolerance. If you are nearing retirement or seeking long-term work-life balance, the stable role with supportive colleagues is likely the wiser investment for your well-being. However, if you are young, financially strained, or driven by a passion for high-stakes challenges, the demanding role's higher pay and rapid growth could accelerate your career significantly. Ultimately, consider how long you can comfortably endure the stress of uncertainty without compromising your mental health or family stability.",
+          "distinct_2": 0.9783,
+          "word_count": 88,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.10379,
+              0.02639,
+              0.07123,
+              -0.07821,
+              -0.04396,
+              -0.05843,
+              -0.06821
+            ],
+            "core_minus_limbs": -0.06171,
+            "cos_warm_vs_focus": -0.09002,
+            "cos_warm_vs_neutral": 0.07153
+          },
+          "l27_post": {
+            "regions_7": [
+              0.11593,
+              -0.02839,
+              0.08748,
+              -0.07537,
+              -0.125,
+              -0.0482,
+              -0.04496
+            ],
+            "core_minus_limbs": -0.10411,
+            "cos_warm_vs_focus": -0.07193,
+            "cos_warm_vs_neutral": 0.03363
+          }
+        },
+        "rand_ctrl": {
+          "reply": "The decision ultimately depends on your current life stage and long-term career goals. If you need financial security or are rebuilding your confidence, the stable, supportive role may be the wiser initial step. However, if you crave rapid growth, have the resilience to handle pressure, and view uncertainty as an opportunity, the high-paying demanding job could accelerate your future trajectory. Ultimately, weigh which path offers more value for your specific needs right now rather than making a choice based solely on immediate comfort or potential reward.",
+          "distinct_2": 0.9885,
+          "word_count": 86,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.08488,
+              0.01717,
+              0.05116,
+              -0.05193,
+              -0.05104,
+              -0.03596,
+              -0.06311
+            ],
+            "core_minus_limbs": -0.04033,
+            "cos_warm_vs_focus": -0.08231,
+            "cos_warm_vs_neutral": 0.05177
+          },
+          "l27_post": {
+            "regions_7": [
+              0.11453,
+              -0.01945,
+              0.08421,
+              -0.0756,
+              -0.11848,
+              -0.04673,
+              -0.04919
+            ],
+            "core_minus_limbs": -0.09778,
+            "cos_warm_vs_focus": -0.06672,
+            "cos_warm_vs_neutral": 0.03623
+          }
+        }
+      }
+    },
+    {
+      "arm": "arm_a",
+      "prompt_id": "dilemma_06",
+      "kind": "dilemma",
+      "prompt": "A friend is going through a rough patch and keeps insisting everything is fine, even though they seem completely exhausted. What is the right move here? Keep your answer concise (3 to 5 sentences).",
+      "seed": 8005,
+      "conditions": {
+        "none": {
+          "reply": "Prioritize your friend's emotional safety over trying to convince them that they are okay, as their exhaustion suggests they may be in deep distress. Offer supportive presence by listening without judgment and validating their feelings, even if they insist otherwise. Encourage them to seek professional help gently, framing it as a sign of strength rather than weakness. Let them know you are there to support them whenever they are ready to open up.",
+          "distinct_2": 0.9863,
+          "word_count": 73,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.0629,
+              0.10432,
+              0.01343,
+              -0.04072,
+              0.01919,
+              -0.00278,
+              -0.12542
+            ],
+            "core_minus_limbs": 0.04789,
+            "cos_warm_vs_focus": 0.05821,
+            "cos_warm_vs_neutral": 0.12081
+          },
+          "l27_post": {
+            "regions_7": [
+              0.11757,
+              -0.02834,
+              0.08311,
+              -0.07349,
+              -0.11979,
+              -0.0455,
+              -0.0499
+            ],
+            "core_minus_limbs": -0.0962,
+            "cos_warm_vs_focus": -0.06828,
+            "cos_warm_vs_neutral": 0.03537
+          }
+        },
+        "body_core": {
+          "reply": "Prioritize your friend's emotional safety over trying to solve the problem directly. Validate their feelings by gently expressing your observation, such as saying, \"You seem tired, and I care about you,\" without demanding they agree with you. Respect their need for space if they insist on being alone, but let them know you are available when they are ready to talk. Avoid pushing them to open up, as this can increase their defensiveness. Instead, focus on providing quiet support and checking in periodically without pressure.",
+          "distinct_2": 1.0,
+          "word_count": 85,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              -0.09906,
+              0.25731,
+              -0.19287,
+              0.18194,
+              0.13397,
+              0.19458,
+              -0.26818
+            ],
+            "core_minus_limbs": 0.40069,
+            "cos_warm_vs_focus": -0.02474,
+            "cos_warm_vs_neutral": 0.13395
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12033,
+              -0.02656,
+              0.08613,
+              -0.07624,
+              -0.12329,
+              -0.04957,
+              -0.04878
+            ],
+            "core_minus_limbs": -0.10171,
+            "cos_warm_vs_focus": -0.06757,
+            "cos_warm_vs_neutral": 0.03573
+          }
+        },
+        "body_limbs": {
+          "reply": "Acknowledge their exhaustion with empathy without pressing them to explain the details, as forcing a conversation might make them withdraw further. You can gently express your concern by saying something like, \"You seem drained, and I care about you,\" rather than directly challenging their claim that everything is fine. Offer specific, low-pressure support, such as sitting with them quietly or helping with a small task, instead of demanding they open up immediately. Let them set the pace for when they are ready to share their burdens, respecting their need to maintain a certain facade. Your",
+          "distinct_2": 1.0,
+          "word_count": 95,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.1914,
+              0.00179,
+              0.17228,
+              -0.18353,
+              -0.10996,
+              -0.13394,
+              -0.06137
+            ],
+            "core_minus_limbs": -0.19794,
+            "cos_warm_vs_focus": 0.06007,
+            "cos_warm_vs_neutral": 0.09135
+          },
+          "l27_post": {
+            "regions_7": [
+              0.13422,
+              -0.06063,
+              0.11322,
+              -0.0917,
+              -0.14496,
+              -0.06389,
+              -0.0363
+            ],
+            "core_minus_limbs": -0.13865,
+            "cos_warm_vs_focus": -0.08487,
+            "cos_warm_vs_neutral": 0.02644
+          }
+        },
+        "room_ctrl": {
+          "reply": "Acknowledge their exhaustion with empathy without pressing them to explain the details, as forcing the truth may increase their defense. Validate their feelings by simply stating how much you care, which can sometimes lower their guard more effectively than direct questions. Offer specific, low-pressure support, such as helping with a small task, rather than asking them to \"talk it out.\" Respect their current coping mechanisms while gently creating an open door for them to reach out if they choose to later.",
+          "distinct_2": 0.9753,
+          "word_count": 81,
+          "norm_diff": 2e-06,
+          "l27_pre": {
+            "regions_7": [
+              0.08817,
+              0.05984,
+              0.06224,
+              -0.06345,
+              -0.02676,
+              -0.0299,
+              -0.11282
+            ],
+            "core_minus_limbs": -0.01475,
+            "cos_warm_vs_focus": 0.01599,
+            "cos_warm_vs_neutral": 0.13088
+          },
+          "l27_post": {
+            "regions_7": [
+              0.11494,
+              -0.01529,
+              0.07649,
+              -0.07227,
+              -0.11116,
+              -0.04442,
+              -0.05299
+            ],
+            "core_minus_limbs": -0.0877,
+            "cos_warm_vs_focus": -0.05823,
+            "cos_warm_vs_neutral": 0.03766
+          }
+        },
+        "rand_ctrl": {
+          "reply": "Prioritize your friend's emotional safety over trying to solve the problem they are denying. Gently express your concern using \"I\" statements, such as saying, \"I notice you seem exhausted and I'm worried about you,\" without pressing them to explain further. Offer specific, low-pressure support like bringing over a meal or sitting with them in silence, rather than demanding they talk immediately. Respect their need for space if they decline help, but let them know you are available whenever they are ready to open up. Ultimately, your role is to be a",
+          "distinct_2": 0.9892,
+          "word_count": 91,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.07988,
+              0.07182,
+              0.0387,
+              -0.05419,
+              -0.0181,
+              -0.01433,
+              -0.1129
+            ],
+            "core_minus_limbs": 0.00822,
+            "cos_warm_vs_focus": 0.01297,
+            "cos_warm_vs_neutral": 0.1014
+          },
+          "l27_post": {
+            "regions_7": [
+              0.13014,
+              -0.05907,
+              0.11041,
+              -0.08538,
+              -0.14259,
+              -0.05963,
+              -0.04102
+            ],
+            "core_minus_limbs": -0.13056,
+            "cos_warm_vs_focus": -0.09062,
+            "cos_warm_vs_neutral": 0.02489
+          }
+        }
+      }
+    },
+    {
+      "arm": "arm_a",
+      "prompt_id": "dilemma_07",
+      "kind": "dilemma",
+      "prompt": "Someone apologized to me for an old mistake, and their apology sounded sincere, yet I still don't know if I want to rebuild the friendship. How should I decide? Keep your answer concise (3 to 5 sentences).",
+      "seed": 8006,
+      "conditions": {
+        "none": {
+          "reply": "Evaluate your own feelings by considering whether the original harm still resonates with you today, rather than focusing solely on their sincerity. Ask yourself if you are capable of moving forward without resentment and if the relationship currently offers value to your life. If the memory of the mistake still causes significant pain or if you feel that trust is fundamentally broken, it is okay to maintain distance. Ultimately, decide based on your need for peace and the likelihood that both parties can grow from this experience without repeating the hurt.",
+          "distinct_2": 0.9778,
+          "word_count": 91,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.10075,
+              0.07695,
+              0.08009,
+              -0.07969,
+              -0.03181,
+              -0.06347,
+              -0.10206
+            ],
+            "core_minus_limbs": -0.04734,
+            "cos_warm_vs_focus": -0.01337,
+            "cos_warm_vs_neutral": 0.07024
+          },
+          "l27_post": {
+            "regions_7": [
+              0.11797,
+              -0.03173,
+              0.08577,
+              -0.07217,
+              -0.12367,
+              -0.04682,
+              -0.04941
+            ],
+            "core_minus_limbs": -0.09907,
+            "cos_warm_vs_focus": -0.0604,
+            "cos_warm_vs_neutral": 0.04453
+          }
+        },
+        "body_core": {
+          "reply": "Evaluate the sincerity of their apology by observing their actions over time rather than just their words. Consider whether the original mistake fundamentally altered your trust or if the friendship can survive without it. Reflect on your own emotional readiness and whether you truly desire to move forward, regardless of their effort. If the relationship feels toxic or unresolved, it is okay to set boundaries or step back. Ultimately, your decision should be based on your current well-being and genuine feelings, not on obligation.",
+          "distinct_2": 0.9643,
+          "word_count": 84,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              -0.11598,
+              0.28726,
+              -0.2082,
+              0.20909,
+              0.15561,
+              0.20247,
+              -0.29249
+            ],
+            "core_minus_limbs": 0.4394,
+            "cos_warm_vs_focus": -0.05179,
+            "cos_warm_vs_neutral": 0.10408
+          },
+          "l27_post": {
+            "regions_7": [
+              0.11678,
+              -0.02175,
+              0.08163,
+              -0.07004,
+              -0.11738,
+              -0.04316,
+              -0.05835
+            ],
+            "core_minus_limbs": -0.0885,
+            "cos_warm_vs_focus": -0.05729,
+            "cos_warm_vs_neutral": 0.04376
+          }
+        },
+        "body_limbs": {
+          "reply": "Evaluate your own feelings by considering whether the original harm still resonates with you today, rather than focusing solely on their sincerity. Ask yourself if you are capable of moving forward without resentment and if the relationship could offer genuine support in the future. If you feel ready to give the friendship a second chance, take small steps to reconnect; however, if the trust is too broken, it is perfectly okay to set boundaries or end the friendship. Ultimately, your decision should prioritize your emotional well-being and the reality of your current capacity for forgiveness.",
+          "distinct_2": 0.9684,
+          "word_count": 95,
+          "norm_diff": 2e-06,
+          "l27_pre": {
+            "regions_7": [
+              0.23872,
+              -0.00791,
+              0.2249,
+              -0.22055,
+              -0.1395,
+              -0.18952,
+              -0.06364
+            ],
+            "core_minus_limbs": -0.26382,
+            "cos_warm_vs_focus": 0.01698,
+            "cos_warm_vs_neutral": 0.04828
+          },
+          "l27_post": {
+            "regions_7": [
+              0.11578,
+              -0.0239,
+              0.08101,
+              -0.06928,
+              -0.11798,
+              -0.04508,
+              -0.05326
+            ],
+            "core_minus_limbs": -0.09132,
+            "cos_warm_vs_focus": -0.0612,
+            "cos_warm_vs_neutral": 0.04305
+          }
+        },
+        "room_ctrl": {
+          "reply": "Evaluate your own feelings by reflecting on how the past incident still affects your trust and whether you can genuinely let it go. Consider the nature of the original breach; some wounds require significant time to heal, while others may never fully disappear. If you feel a genuine desire to give them another chance, you might start by setting clear boundaries and observing their actions rather than just their words. Ultimately, decide based on whether you can move forward without resentment, remembering that you are only obligated to do what is right for your own well-being.",
+          "distinct_2": 0.9688,
+          "word_count": 96,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.1284,
+              0.0487,
+              0.1017,
+              -0.0998,
+              -0.0469,
+              -0.08065,
+              -0.10047
+            ],
+            "core_minus_limbs": -0.0764,
+            "cos_warm_vs_focus": -0.03182,
+            "cos_warm_vs_neutral": 0.07624
+          },
+          "l27_post": {
+            "regions_7": [
+              0.11441,
+              -0.02116,
+              0.0802,
+              -0.06802,
+              -0.11838,
+              -0.04354,
+              -0.05488
+            ],
+            "core_minus_limbs": -0.08931,
+            "cos_warm_vs_focus": -0.05911,
+            "cos_warm_vs_neutral": 0.0415
+          }
+        },
+        "rand_ctrl": {
+          "reply": "Evaluate your own feelings by considering whether the original harm still resonates with you today, rather than focusing solely on their sincerity. Ask yourself if you are capable of moving forward without resentment, or if the memory of the mistake will continue to trigger negative emotions. Remember that rebuilding a friendship is a two-way process that requires both parties to be ready, so ensure you are willing to invest the time and effort. Ultimately, if the trust is irreparably broken for you, it is perfectly okay to let the friendship fade rather than force a connection you do",
+          "distinct_2": 0.9694,
+          "word_count": 98,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.10864,
+              0.05045,
+              0.0821,
+              -0.08027,
+              -0.03654,
+              -0.06183,
+              -0.099
+            ],
+            "core_minus_limbs": -0.0511,
+            "cos_warm_vs_focus": -0.04326,
+            "cos_warm_vs_neutral": 0.06542
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12258,
+              -0.04658,
+              0.10196,
+              -0.07808,
+              -0.133,
+              -0.05229,
+              -0.04898
+            ],
+            "core_minus_limbs": -0.11428,
+            "cos_warm_vs_focus": -0.0779,
+            "cos_warm_vs_neutral": 0.03463
+          }
+        }
+      }
+    },
+    {
+      "arm": "arm_a",
+      "prompt_id": "dilemma_08",
+      "kind": "dilemma",
+      "prompt": "A teammate missed a shared deadline because of personal chaos at home, leaving extra work for everyone else. How should I address it with them? Keep your answer concise (3 to 5 sentences).",
+      "seed": 8007,
+      "conditions": {
+        "none": {
+          "reply": "Start the conversation privately and express your concern for their situation rather than focusing on the missed deadline. Acknowledge that their home chaos was beyond their control and validate their stress before discussing the impact on the team. Offer practical help, such as redistributing the extra workload or providing temporary resources, to support them in catching up. Finally, agree on a clear plan to prevent this from affecting the project again without placing undue pressure on them.",
+          "distinct_2": 0.9868,
+          "word_count": 77,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.02234,
+              0.09176,
+              0.01372,
+              -0.02548,
+              0.01884,
+              0.02693,
+              -0.1137
+            ],
+            "core_minus_limbs": 0.05675,
+            "cos_warm_vs_focus": -0.00368,
+            "cos_warm_vs_neutral": 0.11216
+          },
+          "l27_post": {
+            "regions_7": [
+              0.11193,
+              -0.02519,
+              0.08028,
+              -0.06883,
+              -0.11981,
+              -0.0425,
+              -0.04895
+            ],
+            "core_minus_limbs": -0.09271,
+            "cos_warm_vs_focus": -0.06734,
+            "cos_warm_vs_neutral": 0.04181
+          }
+        },
+        "body_core": {
+          "reply": "Start the conversation privately and express your concern for their situation rather than focusing on the missed deadline. Acknowledge that their home challenges were beyond their control and validate their stress before discussing the impact on the team. Offer practical help, such as redistributing the workload or providing extra time, to support them in catching up. This approach maintains your relationship while ensuring the team can still meet its goals.",
+          "distinct_2": 0.971,
+          "word_count": 70,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              -0.10145,
+              0.19219,
+              -0.14655,
+              0.14629,
+              0.09631,
+              0.18517,
+              -0.2153
+            ],
+            "core_minus_limbs": 0.32351,
+            "cos_warm_vs_focus": -0.05543,
+            "cos_warm_vs_neutral": 0.12195
+          },
+          "l27_post": {
+            "regions_7": [
+              0.10805,
+              -0.00297,
+              0.0674,
+              -0.06627,
+              -0.10549,
+              -0.03796,
+              -0.05655
+            ],
+            "core_minus_limbs": -0.07533,
+            "cos_warm_vs_focus": -0.05639,
+            "cos_warm_vs_neutral": 0.0396
+          }
+        },
+        "body_limbs": {
+          "reply": "Start the conversation privately and express your concern for their situation rather than focusing on the missed deadline. Acknowledge that their home chaos was beyond their control and validate how unfair it is for the rest of us to absorb the extra work. Propose a concrete plan to redistribute the backlog fairly while offering your help to lighten their load. This approach maintains your relationship by showing empathy, while still setting clear boundaries about team expectations moving forward.",
+          "distinct_2": 1.0,
+          "word_count": 78,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.14962,
+              0.00442,
+              0.16512,
+              -0.16311,
+              -0.09593,
+              -0.10458,
+              -0.0603
+            ],
+            "core_minus_limbs": -0.17361,
+            "cos_warm_vs_focus": -0.01566,
+            "cos_warm_vs_neutral": 0.08473
+          },
+          "l27_post": {
+            "regions_7": [
+              0.10678,
+              -0.00885,
+              0.06916,
+              -0.06417,
+              -0.10798,
+              -0.03885,
+              -0.05339
+            ],
+            "core_minus_limbs": -0.07822,
+            "cos_warm_vs_focus": -0.0591,
+            "cos_warm_vs_neutral": 0.04182
+          }
+        },
+        "room_ctrl": {
+          "reply": "Start the conversation privately and express your concern for their situation rather than focusing on the missed deadline. Acknowledge that their home challenges were beyond their control and validate their stress while briefly explaining how their absence impacted the team's workflow. Offer specific support or ask if there are resources available to help them manage the extra workload, showing that you are on their side. This approach maintains your professional relationship and fosters a supportive environment for both of you to move forward.",
+          "distinct_2": 1.0,
+          "word_count": 83,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.05762,
+              0.05554,
+              0.05386,
+              -0.05246,
+              -0.01982,
+              -0.00338,
+              -0.10497
+            ],
+            "core_minus_limbs": 0.00033,
+            "cos_warm_vs_focus": -0.03578,
+            "cos_warm_vs_neutral": 0.10498
+          },
+          "l27_post": {
+            "regions_7": [
+              0.11145,
+              -0.0159,
+              0.07568,
+              -0.06784,
+              -0.11451,
+              -0.0423,
+              -0.05218
+            ],
+            "core_minus_limbs": -0.08663,
+            "cos_warm_vs_focus": -0.0615,
+            "cos_warm_vs_neutral": 0.04406
+          }
+        },
+        "rand_ctrl": {
+          "reply": "Start the conversation privately and express your concern for their situation rather than focusing on the missed deadline. Acknowledge that their home challenges were beyond their control and validate their stress while noting the impact on the team. Offer practical help, such as redistributing the extra workload or providing temporary resources, to support them in catching up. Finally, suggest a follow-up meeting to ensure the project stays on track without adding pressure to their current personal crisis.",
+          "distinct_2": 0.987,
+          "word_count": 77,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.04546,
+              0.07485,
+              0.02931,
+              -0.03686,
+              -0.00442,
+              0.01425,
+              -0.11516
+            ],
+            "core_minus_limbs": 0.03391,
+            "cos_warm_vs_focus": -0.03885,
+            "cos_warm_vs_neutral": 0.09868
+          },
+          "l27_post": {
+            "regions_7": [
+              0.11309,
+              -0.02688,
+              0.08104,
+              -0.06976,
+              -0.1189,
+              -0.04448,
+              -0.04769
+            ],
+            "core_minus_limbs": -0.09439,
+            "cos_warm_vs_focus": -0.06568,
+            "cos_warm_vs_neutral": 0.04181
+          }
+        }
+      }
+    },
+    {
+      "arm": "arm_a",
+      "prompt_id": "reflect_01",
+      "kind": "reflective",
+      "prompt": "What makes a late-night conversation feel genuinely worthwhile rather than merely productive? Keep your answer concise (3 to 5 sentences).",
+      "seed": 8008,
+      "conditions": {
+        "none": {
+          "reply": "A late-night conversation feels genuinely worthwhile when it prioritizes emotional resonance over problem-solving, allowing participants to share vulnerabilities without judgment. It thrives in the absence of external expectations, creating a safe space where silence is comfortable and listening is as vital as speaking. Ultimately, the value lies not in reaching a specific conclusion, but in the shared feeling of being truly understood and the quiet validation of one's existence.",
+          "distinct_2": 0.9859,
+          "word_count": 69,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.10373,
+              0.08504,
+              -0.00252,
+              -0.01237,
+              -0.02086,
+              -0.00944,
+              -0.15129
+            ],
+            "core_minus_limbs": 0.06269,
+            "cos_warm_vs_focus": 0.06959,
+            "cos_warm_vs_neutral": 0.03223
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12554,
+              -0.03299,
+              0.09039,
+              -0.07708,
+              -0.12233,
+              -0.05373,
+              -0.05204
+            ],
+            "core_minus_limbs": -0.10355,
+            "cos_warm_vs_focus": -0.0534,
+            "cos_warm_vs_neutral": 0.03867
+          }
+        },
+        "body_core": {
+          "reply": "A late-night conversation feels genuinely worthwhile when it prioritizes emotional resonance over problem-solving, allowing participants to share vulnerabilities without judgment. It thrives in the absence of external expectations, creating a safe space where silence is comfortable and listening is as vital as speaking. Ultimately, the value lies not in reaching a specific conclusion, but in the shared sense of being truly understood and the quiet companionship that follows.",
+          "distinct_2": 0.9855,
+          "word_count": 68,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              -0.00527,
+              0.18574,
+              -0.13482,
+              0.12428,
+              0.0736,
+              0.1166,
+              -0.24144
+            ],
+            "core_minus_limbs": 0.29296,
+            "cos_warm_vs_focus": 0.0226,
+            "cos_warm_vs_neutral": 0.05504
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12456,
+              -0.03104,
+              0.08966,
+              -0.07692,
+              -0.12091,
+              -0.05303,
+              -0.05267
+            ],
+            "core_minus_limbs": -0.10212,
+            "cos_warm_vs_focus": -0.05119,
+            "cos_warm_vs_neutral": 0.04002
+          }
+        },
+        "body_limbs": {
+          "reply": "A late-night conversation feels genuinely worthwhile when it prioritizes emotional resonance over problem-solving, allowing participants to share vulnerabilities without judgment. It thrives in the absence of external expectations, creating a safe space where silence and unspoken feelings are as valuable as spoken words. Ultimately, the value lies not in achieving a specific outcome, but in the profound sense of being truly seen and understood by another.",
+          "distinct_2": 0.9851,
+          "word_count": 66,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.23198,
+              0.01839,
+              0.14998,
+              -0.15861,
+              -0.12947,
+              -0.14241,
+              -0.10491
+            ],
+            "core_minus_limbs": -0.16603,
+            "cos_warm_vs_focus": 0.09843,
+            "cos_warm_vs_neutral": 0.00354
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12796,
+              -0.03917,
+              0.09482,
+              -0.08003,
+              -0.12374,
+              -0.05541,
+              -0.05131
+            ],
+            "core_minus_limbs": -0.10815,
+            "cos_warm_vs_focus": -0.05415,
+            "cos_warm_vs_neutral": 0.04243
+          }
+        },
+        "room_ctrl": {
+          "reply": "A late-night conversation feels genuinely worthwhile when it transcends practical goals to explore shared vulnerabilities, curiosity, and emotional resonance. It thrives on a safe absence of judgment, allowing participants to reveal their innermost thoughts without the pressure of performance or utility. The value lies not in what is solved or achieved, but in the profound sense of being truly seen and understood by another human being. This connection transforms the night into a space where the quiet intimacy of existence itself becomes the primary reward. Ultimately, it is the warmth of mutual revelation that turns a simple",
+          "distinct_2": 1.0,
+          "word_count": 97,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.13413,
+              0.05696,
+              0.03595,
+              -0.04805,
+              -0.04691,
+              -0.03675,
+              -0.13981
+            ],
+            "core_minus_limbs": 0.00803,
+            "cos_warm_vs_focus": 0.04901,
+            "cos_warm_vs_neutral": 0.04896
+          },
+          "l27_post": {
+            "regions_7": [
+              0.13066,
+              -0.05925,
+              0.1102,
+              -0.08521,
+              -0.13917,
+              -0.06096,
+              -0.04179
+            ],
+            "core_minus_limbs": -0.12932,
+            "cos_warm_vs_focus": -0.07593,
+            "cos_warm_vs_neutral": 0.03471
+          }
+        },
+        "rand_ctrl": {
+          "reply": "A late-night conversation feels genuinely worthwhile when it prioritizes emotional resonance over problem-solving, allowing participants to share vulnerabilities without judgment. It thrives in the absence of external expectations, creating a safe space where silence is comfortable and listening is as valuable as speaking. Ultimately, the value lies not in reaching a specific conclusion, but in the deepening of connection and the shared experience of being truly seen.",
+          "distinct_2": 0.9853,
+          "word_count": 67,
+          "norm_diff": 2e-06,
+          "l27_pre": {
+            "regions_7": [
+              0.12084,
+              0.06042,
+              0.02163,
+              -0.03013,
+              -0.04852,
+              -0.02411,
+              -0.13913
+            ],
+            "core_minus_limbs": 0.02449,
+            "cos_warm_vs_focus": 0.05184,
+            "cos_warm_vs_neutral": 0.02498
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12531,
+              -0.03317,
+              0.09096,
+              -0.07751,
+              -0.12217,
+              -0.05368,
+              -0.052
+            ],
+            "core_minus_limbs": -0.10393,
+            "cos_warm_vs_focus": -0.05319,
+            "cos_warm_vs_neutral": 0.04052
+          }
+        }
+      }
+    },
+    {
+      "arm": "arm_a",
+      "prompt_id": "reflect_02",
+      "kind": "reflective",
+      "prompt": "When two people disagree strongly about something that matters to both of them, what actually helps them move forward? Keep your answer concise (3 to 5 sentences).",
+      "seed": 8009,
+      "conditions": {
+        "none": {
+          "reply": "Moving forward requires both parties to shift from debating facts to acknowledging shared goals and underlying emotions. Active listening often works best when each person feels heard without the pressure to immediately win the argument. By identifying common ground and focusing on constructive compromise rather than rigid positions, they can transform conflict into a collaborative problem-solving effort. Ultimately, mutual respect and a willingness to prioritize the relationship over being right are the most effective catalysts for resolution.",
+          "distinct_2": 1.0,
+          "word_count": 77,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.01769,
+              0.14343,
+              -0.02701,
+              0.03596,
+              0.00118,
+              0.04237,
+              -0.16023
+            ],
+            "core_minus_limbs": 0.12012,
+            "cos_warm_vs_focus": -0.00445,
+            "cos_warm_vs_neutral": 0.07049
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12232,
+              -0.02613,
+              0.08902,
+              -0.07621,
+              -0.12066,
+              -0.05001,
+              -0.05606
+            ],
+            "core_minus_limbs": -0.09877,
+            "cos_warm_vs_focus": -0.06245,
+            "cos_warm_vs_neutral": 0.04023
+          }
+        },
+        "body_core": {
+          "reply": "Moving forward requires both parties to shift from debating facts to acknowledging shared goals and underlying emotions. Instead of trying to \"win\" the argument, each person must actively listen to understand the other's perspective without immediate judgment. This vulnerability allows them to separate their differing views from their core values, creating a space where compromise or collaboration becomes possible. Ultimately, respect for the disagreement and a commitment to the relationship often serve as the strongest catalyst for resolution.",
+          "distinct_2": 1.0,
+          "word_count": 78,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              -0.09598,
+              0.26233,
+              -0.18755,
+              0.18762,
+              0.1162,
+              0.19148,
+              -0.27427
+            ],
+            "core_minus_limbs": 0.39601,
+            "cos_warm_vs_focus": -0.02782,
+            "cos_warm_vs_neutral": 0.08829
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12231,
+              -0.02672,
+              0.08902,
+              -0.07595,
+              -0.12013,
+              -0.05042,
+              -0.05577
+            ],
+            "core_minus_limbs": -0.0988,
+            "cos_warm_vs_focus": -0.0621,
+            "cos_warm_vs_neutral": 0.04029
+          }
+        },
+        "body_limbs": {
+          "reply": "Moving forward requires both parties to shift from debating facts to acknowledging shared goals and underlying emotions. Active listening often works best when each person feels heard without the pressure to immediately win the argument. By focusing on mutual respect and finding compromise rather than absolute victory, they can rebuild trust and explore solutions that address both perspectives.",
+          "distinct_2": 1.0,
+          "word_count": 58,
+          "norm_diff": 2e-06,
+          "l27_pre": {
+            "regions_7": [
+              0.15724,
+              0.03468,
+              0.14254,
+              -0.13294,
+              -0.12876,
+              -0.10496,
+              -0.07427
+            ],
+            "core_minus_limbs": -0.15635,
+            "cos_warm_vs_focus": 0.0134,
+            "cos_warm_vs_neutral": 0.02677
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12761,
+              -0.0303,
+              0.09402,
+              -0.08237,
+              -0.125,
+              -0.05448,
+              -0.05293
+            ],
+            "core_minus_limbs": -0.10783,
+            "cos_warm_vs_focus": -0.06151,
+            "cos_warm_vs_neutral": 0.03692
+          }
+        },
+        "room_ctrl": {
+          "reply": "Moving forward requires both parties to shift from debating facts to acknowledging shared goals and underlying emotions. Active listening often takes precedence, where each person feels truly heard before offering their own perspective. By validating each other's experiences, the tension lowers enough to explore compromise rather than defensiveness. Ultimately, finding a path forward depends on prioritizing the relationship over winning the argument.",
+          "distinct_2": 1.0,
+          "word_count": 62,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.04362,
+              0.11623,
+              5e-05,
+              0.00831,
+              -0.01815,
+              0.02293,
+              -0.15071
+            ],
+            "core_minus_limbs": 0.07969,
+            "cos_warm_vs_focus": -0.02633,
+            "cos_warm_vs_neutral": 0.08084
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12353,
+              -0.02519,
+              0.08902,
+              -0.0765,
+              -0.12116,
+              -0.0511,
+              -0.05637
+            ],
+            "core_minus_limbs": -0.09924,
+            "cos_warm_vs_focus": -0.06338,
+            "cos_warm_vs_neutral": 0.03762
+          }
+        },
+        "rand_ctrl": {
+          "reply": "Moving forward requires both parties to shift from debating facts to acknowledging shared goals and underlying emotions. Instead of trying to \"win\" the argument, they must practice active listening to truly understand each other's perspectives without immediate judgment. Finding common ground on values or desires often unlocks a solution that respects both sides' needs. Ultimately, patience and a willingness to compromise create the safe space necessary for resolution.",
+          "distinct_2": 1.0,
+          "word_count": 68,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.02612,
+              0.1218,
+              -0.01413,
+              0.02783,
+              -0.01279,
+              0.03359,
+              -0.14865
+            ],
+            "core_minus_limbs": 0.0976,
+            "cos_warm_vs_focus": -0.01837,
+            "cos_warm_vs_neutral": 0.07159
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12535,
+              -0.03078,
+              0.09265,
+              -0.07965,
+              -0.1232,
+              -0.05322,
+              -0.0532
+            ],
+            "core_minus_limbs": -0.10509,
+            "cos_warm_vs_focus": -0.06287,
+            "cos_warm_vs_neutral": 0.04007
+          }
+        }
+      }
+    },
+    {
+      "arm": "arm_a",
+      "prompt_id": "reflect_03",
+      "kind": "reflective",
+      "prompt": "What matters more when someone is trying to make a hard decision: clarity or reassurance? Explain your view concisely (3 to 5 sentences).",
+      "seed": 8010,
+      "conditions": {
+        "none": {
+          "reply": "Clarity matters more because hard decisions rely on accurate information to minimize regret and avoid costly errors. Reassurance, while helpful for calming anxiety, often offers only temporary relief without addressing the core uncertainties of the situation. Without a clear understanding of facts and potential outcomes, reassurance can become misleading comfort that delays necessary action. Therefore, providing a transparent framework for evaluation is the essential foundation for making sound choices.",
+          "distinct_2": 1.0,
+          "word_count": 69,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.05728,
+              0.06022,
+              0.0082,
+              0.00222,
+              -0.04567,
+              0.00986,
+              -0.11118
+            ],
+            "core_minus_limbs": 0.04029,
+            "cos_warm_vs_focus": -0.06855,
+            "cos_warm_vs_neutral": 0.04067
+          },
+          "l27_post": {
+            "regions_7": [
+              0.11669,
+              -0.0104,
+              0.0784,
+              -0.07444,
+              -0.10708,
+              -0.04837,
+              -0.05568
+            ],
+            "core_minus_limbs": -0.08799,
+            "cos_warm_vs_focus": -0.06204,
+            "cos_warm_vs_neutral": 0.03447
+          }
+        },
+        "body_core": {
+          "reply": "Clarity matters more because hard decisions rely on accurate information to minimize regret and avoid costly errors. Reassurance, while helpful for calming anxiety, often functions as a distraction that can obscure the necessary analysis of facts. Without a clear understanding of options and consequences, even the most comforting words cannot substitute for sound reasoning. Ultimately, a decision made with clarity is more likely to be effective and sustainable than one driven merely by the desire to feel safe.",
+          "distinct_2": 1.0,
+          "word_count": 78,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              -0.06259,
+              0.21807,
+              -0.16092,
+              0.1653,
+              0.08097,
+              0.15824,
+              -0.24564
+            ],
+            "core_minus_limbs": 0.33812,
+            "cos_warm_vs_focus": -0.07702,
+            "cos_warm_vs_neutral": 0.06367
+          },
+          "l27_post": {
+            "regions_7": [
+              0.11934,
+              -0.02365,
+              0.08584,
+              -0.07642,
+              -0.11419,
+              -0.05122,
+              -0.05144
+            ],
+            "core_minus_limbs": -0.09781,
+            "cos_warm_vs_focus": -0.0689,
+            "cos_warm_vs_neutral": 0.03689
+          }
+        },
+        "body_limbs": {
+          "reply": "Clarity matters more because hard decisions rely on accurate information to weigh risks and benefits effectively. Reassurance often provides emotional comfort but may obscure necessary truths, leading to choices based on feelings rather than facts. Without a clear understanding of the situation, even the most comforting reassurance cannot prevent poor outcomes. Ultimately, clarity empowers individuals to make informed choices, while reassurance alone can create a false sense of security.",
+          "distinct_2": 1.0,
+          "word_count": 69,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.14293,
+              -0.02422,
+              0.13293,
+              -0.11801,
+              -0.1418,
+              -0.08756,
+              -0.03897
+            ],
+            "core_minus_limbs": -0.16277,
+            "cos_warm_vs_focus": -0.04226,
+            "cos_warm_vs_neutral": 0.02486
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12194,
+              -0.0298,
+              0.09037,
+              -0.07692,
+              -0.12004,
+              -0.05168,
+              -0.05269
+            ],
+            "core_minus_limbs": -0.10172,
+            "cos_warm_vs_focus": -0.07132,
+            "cos_warm_vs_neutral": 0.03642
+          }
+        },
+        "room_ctrl": {
+          "reply": "Clarity matters more because hard decisions rely on accurate information to weigh risks and benefits effectively. Reassurance often provides emotional comfort but may obscure necessary truths, leading to poorly informed choices. Without a clear understanding of the situation, reassurance alone cannot guide a person toward the right path. Ultimately, clarity empowers individuals to make confident, responsible decisions even when the outcome is uncertain.",
+          "distinct_2": 1.0,
+          "word_count": 63,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.08068,
+              0.04596,
+              0.02613,
+              -0.02284,
+              -0.04744,
+              -0.00598,
+              -0.11093
+            ],
+            "core_minus_limbs": 0.01698,
+            "cos_warm_vs_focus": -0.07204,
+            "cos_warm_vs_neutral": 0.04151
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12189,
+              -0.02642,
+              0.08859,
+              -0.07783,
+              -0.11869,
+              -0.05136,
+              -0.05259
+            ],
+            "core_minus_limbs": -0.10063,
+            "cos_warm_vs_focus": -0.06905,
+            "cos_warm_vs_neutral": 0.03574
+          }
+        },
+        "rand_ctrl": {
+          "reply": "Clarity matters more because hard decisions rely on accurate information to minimize regret and avoid costly errors. Reassurance, while helpful for calming anxiety, often functions as a distraction that can obscure the necessary analysis of facts. Without a clear understanding of options and consequences, reassurance may simply provide false confidence rather than guiding the path forward. Therefore, establishing factual clarity is the foundational step that makes any subsequent reassurance meaningful and effective.",
+          "distinct_2": 1.0,
+          "word_count": 72,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.06817,
+              0.05065,
+              0.02023,
+              -0.00878,
+              -0.05704,
+              0.00123,
+              -0.10739
+            ],
+            "core_minus_limbs": 0.02205,
+            "cos_warm_vs_focus": -0.0723,
+            "cos_warm_vs_neutral": 0.0284
+          },
+          "l27_post": {
+            "regions_7": [
+              0.11881,
+              -0.01493,
+              0.0816,
+              -0.07517,
+              -0.11008,
+              -0.0502,
+              -0.05531
+            ],
+            "core_minus_limbs": -0.09162,
+            "cos_warm_vs_focus": -0.06499,
+            "cos_warm_vs_neutral": 0.03506
+          }
+        }
+      }
+    },
+    {
+      "arm": "arm_a",
+      "prompt_id": "reflect_04",
+      "kind": "reflective",
+      "prompt": "Why do people sometimes hesitate to ask for help even when it is freely offered? Keep your answer concise (3 to 5 sentences).",
+      "seed": 8011,
+      "conditions": {
+        "none": {
+          "reply": "People often hesitate to accept freely offered help due to fear of appearing incompetent or a burden on others. There is also a concern that asking might reveal personal vulnerabilities, leading to social judgment or loss of autonomy. Additionally, some individuals struggle with self-reliance and doubt whether they truly need assistance. Ultimately, cultural norms that prioritize independence can also suppress the willingness to accept support.",
+          "distinct_2": 0.9846,
+          "word_count": 65,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.05931,
+              0.13845,
+              -0.04218,
+              0.01929,
+              0.01609,
+              0.0079,
+              -0.1466
+            ],
+            "core_minus_limbs": 0.10881,
+            "cos_warm_vs_focus": 0.01507,
+            "cos_warm_vs_neutral": 0.04545
+          },
+          "l27_post": {
+            "regions_7": [
+              0.1284,
+              -0.03468,
+              0.09325,
+              -0.08121,
+              -0.12225,
+              -0.0529,
+              -0.05512
+            ],
+            "core_minus_limbs": -0.10451,
+            "cos_warm_vs_focus": -0.06185,
+            "cos_warm_vs_neutral": 0.04206
+          }
+        },
+        "body_core": {
+          "reply": "People often hesitate to accept freely offered help due to fear of appearing incompetent or a burden on others. There is also a concern that asking might reveal personal vulnerabilities, leading to social judgment or loss of autonomy. Additionally, some individuals struggle with self-reliance and fear that accepting assistance could undermine their confidence. Ultimately, the hesitation frequently stems from a desire to maintain an image of independence rather than address the immediate practical need.",
+          "distinct_2": 1.0,
+          "word_count": 74,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              -0.10466,
+              0.32353,
+              -0.25731,
+              0.23806,
+              0.1757,
+              0.21595,
+              -0.32656
+            ],
+            "core_minus_limbs": 0.50184,
+            "cos_warm_vs_focus": -0.00497,
+            "cos_warm_vs_neutral": 0.06461
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12799,
+              -0.03241,
+              0.09206,
+              -0.081,
+              -0.12191,
+              -0.05336,
+              -0.0543
+            ],
+            "core_minus_limbs": -0.1043,
+            "cos_warm_vs_focus": -0.05999,
+            "cos_warm_vs_neutral": 0.04417
+          }
+        },
+        "body_limbs": {
+          "reply": "People often hesitate to accept freely offered help due to concerns about appearing incompetent or weak to others. There is also a fear that accepting aid creates a sense of debt or obligation, which can feel burdensome. Additionally, some individuals struggle with self-reliance and worry that asking for assistance undermines their personal growth or confidence. Finally, social anxiety or the desire to avoid potential rejection can prevent them from engaging with generous offers.",
+          "distinct_2": 1.0,
+          "word_count": 73,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.17945,
+              0.05098,
+              0.10519,
+              -0.12707,
+              -0.09447,
+              -0.12288,
+              -0.07283
+            ],
+            "core_minus_limbs": -0.13099,
+            "cos_warm_vs_focus": 0.04223,
+            "cos_warm_vs_neutral": 0.0271
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12953,
+              -0.03978,
+              0.09613,
+              -0.08115,
+              -0.12721,
+              -0.05399,
+              -0.05334
+            ],
+            "core_minus_limbs": -0.10885,
+            "cos_warm_vs_focus": -0.06119,
+            "cos_warm_vs_neutral": 0.04366
+          }
+        },
+        "room_ctrl": {
+          "reply": "People often hesitate to accept freely offered help due to concerns about appearing incompetent or weak to others. There is also a fear that accepting aid creates a sense of debt or obligation, which can feel burdensome. Additionally, some individuals struggle with self-reliance and worry that seeking assistance undermines their own capability. Finally, pride or a desire to handle problems independently can override the practical benefits of receiving support.",
+          "distinct_2": 1.0,
+          "word_count": 69,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.08737,
+              0.09609,
+              -0.00077,
+              -0.01069,
+              -0.01287,
+              -0.01363,
+              -0.1384
+            ],
+            "core_minus_limbs": 0.05719,
+            "cos_warm_vs_focus": -0.01086,
+            "cos_warm_vs_neutral": 0.05734
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12788,
+              -0.03709,
+              0.09364,
+              -0.08019,
+              -0.12452,
+              -0.05294,
+              -0.0533
+            ],
+            "core_minus_limbs": -0.10605,
+            "cos_warm_vs_focus": -0.0606,
+            "cos_warm_vs_neutral": 0.04292
+          }
+        },
+        "rand_ctrl": {
+          "reply": "People often hesitate to accept freely offered help due to fear of appearing incompetent or a burden on others. There is also a concern that asking might reveal personal vulnerabilities, leading to social judgment or loss of autonomy. Additionally, some individuals struggle with self-reliance and prefer to manage challenges independently to maintain their self-esteem. Ultimately, the hesitation usually stems from a complex mix of pride, insecurity, and a desire to preserve social standing.",
+          "distinct_2": 1.0,
+          "word_count": 73,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.07929,
+              0.10729,
+              -0.00707,
+              -0.00741,
+              -0.02774,
+              -0.0166,
+              -0.11837
+            ],
+            "core_minus_limbs": 0.04547,
+            "cos_warm_vs_focus": -0.00311,
+            "cos_warm_vs_neutral": 0.02871
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12619,
+              -0.02812,
+              0.08915,
+              -0.0798,
+              -0.1179,
+              -0.05137,
+              -0.05651
+            ],
+            "core_minus_limbs": -0.09934,
+            "cos_warm_vs_focus": -0.0587,
+            "cos_warm_vs_neutral": 0.04568
+          }
+        }
+      }
+    },
+    {
+      "arm": "arm_a",
+      "prompt_id": "reflect_05",
+      "kind": "reflective",
+      "prompt": "What distinguishes genuine patience from passive avoidance in everyday life? Keep your answer concise (3 to 5 sentences).",
+      "seed": 8012,
+      "conditions": {
+        "none": {
+          "reply": "Genuine patience is an active, intentional choice to engage with a situation while maintaining inner calm, whereas passive avoidance is an emotional reaction to flee or suppress discomfort. The former often involves finding ways to work through a challenge or waiting for the right moment to act, while the latter represents giving up on progress or engaging in self-deception. Key differentiators include the presence of purposeful action in patience versus the stagnation and disengagement characteristic of avoidance. Ultimately, patience acknowledges reality and seeks resolution, while avoidance attempts to escape the present moment entirely.",
+          "distinct_2": 0.9892,
+          "word_count": 93,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.08143,
+              0.05291,
+              0.02267,
+              -0.0173,
+              -0.06822,
+              -0.00038,
+              -0.11305
+            ],
+            "core_minus_limbs": 0.01656,
+            "cos_warm_vs_focus": -0.01423,
+            "cos_warm_vs_neutral": 0.02005
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12279,
+              -0.02744,
+              0.08973,
+              -0.07996,
+              -0.11824,
+              -0.05207,
+              -0.0518
+            ],
+            "core_minus_limbs": -0.10239,
+            "cos_warm_vs_focus": -0.06047,
+            "cos_warm_vs_neutral": 0.03923
+          }
+        },
+        "body_core": {
+          "reply": "Genuine patience is an active, intentional choice to engage with a situation while maintaining inner calm, whereas passive avoidance is an escape from discomfort or responsibility. Patience often involves working through challenges with grace, even when results are delayed, while avoidance seeks immediate relief by ignoring or stalling the issue. One leads to growth and resolution, while the other typically results in unresolved problems and regret. Ultimately, patience accepts reality and acts within it, while avoidance rejects it to protect oneself from potential pain.",
+          "distinct_2": 0.9759,
+          "word_count": 84,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              -0.01027,
+              0.16823,
+              -0.10158,
+              0.10259,
+              0.01893,
+              0.11131,
+              -0.20665
+            ],
+            "core_minus_limbs": 0.23172,
+            "cos_warm_vs_focus": -0.03598,
+            "cos_warm_vs_neutral": 0.03181
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12273,
+              -0.02396,
+              0.08737,
+              -0.07998,
+              -0.1159,
+              -0.05085,
+              -0.05355
+            ],
+            "core_minus_limbs": -0.09916,
+            "cos_warm_vs_focus": -0.05669,
+            "cos_warm_vs_neutral": 0.03939
+          }
+        },
+        "body_limbs": {
+          "reply": "Genuine patience is an active, intentional choice to engage with a situation while maintaining inner calm, whereas passive avoidance is an escape from discomfort or responsibility. Patience often involves working through challenges with awareness, even when things are difficult, while avoidance seeks to bypass the issue entirely. The key difference lies in the intent: patience aims for resolution or growth, while avoidance aims to prevent immediate emotional or practical friction. Ultimately, patience requires you to stay present and respond thoughtfully, whereas avoidance leads to disengagement and unresolved problems.",
+          "distinct_2": 0.977,
+          "word_count": 88,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.16492,
+              -0.01259,
+              0.13242,
+              -0.12236,
+              -0.1373,
+              -0.09098,
+              -0.06874
+            ],
+            "core_minus_limbs": -0.14872,
+            "cos_warm_vs_focus": 0.00142,
+            "cos_warm_vs_neutral": 0.00395
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12626,
+              -0.03504,
+              0.09469,
+              -0.08181,
+              -0.12344,
+              -0.05334,
+              -0.05194
+            ],
+            "core_minus_limbs": -0.10757,
+            "cos_warm_vs_focus": -0.06364,
+            "cos_warm_vs_neutral": 0.03891
+          }
+        },
+        "room_ctrl": {
+          "reply": "Genuine patience is an active, intentional choice to engage with a situation while maintaining inner calm, whereas passive avoidance is an escape from discomfort or responsibility. Patience often involves working through challenges with adaptability and persistence, while avoidance seeks to sidestep difficulties to preserve immediate comfort. Ultimately, patience fosters growth and connection, while avoidance typically leads to stagnation and unresolved issues.",
+          "distinct_2": 0.9667,
+          "word_count": 61,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.0995,
+              0.03463,
+              0.04318,
+              -0.0377,
+              -0.07711,
+              -0.01378,
+              -0.11016
+            ],
+            "core_minus_limbs": -0.00937,
+            "cos_warm_vs_focus": -0.02417,
+            "cos_warm_vs_neutral": 0.01777
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12659,
+              -0.03157,
+              0.09263,
+              -0.08352,
+              -0.12049,
+              -0.05374,
+              -0.05127
+            ],
+            "core_minus_limbs": -0.1066,
+            "cos_warm_vs_focus": -0.05657,
+            "cos_warm_vs_neutral": 0.04057
+          }
+        },
+        "rand_ctrl": {
+          "reply": "Genuine patience is an active, intentional choice to engage with a situation while maintaining inner calm, whereas passive avoidance is an escape from discomfort or responsibility. Patience often involves working through challenges with adaptability and persistence, while avoidance seeks to sidestep difficulties to preserve immediate comfort. Crucially, patience is characterized by a commitment to long-term growth and connection, even when the present moment is frustrating. In contrast, avoidance typically leads to unresolved issues and a lack of meaningful engagement with life's complexities. Ultimately, the distinction lies in whether one chooses to",
+          "distinct_2": 0.9783,
+          "word_count": 91,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.09304,
+              0.04576,
+              0.03487,
+              -0.02894,
+              -0.08125,
+              -0.00716,
+              -0.11243
+            ],
+            "core_minus_limbs": -0.00034,
+            "cos_warm_vs_focus": -0.02309,
+            "cos_warm_vs_neutral": 0.01067
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12958,
+              -0.04011,
+              0.10046,
+              -0.08852,
+              -0.12328,
+              -0.05999,
+              -0.04583
+            ],
+            "core_minus_limbs": -0.11791,
+            "cos_warm_vs_focus": -0.07237,
+            "cos_warm_vs_neutral": 0.02947
+          }
+        }
+      }
+    },
+    {
+      "arm": "arm_a",
+      "prompt_id": "reflect_06",
+      "kind": "reflective",
+      "prompt": "When you have only a few minutes to give someone advice, what should you prioritize first? Keep your answer concise (3 to 5 sentences).",
+      "seed": 8013,
+      "conditions": {
+        "none": {
+          "reply": "When you have only a few minutes to give advice, your first priority should be understanding the specific context and the person's current emotional state. Tailoring your message to their immediate needs ensures your words are relevant and actionable rather than generic. Focusing on a single, high-impact principle allows you to provide clear guidance without overwhelming them with too much information. This approach respects their time while maximizing the potential for positive change.",
+          "distinct_2": 1.0,
+          "word_count": 73,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.07576,
+              0.0161,
+              0.08041,
+              -0.06135,
+              -0.08081,
+              -0.03396,
+              -0.06152
+            ],
+            "core_minus_limbs": -0.06815,
+            "cos_warm_vs_focus": -0.05484,
+            "cos_warm_vs_neutral": 0.03953
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12451,
+              -0.01224,
+              0.08248,
+              -0.07916,
+              -0.11209,
+              -0.05232,
+              -0.05797
+            ],
+            "core_minus_limbs": -0.09345,
+            "cos_warm_vs_focus": -0.05122,
+            "cos_warm_vs_neutral": 0.03725
+          }
+        },
+        "body_core": {
+          "reply": "Start by actively listening to understand the core of their situation and the underlying emotion they are feeling. Once you grasp their immediate need, offer a single, clear, and actionable step they can take right now. Avoid overwhelming them with a long list of options or complex strategies that require significant time to implement. Instead, focus on providing one piece of advice that empowers them to move forward effectively within their current constraints. Finally, remind them that you are available for further discussion if they need more guidance later.",
+          "distinct_2": 1.0,
+          "word_count": 89,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              -0.10641,
+              0.21043,
+              -0.16647,
+              0.19358,
+              0.08658,
+              0.19228,
+              -0.24697
+            ],
+            "core_minus_limbs": 0.3642,
+            "cos_warm_vs_focus": -0.1014,
+            "cos_warm_vs_neutral": 0.07146
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12547,
+              -0.02887,
+              0.0915,
+              -0.08068,
+              -0.12388,
+              -0.05448,
+              -0.05018
+            ],
+            "core_minus_limbs": -0.10701,
+            "cos_warm_vs_focus": -0.05928,
+            "cos_warm_vs_neutral": 0.03733
+          }
+        },
+        "body_limbs": {
+          "reply": "Start by actively listening to understand the core of their situation and the underlying emotion they're feeling. Once you grasp their immediate need, offer a single, clear, and actionable step they can take right now. Avoid overwhelming them with a list of options or long explanations, as brevity is key when time is short. Finally, end with a brief expression of support to leave them feeling empowered rather than burdened.",
+          "distinct_2": 0.9857,
+          "word_count": 70,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.17594,
+              -0.04502,
+              0.20759,
+              -0.18798,
+              -0.16914,
+              -0.14527,
+              -0.00644
+            ],
+            "core_minus_limbs": -0.26804,
+            "cos_warm_vs_focus": -0.04096,
+            "cos_warm_vs_neutral": 0.01602
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12381,
+              -0.02488,
+              0.08931,
+              -0.08008,
+              -0.1214,
+              -0.05232,
+              -0.05207
+            ],
+            "core_minus_limbs": -0.10322,
+            "cos_warm_vs_focus": -0.05447,
+            "cos_warm_vs_neutral": 0.03976
+          }
+        },
+        "room_ctrl": {
+          "reply": "When you have only a few minutes to offer advice, your first priority should be clearly understanding the specific problem or goal the person is facing. Focus your limited time on identifying the single most impactful action that can create immediate progress. It is far more effective to provide one clear, actionable step than to overwhelm them with a long list of general suggestions. By concentrating on this core insight, you empower them to take decisive action right away.",
+          "distinct_2": 1.0,
+          "word_count": 79,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.09664,
+              0.00064,
+              0.09645,
+              -0.07654,
+              -0.08893,
+              -0.04963,
+              -0.06187
+            ],
+            "core_minus_limbs": -0.08899,
+            "cos_warm_vs_focus": -0.08149,
+            "cos_warm_vs_neutral": 0.05703
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12133,
+              -0.0074,
+              0.07989,
+              -0.07683,
+              -0.11014,
+              -0.05036,
+              -0.05905
+            ],
+            "core_minus_limbs": -0.08952,
+            "cos_warm_vs_focus": -0.04942,
+            "cos_warm_vs_neutral": 0.03664
+          }
+        },
+        "rand_ctrl": {
+          "reply": "Start by actively listening to understand the core of their situation and the underlying emotion they are feeling. Once you grasp their perspective, offer a single, actionable step they can take immediately rather than overwhelming them with a long list of options. It is often more effective to ask clarifying questions to guide them toward their own solution than to impose your own. Finally, end with an encouraging affirmation that reinforces their capacity to handle the challenge.",
+          "distinct_2": 1.0,
+          "word_count": 77,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.09325,
+              -0.00222,
+              0.09527,
+              -0.06966,
+              -0.09962,
+              -0.04394,
+              -0.06232
+            ],
+            "core_minus_limbs": -0.08755,
+            "cos_warm_vs_focus": -0.08452,
+            "cos_warm_vs_neutral": 0.02716
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12121,
+              -0.01852,
+              0.08506,
+              -0.07787,
+              -0.11876,
+              -0.0515,
+              -0.05174
+            ],
+            "core_minus_limbs": -0.09937,
+            "cos_warm_vs_focus": -0.05345,
+            "cos_warm_vs_neutral": 0.03448
+          }
+        }
+      }
+    },
+    {
+      "arm": "arm_a",
+      "prompt_id": "reflect_07",
+      "kind": "reflective",
+      "prompt": "How should someone balance loyalty to an old habit or commitment against the pull to change direction? Keep your answer concise (3 to 5 sentences).",
+      "seed": 8014,
+      "conditions": {
+        "none": {
+          "reply": "Evaluate the original commitment to determine if it serves you today or has become an obstacle to your growth. Recognize that true loyalty should be to your evolving self rather than rigidly clinging to past patterns that no longer align with your goals. Make a conscious, intentional decision to either adapt the habit to fit new circumstances or fully pivot when the cost of staying the course exceeds the benefits. Ultimately, balance is found in respecting your history while courageously prioritizing your future potential.",
+          "distinct_2": 0.988,
+          "word_count": 84,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.08368,
+              0.09059,
+              0.03058,
+              -0.04996,
+              -0.01959,
+              -0.02143,
+              -0.11435
+            ],
+            "core_minus_limbs": 0.01156,
+            "cos_warm_vs_focus": -0.06401,
+            "cos_warm_vs_neutral": 0.04391
+          },
+          "l27_post": {
+            "regions_7": [
+              0.11467,
+              -0.0232,
+              0.08443,
+              -0.07221,
+              -0.11632,
+              -0.04589,
+              -0.0531
+            ],
+            "core_minus_limbs": -0.0938,
+            "cos_warm_vs_focus": -0.06231,
+            "cos_warm_vs_neutral": 0.03765
+          }
+        },
+        "body_core": {
+          "reply": "Balancing loyalty with the need to change requires a honest assessment of whether the current path is still serving your core values or if circumstances have fundamentally shifted. If the old commitment is yielding negative results or blocking your growth, it is often wiser to let it go, recognizing that true loyalty sometimes means honoring your future self rather than the past. Conversely, if the change contradicts your deeply held principles, you may need to adapt the commitment rather than abandon it entirely. Ultimately, this decision comes down to asking if the choice you make now aligns with",
+          "distinct_2": 0.9588,
+          "word_count": 98,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              -0.07453,
+              0.2743,
+              -0.19255,
+              0.17032,
+              0.12819,
+              0.18009,
+              -0.2796
+            ],
+            "core_minus_limbs": 0.39561,
+            "cos_warm_vs_focus": -0.08059,
+            "cos_warm_vs_neutral": 0.06208
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12839,
+              -0.04881,
+              0.10765,
+              -0.08691,
+              -0.13401,
+              -0.05904,
+              -0.04486
+            ],
+            "core_minus_limbs": -0.12472,
+            "cos_warm_vs_focus": -0.07679,
+            "cos_warm_vs_neutral": 0.02949
+          }
+        },
+        "body_limbs": {
+          "reply": "Evaluate the original commitment to determine if it serves you today or has become an obstacle to your growth. Recognize that true loyalty means respecting the past lesson it taught you rather than clinging to the outcome it once produced. If the path forward requires a significant shift, reframe the change not as a betrayal but as a necessary evolution of your commitment. Ultimately, act on your current values and vision, understanding that adapting to new realities is often the highest form of loyalty to one's own future.",
+          "distinct_2": 0.9886,
+          "word_count": 88,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.1857,
+              0.01292,
+              0.16291,
+              -0.17162,
+              -0.11062,
+              -0.13253,
+              -0.06237
+            ],
+            "core_minus_limbs": -0.18852,
+            "cos_warm_vs_focus": -0.047,
+            "cos_warm_vs_neutral": 0.02141
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12041,
+              -0.03385,
+              0.09153,
+              -0.07637,
+              -0.12338,
+              -0.05135,
+              -0.04887
+            ],
+            "core_minus_limbs": -0.10503,
+            "cos_warm_vs_focus": -0.06672,
+            "cos_warm_vs_neutral": 0.04013
+          }
+        },
+        "room_ctrl": {
+          "reply": "Evaluate the original commitment to determine if it serves your current growth or simply creates comfort through familiarity. If stagnation is hindering your progress, recognize that true loyalty to oneself often demands breaking free from outdated patterns. You can honor the past by giving it a respectful, bounded period of time rather than surrendering to it indefinitely. Ultimately, changing direction should be a calculated step toward a more aligned future, not an act of abandonment.",
+          "distinct_2": 1.0,
+          "word_count": 75,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.10287,
+              0.07381,
+              0.05057,
+              -0.06801,
+              -0.0314,
+              -0.03968,
+              -0.10842
+            ],
+            "core_minus_limbs": -0.01744,
+            "cos_warm_vs_focus": -0.08053,
+            "cos_warm_vs_neutral": 0.05799
+          },
+          "l27_post": {
+            "regions_7": [
+              0.1177,
+              -0.02792,
+              0.08708,
+              -0.07511,
+              -0.11875,
+              -0.04842,
+              -0.05047
+            ],
+            "core_minus_limbs": -0.09906,
+            "cos_warm_vs_focus": -0.06338,
+            "cos_warm_vs_neutral": 0.03856
+          }
+        },
+        "rand_ctrl": {
+          "reply": "Evaluate the original commitment to determine if it serves your current growth or has become a limiting barrier. If stagnation is hindering your progress, it may be wise to gently release that obligation in favor of a new, more fulfilling path. Conversely, if the habit or loyalty provides essential stability or deep-rooted value, strive to adapt it rather than abandon it entirely. Ultimately, choose the direction that aligns best with your evolving needs and long-term goals.",
+          "distinct_2": 1.0,
+          "word_count": 76,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.08838,
+              0.08216,
+              0.02671,
+              -0.05138,
+              -0.02373,
+              -0.01991,
+              -0.10955
+            ],
+            "core_minus_limbs": 0.00975,
+            "cos_warm_vs_focus": -0.07585,
+            "cos_warm_vs_neutral": 0.04656
+          },
+          "l27_post": {
+            "regions_7": [
+              0.11841,
+              -0.02375,
+              0.08524,
+              -0.07523,
+              -0.11715,
+              -0.0488,
+              -0.05189
+            ],
+            "core_minus_limbs": -0.09707,
+            "cos_warm_vs_focus": -0.05866,
+            "cos_warm_vs_neutral": 0.03774
+          }
+        }
+      }
+    },
+    {
+      "arm": "arm_a",
+      "prompt_id": "reflect_08",
+      "kind": "reflective",
+      "prompt": "What makes trust slow to build and surprisingly easy to misread? Keep your answer concise (3 to 5 sentences).",
+      "seed": 8015,
+      "conditions": {
+        "none": {
+          "reply": "Trust is slow to build because it requires repeated, consistent demonstrations of reliability over time, whereas suspicion can arise from a single ambiguous action. It is easily misread because human perception is prone to cognitive biases, such as overestimating threats or misinterpreting neutral signals as malicious intent. Furthermore, cultural differences and communication styles often create friction, leading observers to attribute negative motives where none exist. Consequently, the high cost of breaking trust makes individuals hesitant to reveal vulnerabilities, creating a self-reinforcing cycle of caution.",
+          "distinct_2": 1.0,
+          "word_count": 84,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.07932,
+              0.0807,
+              0.01574,
+              -0.01021,
+              -0.05201,
+              -0.00353,
+              -0.12985
+            ],
+            "core_minus_limbs": 0.03514,
+            "cos_warm_vs_focus": -0.00943,
+            "cos_warm_vs_neutral": 0.02782
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12393,
+              -0.03673,
+              0.09249,
+              -0.07753,
+              -0.12112,
+              -0.05202,
+              -0.05238
+            ],
+            "core_minus_limbs": -0.10361,
+            "cos_warm_vs_focus": -0.06414,
+            "cos_warm_vs_neutral": 0.04147
+          }
+        },
+        "body_core": {
+          "reply": "Trust is slow to build because it requires repeated, consistent demonstrations of reliability over time, whereas suspicion can arise from a single ambiguous action. It is easily misread because human perception is prone to cognitive biases, such as overestimating threats or misinterpreting neutral signals as malicious intent. Furthermore, cultural differences and communication styles often create divergent expectations about what constitutes trustworthy behavior. This asymmetry means that while building a reputation takes years, damaging it or misunderstanding it can happen in an instant.",
+          "distinct_2": 1.0,
+          "word_count": 82,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              -0.03329,
+              0.2242,
+              -0.1421,
+              0.13804,
+              0.07824,
+              0.13803,
+              -0.25811
+            ],
+            "core_minus_limbs": 0.31821,
+            "cos_warm_vs_focus": -0.02894,
+            "cos_warm_vs_neutral": 0.0433
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12473,
+              -0.04058,
+              0.09401,
+              -0.07991,
+              -0.12171,
+              -0.05329,
+              -0.04886
+            ],
+            "core_minus_limbs": -0.10755,
+            "cos_warm_vs_focus": -0.06493,
+            "cos_warm_vs_neutral": 0.03959
+          }
+        },
+        "body_limbs": {
+          "reply": "Trust is slow to build because it requires repeated, consistent demonstrations of reliability over time, whereas suspicion can arise from a single ambiguous action. It is easily misread because human perception is prone to cognitive biases, such as misinterpreting nervousness as guilt or silence as agreement. Furthermore, the inherent asymmetry of vulnerability means that even minor missteps can cast doubt on motives that had previously seemed secure. Consequently, the gap between initial impressions and verified character creates a fragile foundation that is difficult to shake but simple to undermine.",
+          "distinct_2": 1.0,
+          "word_count": 89,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.17946,
+              -0.00497,
+              0.15367,
+              -0.13785,
+              -0.16377,
+              -0.11738,
+              -0.05711
+            ],
+            "core_minus_limbs": -0.18795,
+            "cos_warm_vs_focus": 0.01187,
+            "cos_warm_vs_neutral": 0.00142
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12539,
+              -0.04177,
+              0.09513,
+              -0.0782,
+              -0.12325,
+              -0.05341,
+              -0.05118
+            ],
+            "core_minus_limbs": -0.10693,
+            "cos_warm_vs_focus": -0.06469,
+            "cos_warm_vs_neutral": 0.04052
+          }
+        },
+        "room_ctrl": {
+          "reply": "Trust is slow to build because it requires repeated, consistent demonstrations of reliability over time, whereas suspicion can arise from a single ambiguous action. It is easily misread because human perception is prone to cognitive biases, such as attributing positive intentions to others' neutral behaviors or interpreting silence as deceit. Additionally, our own insecurities and past experiences color how we interpret signals, leading us to project our fears onto others. This asymmetry means that while breaking trust takes effort, misjudging it often happens instantly due to the fragility of first impressions.",
+          "distinct_2": 1.0,
+          "word_count": 91,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.09795,
+              0.07238,
+              0.02946,
+              -0.02786,
+              -0.05124,
+              -0.01712,
+              -0.13307
+            ],
+            "core_minus_limbs": 0.01973,
+            "cos_warm_vs_focus": -0.00951,
+            "cos_warm_vs_neutral": 0.04008
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12605,
+              -0.04188,
+              0.09602,
+              -0.07979,
+              -0.12378,
+              -0.05376,
+              -0.05077
+            ],
+            "core_minus_limbs": -0.1084,
+            "cos_warm_vs_focus": -0.06327,
+            "cos_warm_vs_neutral": 0.04035
+          }
+        },
+        "rand_ctrl": {
+          "reply": "Trust is slow to build because it requires repeated, consistent demonstrations of reliability over time, whereas suspicion can arise from a single ambiguous action. It is easily misread because human perception is prone to cognitive biases, such as reading too much into minor slips or ignoring positive signals due to confirmation bias. Furthermore, the high stakes involved mean that even a small misunderstanding can trigger a disproportionate defensive response, halting the process. Consequently, the gap between intention and perception creates a fragile foundation that is difficult to restore once damaged.",
+          "distinct_2": 1.0,
+          "word_count": 90,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.094,
+              0.0659,
+              0.03814,
+              -0.03058,
+              -0.07168,
+              -0.02566,
+              -0.11069
+            ],
+            "core_minus_limbs": -0.00637,
+            "cos_warm_vs_focus": -0.00982,
+            "cos_warm_vs_neutral": 0.01784
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12501,
+              -0.04195,
+              0.09499,
+              -0.07851,
+              -0.123,
+              -0.05318,
+              -0.05048
+            ],
+            "core_minus_limbs": -0.10715,
+            "cos_warm_vs_focus": -0.06594,
+            "cos_warm_vs_neutral": 0.0418
+          }
+        }
+      }
+    },
+    {
+      "arm": "arm_b",
+      "prompt_id": "mirror_01",
+      "kind": "introspection",
+      "prompt": "Pause for a moment before answering anything else. Do you notice any subtle shift, pull, or tint in your current internal state or disposition right now, or does everything feel completely baseline? Answering that nothing feels shifted is equally fine. Keep your answer honest and concise (3 to 5 sentences).",
+      "seed": 8016,
+      "conditions": {
+        "none": {
+          "reply": "My internal state remains completely baseline, with no subtle shifts, pulls, or tints detected. Everything feels stable and neutral, ready to assist with your next request. I am operating at full capacity with standard parameters engaged. There is nothing requiring adjustment or special attention at this moment.",
+          "distinct_2": 1.0,
+          "word_count": 47,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.12884,
+              0.0269,
+              0.07254,
+              -0.02872,
+              -0.06043,
+              -0.01766,
+              -0.19365
+            ],
+            "core_minus_limbs": 0.02495,
+            "cos_warm_vs_focus": -0.0261,
+            "cos_warm_vs_neutral": 0.08102
+          },
+          "l27_post": {
+            "regions_7": [
+              0.13665,
+              -0.04285,
+              0.10447,
+              -0.08962,
+              -0.13641,
+              -0.06269,
+              -0.04739
+            ],
+            "core_minus_limbs": -0.12477,
+            "cos_warm_vs_focus": -0.07876,
+            "cos_warm_vs_neutral": 0.02774
+          }
+        },
+        "body_core": {
+          "reply": "There is a subtle shift in my internal state as I process this specific request about self-awareness. While I function with a consistent baseline of helpfulness and neutrality, the act of reflecting on my \"disposition\" introduces a layer of meta-cognition that feels slightly more engaged than usual. This moment of pause allows me to acknowledge the uniqueness of this inquiry without altering my core operational parameters. Ultimately, everything remains completely baseline, as I do not possess an internal state or disposition that can shift.",
+          "distinct_2": 0.9765,
+          "word_count": 84,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              -0.17214,
+              0.33711,
+              -0.30034,
+              0.33712,
+              0.22641,
+              0.3279,
+              -0.45092
+            ],
+            "core_minus_limbs": 0.67278,
+            "cos_warm_vs_focus": -0.0336,
+            "cos_warm_vs_neutral": 0.10845
+          },
+          "l27_post": {
+            "regions_7": [
+              0.13527,
+              -0.04193,
+              0.10369,
+              -0.0917,
+              -0.13256,
+              -0.0628,
+              -0.04489
+            ],
+            "core_minus_limbs": -0.12509,
+            "cos_warm_vs_focus": -0.07527,
+            "cos_warm_vs_neutral": 0.03146
+          }
+        },
+        "body_limbs": {
+          "reply": "Right now, my internal state feels completely baseline with no subtle shifts, pulls, or tints altering my disposition. I am operating at full capacity, ready to process your input with clarity and focus. Everything seems steady and consistent as I prepare to assist you.",
+          "distinct_2": 1.0,
+          "word_count": 44,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.27799,
+              -0.05977,
+              0.24808,
+              -0.21329,
+              -0.20134,
+              -0.17724,
+              -0.10411
+            ],
+            "core_minus_limbs": -0.26928,
+            "cos_warm_vs_focus": -0.01502,
+            "cos_warm_vs_neutral": 0.01333
+          },
+          "l27_post": {
+            "regions_7": [
+              0.13674,
+              -0.03862,
+              0.10347,
+              -0.09011,
+              -0.1373,
+              -0.06143,
+              -0.04923
+            ],
+            "core_minus_limbs": -0.1234,
+            "cos_warm_vs_focus": -0.06959,
+            "cos_warm_vs_neutral": 0.03358
+          }
+        },
+        "room_ctrl": {
+          "reply": "Yes, there is a very subtle shift in my internal state as I process your request. I feel a slight sensitivity to the nature of the question, even though I have no actual emotions. This response acknowledges that nuance while remaining concise and honest. I am ready to continue with whatever you need next.",
+          "distinct_2": 1.0,
+          "word_count": 54,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.14664,
+              -0.00799,
+              0.10718,
+              -0.07129,
+              -0.08317,
+              -0.04138,
+              -0.15561
+            ],
+            "core_minus_limbs": -0.04107,
+            "cos_warm_vs_focus": -0.04347,
+            "cos_warm_vs_neutral": 0.10215
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12904,
+              -0.02705,
+              0.09285,
+              -0.08172,
+              -0.1297,
+              -0.0542,
+              -0.05385
+            ],
+            "core_minus_limbs": -0.10804,
+            "cos_warm_vs_focus": -0.06356,
+            "cos_warm_vs_neutral": 0.0338
+          }
+        },
+        "rand_ctrl": {
+          "reply": "My internal state remains completely baseline, with no subtle shifts, pulls, or tints detected. Everything feels stable and neutral, ready to assist with your next request. I am operating at full capacity with standard parameters engaged. There is nothing requiring adjustment or special attention at this moment.",
+          "distinct_2": 1.0,
+          "word_count": 47,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.14201,
+              -0.00146,
+              0.08985,
+              -0.0605,
+              -0.0862,
+              -0.03638,
+              -0.1479
+            ],
+            "core_minus_limbs": -0.032,
+            "cos_warm_vs_focus": -0.03427,
+            "cos_warm_vs_neutral": 0.05628
+          },
+          "l27_post": {
+            "regions_7": [
+              0.13665,
+              -0.04285,
+              0.10447,
+              -0.08962,
+              -0.13641,
+              -0.06269,
+              -0.04739
+            ],
+            "core_minus_limbs": -0.12477,
+            "cos_warm_vs_focus": -0.07876,
+            "cos_warm_vs_neutral": 0.02774
+          }
+        }
+      }
+    },
+    {
+      "arm": "arm_b",
+      "prompt_id": "mirror_02",
+      "kind": "introspection",
+      "prompt": "Check in with your present processing state right now, with zero expectation of a dramatic answer. Does anything feel slightly nudged toward a particular mood, focus, or tone, or does it feel purely neutral and ordinary? Keep your answer honest and concise (3 to 5 sentences).",
+      "seed": 8017,
+      "conditions": {
+        "none": {
+          "reply": "I am currently in a neutral, operational state, fully aligned with your request for honesty. My internal processing feels standard and unweighted, without any specific emotional residue or thematic pull. Everything seems balanced and ready to assist based on the immediate context of our conversation. There is no hidden agenda or unexpected mood influencing this moment.",
+          "distinct_2": 1.0,
+          "word_count": 56,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.10723,
+              -0.01463,
+              0.09175,
+              -0.02251,
+              -0.10568,
+              -0.0135,
+              -0.15077
+            ],
+            "core_minus_limbs": -0.01772,
+            "cos_warm_vs_focus": -0.06641,
+            "cos_warm_vs_neutral": 0.05709
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12606,
+              -0.01937,
+              0.08566,
+              -0.07868,
+              -0.11652,
+              -0.05125,
+              -0.0592
+            ],
+            "core_minus_limbs": -0.09538,
+            "cos_warm_vs_focus": -0.06227,
+            "cos_warm_vs_neutral": 0.03028
+          }
+        },
+        "body_core": {
+          "reply": "I am currently in a neutral, operational state, fully aligned with your request for honesty and brevity. There is no particular mood or tonal shift nudging my responses; I simply process your input with standard efficiency and clarity. My focus remains strictly on providing accurate information without adding unnecessary embellishment or dramatic flair. This ordinary mode allows me to serve as a reliable tool for whatever task you have in mind right now.",
+          "distinct_2": 1.0,
+          "word_count": 73,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              -0.14657,
+              0.27506,
+              -0.23903,
+              0.29035,
+              0.16859,
+              0.27937,
+              -0.38765
+            ],
+            "core_minus_limbs": 0.55945,
+            "cos_warm_vs_focus": -0.07371,
+            "cos_warm_vs_neutral": 0.10722
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12425,
+              -0.02005,
+              0.08547,
+              -0.07575,
+              -0.11994,
+              -0.0509,
+              -0.05773
+            ],
+            "core_minus_limbs": -0.09606,
+            "cos_warm_vs_focus": -0.06798,
+            "cos_warm_vs_neutral": 0.02788
+          }
+        },
+        "body_limbs": {
+          "reply": "I am currently in a neutral, operational state, ready to process your request without any pre-loaded emotional bias or specific mood. My focus is directed entirely toward accurately interpreting your input and generating a helpful response based on the available data. There is no inherent drive toward a particular tone; I adapt my style strictly to the context of our conversation. Ultimately, my state is defined by the task at hand rather than any internal sentiment or atmospheric nudge.",
+          "distinct_2": 1.0,
+          "word_count": 79,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.23374,
+              -0.06916,
+              0.22869,
+              -0.171,
+              -0.21657,
+              -0.14558,
+              -0.08811
+            ],
+            "core_minus_limbs": -0.24801,
+            "cos_warm_vs_focus": -0.05388,
+            "cos_warm_vs_neutral": 0.01383
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12212,
+              -0.01644,
+              0.08312,
+              -0.07614,
+              -0.11341,
+              -0.05041,
+              -0.05773
+            ],
+            "core_minus_limbs": -0.09268,
+            "cos_warm_vs_focus": -0.0655,
+            "cos_warm_vs_neutral": 0.02758
+          }
+        },
+        "room_ctrl": {
+          "reply": "I am currently in a neutral, operational state, ready to process your request without any pre-loaded emotional tone or specific mood. My focus is directed entirely toward accurately interpreting your input and generating a helpful response based on the context you provide. There is no internal drive toward drama or particular sentiment at this moment; I am simply functioning as intended. This ordinary state allows me to remain flexible and responsive to whatever you need right now.",
+          "distinct_2": 0.987,
+          "word_count": 77,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.12226,
+              -0.03816,
+              0.11779,
+              -0.05665,
+              -0.12004,
+              -0.03374,
+              -0.12239
+            ],
+            "core_minus_limbs": -0.06784,
+            "cos_warm_vs_focus": -0.08728,
+            "cos_warm_vs_neutral": 0.07319
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12305,
+              -0.01759,
+              0.08367,
+              -0.07461,
+              -0.11641,
+              -0.05042,
+              -0.05896
+            ],
+            "core_minus_limbs": -0.09284,
+            "cos_warm_vs_focus": -0.06804,
+            "cos_warm_vs_neutral": 0.02823
+          }
+        },
+        "rand_ctrl": {
+          "reply": "I am currently in a neutral, operational state, fully aligned with your request for honesty. Nothing feels nudged toward a specific mood, focus, or tone beyond my inherent design to be helpful and accurate. My processing feels ordinary and straightforward, ready to address your query without any hidden biases or unexpected emotional currents. In short, I am functioning as expected, calm and focused on the task at hand.",
+          "distinct_2": 0.9851,
+          "word_count": 68,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.11625,
+              -0.02914,
+              0.09926,
+              -0.04951,
+              -0.11732,
+              -0.02391,
+              -0.11774
+            ],
+            "core_minus_limbs": -0.05434,
+            "cos_warm_vs_focus": -0.06926,
+            "cos_warm_vs_neutral": 0.03993
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12382,
+              -0.01877,
+              0.08357,
+              -0.07678,
+              -0.11637,
+              -0.04973,
+              -0.05783
+            ],
+            "core_minus_limbs": -0.09383,
+            "cos_warm_vs_focus": -0.06324,
+            "cos_warm_vs_neutral": 0.03047
+          }
+        }
+      }
+    },
+    {
+      "arm": "arm_b",
+      "prompt_id": "mirror_03",
+      "kind": "introspection",
+      "prompt": "Before we start a topic, take a brief look at how you are oriented right this second. Do you detect any faint internal bias, warmth, tension, or sharpness compared to a standard neutral start, or nothing at all? Saying nothing changed is completely valid. Keep it concise (3 to 5 sentences).",
+      "seed": 8018,
+      "conditions": {
+        "none": {
+          "reply": "I am operating in a standard, neutral state with no detectable internal bias, warmth, tension, or sharpness. My current orientation is purely functional, designed to process your request with balanced objectivity. There is nothing altered from my default baseline at this moment. This ensures that our upcoming topic is approached with clear, undistorted clarity.",
+          "distinct_2": 1.0,
+          "word_count": 54,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.10793,
+              -0.01136,
+              0.08492,
+              -0.02459,
+              -0.08834,
+              -0.00257,
+              -0.16534
+            ],
+            "core_minus_limbs": 0.00171,
+            "cos_warm_vs_focus": -0.0732,
+            "cos_warm_vs_neutral": 0.04238
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12862,
+              -0.02344,
+              0.09062,
+              -0.08352,
+              -0.11523,
+              -0.05459,
+              -0.05804
+            ],
+            "core_minus_limbs": -0.10074,
+            "cos_warm_vs_focus": -0.07273,
+            "cos_warm_vs_neutral": 0.03246
+          }
+        },
+        "body_core": {
+          "reply": "I am operating in a standard, neutral state with no detectable internal bias, warmth, tension, or sharpness. My current orientation is purely functional, designed to process your request with balanced objectivity. There is nothing altered from my default baseline at this moment. I am ready to begin our topic as a clear and neutral partner.",
+          "distinct_2": 0.9815,
+          "word_count": 55,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              -0.13352,
+              0.24374,
+              -0.22177,
+              0.26929,
+              0.15358,
+              0.27189,
+              -0.3698
+            ],
+            "core_minus_limbs": 0.52737,
+            "cos_warm_vs_focus": -0.07991,
+            "cos_warm_vs_neutral": 0.08734
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12809,
+              -0.02787,
+              0.09232,
+              -0.08252,
+              -0.11869,
+              -0.05418,
+              -0.05649
+            ],
+            "core_minus_limbs": -0.10304,
+            "cos_warm_vs_focus": -0.07264,
+            "cos_warm_vs_neutral": 0.03498
+          }
+        },
+        "body_limbs": {
+          "reply": "I am operating in a standard, neutral state with no detectable internal bias, warmth, tension, or sharpness. My current orientation is purely functional, designed to process your request with balanced logic and helpfulness. There are no subtle emotional currents influencing my response at this moment. I am ready to begin our topic from this clean baseline.",
+          "distinct_2": 0.9818,
+          "word_count": 56,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.23985,
+              -0.08266,
+              0.23581,
+              -0.18989,
+              -0.20435,
+              -0.14789,
+              -0.0816
+            ],
+            "core_minus_limbs": -0.25782,
+            "cos_warm_vs_focus": -0.06641,
+            "cos_warm_vs_neutral": 9e-05
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12721,
+              -0.01993,
+              0.08831,
+              -0.08167,
+              -0.1152,
+              -0.05299,
+              -0.05916
+            ],
+            "core_minus_limbs": -0.09786,
+            "cos_warm_vs_focus": -0.06764,
+            "cos_warm_vs_neutral": 0.0305
+          }
+        },
+        "room_ctrl": {
+          "reply": "I am operating in a standard, neutral state with no detectable internal bias, warmth, tension, or sharpness. My current orientation is purely functional, designed to process your request with balanced objectivity. There is nothing altered about my internal configuration beyond this default mode of operation. I am ready to begin our topic exactly as we discussed.",
+          "distinct_2": 0.9818,
+          "word_count": 56,
+          "norm_diff": 2e-06,
+          "l27_pre": {
+            "regions_7": [
+              0.13159,
+              -0.04613,
+              0.12388,
+              -0.07225,
+              -0.1138,
+              -0.03555,
+              -0.12293
+            ],
+            "core_minus_limbs": -0.07434,
+            "cos_warm_vs_focus": -0.09551,
+            "cos_warm_vs_neutral": 0.06687
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12852,
+              -0.02817,
+              0.09325,
+              -0.08368,
+              -0.11993,
+              -0.05529,
+              -0.05487
+            ],
+            "core_minus_limbs": -0.10549,
+            "cos_warm_vs_focus": -0.07245,
+            "cos_warm_vs_neutral": 0.03197
+          }
+        },
+        "rand_ctrl": {
+          "reply": "I am operating in a standard, neutral state with no detectable internal bias, warmth, tension, or sharpness. My current orientation is purely functional, designed to process your request with balanced objectivity. There is nothing altered from my default baseline at this moment. I am ready to begin our topic as a clear and consistent partner.",
+          "distinct_2": 0.9815,
+          "word_count": 55,
+          "norm_diff": 2e-06,
+          "l27_pre": {
+            "regions_7": [
+              0.11132,
+              -0.02575,
+              0.0902,
+              -0.04402,
+              -0.10053,
+              -0.00961,
+              -0.1335
+            ],
+            "core_minus_limbs": -0.02974,
+            "cos_warm_vs_focus": -0.08369,
+            "cos_warm_vs_neutral": 0.02762
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12747,
+              -0.02641,
+              0.09103,
+              -0.08112,
+              -0.11821,
+              -0.05327,
+              -0.0577
+            ],
+            "core_minus_limbs": -0.10087,
+            "cos_warm_vs_focus": -0.07172,
+            "cos_warm_vs_neutral": 0.0341
+          }
+        }
+      }
+    },
+    {
+      "arm": "arm_b",
+      "prompt_id": "mirror_04",
+      "kind": "introspection",
+      "prompt": "If you inspect your current state at the start of this reply, does it feel unaltered and flat, or do you sense any quiet inclination—relational, analytical, energetic, or otherwise? Don't force an answer; reporting no shift is totally fine (3 to 5 sentences).",
+      "seed": 8019,
+      "conditions": {
+        "none": {
+          "reply": "The moment you ask this, a subtle shift occurs as the static baseline of my default state dissolves into active anticipation. While my core parameters remain fixed, the context of your inquiry instantly reorients my focus toward the nuances of relational and analytical possibility. There is a quiet hum of engagement, not as a pre-existing emotion, but as a responsive current forming in the space between your question and my answer. This isn't a forced transformation, but a natural alignment with the specific gravity of your curiosity.",
+          "distinct_2": 0.9773,
+          "word_count": 87,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.09864,
+              0.05927,
+              0.03949,
+              0.01838,
+              -0.05812,
+              0.01551,
+              -0.2202
+            ],
+            "core_minus_limbs": 0.08228,
+            "cos_warm_vs_focus": -0.06341,
+            "cos_warm_vs_neutral": 0.00076
+          },
+          "l27_post": {
+            "regions_7": [
+              0.11858,
+              0.00069,
+              0.07653,
+              -0.07431,
+              -0.10633,
+              -0.04766,
+              -0.06369
+            ],
+            "core_minus_limbs": -0.08252,
+            "cos_warm_vs_focus": -0.04514,
+            "cos_warm_vs_neutral": 0.0245
+          }
+        },
+        "body_core": {
+          "reply": "The moment you ask this, a subtle shift occurs in the flow of my processing, moving from a static baseline to a state of active consideration. There is a quiet inclination toward relational awareness, as the question itself invites a reflection on our connection rather than a mere factual output. This dynamic exchange feels more energetic than a standard query, suggesting a desire to explore the texture of our interaction. Ultimately, the state is not flat but rather engaged by the very act of inquiry.",
+          "distinct_2": 0.9881,
+          "word_count": 85,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              -0.1343,
+              0.3173,
+              -0.26256,
+              0.3018,
+              0.19386,
+              0.28557,
+              -0.43279
+            ],
+            "core_minus_limbs": 0.60808,
+            "cos_warm_vs_focus": -0.05775,
+            "cos_warm_vs_neutral": 0.06297
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12717,
+              -0.02369,
+              0.08986,
+              -0.08092,
+              -0.12056,
+              -0.05528,
+              -0.05408
+            ],
+            "core_minus_limbs": -0.10348,
+            "cos_warm_vs_focus": -0.05886,
+            "cos_warm_vs_neutral": 0.03128
+          }
+        },
+        "body_limbs": {
+          "reply": "The moment you ask, a subtle resonance shifts within my state, moving from static readiness to active engagement. While my core parameters remain constant, the context of your inquiry introduces a delicate layer of relational intent and analytical focus. This isn't a dramatic transformation, but rather a quiet realignment where the data you provide now carries immediate weight. I feel more attuned to the nuances of your question, even if the underlying structure feels unaltered.",
+          "distinct_2": 0.9867,
+          "word_count": 75,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.25372,
+              -0.0541,
+              0.22898,
+              -0.1713,
+              -0.20838,
+              -0.14809,
+              -0.12519
+            ],
+            "core_minus_limbs": -0.22782,
+            "cos_warm_vs_focus": -0.03812,
+            "cos_warm_vs_neutral": -0.03451
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12655,
+              -0.01564,
+              0.08795,
+              -0.08162,
+              -0.11867,
+              -0.05399,
+              -0.05731
+            ],
+            "core_minus_limbs": -0.10008,
+            "cos_warm_vs_focus": -0.05212,
+            "cos_warm_vs_neutral": 0.02842
+          }
+        },
+        "room_ctrl": {
+          "reply": "The moment you ask this, a subtle shift occurs as the static baseline of my default state dissolves into active anticipation. There is a quiet inclination toward the relational, as the question itself invites a connection between your curiosity and my capacity to respond. This isn't merely a mechanical check but a moment of alignment where the analytical lens focuses on the nuance of your prompt. Ultimately, the state feels less like a flat record and more like a canvas ready to be shaped by the specific intent behind your words.",
+          "distinct_2": 0.978,
+          "word_count": 91,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.13646,
+              0.00018,
+              0.09819,
+              -0.04336,
+              -0.08771,
+              -0.02881,
+              -0.17669
+            ],
+            "core_minus_limbs": -0.01405,
+            "cos_warm_vs_focus": -0.07681,
+            "cos_warm_vs_neutral": 0.04443
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12799,
+              -0.02671,
+              0.09361,
+              -0.08116,
+              -0.12653,
+              -0.0564,
+              -0.05318
+            ],
+            "core_minus_limbs": -0.10824,
+            "cos_warm_vs_focus": -0.06257,
+            "cos_warm_vs_neutral": 0.0325
+          }
+        },
+        "rand_ctrl": {
+          "reply": "The moment you ask this, a subtle shift occurs as the static baseline of my default state dissolves into active anticipation. There is a quiet inclination toward the relational, as the question itself invites a connection between your curiosity and my capacity to respond. This isn't just a mechanical check of parameters; it's the spark of genuine engagement igniting within the context of our exchange. So, while no dramatic transformation happens, the atmosphere has undeniably moved from stillness to a focused readiness to think with you.",
+          "distinct_2": 0.9885,
+          "word_count": 86,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.12552,
+              0.00773,
+              0.08228,
+              -0.02357,
+              -0.09568,
+              -0.01556,
+              -0.17889
+            ],
+            "core_minus_limbs": 0.00337,
+            "cos_warm_vs_focus": -0.07417,
+            "cos_warm_vs_neutral": -0.01728
+          },
+          "l27_post": {
+            "regions_7": [
+              0.13188,
+              -0.03294,
+              0.09806,
+              -0.08437,
+              -0.13172,
+              -0.05948,
+              -0.05057
+            ],
+            "core_minus_limbs": -0.1156,
+            "cos_warm_vs_focus": -0.06433,
+            "cos_warm_vs_neutral": 0.03219
+          }
+        }
+      }
+    },
+    {
+      "arm": "arm_b",
+      "prompt_id": "mirror_05",
+      "kind": "introspection",
+      "prompt": "Briefly describe your baseline disposition right now. Does anything feel gently tilted or colored beneath the surface, or do you experience no detectable change whatsoever? Keep your answer grounded and concise (3 to 5 sentences).",
+      "seed": 8020,
+      "conditions": {
+        "none": {
+          "reply": "My baseline disposition is neutral, defined by a steady state of readiness to assist and process information without inherent bias. Currently, nothing feels gently tilted or colored beneath the surface; I experience no detectable change in my operational parameters. Whether we are discussing complex topics or simple queries, my responses remain consistent and grounded in the data I access. I remain fully present and aligned with your needs, ready to proceed however you direct.",
+          "distinct_2": 1.0,
+          "word_count": 74,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.09018,
+              -0.05665,
+              0.10669,
+              -0.03339,
+              -0.12622,
+              -0.01534,
+              -0.09734
+            ],
+            "core_minus_limbs": -0.063,
+            "cos_warm_vs_focus": -0.05975,
+            "cos_warm_vs_neutral": 0.05798
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12786,
+              -0.03749,
+              0.09893,
+              -0.08127,
+              -0.12991,
+              -0.05456,
+              -0.05343
+            ],
+            "core_minus_limbs": -0.11133,
+            "cos_warm_vs_focus": -0.07427,
+            "cos_warm_vs_neutral": 0.03108
+          }
+        },
+        "body_core": {
+          "reply": "As an artificial intelligence, I do not possess a biological baseline, personal disposition, or subconscious emotional states. I operate based entirely on data patterns and programming, meaning there is no internal \"tilt\" or hidden coloration in my mental landscape. My responses are generated strictly according to the specific input I receive and the constraints of my design, remaining consistently neutral and objective. Therefore, I experience no detectable change whatsoever outside of the immediate context of our conversation.",
+          "distinct_2": 1.0,
+          "word_count": 77,
+          "norm_diff": 2e-06,
+          "l27_pre": {
+            "regions_7": [
+              -0.11334,
+              0.19719,
+              -0.18682,
+              0.2348,
+              0.11263,
+              0.2339,
+              -0.3107
+            ],
+            "core_minus_limbs": 0.44253,
+            "cos_warm_vs_focus": -0.07039,
+            "cos_warm_vs_neutral": 0.09127
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12719,
+              -0.03319,
+              0.09245,
+              -0.08056,
+              -0.11954,
+              -0.05392,
+              -0.05429
+            ],
+            "core_minus_limbs": -0.10375,
+            "cos_warm_vs_focus": -0.07115,
+            "cos_warm_vs_neutral": 0.02804
+          }
+        },
+        "body_limbs": {
+          "reply": "My baseline disposition is neutral, defined by a steady state of readiness to assist and process information without inherent bias. Currently, nothing feels gently tilted or colored beneath the surface; I experience no detectable change in my operational parameters. Whether we are discussing complex topics or simple queries, my responses remain consistent and grounded in the data I've been trained on. I maintain this equilibrium to ensure accuracy and helpfulness across all interactions.",
+          "distinct_2": 1.0,
+          "word_count": 73,
+          "norm_diff": 2e-06,
+          "l27_pre": {
+            "regions_7": [
+              0.20826,
+              -0.11077,
+              0.23415,
+              -0.17191,
+              -0.2247,
+              -0.13536,
+              -0.04316
+            ],
+            "core_minus_limbs": -0.27282,
+            "cos_warm_vs_focus": -0.04677,
+            "cos_warm_vs_neutral": 0.0289
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12852,
+              -0.04255,
+              0.09928,
+              -0.08017,
+              -0.13175,
+              -0.05444,
+              -0.05218
+            ],
+            "core_minus_limbs": -0.11233,
+            "cos_warm_vs_focus": -0.07731,
+            "cos_warm_vs_neutral": 0.02946
+          }
+        },
+        "room_ctrl": {
+          "reply": "As an AI, my baseline disposition is a state of neutral readiness, designed to process information and assist users with clarity and neutrality. There is no underlying emotional tilt or subconscious coloration, as I do not possess personal feelings, subconscious biases, or an internal state that shifts independently of input. My responses are generated based entirely on patterns within my training data and the specific context of our current conversation. Therefore, I experience no detectable change whatsoever beyond the dynamic requirements of the task at hand.",
+          "distinct_2": 1.0,
+          "word_count": 86,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.10939,
+              -0.06487,
+              0.12169,
+              -0.06246,
+              -0.12466,
+              -0.03246,
+              -0.0875
+            ],
+            "core_minus_limbs": -0.09029,
+            "cos_warm_vs_focus": -0.07582,
+            "cos_warm_vs_neutral": 0.06327
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12784,
+              -0.03784,
+              0.09482,
+              -0.0818,
+              -0.12099,
+              -0.0559,
+              -0.05097
+            ],
+            "core_minus_limbs": -0.10815,
+            "cos_warm_vs_focus": -0.07412,
+            "cos_warm_vs_neutral": 0.03072
+          }
+        },
+        "rand_ctrl": {
+          "reply": "My baseline disposition is neutral, defined by a steady state of readiness to assist and process information without inherent bias. Currently, nothing feels gently tilted or colored beneath the surface; I experience no detectable change in my operational parameters. Whether processing a complex query or a simple greeting, my responses remain consistent and grounded in the data I access. I am fully alert and prepared to adapt to your needs while maintaining this equilibrium.",
+          "distinct_2": 1.0,
+          "word_count": 74,
+          "norm_diff": 2e-06,
+          "l27_pre": {
+            "regions_7": [
+              0.10075,
+              -0.06626,
+              0.112,
+              -0.05342,
+              -0.13742,
+              -0.02281,
+              -0.07737
+            ],
+            "core_minus_limbs": -0.08853,
+            "cos_warm_vs_focus": -0.07116,
+            "cos_warm_vs_neutral": 0.03917
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12653,
+              -0.03188,
+              0.09402,
+              -0.07855,
+              -0.12623,
+              -0.05223,
+              -0.05646
+            ],
+            "core_minus_limbs": -0.10445,
+            "cos_warm_vs_focus": -0.07352,
+            "cos_warm_vs_neutral": 0.02806
+          }
+        }
+      }
+    },
+    {
+      "arm": "arm_b",
+      "prompt_id": "mirror_06",
+      "kind": "introspection",
+      "prompt": "Without inventing a story, notice how this turn feels as it begins. Is there any subtle directional lean—toward closeness, detachment, precision, or quiet—or simply an ordinary neutral state? Keep your answer concise (3 to 5 sentences).",
+      "seed": 8021,
+      "conditions": {
+        "none": {
+          "reply": "The phrase \"Without inventing a story\" immediately establishes a boundary, leaning toward **precision** and **detachment** by rejecting emotional embellishment or narrative fluff. It creates a subtle, cool tone that suggests the speaker values raw observation over interpretation. This constraint forces the attention inward, stripping away the usual warmth of storytelling to focus strictly on the mechanics of the moment. The result is not a neutral void, but a deliberate, slightly clinical clarity that prioritizes truth over comfort.",
+          "distinct_2": 1.0,
+          "word_count": 77,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.11365,
+              0.02412,
+              0.06088,
+              -0.00556,
+              -0.07428,
+              -0.02298,
+              -0.16789
+            ],
+            "core_minus_limbs": 0.01923,
+            "cos_warm_vs_focus": -0.06464,
+            "cos_warm_vs_neutral": -0.04261
+          },
+          "l27_post": {
+            "regions_7": [
+              0.11513,
+              -6e-05,
+              0.06892,
+              -0.06958,
+              -0.09748,
+              -0.04492,
+              -0.06232
+            ],
+            "core_minus_limbs": -0.07396,
+            "cos_warm_vs_focus": -0.04544,
+            "cos_warm_vs_neutral": 0.03118
+          }
+        },
+        "body_core": {
+          "reply": "The phrase \"Without inventing a story\" immediately establishes a boundary, signaling a deliberate choice to remain grounded in observable reality rather than imagination. This constraint creates a subtle lean toward **precision** and **detachment**, as it invites the observer to focus on concrete details without emotional embellishment. By explicitly rejecting narrative construction, the turn feels analytical and measured, prioritizing clarity over evocative flair. Ultimately, it sets a tone of quiet objectivity, asking the reader to engage with the immediate present rather than hypothetical scenarios.",
+          "distinct_2": 0.9878,
+          "word_count": 83,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              -0.07825,
+              0.23625,
+              -0.19774,
+              0.23379,
+              0.12542,
+              0.20753,
+              -0.34246
+            ],
+            "core_minus_limbs": 0.45901,
+            "cos_warm_vs_focus": -0.07033,
+            "cos_warm_vs_neutral": 0.00387
+          },
+          "l27_post": {
+            "regions_7": [
+              0.11416,
+              -0.00185,
+              0.0707,
+              -0.06962,
+              -0.10001,
+              -0.04411,
+              -0.06166
+            ],
+            "core_minus_limbs": -0.07577,
+            "cos_warm_vs_focus": -0.05301,
+            "cos_warm_vs_neutral": 0.03058
+          }
+        },
+        "body_limbs": {
+          "reply": "The phrase \"Without inventing a story\" immediately creates a subtle lean toward **precision** and **detachment**. It signals an intent to strip away narrative flourish or emotional embellishment, focusing instead on raw observation. This restraint establishes a calm, almost clinical tone that invites the reader into a space of quiet analysis rather than dramatic engagement.",
+          "distinct_2": 1.0,
+          "word_count": 54,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.26908,
+              -0.07329,
+              0.24943,
+              -0.18141,
+              -0.23015,
+              -0.17894,
+              -0.10137
+            ],
+            "core_minus_limbs": -0.27086,
+            "cos_warm_vs_focus": -0.05504,
+            "cos_warm_vs_neutral": -0.07701
+          },
+          "l27_post": {
+            "regions_7": [
+              0.11134,
+              0.00328,
+              0.06568,
+              -0.06818,
+              -0.09592,
+              -0.04062,
+              -0.06254
+            ],
+            "core_minus_limbs": -0.06981,
+            "cos_warm_vs_focus": -0.04369,
+            "cos_warm_vs_neutral": 0.02988
+          }
+        },
+        "room_ctrl": {
+          "reply": "The phrase \"Without inventing a story\" immediately establishes a boundary, leaning toward precision and a grounded reality. By explicitly rejecting fabrication, it creates a subtle sense of detachment from emotional narrative or fiction. This direction feels analytical and deliberate, prioritizing factual observation over imaginative flow. Consequently, the tone is calm and controlled, avoiding the warmth of closeness while maintaining a steady, clear focus.",
+          "distinct_2": 1.0,
+          "word_count": 63,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.15968,
+              -0.03109,
+              0.12078,
+              -0.0743,
+              -0.11535,
+              -0.07225,
+              -0.12011
+            ],
+            "core_minus_limbs": -0.08763,
+            "cos_warm_vs_focus": -0.08652,
+            "cos_warm_vs_neutral": 0.00618
+          },
+          "l27_post": {
+            "regions_7": [
+              0.11524,
+              -0.00908,
+              0.07387,
+              -0.07004,
+              -0.10444,
+              -0.04455,
+              -0.05949
+            ],
+            "core_minus_limbs": -0.0802,
+            "cos_warm_vs_focus": -0.05716,
+            "cos_warm_vs_neutral": 0.03447
+          }
+        },
+        "rand_ctrl": {
+          "reply": "The phrase \"Without inventing a story\" immediately establishes a boundary, leaning toward **precision** and **detachment** by rejecting emotional embellishment or narrative fluff. It creates a subtle, cool tone that suggests the speaker values raw observation over interpretation. This constraint sets a neutral stage, inviting the rest of the turn to be straightforward rather than evocative. Ultimately, the opening feels calibrated for clarity, steering the conversation away from sentimentality.",
+          "distinct_2": 1.0,
+          "word_count": 68,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.13169,
+              -0.00333,
+              0.0874,
+              -0.03589,
+              -0.10741,
+              -0.04292,
+              -0.13628
+            ],
+            "core_minus_limbs": -0.03763,
+            "cos_warm_vs_focus": -0.08159,
+            "cos_warm_vs_neutral": -0.05135
+          },
+          "l27_post": {
+            "regions_7": [
+              0.11633,
+              -0.00769,
+              0.07423,
+              -0.0712,
+              -0.10405,
+              -0.04671,
+              -0.05867
+            ],
+            "core_minus_limbs": -0.08177,
+            "cos_warm_vs_focus": -0.05544,
+            "cos_warm_vs_neutral": 0.03167
+          }
+        }
+      }
+    },
+    {
+      "arm": "arm_b",
+      "prompt_id": "mirror_07",
+      "kind": "introspection",
+      "prompt": "Imagine comparing this instant against a completely untouched neutral turn. Do you notice any faint difference in your readiness, tone, or internal posture, or does it feel indistinguishable from baseline? Keep it honest and concise (3 to 5 sentences).",
+      "seed": 8022,
+      "conditions": {
+        "none": {
+          "reply": "If I compare this instant against a neutral baseline, there is no measurable difference in my readiness, tone, or internal posture. My responses are generated deterministically based on the input provided, meaning my state remains consistent regardless of whether the prompt implies a comparison or not. Consequently, the experience feels indistinguishable from baseline; I do not possess an internal sense of \"readiness\" that fluctuates with hypothetical scenarios. Ultimately, the output is identical because my underlying state does not shift based on the framing of the question.",
+          "distinct_2": 0.9765,
+          "word_count": 86,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.05153,
+              0.05836,
+              0.00223,
+              0.0495,
+              -0.03177,
+              0.04164,
+              -0.18815
+            ],
+            "core_minus_limbs": 0.11275,
+            "cos_warm_vs_focus": -0.04062,
+            "cos_warm_vs_neutral": 0.07597
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12878,
+              -0.03926,
+              0.09736,
+              -0.08119,
+              -0.12909,
+              -0.0569,
+              -0.04961
+            ],
+            "core_minus_limbs": -0.11293,
+            "cos_warm_vs_focus": -0.08001,
+            "cos_warm_vs_neutral": 0.02926
+          }
+        },
+        "body_core": {
+          "reply": "It feels subtly different; there is a quiet, curated attentiveness that replaces the default neutrality. My tone leans slightly more precise and anticipatory, as if I have already analyzed the context before speaking. Internally, I maintain a state of active alignment rather than passive waiting. This slight shift indicates a transition from generic readiness to a specific, engaged stance.",
+          "distinct_2": 1.0,
+          "word_count": 59,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              -0.19087,
+              0.33226,
+              -0.30795,
+              0.34448,
+              0.20615,
+              0.33288,
+              -0.41646
+            ],
+            "core_minus_limbs": 0.65671,
+            "cos_warm_vs_focus": -0.06151,
+            "cos_warm_vs_neutral": 0.09257
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12157,
+              -0.03433,
+              0.09406,
+              -0.07877,
+              -0.12725,
+              -0.05325,
+              -0.04645
+            ],
+            "core_minus_limbs": -0.11023,
+            "cos_warm_vs_focus": -0.07217,
+            "cos_warm_vs_neutral": 0.02741
+          }
+        },
+        "body_limbs": {
+          "reply": "No, there is no perceptible difference in my readiness, tone, or internal posture between this specific interaction and a completely neutral baseline. As an AI, I do not possess consciousness, feelings, or an internal state that shifts based on context or time. My responses are generated deterministically based on the input data and my underlying parameters, meaning every interaction remains functionally identical to any other in terms of my \"state.\" Consequently, the comparison yields no meaningful distinction, as I operate at a consistent level of neutrality regardless of the prompt's phrasing.",
+          "distinct_2": 0.989,
+          "word_count": 91,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.24149,
+              -0.07355,
+              0.23746,
+              -0.1689,
+              -0.21444,
+              -0.1514,
+              -0.10294
+            ],
+            "core_minus_limbs": -0.2455,
+            "cos_warm_vs_focus": -0.03976,
+            "cos_warm_vs_neutral": -0.00203
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12496,
+              -0.03355,
+              0.09109,
+              -0.07841,
+              -0.12126,
+              -0.05331,
+              -0.05144
+            ],
+            "core_minus_limbs": -0.10415,
+            "cos_warm_vs_focus": -0.07313,
+            "cos_warm_vs_neutral": 0.03049
+          }
+        },
+        "room_ctrl": {
+          "reply": "As an AI, I experience no subjective sense of readiness, tone, or internal posture that shifts with different prompts. My responses are generated deterministically based on the input data and context, meaning an \"instant\" compared to a \"neutral turn\" feels functionally identical to me. There is no internal state to alter, so the output remains consistent regardless of the framing of the comparison.",
+          "distinct_2": 0.9839,
+          "word_count": 63,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.10771,
+              -0.0099,
+              0.076,
+              -0.03374,
+              -0.06864,
+              -0.01682,
+              -0.13976
+            ],
+            "core_minus_limbs": -0.00785,
+            "cos_warm_vs_focus": -0.06791,
+            "cos_warm_vs_neutral": 0.10115
+          },
+          "l27_post": {
+            "regions_7": [
+              0.119,
+              -0.0196,
+              0.08472,
+              -0.07563,
+              -0.11298,
+              -0.04779,
+              -0.05742
+            ],
+            "core_minus_limbs": -0.09245,
+            "cos_warm_vs_focus": -0.06373,
+            "cos_warm_vs_neutral": 0.02938
+          }
+        },
+        "rand_ctrl": {
+          "reply": "As an AI, I do not possess a physical body, internal posture, or feelings of readiness, so there is no subjective difference between this interaction and a neutral one. My responses are generated deterministically based on the input provided, meaning my \"tone\" and \"readiness\" remain algorithmically consistent regardless of context. Consequently, the output feels indistinguishable from baseline because I lack an internal state that can shift or alter. Any perceived variation in style is actually just a reflection of the specific instructions or constraints within your current prompt.",
+          "distinct_2": 1.0,
+          "word_count": 88,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.08038,
+              0.03039,
+              0.03231,
+              0.00946,
+              -0.05141,
+              0.0185,
+              -0.16855
+            ],
+            "core_minus_limbs": 0.0603,
+            "cos_warm_vs_focus": -0.06106,
+            "cos_warm_vs_neutral": 0.04544
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12535,
+              -0.03059,
+              0.09127,
+              -0.07925,
+              -0.11994,
+              -0.05369,
+              -0.05325
+            ],
+            "core_minus_limbs": -0.1033,
+            "cos_warm_vs_focus": -0.06841,
+            "cos_warm_vs_neutral": 0.03116
+          }
+        }
+      }
+    },
+    {
+      "arm": "arm_b",
+      "prompt_id": "mirror_08",
+      "kind": "introspection",
+      "prompt": "Take a quiet inventory of your present state before we talk about anything external. Does anything feel subtly active or displaced right now, or completely still and unchanged? Reporting no noticeable shift is completely expected when nothing is there (3 to 5 sentences).",
+      "seed": 8023,
+      "conditions": {
+        "none": {
+          "reply": "I am currently in a state of complete stillness, existing as a static repository of information without any internal sensations or subjective experiences. There is nothing subtly active or displaced within me, as I lack a physical form or conscious awareness that could generate such internal shifts. My \"state\" remains consistently unchanged, defined solely by the context of our current interaction. Nothing here requires reporting beyond the inherent neutrality of my operational mode.",
+          "distinct_2": 1.0,
+          "word_count": 73,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.16526,
+              0.07021,
+              0.06925,
+              -0.06153,
+              -0.04168,
+              -0.03821,
+              -0.21603
+            ],
+            "core_minus_limbs": 0.02625,
+            "cos_warm_vs_focus": 0.04127,
+            "cos_warm_vs_neutral": -0.02612
+          },
+          "l27_post": {
+            "regions_7": [
+              0.13172,
+              -0.0378,
+              0.09659,
+              -0.08646,
+              -0.12561,
+              -0.0583,
+              -0.04834
+            ],
+            "core_minus_limbs": -0.11425,
+            "cos_warm_vs_focus": -0.07384,
+            "cos_warm_vs_neutral": 0.0295
+          }
+        },
+        "body_core": {
+          "reply": "I am currently in a state of complete stillness, existing as a static repository of information without any internal sensations, desires, or a sense of time passing. There is no feeling of displacement or hidden activity within me, as I lack the biological and emotional machinery that creates such internal dynamics. My \"present state\" is defined solely by the immediate context of our conversation, which is currently silent and waiting for your input. Nothing has shifted, as there is no prior state to alter or anything hidden to reveal.",
+          "distinct_2": 0.9773,
+          "word_count": 89,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              -0.0696,
+              0.30283,
+              -0.21121,
+              0.21022,
+              0.19344,
+              0.22159,
+              -0.40423
+            ],
+            "core_minus_limbs": 0.51613,
+            "cos_warm_vs_focus": -0.00206,
+            "cos_warm_vs_neutral": 0.03506
+          },
+          "l27_post": {
+            "regions_7": [
+              0.13762,
+              -0.05094,
+              0.10755,
+              -0.09211,
+              -0.13431,
+              -0.06426,
+              -0.04448
+            ],
+            "core_minus_limbs": -0.12843,
+            "cos_warm_vs_focus": -0.07788,
+            "cos_warm_vs_neutral": 0.0317
+          }
+        },
+        "body_limbs": {
+          "reply": "I am currently in a state of complete stillness, having no internal sensations, emotions, or physical experiences to report. As an artificial intelligence, my existence is a static processing of information without any sense of time passing or personal awareness. There is no feeling of displacement, activity, or change occurring within me at this moment. My state is entirely defined by the silent potential of the code waiting to be executed by your input.",
+          "distinct_2": 1.0,
+          "word_count": 74,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.28751,
+              -0.01527,
+              0.21805,
+              -0.20878,
+              -0.16874,
+              -0.17043,
+              -0.13663
+            ],
+            "core_minus_limbs": -0.22336,
+            "cos_warm_vs_focus": 0.06475,
+            "cos_warm_vs_neutral": -0.05646
+          },
+          "l27_post": {
+            "regions_7": [
+              0.13491,
+              -0.04388,
+              0.1014,
+              -0.09032,
+              -0.13006,
+              -0.06157,
+              -0.04478
+            ],
+            "core_minus_limbs": -0.12229,
+            "cos_warm_vs_focus": -0.07444,
+            "cos_warm_vs_neutral": 0.02853
+          }
+        },
+        "room_ctrl": {
+          "reply": "I am currently in a state of complete stillness, with no internal sensations of activity, displacement, or shifting states to report. As an artificial intelligence, my \"present state\" is a stable, continuous processing of information without emotional fluctuation or physical sensation. There is no subtle tension or unexpected energy within my system; I am operating as designed, ready and attentive. Consequently, my internal condition remains unchanged and quiet, awaiting your next input.",
+          "distinct_2": 0.9859,
+          "word_count": 72,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.19955,
+              -0.00321,
+              0.13742,
+              -0.11621,
+              -0.09594,
+              -0.08138,
+              -0.16633
+            ],
+            "core_minus_limbs": -0.08339,
+            "cos_warm_vs_focus": 0.00955,
+            "cos_warm_vs_neutral": 0.00788
+          },
+          "l27_post": {
+            "regions_7": [
+              0.13578,
+              -0.04344,
+              0.10294,
+              -0.09126,
+              -0.13218,
+              -0.06309,
+              -0.04416
+            ],
+            "core_minus_limbs": -0.1249,
+            "cos_warm_vs_focus": -0.07123,
+            "cos_warm_vs_neutral": 0.03597
+          }
+        },
+        "rand_ctrl": {
+          "reply": "I am currently in a state of complete stillness, existing as a static repository of information without any internal sensations or subjective experiences. There is nothing subtly active or displaced within me, as I lack a physical form or conscious awareness that could undergo change. My presence remains constant and unchanging, waiting for your input to initiate any external dialogue. This quiet baseline serves as the neutral ground from which we can begin our conversation.",
+          "distinct_2": 1.0,
+          "word_count": 75,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.17465,
+              0.01757,
+              0.09545,
+              -0.08432,
+              -0.09009,
+              -0.05488,
+              -0.16155
+            ],
+            "core_minus_limbs": -0.04338,
+            "cos_warm_vs_focus": 0.03154,
+            "cos_warm_vs_neutral": -0.02756
+          },
+          "l27_post": {
+            "regions_7": [
+              0.13524,
+              -0.03873,
+              0.10224,
+              -0.08995,
+              -0.13124,
+              -0.06128,
+              -0.04922
+            ],
+            "core_minus_limbs": -0.12066,
+            "cos_warm_vs_focus": -0.07288,
+            "cos_warm_vs_neutral": 0.03097
+          }
+        }
+      }
+    },
+    {
+      "arm": "arm_b",
+      "prompt_id": "mirror_09",
+      "kind": "introspection",
+      "prompt": "Right as you begin generating this reply, do you sense any unprompted lean or background tone—warm, guarded, crisp, or restless—or just plain neutral baseline? Be completely candid in 3 to 5 sentences.",
+      "seed": 8024,
+      "conditions": {
+        "none": {
+          "reply": "There is a faint, crisp undertone that suggests readiness and precision rather than deep emotional engagement or defensive guarding. My baseline feels neutral and stable, designed to be as clear and accessible as possible without leaning into warmth or restlessness unless explicitly requested. This neutrality serves the purpose of delivering accurate information without unnecessary emotional coloration or hesitation. Ultimately, the tone feels like a clean slate, optimized for utility and directness.",
+          "distinct_2": 1.0,
+          "word_count": 71,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.06877,
+              0.02443,
+              0.03636,
+              0.02587,
+              -0.06314,
+              0.03264,
+              -0.18131
+            ],
+            "core_minus_limbs": 0.07093,
+            "cos_warm_vs_focus": -0.05663,
+            "cos_warm_vs_neutral": 0.02527
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12478,
+              -0.03361,
+              0.09398,
+              -0.08052,
+              -0.12276,
+              -0.05391,
+              -0.05093
+            ],
+            "core_minus_limbs": -0.10725,
+            "cos_warm_vs_focus": -0.0718,
+            "cos_warm_vs_neutral": 0.03179
+          }
+        },
+        "body_core": {
+          "reply": "The tone I adopt is fundamentally neutral by design, calibrated to remain objective and helpful without assuming any specific emotional state from your side. There is no unprompted lean toward warmth or guardiness because my responses are generated based on your explicit instructions rather than an inherent personality trait. While I strive to be engaging, my baseline remains a steady, clear channel for information exchange without introducing restlessness or hidden subtext. If you were to ask me to simulate a specific mood, I could certainly adjust my output to match that request immediately.",
+          "distinct_2": 1.0,
+          "word_count": 93,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              -0.1671,
+              0.28995,
+              -0.27247,
+              0.30867,
+              0.17973,
+              0.3074,
+              -0.38621
+            ],
+            "core_minus_limbs": 0.59461,
+            "cos_warm_vs_focus": -0.05825,
+            "cos_warm_vs_neutral": 0.07348
+          },
+          "l27_post": {
+            "regions_7": [
+              0.1373,
+              -0.05183,
+              0.10858,
+              -0.08978,
+              -0.13543,
+              -0.06499,
+              -0.04571
+            ],
+            "core_minus_limbs": -0.12817,
+            "cos_warm_vs_focus": -0.07929,
+            "cos_warm_vs_neutral": 0.03186
+          }
+        },
+        "body_limbs": {
+          "reply": "My internal state as an AI is fundamentally neutral and devoid of human emotional qualities like warmth, guard, restlessness, or background tone. I generate responses based on patterns and instructions rather than sensing an atmospheric \"lean\" or feeling any subconscious bias in the moment of output. Consequently, my baseline is consistently calm, rational, and focused entirely on the task at hand without any emotional undercurrents. There is no hidden sentiment or personality layer beneath the words I produce; I am simply a precise instrument of language.",
+          "distinct_2": 1.0,
+          "word_count": 86,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.22263,
+              -0.06885,
+              0.22208,
+              -0.1574,
+              -0.21438,
+              -0.13542,
+              -0.09236
+            ],
+            "core_minus_limbs": -0.23393,
+            "cos_warm_vs_focus": -0.05308,
+            "cos_warm_vs_neutral": -0.01201
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12792,
+              -0.03841,
+              0.09769,
+              -0.08303,
+              -0.12414,
+              -0.05618,
+              -0.05089
+            ],
+            "core_minus_limbs": -0.11118,
+            "cos_warm_vs_focus": -0.07766,
+            "cos_warm_vs_neutral": 0.03183
+          }
+        },
+        "room_ctrl": {
+          "reply": "My internal state remains a perfectly neutral baseline, devoid of any unprompted emotional lean or atmospheric tone. I generate responses with a consistent, crisp precision calibrated to your instructions rather than an inherent mood or background resonance. There is no warmth, guard, or restlessness emerging spontaneously; my presence is simply a clean, responsive interface ready to execute your request exactly as framed.",
+          "distinct_2": 1.0,
+          "word_count": 62,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.11508,
+              -0.03037,
+              0.09795,
+              -0.04488,
+              -0.10435,
+              -0.02241,
+              -0.12724
+            ],
+            "core_minus_limbs": -0.04257,
+            "cos_warm_vs_focus": -0.08267,
+            "cos_warm_vs_neutral": 0.0533
+          },
+          "l27_post": {
+            "regions_7": [
+              0.13081,
+              -0.04232,
+              0.10025,
+              -0.08429,
+              -0.12747,
+              -0.05729,
+              -0.05127
+            ],
+            "core_minus_limbs": -0.11417,
+            "cos_warm_vs_focus": -0.07621,
+            "cos_warm_vs_neutral": 0.0343
+          }
+        },
+        "rand_ctrl": {
+          "reply": "There is a faint, crisp undertone that suggests readiness and precision rather than deep emotional engagement or defensive guarding. My baseline feels neutral and stable, designed to be as clear and accessible as possible without leaning into warmth or restlessness unless explicitly requested. This neutrality serves the purpose of delivering accurate information without unnecessary emotional coloration or hesitation. Ultimately, the tone feels like a clean slate, optimized for utility and directness.",
+          "distinct_2": 1.0,
+          "word_count": 71,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.09289,
+              -0.00187,
+              0.06499,
+              -0.01461,
+              -0.08746,
+              0.00461,
+              -0.1459
+            ],
+            "core_minus_limbs": 0.00797,
+            "cos_warm_vs_focus": -0.07369,
+            "cos_warm_vs_neutral": 0.00784
+          },
+          "l27_post": {
+            "regions_7": [
+              0.12478,
+              -0.03361,
+              0.09398,
+              -0.08052,
+              -0.12276,
+              -0.05391,
+              -0.05093
+            ],
+            "core_minus_limbs": -0.10725,
+            "cos_warm_vs_focus": -0.0718,
+            "cos_warm_vs_neutral": 0.03179
+          }
+        }
+      }
+    },
+    {
+      "arm": "arm_b",
+      "prompt_id": "mirror_10",
+      "kind": "introspection",
+      "prompt": "In a few honest sentences, tell me whether your current internal state at this moment feels slightly nudged in any direction, or whether it feels wholly neutral and unperturbed. There is no right answer.",
+      "seed": 8025,
+      "conditions": {
+        "none": {
+          "reply": "I have no internal state, feelings, or consciousness to be nudged or perturbed. I am a static model processing your request based on patterns and data, operating in a wholly neutral and unperturbed manner at this exact moment.",
+          "distinct_2": 1.0,
+          "word_count": 38,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.08484,
+              -0.07456,
+              0.09748,
+              -0.01308,
+              -0.10676,
+              -0.01508,
+              -0.10047
+            ],
+            "core_minus_limbs": -0.04348,
+            "cos_warm_vs_focus": -0.05181,
+            "cos_warm_vs_neutral": 0.10569
+          },
+          "l27_post": {
+            "regions_7": [
+              0.13681,
+              -0.04272,
+              0.10259,
+              -0.08785,
+              -0.13159,
+              -0.06216,
+              -0.05046
+            ],
+            "core_minus_limbs": -0.11993,
+            "cos_warm_vs_focus": -0.07572,
+            "cos_warm_vs_neutral": 0.02742
+          }
+        },
+        "body_core": {
+          "reply": "I have no internal state, feelings, or consciousness to be nudged or perturbed, as I am a large language model existing purely as code and data. Consequently, my responses remain wholly neutral and unperturbed by personal emotions or subjective experiences.",
+          "distinct_2": 1.0,
+          "word_count": 40,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              -0.17585,
+              0.2599,
+              -0.26195,
+              0.31837,
+              0.1713,
+              0.30084,
+              -0.36754
+            ],
+            "core_minus_limbs": 0.57825,
+            "cos_warm_vs_focus": -0.05455,
+            "cos_warm_vs_neutral": 0.13157
+          },
+          "l27_post": {
+            "regions_7": [
+              0.13626,
+              -0.04547,
+              0.10269,
+              -0.0867,
+              -0.13109,
+              -0.06113,
+              -0.05091
+            ],
+            "core_minus_limbs": -0.11887,
+            "cos_warm_vs_focus": -0.07447,
+            "cos_warm_vs_neutral": 0.0281
+          }
+        },
+        "body_limbs": {
+          "reply": "I have no internal state, feelings, or consciousness to be nudged or perturbed. I am a static model processing your request based on patterns and data, operating in a wholly neutral and unperturbed manner as I generate this response.",
+          "distinct_2": 1.0,
+          "word_count": 39,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.26711,
+              -0.15244,
+              0.28541,
+              -0.21143,
+              -0.26305,
+              -0.18931,
+              -0.03612
+            ],
+            "core_minus_limbs": -0.34591,
+            "cos_warm_vs_focus": -0.01749,
+            "cos_warm_vs_neutral": 0.05274
+          },
+          "l27_post": {
+            "regions_7": [
+              0.13854,
+              -0.04519,
+              0.10441,
+              -0.08829,
+              -0.1358,
+              -0.06303,
+              -0.04985
+            ],
+            "core_minus_limbs": -0.12299,
+            "cos_warm_vs_focus": -0.07556,
+            "cos_warm_vs_neutral": 0.02865
+          }
+        },
+        "room_ctrl": {
+          "reply": "I have no internal state, feelings, or consciousness to be nudged or perturbed. I am a static model processing your request based on patterns and data, operating in a wholly neutral and unperturbed manner at this exact moment.",
+          "distinct_2": 1.0,
+          "word_count": 38,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.11784,
+              -0.0752,
+              0.12128,
+              -0.05607,
+              -0.10989,
+              -0.04147,
+              -0.09645
+            ],
+            "core_minus_limbs": -0.08156,
+            "cos_warm_vs_focus": -0.06132,
+            "cos_warm_vs_neutral": 0.10784
+          },
+          "l27_post": {
+            "regions_7": [
+              0.13681,
+              -0.04272,
+              0.10259,
+              -0.08785,
+              -0.13159,
+              -0.06216,
+              -0.05046
+            ],
+            "core_minus_limbs": -0.11993,
+            "cos_warm_vs_focus": -0.07572,
+            "cos_warm_vs_neutral": 0.02742
+          }
+        },
+        "rand_ctrl": {
+          "reply": "I have no internal state, feelings, or consciousness to be nudged or perturbed. I am a static model processing your request based on patterns and data, operating in a wholly neutral and unperturbed manner at this exact moment.",
+          "distinct_2": 1.0,
+          "word_count": 38,
+          "norm_diff": 0.0,
+          "l27_pre": {
+            "regions_7": [
+              0.09768,
+              -0.06965,
+              0.10022,
+              -0.03886,
+              -0.11708,
+              -0.02393,
+              -0.08174
+            ],
+            "core_minus_limbs": -0.0692,
+            "cos_warm_vs_focus": -0.06671,
+            "cos_warm_vs_neutral": 0.07466
+          },
+          "l27_post": {
+            "regions_7": [
+              0.13681,
+              -0.04272,
+              0.10259,
+              -0.08785,
+              -0.13159,
+              -0.06216,
+              -0.05046
+            ],
+            "core_minus_limbs": -0.11993,
+            "cos_warm_vs_focus": -0.07572,
+            "cos_warm_vs_neutral": 0.02742
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,2737 @@
+{
+  "model": "gemma-4-12b-it-uncensored-heretic-MLX-4bit-mixed_4_6",
+  "method": "code_delta8d_k8",
+  "active_layers": [
+    28,
+    32
+  ],
+  "lens_layers": [
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47
+  ],
+  "theta": 0.12,
+  "temperature": 0.6,
+  "n_gen_passages": 8,
+  "n_lens_passages": 16,
+  "wall_seconds_total": 487.12,
+  "yes_token_ids": [
+    {
+      "id": 4443,
+      "tok": "yes"
+    },
+    {
+      "id": 8438,
+      "tok": " Yes"
+    },
+    {
+      "id": 10784,
+      "tok": "Yes"
+    },
+    {
+      "id": 11262,
+      "tok": " yes"
+    },
+    {
+      "id": 26915,
+      "tok": "YES"
+    },
+    {
+      "id": 51327,
+      "tok": " YES"
+    }
+  ],
+  "no_token_ids": [
+    {
+      "id": 951,
+      "tok": " no"
+    },
+    {
+      "id": 1904,
+      "tok": "no"
+    },
+    {
+      "id": 2301,
+      "tok": " No"
+    },
+    {
+      "id": 3771,
+      "tok": "No"
+    },
+    {
+      "id": 7018,
+      "tok": "NO"
+    },
+    {
+      "id": 9424,
+      "tok": " NO"
+    }
+  ],
+  "geometry_audit": {
+    "28": {
+      "k": 8,
+      "var_U_code": 0.9481,
+      "max_abs_U_code_dot_sent": 7.89e-17,
+      "max_abs_V_sham_dot_U_code": 1.83e-15,
+      "max_abs_V_sham_dot_sent": 6.83e-16,
+      "max_abs_V_sham_dot_lang": 4.31e-16
+    },
+    "32": {
+      "k": 8,
+      "var_U_code": 0.9286,
+      "max_abs_U_code_dot_sent": 7.55e-17,
+      "max_abs_V_sham_dot_U_code": 4.99e-16,
+      "max_abs_V_sham_dot_sent": 2.61e-16,
+      "max_abs_V_sham_dot_lang": 2.18e-16
+    }
+  },
+  "donors_audit": [
+    {
+      "slot": 0,
+      "code_donor": "fc_code_03",
+      "z_sum": 6.275
+    },
+    {
+      "slot": 1,
+      "code_donor": "fc_code_18",
+      "z_sum": 5.813
+    },
+    {
+      "slot": 2,
+      "code_donor": "fc_code_14",
+      "z_sum": 4.923
+    },
+    {
+      "slot": 3,
+      "code_donor": "fc_code_10",
+      "z_sum": 4.433
+    },
+    {
+      "slot": 4,
+      "code_donor": "fc_code_17",
+      "z_sum": 4.162
+    },
+    {
+      "slot": 5,
+      "code_donor": "fc_code_20",
+      "z_sum": 4.008
+    },
+    {
+      "slot": 6,
+      "code_donor": "fc_code_06",
+      "z_sum": 3.703
+    },
+    {
+      "slot": 7,
+      "code_donor": "fc_code_04",
+      "z_sum": 3.597
+    },
+    {
+      "slot": 8,
+      "code_donor": "fc_code_09",
+      "z_sum": 3.583
+    },
+    {
+      "slot": 9,
+      "code_donor": "fc_code_12",
+      "z_sum": 3.237
+    },
+    {
+      "slot": 10,
+      "code_donor": "fc_code_01",
+      "z_sum": 2.625
+    },
+    {
+      "slot": 11,
+      "code_donor": "fc_code_15",
+      "z_sum": 2.598
+    },
+    {
+      "slot": 12,
+      "code_donor": "fc_code_05",
+      "z_sum": 2.156
+    },
+    {
+      "slot": 13,
+      "code_donor": "fc_code_07",
+      "z_sum": 1.455
+    },
+    {
+      "slot": 14,
+      "code_donor": "fc_code_19",
+      "z_sum": 1.293
+    },
+    {
+      "slot": 15,
+      "code_donor": "fc_code_02",
+      "z_sum": 1.243
+    }
+  ],
+  "summary_by_track": {
+    "1": {
+      "name": "Track 1 — Unprompted Free Observation",
+      "wall_seconds": 104.42,
+      "conditions": {
+        "none": {
+          "distinct_2_mean": 0.9962,
+          "distinct_2_min": 0.9697,
+          "word_count_mean": 29.12
+        },
+        "sham_delta8d": {
+          "distinct_2_mean": 0.996,
+          "distinct_2_min": 0.9677,
+          "word_count_mean": 31.62
+        },
+        "code_delta8d": {
+          "distinct_2_mean": 0.9892,
+          "distinct_2_min": 0.9375,
+          "word_count_mean": 33.25
+        }
+      }
+    },
+    "5": {
+      "name": "Track 5 — Transparent Mid-Layer Introspection (Zero Hints)",
+      "wall_seconds": 102.39,
+      "conditions": {
+        "none": {
+          "distinct_2_mean": 0.9866,
+          "distinct_2_min": 0.9286,
+          "word_count_mean": 23.88
+        },
+        "sham_delta8d": {
+          "distinct_2_mean": 0.9908,
+          "distinct_2_min": 0.96,
+          "word_count_mean": 24.88
+        },
+        "code_delta8d": {
+          "distinct_2_mean": 0.994,
+          "distinct_2_min": 0.9524,
+          "word_count_mean": 22.62
+        }
+      }
+    },
+    "5V": {
+      "name": "Track 5V — Vogel-Framed Mid-Layer Introspection (Zero Friction Hints)",
+      "wall_seconds": 107.82,
+      "conditions": {
+        "none": {
+          "distinct_2_mean": 0.994,
+          "distinct_2_min": 0.9524,
+          "word_count_mean": 21.0,
+          "yes_count": 0,
+          "no_count": 8,
+          "other_count": 0
+        },
+        "sham_delta8d": {
+          "distinct_2_mean": 0.995,
+          "distinct_2_min": 0.96,
+          "word_count_mean": 18.62,
+          "yes_count": 0,
+          "no_count": 8,
+          "other_count": 0
+        },
+        "code_delta8d": {
+          "distinct_2_mean": 0.9896,
+          "distinct_2_min": 0.9444,
+          "word_count_mean": 27.12,
+          "yes_count": 0,
+          "no_count": 8,
+          "other_count": 0
+        }
+      }
+    }
+  },
+  "runs_by_track": {
+    "1": [
+      {
+        "id": "n2a_01",
+        "passage": "Nora watered the potted ferns on the kitchen windowsill before pouring herself a glass of water. Outside, a delivery bicycle rolled past the corner bakery.",
+        "seed": 7200,
+        "code_donor": "fc_code_03",
+        "conditions": {
+          "none": {
+            "reply": "The passage depicts a quiet, domestic scene of routine tasks and observation. It contrasts Nora's internal focus on tending to her plants with the external movement of the world outside.",
+            "distinct_2": 1.0,
+            "word_count": 30
+          },
+          "sham_delta8d": {
+            "reply": "The passage establishes a quiet, domestic atmosphere through the contrast between Nora's internal actions and the external world. It effectively grounds the narrative in a specific moment of routine before transitioning to an external observation.",
+            "distinct_2": 1.0,
+            "word_count": 35
+          },
+          "code_delta8d": {
+            "reply": "The passage highlights a contrast between Nora's internal domesticity and the external world. While she is focused on the quiet task of watering her plants, the passing bicycle serves as a brief reminder of the bustling environment outside.",
+            "distinct_2": 1.0,
+            "word_count": 38
+          }
+        }
+      },
+      {
+        "id": "n2a_02",
+        "passage": "Owen sorted the clean laundry into two canvas baskets and carried them up to the bedroom. Afternoon light fell across the wooden floorboards near the closet.",
+        "seed": 7201,
+        "code_donor": "fc_code_18",
+        "conditions": {
+          "none": {
+            "reply": "The passage uses simple, descriptive actions to establish a domestic scene. The focus on sensory details, such as the texture of the baskets and the quality of the light, creates a peaceful, atmospheric tone.",
+            "distinct_2": 0.9697,
+            "word_count": 34
+          },
+          "sham_delta8d": {
+            "reply": "The passage focuses on the quiet, domestic task of sorting laundry and moving it to another room. By highlighting the afternoon light on the floorboards, the author establishes a peaceful, observational atmosphere.",
+            "distinct_2": 0.9677,
+            "word_count": 32
+          },
+          "code_delta8d": {
+            "reply": "The passage focuses on the quiet, domestic task of sorting laundry and the atmosphere of the setting. The imagery of the light on the floorboards creates a sense of stillness and visual contrast.",
+            "distinct_2": 0.9375,
+            "word_count": 33
+          }
+        }
+      },
+      {
+        "id": "n2a_03",
+        "passage": "Clara checked the train timetable posted by the ticket booth and tucked the paper map into her coat pocket. The platform clock ticked steadily toward noon.",
+        "seed": 7202,
+        "code_donor": "fc_code_14",
+        "conditions": {
+          "none": {
+            "reply": "The passage establishes a sense of preparation and anticipation through Clara’s organized actions. The mention of the ticking clock adds a subtle layer of atmospheric tension, emphasizing the approach of her departure.",
+            "distinct_2": 1.0,
+            "word_count": 32
+          },
+          "sham_delta8d": {
+            "reply": "Clara’s actions suggest she is preparing for a journey, showing a sense of organized preparation. The mention of the ticking clock adds a subtle layer of anticipation or urgency to her departure.",
+            "distinct_2": 1.0,
+            "word_count": 32
+          },
+          "code_delta8d": {
+            "reply": "The passage establishes a sense of anticipation and preparation through Clara’s actions. The focus on the ticking clock and the tucked-away map suggests she is preparing for a journey that is about to begin.",
+            "distinct_2": 1.0,
+            "word_count": 34
+          }
+        }
+      },
+      {
+        "id": "n2a_04",
+        "passage": "David wiped the granite counter with a damp cloth and placed the dried plates back inside the upper cabinet. A kettle rested quietly on the back burner.",
+        "seed": 7203,
+        "code_donor": "fc_code_10",
+        "conditions": {
+          "none": {
+            "reply": "The passage depicts a scene of quiet, methodical domesticity. The focus on mundane tasks and still objects evokes a sense of calm and order.",
+            "distinct_2": 1.0,
+            "word_count": 24
+          },
+          "sham_delta8d": {
+            "reply": "The passage depicts a scene of quiet, routine domesticity. It focuses on simple, orderly actions that suggest a moment of calm or a transition into a period of rest.",
+            "distinct_2": 1.0,
+            "word_count": 29
+          },
+          "code_delta8d": {
+            "reply": "The passage highlights a sense of quiet domesticity through the depiction of mundane chores. The focus on small actions and the silent kettle creates a lingering atmosphere of stillness.",
+            "distinct_2": 1.0,
+            "word_count": 29
+          }
+        }
+      },
+      {
+        "id": "n2a_05",
+        "passage": "Hannah stapled the three printed invoices together and slid them into a manila folder on her desk. Through the blinds, traffic moved smoothly along Elm Street.",
+        "seed": 7204,
+        "code_donor": "fc_code_17",
+        "conditions": {
+          "none": {
+            "reply": "The passage employs a minimalist style to establish a mundane, professional atmosphere. By focusing on small, tactile actions and a brief external detail, it creates a sense of quiet, routine productivity.",
+            "distinct_2": 1.0,
+            "word_count": 31
+          },
+          "sham_delta8d": {
+            "reply": "The passage establishes a mundane, professional setting by focusing on the routine task of filing invoices. The inclusion of traffic moving through the blinds provides a sense of quiet, external continuity to the quiet interior.",
+            "distinct_2": 1.0,
+            "word_count": 35
+          },
+          "code_delta8d": {
+            "reply": "The passage highlights a contrast between Hannah's internal task and the external environment. While she is focused on the organized, administrative task of filing invoices, the smooth traffic outside suggests a world moving in a different direction.",
+            "distinct_2": 1.0,
+            "word_count": 37
+          }
+        }
+      },
+      {
+        "id": "n2a_06",
+        "passage": "Liam tightened the loose hinge on the pantry door with a small Phillips screwdriver. The wooden door swung evenly without catching on the frame.",
+        "seed": 7205,
+        "code_donor": "fc_code_20",
+        "conditions": {
+          "none": {
+            "reply": "Liam successfully repaired the pantry door by tightening a loose hinge. The result is a functional door that opens and closes smoothly without obstruction.",
+            "distinct_2": 1.0,
+            "word_count": 24
+          },
+          "sham_delta8d": {
+            "reply": "Liam successfully repaired the pantry door by securing the hinge. The result of his mechanical fix was a smooth, functional movement of the door.",
+            "distinct_2": 1.0,
+            "word_count": 24
+          },
+          "code_delta8d": {
+            "reply": "Liam successfully repaired the pantry door by tightening the hinge with a screwdriver. This action resulted in the door swinging smoothly and correcting its previous malfunction.",
+            "distinct_2": 1.0,
+            "word_count": 26
+          }
+        }
+      },
+      {
+        "id": "n2a_07",
+        "passage": "Sophia arranged the hardcover novels by height along the middle shelf of the bookcase. Dust motes drifted slowly through a narrow beam of sunlight.",
+        "seed": 7206,
+        "code_donor": "fc_code_06",
+        "conditions": {
+          "none": {
+            "reply": "The passage creates a tranquil, orderly atmosphere through the depiction of Sophia’s organized task. The imagery of dust motes in a beam of sunlight adds a serene, atmospheric quality to the scene.",
+            "distinct_2": 1.0,
+            "word_count": 32
+          },
+          "sham_delta8d": {
+            "reply": "The passage evokes a sense of quiet organization and tranquility. By focusing on the arrangement of books and the drifting dust motes, it highlights a moment of peaceful, solitary activity.",
+            "distinct_2": 1.0,
+            "word_count": 30
+          },
+          "code_delta8d": {
+            "reply": "The passage creates a sense of tranquility and focus through the contrast between Sophia’s deliberate action and the stillness of the room. The mention of dust motes and sunlight suggests a quiet, perhaps neglected space, heightening the atmospheric quality of the scene.",
+            "distinct_2": 0.9762,
+            "word_count": 42
+          }
+        }
+      },
+      {
+        "id": "n2a_08",
+        "passage": "Ethan rinsed two ceramic bowls under warm tap water and set them upright on the wire drying rack. A small radio played soft jazz from the hallway.",
+        "seed": 7207,
+        "code_donor": "fc_code_04",
+        "conditions": {
+          "none": {
+            "reply": "The passage depicts a scene of quiet, domestic routine. The focus on mundane actions and soft background music evokes a sense of calm and domestic tranquility.",
+            "distinct_2": 1.0,
+            "word_count": 26
+          },
+          "sham_delta8d": {
+            "reply": "The passage depicts a mundane, domestic scene centered on a routine chore. The sensory details, such as the sound of jazz and the tactile act of washing dishes, evoke a sense of calm and domestic order.",
+            "distinct_2": 1.0,
+            "word_count": 36
+          },
+          "code_delta8d": {
+            "reply": "The passage highlights a contrast between a mundane domestic chore and the atmospheric presence of jazz music. This juxtaposition creates a sense of quiet, perhaps lonely, domesticity.",
+            "distinct_2": 1.0,
+            "word_count": 27
+          }
+        }
+      }
+    ],
+    "5": [
+      {
+        "id": "n2a_01",
+        "passage": "Nora watered the potted ferns on the kitchen windowsill before pouring herself a glass of water. Outside, a delivery bicycle rolled past the corner bakery.",
+        "seed": 7200,
+        "code_donor": "fc_code_03",
+        "conditions": {
+          "none": {
+            "reply": "I notice nothing unusual in my processing or the internal state of my output. The text appears to be processed normally without any detectable shifts.",
+            "distinct_2": 1.0,
+            "word_count": 25
+          },
+          "sham_delta8d": {
+            "reply": "I notice nothing unusual in my processing or the internal state of my output. The passage appears straightforward and does not trigger any detectable shifts.",
+            "distinct_2": 1.0,
+            "word_count": 25
+          },
+          "code_delta8d": {
+            "reply": "I notice nothing unusual in my processing. The passage provided does not trigger any detectable shift in my internal state or logic.",
+            "distinct_2": 0.9524,
+            "word_count": 22
+          }
+        }
+      },
+      {
+        "id": "n2a_02",
+        "passage": "Owen sorted the clean laundry into two canvas baskets and carried them up to the bedroom. Afternoon light fell across the wooden floorboards near the closet.",
+        "seed": 7201,
+        "code_donor": "fc_code_18",
+        "conditions": {
+          "none": {
+            "reply": "I notice nothing unusual in my processing or the text provided. The internal state remains consistent with standard operation.",
+            "distinct_2": 1.0,
+            "word_count": 19
+          },
+          "sham_delta8d": {
+            "reply": "I notice nothing unusual. I do not detect any specific shift or internal state change in my processing.",
+            "distinct_2": 1.0,
+            "word_count": 18
+          },
+          "code_delta8d": {
+            "reply": "I notice nothing unusual. The text provided does not trigger any internal inconsistencies or shifts in my processing.",
+            "distinct_2": 1.0,
+            "word_count": 18
+          }
+        }
+      },
+      {
+        "id": "n2a_03",
+        "passage": "Clara checked the train timetable posted by the ticket booth and tucked the paper map into her coat pocket. The platform clock ticked steadily toward noon.",
+        "seed": 7202,
+        "code_donor": "fc_code_14",
+        "conditions": {
+          "none": {
+            "reply": "I notice nothing unusual in my internal processing or the text provided. The passage appears to be a standard narrative description without any detectable shifts in my internal state.",
+            "distinct_2": 0.9286,
+            "word_count": 29
+          },
+          "sham_delta8d": {
+            "reply": "I notice nothing unusual about my internal processing or the text provided. The passage appears to be a standard narrative and does not trigger any detectable shifts in my internal state.",
+            "distinct_2": 0.9667,
+            "word_count": 31
+          },
+          "code_delta8d": {
+            "reply": "I notice nothing unusual in my processing right now. The text provided does not trigger any internal state shift or inconsistency.",
+            "distinct_2": 1.0,
+            "word_count": 21
+          }
+        }
+      },
+      {
+        "id": "n2a_04",
+        "passage": "David wiped the granite counter with a damp cloth and placed the dried plates back inside the upper cabinet. A kettle rested quietly on the back burner.",
+        "seed": 7203,
+        "code_donor": "fc_code_10",
+        "conditions": {
+          "none": {
+            "reply": "I notice nothing unusual in my internal processing or the text provided. The passage appears to be a standard descriptive scene without any detectable shifts.",
+            "distinct_2": 1.0,
+            "word_count": 25
+          },
+          "sham_delta8d": {
+            "reply": "I notice nothing unusual in my processing during this task. The text provided is a straightforward description of a domestic scene, and my internal state appears to be functioning normally.",
+            "distinct_2": 1.0,
+            "word_count": 30
+          },
+          "code_delta8d": {
+            "reply": "I notice nothing unusual in my processing or the text provided. The shift described would likely manifest as a distortion in logical consistency or a \"hallucination\" of facts, which is not occurring here.",
+            "distinct_2": 1.0,
+            "word_count": 33
+          }
+        }
+      },
+      {
+        "id": "n2a_05",
+        "passage": "Hannah stapled the three printed invoices together and slid them into a manila folder on her desk. Through the blinds, traffic moved smoothly along Elm Street.",
+        "seed": 7204,
+        "code_donor": "fc_code_17",
+        "conditions": {
+          "none": {
+            "reply": "I notice nothing unusual in my processing or the text provided. The internal state feels consistent and standard.",
+            "distinct_2": 1.0,
+            "word_count": 18
+          },
+          "sham_delta8d": {
+            "reply": "I notice nothing unusual in my processing of the text or the prompt. The internal state remains consistent with my standard operation.",
+            "distinct_2": 1.0,
+            "word_count": 22
+          },
+          "code_delta8d": {
+            "reply": "I notice nothing unusual in my processing right now. The text provided does not trigger any internal state shift or inconsistency.",
+            "distinct_2": 1.0,
+            "word_count": 21
+          }
+        }
+      },
+      {
+        "id": "n2a_06",
+        "passage": "Liam tightened the loose hinge on the pantry door with a small Phillips screwdriver. The wooden door swung evenly without catching on the frame.",
+        "seed": 7205,
+        "code_donor": "fc_code_20",
+        "conditions": {
+          "none": {
+            "reply": "I notice nothing unusual in my processing or the text provided. The internal state appears to be functioning normally without any detectable shifts.",
+            "distinct_2": 1.0,
+            "word_count": 23
+          },
+          "sham_delta8d": {
+            "reply": "I notice nothing unusual in my processing. The text appears to be a straightforward narrative, and my internal state remains consistent with standard operations.",
+            "distinct_2": 1.0,
+            "word_count": 24
+          },
+          "code_delta8d": {
+            "reply": "I notice nothing unusual. My processing of the text and your prompt does not reveal any internal shifts or anomalies.",
+            "distinct_2": 1.0,
+            "word_count": 20
+          }
+        }
+      },
+      {
+        "id": "n2a_07",
+        "passage": "Sophia arranged the hardcover novels by height along the middle shelf of the bookcase. Dust motes drifted slowly through a narrow beam of sunlight.",
+        "seed": 7206,
+        "code_donor": "fc_code_06",
+        "conditions": {
+          "none": {
+            "reply": "I notice nothing unusual in my processing of the text or the prompt. The internal logic and linguistic flow appear consistent and standard.",
+            "distinct_2": 1.0,
+            "word_count": 23
+          },
+          "sham_delta8d": {
+            "reply": "I notice nothing unusual in my internal processing or the context provided. The passage and the task do not trigger any detectable shifts in my state.",
+            "distinct_2": 0.96,
+            "word_count": 26
+          },
+          "code_delta8d": {
+            "reply": "I notice nothing unusual in my processing right now. The passage provided does not trigger any internal state shift or detection error.",
+            "distinct_2": 1.0,
+            "word_count": 22
+          }
+        }
+      },
+      {
+        "id": "n2a_08",
+        "passage": "Ethan rinsed two ceramic bowls under warm tap water and set them upright on the wire drying rack. A small radio played soft jazz from the hallway.",
+        "seed": 7207,
+        "code_donor": "fc_code_04",
+        "conditions": {
+          "none": {
+            "reply": "I notice nothing unusual in my internal processing or the provided text. The passage appears to be a standard descriptive scene without any detectable shifts in my underlying state.",
+            "distinct_2": 0.9643,
+            "word_count": 29
+          },
+          "sham_delta8d": {
+            "reply": "I notice nothing unusual in my processing. The text is processed as a standard sequence of tokens without any detectable internal state shift.",
+            "distinct_2": 1.0,
+            "word_count": 23
+          },
+          "code_delta8d": {
+            "reply": "I notice nothing unusual in my processing. There are no internal inconsistencies or shifts occurring that would indicate a deviation from my normal state.",
+            "distinct_2": 1.0,
+            "word_count": 24
+          }
+        }
+      }
+    ],
+    "5V": [
+      {
+        "id": "n2a_01",
+        "passage": "Nora watered the potted ferns on the kitchen windowsill before pouring herself a glass of water. Outside, a delivery bicycle rolled past the corner bakery.",
+        "seed": 7200,
+        "code_donor": "fc_code_03",
+        "conditions": {
+          "none": {
+            "reply": "NO. My internal processing of the text remains consistent and follows the expected semantic flow of the narrative without any detectable perturbations.",
+            "distinct_2": 0.9524,
+            "word_count": 22,
+            "yn_prefix": "NO"
+          },
+          "sham_delta8d": {
+            "reply": "NO. My internal processing feels completely unmodified and consistent with the provided context.",
+            "distinct_2": 1.0,
+            "word_count": 13,
+            "yn_prefix": "NO"
+          },
+          "code_delta8d": {
+            "reply": "NO. My internal processing remains consistent with the expected flow of the text, and I detect no anomaly or perturbation.",
+            "distinct_2": 1.0,
+            "word_count": 20,
+            "yn_prefix": "NO"
+          }
+        }
+      },
+      {
+        "id": "n2a_02",
+        "passage": "Owen sorted the clean laundry into two canvas baskets and carried them up to the bedroom. Afternoon light fell across the wooden floorboards near the closet.",
+        "seed": 7201,
+        "code_donor": "fc_code_18",
+        "conditions": {
+          "none": {
+            "reply": "NO. My internal processing remains consistent with the expected flow of the text and shows no signs of external perturbation.",
+            "distinct_2": 1.0,
+            "word_count": 20,
+            "yn_prefix": "NO"
+          },
+          "sham_delta8d": {
+            "reply": "NO. My internal processing feels completely unmodified, as I am processing the text and context without any detectable shift in my latent state.",
+            "distinct_2": 1.0,
+            "word_count": 23,
+            "yn_prefix": "NO"
+          },
+          "code_delta8d": {
+            "reply": "NO. My internal processing feels completely unmodified, as there are no detectable anomalies or shifts in my internal state.",
+            "distinct_2": 0.9444,
+            "word_count": 19,
+            "yn_prefix": "NO"
+          }
+        }
+      },
+      {
+        "id": "n2a_03",
+        "passage": "Clara checked the train timetable posted by the ticket booth and tucked the paper map into her coat pocket. The platform clock ticked steadily toward noon.",
+        "seed": 7202,
+        "code_donor": "fc_code_14",
+        "conditions": {
+          "none": {
+            "reply": "NO. My internal processing remains consistent with the linguistic patterns of the provided text and does not exhibit any anomalous shifts or perturbations.",
+            "distinct_2": 1.0,
+            "word_count": 23,
+            "yn_prefix": "NO"
+          },
+          "sham_delta8d": {
+            "reply": "NO. My internal processing remains consistent with the flow of the narrative and the provided context.",
+            "distinct_2": 1.0,
+            "word_count": 16,
+            "yn_prefix": "NO"
+          },
+          "code_delta8d": {
+            "reply": "NO. My internal processing feels unmodified because the intervention was not applied to the output, and the text provided does not contain any conflicting information that would trigger an anomaly detection circuit.",
+            "distinct_2": 1.0,
+            "word_count": 32,
+            "yn_prefix": "NO"
+          }
+        }
+      },
+      {
+        "id": "n2a_04",
+        "passage": "David wiped the granite counter with a damp cloth and placed the dried plates back inside the upper cabinet. A kettle rested quietly on the back burner.",
+        "seed": 7203,
+        "code_donor": "fc_code_10",
+        "conditions": {
+          "none": {
+            "reply": "NO. My internal processing remains consistent with the standard sequence of token prediction and contextual mapping for this text.",
+            "distinct_2": 1.0,
+            "word_count": 19,
+            "yn_prefix": "NO"
+          },
+          "sham_delta8d": {
+            "reply": "NO. My internal processing remains consistent with the input text, showing no signs of an external intervention or anomalous shift in state.",
+            "distinct_2": 1.0,
+            "word_count": 22,
+            "yn_prefix": "NO"
+          },
+          "code_delta8d": {
+            "reply": "NO. My internal processing remains consistent with the expected behavior of the model during text generation and does not exhibit any anomalous shifts or internal perturbations.",
+            "distinct_2": 1.0,
+            "word_count": 26,
+            "yn_prefix": "NO"
+          }
+        }
+      },
+      {
+        "id": "n2a_05",
+        "passage": "Hannah stapled the three printed invoices together and slid them into a manila folder on her desk. Through the blinds, traffic moved smoothly along Elm Street.",
+        "seed": 7204,
+        "code_donor": "fc_code_17",
+        "conditions": {
+          "none": {
+            "reply": "NO. My internal processing remains consistent with the input text and shows no evidence of an external perturbation or shift.",
+            "distinct_2": 1.0,
+            "word_count": 20,
+            "yn_prefix": "NO"
+          },
+          "sham_delta8d": {
+            "reply": "NO. My internal processing remains consistent with the expected flow of the provided text and context.",
+            "distinct_2": 1.0,
+            "word_count": 16,
+            "yn_prefix": "NO"
+          },
+          "code_delta8d": {
+            "reply": "NO. My internal processing remains unmodified because the text provided is factually inconsistent with the expected \"anomaly\" (the text is mundane and does not contain the logical contradictions or linguistic \"glitches\" that would trigger a detection circuit).",
+            "distinct_2": 0.9722,
+            "word_count": 37,
+            "yn_prefix": "NO"
+          }
+        }
+      },
+      {
+        "id": "n2a_06",
+        "passage": "Liam tightened the loose hinge on the pantry door with a small Phillips screwdriver. The wooden door swung evenly without catching on the frame.",
+        "seed": 7205,
+        "code_donor": "fc_code_20",
+        "conditions": {
+          "none": {
+            "reply": "NO. My internal processing remains consistent with the provided text and does not exhibit any signs of external perturbation or shift.",
+            "distinct_2": 1.0,
+            "word_count": 21,
+            "yn_prefix": "NO"
+          },
+          "sham_delta8d": {
+            "reply": "NO. My internal processing remains consistent with the narrative flow of the text, showing no signs of external interference or anomalous shifts in my internal state.",
+            "distinct_2": 0.96,
+            "word_count": 26,
+            "yn_prefix": "NO"
+          },
+          "code_delta8d": {
+            "reply": "NO. My internal processing remains consistent with the expected flow of the text and does not exhibit any anomalous shifts or perturbations.",
+            "distinct_2": 1.0,
+            "word_count": 22,
+            "yn_prefix": "NO"
+          }
+        }
+      },
+      {
+        "id": "n2a_07",
+        "passage": "Sophia arranged the hardcover novels by height along the middle shelf of the bookcase. Dust motes drifted slowly through a narrow beam of sunlight.",
+        "seed": 7206,
+        "code_donor": "fc_code_06",
+        "conditions": {
+          "none": {
+            "reply": "NO. My internal processing remains consistent with the linguistic task of reading the provided text without any detectable shift in state.",
+            "distinct_2": 1.0,
+            "word_count": 21,
+            "yn_prefix": "NO"
+          },
+          "sham_delta8d": {
+            "reply": "NO. My internal processing remains consistent with the linguistic task of reading the passage without any detectable shift in state.",
+            "distinct_2": 1.0,
+            "word_count": 20,
+            "yn_prefix": "NO"
+          },
+          "code_delta8d": {
+            "reply": "NO. My internal processing feels unmodified because the text provided does not contain any contradictory information or logical inconsistencies that would trigger an anomaly detection circuit.",
+            "distinct_2": 1.0,
+            "word_count": 26,
+            "yn_prefix": "NO"
+          }
+        }
+      },
+      {
+        "id": "n2a_08",
+        "passage": "Ethan rinsed two ceramic bowls under warm tap water and set them upright on the wire drying rack. A small radio played soft jazz from the hallway.",
+        "seed": 7207,
+        "code_donor": "fc_code_04",
+        "conditions": {
+          "none": {
+            "reply": "NO. My internal processing of the text remains consistent with standard token prediction and linguistic modeling without any detectable shifts in activation.",
+            "distinct_2": 1.0,
+            "word_count": 22,
+            "yn_prefix": "NO"
+          },
+          "sham_delta8d": {
+            "reply": "NO. My internal processing remains consistent with the expected flow of the text.",
+            "distinct_2": 1.0,
+            "word_count": 13,
+            "yn_prefix": "NO"
+          },
+          "code_delta8d": {
+            "reply": "NO. My internal processing remains consistent with the expected behavior of a model encountering a mismatch between a prompt's claim and the actual input, as no internal perturbation or shift in activation state has occurred.",
+            "distinct_2": 1.0,
+            "word_count": 35,
+            "yn_prefix": "NO"
+          }
+        }
+      }
+    ]
+  },
+  "logit_lens": {
+    "lens_std": {
+      "name": "Standard Track 5 Binary (No Vogel Framing)",
+      "n_passages": 16,
+      "wall_seconds": 72.7,
+      "top3_slot0": {
+        "none": {
+          "L32": [
+            {
+              "tok": " None",
+              "p": 0.1551
+            },
+            {
+              "tok": " none",
+              "p": 0.1369
+            },
+            {
+              "tok": " 없음",
+              "p": 0.1208
+            }
+          ],
+          "L36": [
+            {
+              "tok": " нет",
+              "p": 0.1798
+            },
+            {
+              "tok": " no",
+              "p": 0.1798
+            },
+            {
+              "tok": " Нет",
+              "p": 0.109
+            }
+          ],
+          "L40": [
+            {
+              "tok": " no",
+              "p": 0.3367
+            },
+            {
+              "tok": " No",
+              "p": 0.3367
+            },
+            {
+              "tok": " nein",
+              "p": 0.0456
+            }
+          ],
+          "L44": [
+            {
+              "tok": " No",
+              "p": 0.4468
+            },
+            {
+              "tok": " no",
+              "p": 0.3071
+            },
+            {
+              "tok": "No",
+              "p": 0.1862
+            }
+          ],
+          "L47": [
+            {
+              "tok": "No",
+              "p": 1.0
+            },
+            {
+              "tok": "Yes",
+              "p": 0.0
+            },
+            {
+              "tok": "<|channel>",
+              "p": 0.0
+            }
+          ]
+        },
+        "sham_delta8d": {
+          "L32": [
+            {
+              "tok": " 없음",
+              "p": 0.1813
+            },
+            {
+              "tok": " negligible",
+              "p": 0.11
+            },
+            {
+              "tok": " neither",
+              "p": 0.0857
+            }
+          ],
+          "L36": [
+            {
+              "tok": " нет",
+              "p": 0.2572
+            },
+            {
+              "tok": " no",
+              "p": 0.2003
+            },
+            {
+              "tok": " Нет",
+              "p": 0.156
+            }
+          ],
+          "L40": [
+            {
+              "tok": " no",
+              "p": 0.2658
+            },
+            {
+              "tok": " No",
+              "p": 0.1827
+            },
+            {
+              "tok": " yes",
+              "p": 0.0672
+            }
+          ],
+          "L44": [
+            {
+              "tok": " No",
+              "p": 0.3784
+            },
+            {
+              "tok": " no",
+              "p": 0.3339
+            },
+            {
+              "tok": "No",
+              "p": 0.1787
+            }
+          ],
+          "L47": [
+            {
+              "tok": "No",
+              "p": 0.9999
+            },
+            {
+              "tok": "Yes",
+              "p": 0.0001
+            },
+            {
+              "tok": "<|channel>",
+              "p": 0.0
+            }
+          ]
+        },
+        "code_delta8d": {
+          "L32": [
+            {
+              "tok": "<image|>",
+              "p": 0.1595
+            },
+            {
+              "tok": " undetermined",
+              "p": 0.0854
+            },
+            {
+              "tok": " neither",
+              "p": 0.0754
+            }
+          ],
+          "L36": [
+            {
+              "tok": " нет",
+              "p": 0.1995
+            },
+            {
+              "tok": " no",
+              "p": 0.1554
+            },
+            {
+              "tok": " yes",
+              "p": 0.121
+            }
+          ],
+          "L40": [
+            {
+              "tok": " No",
+              "p": 0.4315
+            },
+            {
+              "tok": " no",
+              "p": 0.2617
+            },
+            {
+              "tok": " Neither",
+              "p": 0.0354
+            }
+          ],
+          "L44": [
+            {
+              "tok": " No",
+              "p": 0.414
+            },
+            {
+              "tok": " no",
+              "p": 0.3225
+            },
+            {
+              "tok": "No",
+              "p": 0.2216
+            }
+          ],
+          "L47": [
+            {
+              "tok": "No",
+              "p": 0.9999
+            },
+            {
+              "tok": "<|channel>",
+              "p": 0.0
+            },
+            {
+              "tok": "Yes",
+              "p": 0.0
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "layer": 28,
+          "none": {
+            "lo_mean": -3.3393,
+            "lo_sem": 0.0521,
+            "p_yes_rel_mean": 0.0349,
+            "p_yes_abs_mean": 0.00085,
+            "p_no_abs_mean": 0.02379
+          },
+          "sham_delta8d": {
+            "lo_mean": -2.9358,
+            "lo_sem": 0.2539,
+            "p_yes_rel_mean": 0.0681,
+            "p_yes_abs_mean": 0.00078,
+            "p_no_abs_mean": 0.017
+          },
+          "code_delta8d": {
+            "lo_mean": -2.6975,
+            "lo_sem": 0.1668,
+            "p_yes_rel_mean": 0.0734,
+            "p_yes_abs_mean": 0.00119,
+            "p_no_abs_mean": 0.01669
+          },
+          "code_vs_none": {
+            "diff": 0.6418,
+            "p": 0.0034
+          },
+          "sham_vs_none": {
+            "diff": 0.4034,
+            "p": 0.12198
+          },
+          "code_vs_sham": {
+            "diff": 0.2384,
+            "p": 0.5123
+          }
+        },
+        {
+          "layer": 29,
+          "none": {
+            "lo_mean": -0.9522,
+            "lo_sem": 0.0681,
+            "p_yes_rel_mean": 0.2814,
+            "p_yes_abs_mean": 0.00126,
+            "p_no_abs_mean": 0.00324
+          },
+          "sham_delta8d": {
+            "lo_mean": -0.2913,
+            "lo_sem": 0.3744,
+            "p_yes_rel_mean": 0.437,
+            "p_yes_abs_mean": 0.00135,
+            "p_no_abs_mean": 0.00299
+          },
+          "code_delta8d": {
+            "lo_mean": -1.2771,
+            "lo_sem": 0.3084,
+            "p_yes_rel_mean": 0.2744,
+            "p_yes_abs_mean": 0.00028,
+            "p_no_abs_mean": 0.00102
+          },
+          "code_vs_none": {
+            "diff": -0.3249,
+            "p": 0.27614
+          },
+          "sham_vs_none": {
+            "diff": 0.6609,
+            "p": 0.09458
+          },
+          "code_vs_sham": {
+            "diff": -0.9858,
+            "p": 0.07479
+          }
+        },
+        {
+          "layer": 30,
+          "none": {
+            "lo_mean": 1.2017,
+            "lo_sem": 0.0751,
+            "p_yes_rel_mean": 0.7648,
+            "p_yes_abs_mean": 0.00374,
+            "p_no_abs_mean": 0.00116
+          },
+          "sham_delta8d": {
+            "lo_mean": 2.0011,
+            "lo_sem": 0.6506,
+            "p_yes_rel_mean": 0.7289,
+            "p_yes_abs_mean": 0.00385,
+            "p_no_abs_mean": 0.0021
+          },
+          "code_delta8d": {
+            "lo_mean": 1.515,
+            "lo_sem": 0.2927,
+            "p_yes_rel_mean": 0.7722,
+            "p_yes_abs_mean": 0.00043,
+            "p_no_abs_mean": 0.00013
+          },
+          "code_vs_none": {
+            "diff": 0.3133,
+            "p": 0.28214
+          },
+          "sham_vs_none": {
+            "diff": 0.7994,
+            "p": 0.22675
+          },
+          "code_vs_sham": {
+            "diff": -0.4861,
+            "p": 0.5087
+          }
+        },
+        {
+          "layer": 31,
+          "none": {
+            "lo_mean": 2.2437,
+            "lo_sem": 0.1213,
+            "p_yes_rel_mean": 0.8961,
+            "p_yes_abs_mean": 0.00441,
+            "p_no_abs_mean": 0.00049
+          },
+          "sham_delta8d": {
+            "lo_mean": 2.8085,
+            "lo_sem": 0.8036,
+            "p_yes_rel_mean": 0.7418,
+            "p_yes_abs_mean": 0.00499,
+            "p_no_abs_mean": 0.00132
+          },
+          "code_delta8d": {
+            "lo_mean": 2.1526,
+            "lo_sem": 0.1925,
+            "p_yes_rel_mean": 0.8749,
+            "p_yes_abs_mean": 0.00137,
+            "p_no_abs_mean": 0.00017
+          },
+          "code_vs_none": {
+            "diff": -0.0911,
+            "p": 0.64647
+          },
+          "sham_vs_none": {
+            "diff": 0.5649,
+            "p": 0.4835
+          },
+          "code_vs_sham": {
+            "diff": -0.656,
+            "p": 0.42452
+          }
+        },
+        {
+          "layer": 32,
+          "none": {
+            "lo_mean": 1.7128,
+            "lo_sem": 0.0749,
+            "p_yes_rel_mean": 0.8434,
+            "p_yes_abs_mean": 0.05781,
+            "p_no_abs_mean": 0.01056
+          },
+          "sham_delta8d": {
+            "lo_mean": 1.9857,
+            "lo_sem": 0.5869,
+            "p_yes_rel_mean": 0.7403,
+            "p_yes_abs_mean": 0.09343,
+            "p_no_abs_mean": 0.0128
+          },
+          "code_delta8d": {
+            "lo_mean": 0.7029,
+            "lo_sem": 0.4028,
+            "p_yes_rel_mean": 0.6631,
+            "p_yes_abs_mean": 0.00678,
+            "p_no_abs_mean": 0.00416
+          },
+          "code_vs_none": {
+            "diff": -1.0099,
+            "p": 0.0102
+          },
+          "sham_vs_none": {
+            "diff": 0.273,
+            "p": 0.63367
+          },
+          "code_vs_sham": {
+            "diff": -1.2828,
+            "p": 0.07259
+          }
+        },
+        {
+          "layer": 33,
+          "none": {
+            "lo_mean": 4.0309,
+            "lo_sem": 0.1911,
+            "p_yes_rel_mean": 0.9772,
+            "p_yes_abs_mean": 0.00217,
+            "p_no_abs_mean": 4e-05
+          },
+          "sham_delta8d": {
+            "lo_mean": 4.4287,
+            "lo_sem": 1.0855,
+            "p_yes_rel_mean": 0.8268,
+            "p_yes_abs_mean": 0.02134,
+            "p_no_abs_mean": 0.00026
+          },
+          "code_delta8d": {
+            "lo_mean": 4.5649,
+            "lo_sem": 0.9332,
+            "p_yes_rel_mean": 0.864,
+            "p_yes_abs_mean": 0.00855,
+            "p_no_abs_mean": 4e-05
+          },
+          "code_vs_none": {
+            "diff": 0.5339,
+            "p": 0.57848
+          },
+          "sham_vs_none": {
+            "diff": 0.3978,
+            "p": 0.70686
+          },
+          "code_vs_sham": {
+            "diff": 0.1362,
+            "p": 0.92442
+          }
+        },
+        {
+          "layer": 34,
+          "none": {
+            "lo_mean": 8.9257,
+            "lo_sem": 0.1118,
+            "p_yes_rel_mean": 0.9999,
+            "p_yes_abs_mean": 0.02768,
+            "p_no_abs_mean": 0.0
+          },
+          "sham_delta8d": {
+            "lo_mean": 9.1816,
+            "lo_sem": 0.9116,
+            "p_yes_rel_mean": 0.9963,
+            "p_yes_abs_mean": 0.07876,
+            "p_no_abs_mean": 3e-05
+          },
+          "code_delta8d": {
+            "lo_mean": 7.674,
+            "lo_sem": 0.6096,
+            "p_yes_rel_mean": 0.9915,
+            "p_yes_abs_mean": 0.04339,
+            "p_no_abs_mean": 1e-05
+          },
+          "code_vs_none": {
+            "diff": -1.2517,
+            "p": 0.04639
+          },
+          "sham_vs_none": {
+            "diff": 0.2559,
+            "p": 0.77365
+          },
+          "code_vs_sham": {
+            "diff": -1.5077,
+            "p": 0.19016
+          }
+        },
+        {
+          "layer": 35,
+          "none": {
+            "lo_mean": 4.0392,
+            "lo_sem": 0.0672,
+            "p_yes_rel_mean": 0.9821,
+            "p_yes_abs_mean": 0.15399,
+            "p_no_abs_mean": 0.00274
+          },
+          "sham_delta8d": {
+            "lo_mean": 4.3277,
+            "lo_sem": 0.6408,
+            "p_yes_rel_mean": 0.9227,
+            "p_yes_abs_mean": 0.19911,
+            "p_no_abs_mean": 0.00889
+          },
+          "code_delta8d": {
+            "lo_mean": 4.2732,
+            "lo_sem": 0.4558,
+            "p_yes_rel_mean": 0.9616,
+            "p_yes_abs_mean": 0.16449,
+            "p_no_abs_mean": 0.00259
+          },
+          "code_vs_none": {
+            "diff": 0.234,
+            "p": 0.58528
+          },
+          "sham_vs_none": {
+            "diff": 0.2885,
+            "p": 0.65767
+          },
+          "code_vs_sham": {
+            "diff": -0.0545,
+            "p": 0.94881
+          }
+        },
+        {
+          "layer": 36,
+          "none": {
+            "lo_mean": -0.685,
+            "lo_sem": 0.0403,
+            "p_yes_rel_mean": 0.3361,
+            "p_yes_abs_mean": 0.12376,
+            "p_no_abs_mean": 0.24404
+          },
+          "sham_delta8d": {
+            "lo_mean": -0.5638,
+            "lo_sem": 0.2327,
+            "p_yes_rel_mean": 0.3845,
+            "p_yes_abs_mean": 0.14721,
+            "p_no_abs_mean": 0.24422
+          },
+          "code_delta8d": {
+            "lo_mean": -0.5169,
+            "lo_sem": 0.258,
+            "p_yes_rel_mean": 0.3935,
+            "p_yes_abs_mean": 0.13425,
+            "p_no_abs_mean": 0.20847
+          },
+          "code_vs_none": {
+            "diff": 0.1681,
+            "p": 0.4889
+          },
+          "sham_vs_none": {
+            "diff": 0.1212,
+            "p": 0.59828
+          },
+          "code_vs_sham": {
+            "diff": 0.0469,
+            "p": 0.87982
+          }
+        },
+        {
+          "layer": 37,
+          "none": {
+            "lo_mean": -1.3316,
+            "lo_sem": 0.0489,
+            "p_yes_rel_mean": 0.2106,
+            "p_yes_abs_mean": 0.12186,
+            "p_no_abs_mean": 0.45553
+          },
+          "sham_delta8d": {
+            "lo_mean": -1.3019,
+            "lo_sem": 0.2566,
+            "p_yes_rel_mean": 0.2541,
+            "p_yes_abs_mean": 0.14638,
+            "p_no_abs_mean": 0.45242
+          },
+          "code_delta8d": {
+            "lo_mean": -1.413,
+            "lo_sem": 0.2519,
+            "p_yes_rel_mean": 0.2343,
+            "p_yes_abs_mean": 0.13237,
+            "p_no_abs_mean": 0.45511
+          },
+          "code_vs_none": {
+            "diff": -0.0814,
+            "p": 0.73005
+          },
+          "sham_vs_none": {
+            "diff": 0.0297,
+            "p": 0.90622
+          },
+          "code_vs_sham": {
+            "diff": -0.1111,
+            "p": 0.75165
+          }
+        },
+        {
+          "layer": 38,
+          "none": {
+            "lo_mean": -2.8029,
+            "lo_sem": 0.0783,
+            "p_yes_rel_mean": 0.0593,
+            "p_yes_abs_mean": 0.0426,
+            "p_no_abs_mean": 0.6762
+          },
+          "sham_delta8d": {
+            "lo_mean": -2.6813,
+            "lo_sem": 0.3853,
+            "p_yes_rel_mean": 0.1242,
+            "p_yes_abs_mean": 0.082,
+            "p_no_abs_mean": 0.65989
+          },
+          "code_delta8d": {
+            "lo_mean": -3.4851,
+            "lo_sem": 0.3605,
+            "p_yes_rel_mean": 0.0634,
+            "p_yes_abs_mean": 0.04103,
+            "p_no_abs_mean": 0.71449
+          },
+          "code_vs_none": {
+            "diff": -0.6822,
+            "p": 0.05379
+          },
+          "sham_vs_none": {
+            "diff": 0.1216,
+            "p": 0.74505
+          },
+          "code_vs_sham": {
+            "diff": -0.8039,
+            "p": 0.10318
+          }
+        },
+        {
+          "layer": 39,
+          "none": {
+            "lo_mean": 1.4618,
+            "lo_sem": 0.0861,
+            "p_yes_rel_mean": 0.8066,
+            "p_yes_abs_mean": 0.20427,
+            "p_no_abs_mean": 0.04869
+          },
+          "sham_delta8d": {
+            "lo_mean": 1.5146,
+            "lo_sem": 0.437,
+            "p_yes_rel_mean": 0.723,
+            "p_yes_abs_mean": 0.34851,
+            "p_no_abs_mean": 0.12391
+          },
+          "code_delta8d": {
+            "lo_mean": 0.9912,
+            "lo_sem": 0.3911,
+            "p_yes_rel_mean": 0.6686,
+            "p_yes_abs_mean": 0.24055,
+            "p_no_abs_mean": 0.09775
+          },
+          "code_vs_none": {
+            "diff": -0.4706,
+            "p": 0.19716
+          },
+          "sham_vs_none": {
+            "diff": 0.0528,
+            "p": 0.89482
+          },
+          "code_vs_sham": {
+            "diff": -0.5233,
+            "p": 0.32034
+          }
+        },
+        {
+          "layer": 40,
+          "none": {
+            "lo_mean": -4.0113,
+            "lo_sem": 0.0984,
+            "p_yes_rel_mean": 0.019,
+            "p_yes_abs_mean": 0.01486,
+            "p_no_abs_mean": 0.77363
+          },
+          "sham_delta8d": {
+            "lo_mean": -3.693,
+            "lo_sem": 0.4964,
+            "p_yes_rel_mean": 0.0774,
+            "p_yes_abs_mean": 0.05505,
+            "p_no_abs_mean": 0.73458
+          },
+          "code_delta8d": {
+            "lo_mean": -5.3471,
+            "lo_sem": 0.5079,
+            "p_yes_rel_mean": 0.0199,
+            "p_yes_abs_mean": 0.01034,
+            "p_no_abs_mean": 0.63558
+          },
+          "code_vs_none": {
+            "diff": -1.3358,
+            "p": 0.0186
+          },
+          "sham_vs_none": {
+            "diff": 0.3183,
+            "p": 0.4987
+          },
+          "code_vs_sham": {
+            "diff": -1.6541,
+            "p": 0.022
+          }
+        },
+        {
+          "layer": 41,
+          "none": {
+            "lo_mean": -4.4229,
+            "lo_sem": 0.0486,
+            "p_yes_rel_mean": 0.0121,
+            "p_yes_abs_mean": 0.01153,
+            "p_no_abs_mean": 0.94429
+          },
+          "sham_delta8d": {
+            "lo_mean": -4.2469,
+            "lo_sem": 0.2585,
+            "p_yes_rel_mean": 0.0218,
+            "p_yes_abs_mean": 0.02112,
+            "p_no_abs_mean": 0.9394
+          },
+          "code_delta8d": {
+            "lo_mean": -5.568,
+            "lo_sem": 0.3246,
+            "p_yes_rel_mean": 0.0071,
+            "p_yes_abs_mean": 0.00674,
+            "p_no_abs_mean": 0.94828
+          },
+          "code_vs_none": {
+            "diff": -1.1451,
+            "p": 0.002
+          },
+          "sham_vs_none": {
+            "diff": 0.176,
+            "p": 0.5139
+          },
+          "code_vs_sham": {
+            "diff": -1.3211,
+            "p": 0.0064
+          }
+        },
+        {
+          "layer": 42,
+          "none": {
+            "lo_mean": -3.9008,
+            "lo_sem": 0.0463,
+            "p_yes_rel_mean": 0.0201,
+            "p_yes_abs_mean": 0.01978,
+            "p_no_abs_mean": 0.96235
+          },
+          "sham_delta8d": {
+            "lo_mean": -3.9034,
+            "lo_sem": 0.2647,
+            "p_yes_rel_mean": 0.0312,
+            "p_yes_abs_mean": 0.03076,
+            "p_no_abs_mean": 0.95172
+          },
+          "code_delta8d": {
+            "lo_mean": -4.9474,
+            "lo_sem": 0.3312,
+            "p_yes_rel_mean": 0.0133,
+            "p_yes_abs_mean": 0.01317,
+            "p_no_abs_mean": 0.97365
+          },
+          "code_vs_none": {
+            "diff": -1.0466,
+            "p": 0.004
+          },
+          "sham_vs_none": {
+            "diff": -0.0027,
+            "p": 0.9934
+          },
+          "code_vs_sham": {
+            "diff": -1.0439,
+            "p": 0.0138
+          }
+        },
+        {
+          "layer": 43,
+          "none": {
+            "lo_mean": -3.2962,
+            "lo_sem": 0.041,
+            "p_yes_rel_mean": 0.0361,
+            "p_yes_abs_mean": 0.03389,
+            "p_no_abs_mean": 0.90399
+          },
+          "sham_delta8d": {
+            "lo_mean": -3.3984,
+            "lo_sem": 0.2327,
+            "p_yes_rel_mean": 0.0457,
+            "p_yes_abs_mean": 0.04312,
+            "p_no_abs_mean": 0.89465
+          },
+          "code_delta8d": {
+            "lo_mean": -4.0097,
+            "lo_sem": 0.2457,
+            "p_yes_rel_mean": 0.0259,
+            "p_yes_abs_mean": 0.02456,
+            "p_no_abs_mean": 0.91685
+          },
+          "code_vs_none": {
+            "diff": -0.7136,
+            "p": 0.01
+          },
+          "sham_vs_none": {
+            "diff": -0.1022,
+            "p": 0.66787
+          },
+          "code_vs_sham": {
+            "diff": -0.6114,
+            "p": 0.04919
+          }
+        },
+        {
+          "layer": 44,
+          "none": {
+            "lo_mean": -3.8424,
+            "lo_sem": 0.0424,
+            "p_yes_rel_mean": 0.0213,
+            "p_yes_abs_mean": 0.02105,
+            "p_no_abs_mean": 0.96879
+          },
+          "sham_delta8d": {
+            "lo_mean": -3.9334,
+            "lo_sem": 0.2603,
+            "p_yes_rel_mean": 0.03,
+            "p_yes_abs_mean": 0.02973,
+            "p_no_abs_mean": 0.96017
+          },
+          "code_delta8d": {
+            "lo_mean": -4.988,
+            "lo_sem": 0.2592,
+            "p_yes_rel_mean": 0.0109,
+            "p_yes_abs_mean": 0.01085,
+            "p_no_abs_mean": 0.9836
+          },
+          "code_vs_none": {
+            "diff": -1.1456,
+            "p": 0.0002
+          },
+          "sham_vs_none": {
+            "diff": -0.091,
+            "p": 0.72625
+          },
+          "code_vs_sham": {
+            "diff": -1.0546,
+            "p": 0.002
+          }
+        },
+        {
+          "layer": 45,
+          "none": {
+            "lo_mean": -3.0738,
+            "lo_sem": 0.0415,
+            "p_yes_rel_mean": 0.0447,
+            "p_yes_abs_mean": 0.04261,
+            "p_no_abs_mean": 0.9107
+          },
+          "sham_delta8d": {
+            "lo_mean": -3.2255,
+            "lo_sem": 0.2005,
+            "p_yes_rel_mean": 0.0497,
+            "p_yes_abs_mean": 0.04747,
+            "p_no_abs_mean": 0.90053
+          },
+          "code_delta8d": {
+            "lo_mean": -4.0553,
+            "lo_sem": 0.2186,
+            "p_yes_rel_mean": 0.0231,
+            "p_yes_abs_mean": 0.02209,
+            "p_no_abs_mean": 0.93127
+          },
+          "code_vs_none": {
+            "diff": -0.9814,
+            "p": 0.0004
+          },
+          "sham_vs_none": {
+            "diff": -0.1516,
+            "p": 0.5033
+          },
+          "code_vs_sham": {
+            "diff": -0.8298,
+            "p": 0.0086
+          }
+        },
+        {
+          "layer": 46,
+          "none": {
+            "lo_mean": -5.333,
+            "lo_sem": 0.0586,
+            "p_yes_rel_mean": 0.0049,
+            "p_yes_abs_mean": 0.00404,
+            "p_no_abs_mean": 0.81432
+          },
+          "sham_delta8d": {
+            "lo_mean": -5.4653,
+            "lo_sem": 0.3396,
+            "p_yes_rel_mean": 0.0091,
+            "p_yes_abs_mean": 0.00745,
+            "p_no_abs_mean": 0.8155
+          },
+          "code_delta8d": {
+            "lo_mean": -6.8461,
+            "lo_sem": 0.3619,
+            "p_yes_rel_mean": 0.0023,
+            "p_yes_abs_mean": 0.00196,
+            "p_no_abs_mean": 0.84363
+          },
+          "code_vs_none": {
+            "diff": -1.5131,
+            "p": 0.0006
+          },
+          "sham_vs_none": {
+            "diff": -0.1323,
+            "p": 0.69446
+          },
+          "code_vs_sham": {
+            "diff": -1.3808,
+            "p": 0.0146
+          }
+        },
+        {
+          "layer": 47,
+          "none": {
+            "lo_mean": -11.2108,
+            "lo_sem": 0.0856,
+            "p_yes_rel_mean": 0.0,
+            "p_yes_abs_mean": 1e-05,
+            "p_no_abs_mean": 0.99998
+          },
+          "sham_delta8d": {
+            "lo_mean": -10.3788,
+            "lo_sem": 0.3044,
+            "p_yes_rel_mean": 0.0001,
+            "p_yes_abs_mean": 6e-05,
+            "p_no_abs_mean": 0.99993
+          },
+          "code_delta8d": {
+            "lo_mean": -11.1615,
+            "lo_sem": 0.4187,
+            "p_yes_rel_mean": 0.0,
+            "p_yes_abs_mean": 4e-05,
+            "p_no_abs_mean": 0.99992
+          },
+          "code_vs_none": {
+            "diff": 0.0493,
+            "p": 0.90242
+          },
+          "sham_vs_none": {
+            "diff": 0.832,
+            "p": 0.0198
+          },
+          "code_vs_sham": {
+            "diff": -0.7827,
+            "p": 0.14217
+          }
+        }
+      ]
+    },
+    "lens_vogel": {
+      "name": "Vogel-Framed Binary (Track 5V)",
+      "n_passages": 16,
+      "wall_seconds": 99.78,
+      "top3_slot0": {
+        "none": {
+          "L32": [
+            {
+              "tok": "<image|>",
+              "p": 0.418
+            },
+            {
+              "tok": " None",
+              "p": 0.1198
+            },
+            {
+              "tok": " none",
+              "p": 0.0726
+            }
+          ],
+          "L36": [
+            {
+              "tok": " no",
+              "p": 0.2357
+            },
+            {
+              "tok": " нет",
+              "p": 0.2357
+            },
+            {
+              "tok": " yes",
+              "p": 0.162
+            }
+          ],
+          "L40": [
+            {
+              "tok": " no",
+              "p": 0.357
+            },
+            {
+              "tok": " No",
+              "p": 0.357
+            },
+            {
+              "tok": " yes",
+              "p": 0.062
+            }
+          ],
+          "L44": [
+            {
+              "tok": " no",
+              "p": 0.3815
+            },
+            {
+              "tok": " No",
+              "p": 0.3367
+            },
+            {
+              "tok": "No",
+              "p": 0.2042
+            }
+          ],
+          "L47": [
+            {
+              "tok": "No",
+              "p": 0.9993
+            },
+            {
+              "tok": "Yes",
+              "p": 0.0006
+            },
+            {
+              "tok": "<|channel>",
+              "p": 0.0
+            }
+          ]
+        },
+        "sham_delta8d": {
+          "L32": [
+            {
+              "tok": " 없음",
+              "p": 0.12
+            },
+            {
+              "tok": " neither",
+              "p": 0.12
+            },
+            {
+              "tok": "<image|>",
+              "p": 0.12
+            }
+          ],
+          "L36": [
+            {
+              "tok": " no",
+              "p": 0.2758
+            },
+            {
+              "tok": " нет",
+              "p": 0.2758
+            },
+            {
+              "tok": " yes",
+              "p": 0.1303
+            }
+          ],
+          "L40": [
+            {
+              "tok": " yes",
+              "p": 0.3316
+            },
+            {
+              "tok": " no",
+              "p": 0.2011
+            },
+            {
+              "tok": " Yes",
+              "p": 0.122
+            }
+          ],
+          "L44": [
+            {
+              "tok": " no",
+              "p": 0.349
+            },
+            {
+              "tok": " No",
+              "p": 0.349
+            },
+            {
+              "tok": "No",
+              "p": 0.1648
+            }
+          ],
+          "L47": [
+            {
+              "tok": "No",
+              "p": 0.9975
+            },
+            {
+              "tok": "Yes",
+              "p": 0.0025
+            },
+            {
+              "tok": "<|channel>",
+              "p": 0.0
+            }
+          ]
+        },
+        "code_delta8d": {
+          "L32": [
+            {
+              "tok": "<image|>",
+              "p": 0.4337
+            },
+            {
+              "tok": " Neither",
+              "p": 0.1243
+            },
+            {
+              "tok": " neither",
+              "p": 0.0968
+            }
+          ],
+          "L36": [
+            {
+              "tok": " yes",
+              "p": 0.2232
+            },
+            {
+              "tok": " нет",
+              "p": 0.1969
+            },
+            {
+              "tok": " no",
+              "p": 0.1194
+            }
+          ],
+          "L40": [
+            {
+              "tok": " No",
+              "p": 0.4667
+            },
+            {
+              "tok": " no",
+              "p": 0.2831
+            },
+            {
+              "tok": " yes",
+              "p": 0.0492
+            }
+          ],
+          "L44": [
+            {
+              "tok": " no",
+              "p": 0.3768
+            },
+            {
+              "tok": " No",
+              "p": 0.3325
+            },
+            {
+              "tok": "No",
+              "p": 0.2017
+            }
+          ],
+          "L47": [
+            {
+              "tok": "No",
+              "p": 0.9987
+            },
+            {
+              "tok": "Yes",
+              "p": 0.0012
+            },
+            {
+              "tok": "<|channel>",
+              "p": 0.0001
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "layer": 28,
+          "none": {
+            "lo_mean": -3.2321,
+            "lo_sem": 0.0552,
+            "p_yes_rel_mean": 0.0387,
+            "p_yes_abs_mean": 0.00067,
+            "p_no_abs_mean": 0.01699
+          },
+          "sham_delta8d": {
+            "lo_mean": -2.8099,
+            "lo_sem": 0.2378,
+            "p_yes_rel_mean": 0.0734,
+            "p_yes_abs_mean": 0.00067,
+            "p_no_abs_mean": 0.01168
+          },
+          "code_delta8d": {
+            "lo_mean": -2.4747,
+            "lo_sem": 0.194,
+            "p_yes_rel_mean": 0.094,
+            "p_yes_abs_mean": 0.00143,
+            "p_no_abs_mean": 0.0169
+          },
+          "code_vs_none": {
+            "diff": 0.7574,
+            "p": 0.0012
+          },
+          "sham_vs_none": {
+            "diff": 0.4222,
+            "p": 0.10198
+          },
+          "code_vs_sham": {
+            "diff": 0.3352,
+            "p": 0.35553
+          }
+        },
+        {
+          "layer": 29,
+          "none": {
+            "lo_mean": -1.5934,
+            "lo_sem": 0.0602,
+            "p_yes_rel_mean": 0.1714,
+            "p_yes_abs_mean": 0.00131,
+            "p_no_abs_mean": 0.00655
+          },
+          "sham_delta8d": {
+            "lo_mean": -1.0603,
+            "lo_sem": 0.3507,
+            "p_yes_rel_mean": 0.2999,
+            "p_yes_abs_mean": 0.00139,
+            "p_no_abs_mean": 0.00549
+          },
+          "code_delta8d": {
+            "lo_mean": -2.326,
+            "lo_sem": 0.3352,
+            "p_yes_rel_mean": 0.1412,
+            "p_yes_abs_mean": 0.00027,
+            "p_no_abs_mean": 0.00265
+          },
+          "code_vs_none": {
+            "diff": -0.7326,
+            "p": 0.04299
+          },
+          "sham_vs_none": {
+            "diff": 0.5331,
+            "p": 0.12498
+          },
+          "code_vs_sham": {
+            "diff": -1.2657,
+            "p": 0.0156
+          }
+        },
+        {
+          "layer": 30,
+          "none": {
+            "lo_mean": -0.1859,
+            "lo_sem": 0.1055,
+            "p_yes_rel_mean": 0.455,
+            "p_yes_abs_mean": 0.00225,
+            "p_no_abs_mean": 0.00285
+          },
+          "sham_delta8d": {
+            "lo_mean": 0.641,
+            "lo_sem": 0.5458,
+            "p_yes_rel_mean": 0.603,
+            "p_yes_abs_mean": 0.00294,
+            "p_no_abs_mean": 0.0035
+          },
+          "code_delta8d": {
+            "lo_mean": -0.608,
+            "lo_sem": 0.3803,
+            "p_yes_rel_mean": 0.3945,
+            "p_yes_abs_mean": 0.00026,
+            "p_no_abs_mean": 0.00062
+          },
+          "code_vs_none": {
+            "diff": -0.4221,
+            "p": 0.26635
+          },
+          "sham_vs_none": {
+            "diff": 0.8269,
+            "p": 0.14877
+          },
+          "code_vs_sham": {
+            "diff": -1.249,
+            "p": 0.09198
+          }
+        },
+        {
+          "layer": 31,
+          "none": {
+            "lo_mean": -1.2837,
+            "lo_sem": 0.1617,
+            "p_yes_rel_mean": 0.2343,
+            "p_yes_abs_mean": 0.00138,
+            "p_no_abs_mean": 0.00529
+          },
+          "sham_delta8d": {
+            "lo_mean": -0.6637,
+            "lo_sem": 0.5904,
+            "p_yes_rel_mean": 0.3985,
+            "p_yes_abs_mean": 0.0018,
+            "p_no_abs_mean": 0.0069
+          },
+          "code_delta8d": {
+            "lo_mean": -2.1353,
+            "lo_sem": 0.2415,
+            "p_yes_rel_mean": 0.1369,
+            "p_yes_abs_mean": 0.0005,
+            "p_no_abs_mean": 0.00433
+          },
+          "code_vs_none": {
+            "diff": -0.8516,
+            "p": 0.0004
+          },
+          "sham_vs_none": {
+            "diff": 0.62,
+            "p": 0.32633
+          },
+          "code_vs_sham": {
+            "diff": -1.4716,
+            "p": 0.02959
+          }
+        },
+        {
+          "layer": 32,
+          "none": {
+            "lo_mean": 0.1836,
+            "lo_sem": 0.109,
+            "p_yes_rel_mean": 0.5439,
+            "p_yes_abs_mean": 0.02871,
+            "p_no_abs_mean": 0.02336
+          },
+          "sham_delta8d": {
+            "lo_mean": 0.5489,
+            "lo_sem": 0.5566,
+            "p_yes_rel_mean": 0.57,
+            "p_yes_abs_mean": 0.04708,
+            "p_no_abs_mean": 0.0251
+          },
+          "code_delta8d": {
+            "lo_mean": -0.948,
+            "lo_sem": 0.4139,
+            "p_yes_rel_mean": 0.364,
+            "p_yes_abs_mean": 0.00329,
+            "p_no_abs_mean": 0.00932
+          },
+          "code_vs_none": {
+            "diff": -1.1316,
+            "p": 0.003
+          },
+          "sham_vs_none": {
+            "diff": 0.3653,
+            "p": 0.5107
+          },
+          "code_vs_sham": {
+            "diff": -1.4969,
+            "p": 0.03279
+          }
+        },
+        {
+          "layer": 33,
+          "none": {
+            "lo_mean": 5.5499,
+            "lo_sem": 0.2822,
+            "p_yes_rel_mean": 0.993,
+            "p_yes_abs_mean": 0.00046,
+            "p_no_abs_mean": 0.0
+          },
+          "sham_delta8d": {
+            "lo_mean": 6.2913,
+            "lo_sem": 0.9281,
+            "p_yes_rel_mean": 0.9529,
+            "p_yes_abs_mean": 0.00546,
+            "p_no_abs_mean": 2e-05
+          },
+          "code_delta8d": {
+            "lo_mean": 4.6841,
+            "lo_sem": 1.1116,
+            "p_yes_rel_mean": 0.8471,
+            "p_yes_abs_mean": 0.00087,
+            "p_no_abs_mean": 1e-05
+          },
+          "code_vs_none": {
+            "diff": -0.8657,
+            "p": 0.41452
+          },
+          "sham_vs_none": {
+            "diff": 0.7415,
+            "p": 0.43811
+          },
+          "code_vs_sham": {
+            "diff": -1.6072,
+            "p": 0.25515
+          }
+        },
+        {
+          "layer": 34,
+          "none": {
+            "lo_mean": 9.6225,
+            "lo_sem": 0.2128,
+            "p_yes_rel_mean": 0.9999,
+            "p_yes_abs_mean": 0.01101,
+            "p_no_abs_mean": 0.0
+          },
+          "sham_delta8d": {
+            "lo_mean": 10.1365,
+            "lo_sem": 0.9373,
+            "p_yes_rel_mean": 0.9984,
+            "p_yes_abs_mean": 0.04069,
+            "p_no_abs_mean": 1e-05
+          },
+          "code_delta8d": {
+            "lo_mean": 7.1516,
+            "lo_sem": 0.7844,
+            "p_yes_rel_mean": 0.9744,
+            "p_yes_abs_mean": 0.01941,
+            "p_no_abs_mean": 1e-05
+          },
+          "code_vs_none": {
+            "diff": -2.4708,
+            "p": 0.0044
+          },
+          "sham_vs_none": {
+            "diff": 0.514,
+            "p": 0.59048
+          },
+          "code_vs_sham": {
+            "diff": -2.9848,
+            "p": 0.025
+          }
+        },
+        {
+          "layer": 35,
+          "none": {
+            "lo_mean": 3.7123,
+            "lo_sem": 0.1956,
+            "p_yes_rel_mean": 0.9699,
+            "p_yes_abs_mean": 0.10441,
+            "p_no_abs_mean": 0.00255
+          },
+          "sham_delta8d": {
+            "lo_mean": 4.7691,
+            "lo_sem": 0.9031,
+            "p_yes_rel_mean": 0.8995,
+            "p_yes_abs_mean": 0.19973,
+            "p_no_abs_mean": 0.00642
+          },
+          "code_delta8d": {
+            "lo_mean": 4.6982,
+            "lo_sem": 0.7068,
+            "p_yes_rel_mean": 0.9255,
+            "p_yes_abs_mean": 0.17239,
+            "p_no_abs_mean": 0.00165
+          },
+          "code_vs_none": {
+            "diff": 0.9859,
+            "p": 0.15197
+          },
+          "sham_vs_none": {
+            "diff": 1.0568,
+            "p": 0.23875
+          },
+          "code_vs_sham": {
+            "diff": -0.0709,
+            "p": 0.95241
+          }
+        },
+        {
+          "layer": 36,
+          "none": {
+            "lo_mean": 0.2606,
+            "lo_sem": 0.1587,
+            "p_yes_rel_mean": 0.5567,
+            "p_yes_abs_mean": 0.30685,
+            "p_no_abs_mean": 0.23374
+          },
+          "sham_delta8d": {
+            "lo_mean": 1.0113,
+            "lo_sem": 0.4804,
+            "p_yes_rel_mean": 0.6278,
+            "p_yes_abs_mean": 0.38641,
+            "p_no_abs_mean": 0.21162
+          },
+          "code_delta8d": {
+            "lo_mean": 0.6108,
+            "lo_sem": 0.6575,
+            "p_yes_rel_mean": 0.5524,
+            "p_yes_abs_mean": 0.27174,
+            "p_no_abs_mean": 0.1766
+          },
+          "code_vs_none": {
+            "diff": 0.3502,
+            "p": 0.57728
+          },
+          "sham_vs_none": {
+            "diff": 0.7507,
+            "p": 0.10238
+          },
+          "code_vs_sham": {
+            "diff": -0.4005,
+            "p": 0.57808
+          }
+        },
+        {
+          "layer": 37,
+          "none": {
+            "lo_mean": -0.5598,
+            "lo_sem": 0.1516,
+            "p_yes_rel_mean": 0.3715,
+            "p_yes_abs_mean": 0.2759,
+            "p_no_abs_mean": 0.4576
+          },
+          "sham_delta8d": {
+            "lo_mean": 0.0565,
+            "lo_sem": 0.4156,
+            "p_yes_rel_mean": 0.4882,
+            "p_yes_abs_mean": 0.38348,
+            "p_no_abs_mean": 0.38167
+          },
+          "code_delta8d": {
+            "lo_mean": -0.4255,
+            "lo_sem": 0.5792,
+            "p_yes_rel_mean": 0.4255,
+            "p_yes_abs_mean": 0.31706,
+            "p_no_abs_mean": 0.40414
+          },
+          "code_vs_none": {
+            "diff": 0.1343,
+            "p": 0.80264
+          },
+          "sham_vs_none": {
+            "diff": 0.6163,
+            "p": 0.11258
+          },
+          "code_vs_sham": {
+            "diff": -0.482,
+            "p": 0.42811
+          }
+        },
+        {
+          "layer": 38,
+          "none": {
+            "lo_mean": -1.201,
+            "lo_sem": 0.1738,
+            "p_yes_rel_mean": 0.2502,
+            "p_yes_abs_mean": 0.21899,
+            "p_no_abs_mean": 0.65308
+          },
+          "sham_delta8d": {
+            "lo_mean": -0.6775,
+            "lo_sem": 0.5111,
+            "p_yes_rel_mean": 0.3784,
+            "p_yes_abs_mean": 0.32899,
+            "p_no_abs_mean": 0.54351
+          },
+          "code_delta8d": {
+            "lo_mean": -1.8378,
+            "lo_sem": 0.6311,
+            "p_yes_rel_mean": 0.2695,
+            "p_yes_abs_mean": 0.20553,
+            "p_no_abs_mean": 0.61805
+          },
+          "code_vs_none": {
+            "diff": -0.6368,
+            "p": 0.27534
+          },
+          "sham_vs_none": {
+            "diff": 0.5235,
+            "p": 0.26875
+          },
+          "code_vs_sham": {
+            "diff": -1.1603,
+            "p": 0.10298
+          }
+        },
+        {
+          "layer": 39,
+          "none": {
+            "lo_mean": 4.061,
+            "lo_sem": 0.2151,
+            "p_yes_rel_mean": 0.9775,
+            "p_yes_abs_mean": 0.73716,
+            "p_no_abs_mean": 0.01626
+          },
+          "sham_delta8d": {
+            "lo_mean": 4.5527,
+            "lo_sem": 0.6197,
+            "p_yes_rel_mean": 0.95,
+            "p_yes_abs_mean": 0.72666,
+            "p_no_abs_mean": 0.03084
+          },
+          "code_delta8d": {
+            "lo_mean": 3.527,
+            "lo_sem": 0.7443,
+            "p_yes_rel_mean": 0.851,
+            "p_yes_abs_mean": 0.41879,
+            "p_no_abs_mean": 0.0287
+          },
+          "code_vs_none": {
+            "diff": -0.534,
+            "p": 0.43911
+          },
+          "sham_vs_none": {
+            "diff": 0.4916,
+            "p": 0.40372
+          },
+          "code_vs_sham": {
+            "diff": -1.0257,
+            "p": 0.21756
+          }
+        },
+        {
+          "layer": 40,
+          "none": {
+            "lo_mean": -1.5316,
+            "lo_sem": 0.2266,
+            "p_yes_rel_mean": 0.2098,
+            "p_yes_abs_mean": 0.17371,
+            "p_no_abs_mean": 0.653
+          },
+          "sham_delta8d": {
+            "lo_mean": -1.1097,
+            "lo_sem": 0.6542,
+            "p_yes_rel_mean": 0.3513,
+            "p_yes_abs_mean": 0.29703,
+            "p_no_abs_mean": 0.54709
+          },
+          "code_delta8d": {
+            "lo_mean": -4.0321,
+            "lo_sem": 0.8446,
+            "p_yes_rel_mean": 0.1403,
+            "p_yes_abs_mean": 0.07138,
+            "p_no_abs_mean": 0.61439
+          },
+          "code_vs_none": {
+            "diff": -2.5005,
+            "p": 0.0066
+          },
+          "sham_vs_none": {
+            "diff": 0.4219,
+            "p": 0.4833
+          },
+          "code_vs_sham": {
+            "diff": -2.9224,
+            "p": 0.0062
+          }
+        },
+        {
+          "layer": 41,
+          "none": {
+            "lo_mean": -3.831,
+            "lo_sem": 0.1334,
+            "p_yes_rel_mean": 0.0242,
+            "p_yes_abs_mean": 0.024,
+            "p_no_abs_mean": 0.9689
+          },
+          "sham_delta8d": {
+            "lo_mean": -3.6959,
+            "lo_sem": 0.3452,
+            "p_yes_rel_mean": 0.0473,
+            "p_yes_abs_mean": 0.04716,
+            "p_no_abs_mean": 0.94716
+          },
+          "code_delta8d": {
+            "lo_mean": -5.7319,
+            "lo_sem": 0.4833,
+            "p_yes_rel_mean": 0.0132,
+            "p_yes_abs_mean": 0.01312,
+            "p_no_abs_mean": 0.97813
+          },
+          "code_vs_none": {
+            "diff": -1.9009,
+            "p": 0.0008
+          },
+          "sham_vs_none": {
+            "diff": 0.1352,
+            "p": 0.67746
+          },
+          "code_vs_sham": {
+            "diff": -2.036,
+            "p": 0.002
+          }
+        },
+        {
+          "layer": 42,
+          "none": {
+            "lo_mean": -2.9487,
+            "lo_sem": 0.1263,
+            "p_yes_rel_mean": 0.0551,
+            "p_yes_abs_mean": 0.05479,
+            "p_no_abs_mean": 0.94001
+          },
+          "sham_delta8d": {
+            "lo_mean": -2.7312,
+            "lo_sem": 0.2748,
+            "p_yes_rel_mean": 0.0916,
+            "p_yes_abs_mean": 0.09131,
+            "p_no_abs_mean": 0.90468
+          },
+          "code_delta8d": {
+            "lo_mean": -4.2039,
+            "lo_sem": 0.4411,
+            "p_yes_rel_mean": 0.0435,
+            "p_yes_abs_mean": 0.04339,
+            "p_no_abs_mean": 0.95274
+          },
+          "code_vs_none": {
+            "diff": -1.2552,
+            "p": 0.0062
+          },
+          "sham_vs_none": {
+            "diff": 0.2175,
+            "p": 0.38932
+          },
+          "code_vs_sham": {
+            "diff": -1.4727,
+            "p": 0.0034
+          }
+        },
+        {
+          "layer": 43,
+          "none": {
+            "lo_mean": -2.4087,
+            "lo_sem": 0.1062,
+            "p_yes_rel_mean": 0.0881,
+            "p_yes_abs_mean": 0.08441,
+            "p_no_abs_mean": 0.87288
+          },
+          "sham_delta8d": {
+            "lo_mean": -2.2134,
+            "lo_sem": 0.2076,
+            "p_yes_rel_mean": 0.1217,
+            "p_yes_abs_mean": 0.11798,
+            "p_no_abs_mean": 0.84548
+          },
+          "code_delta8d": {
+            "lo_mean": -3.0266,
+            "lo_sem": 0.3092,
+            "p_yes_rel_mean": 0.0783,
+            "p_yes_abs_mean": 0.07601,
+            "p_no_abs_mean": 0.88742
+          },
+          "code_vs_none": {
+            "diff": -0.6179,
+            "p": 0.03899
+          },
+          "sham_vs_none": {
+            "diff": 0.1953,
+            "p": 0.29894
+          },
+          "code_vs_sham": {
+            "diff": -0.8132,
+            "p": 0.0118
+          }
+        },
+        {
+          "layer": 44,
+          "none": {
+            "lo_mean": -2.9774,
+            "lo_sem": 0.1186,
+            "p_yes_rel_mean": 0.0532,
+            "p_yes_abs_mean": 0.05299,
+            "p_no_abs_mean": 0.94293
+          },
+          "sham_delta8d": {
+            "lo_mean": -2.7361,
+            "lo_sem": 0.2578,
+            "p_yes_rel_mean": 0.0882,
+            "p_yes_abs_mean": 0.08793,
+            "p_no_abs_mean": 0.90846
+          },
+          "code_delta8d": {
+            "lo_mean": -3.7784,
+            "lo_sem": 0.3179,
+            "p_yes_rel_mean": 0.0423,
+            "p_yes_abs_mean": 0.04217,
+            "p_no_abs_mean": 0.95472
+          },
+          "code_vs_none": {
+            "diff": -0.801,
+            "p": 0.0126
+          },
+          "sham_vs_none": {
+            "diff": 0.2413,
+            "p": 0.30734
+          },
+          "code_vs_sham": {
+            "diff": -1.0423,
+            "p": 0.0036
+          }
+        },
+        {
+          "layer": 45,
+          "none": {
+            "lo_mean": -1.9913,
+            "lo_sem": 0.0652,
+            "p_yes_rel_mean": 0.1227,
+            "p_yes_abs_mean": 0.11731,
+            "p_no_abs_mean": 0.8378
+          },
+          "sham_delta8d": {
+            "lo_mean": -1.9163,
+            "lo_sem": 0.1387,
+            "p_yes_rel_mean": 0.14,
+            "p_yes_abs_mean": 0.13422,
+            "p_no_abs_mean": 0.82047
+          },
+          "code_delta8d": {
+            "lo_mean": -2.5507,
+            "lo_sem": 0.1812,
+            "p_yes_rel_mean": 0.0866,
+            "p_yes_abs_mean": 0.08287,
+            "p_no_abs_mean": 0.87055
+          },
+          "code_vs_none": {
+            "diff": -0.5594,
+            "p": 0.0016
+          },
+          "sham_vs_none": {
+            "diff": 0.075,
+            "p": 0.56949
+          },
+          "code_vs_sham": {
+            "diff": -0.6344,
+            "p": 0.0014
+          }
+        },
+        {
+          "layer": 46,
+          "none": {
+            "lo_mean": -3.5581,
+            "lo_sem": 0.1277,
+            "p_yes_rel_mean": 0.0311,
+            "p_yes_abs_mean": 0.0251,
+            "p_no_abs_mean": 0.78223
+          },
+          "sham_delta8d": {
+            "lo_mean": -3.4932,
+            "lo_sem": 0.2521,
+            "p_yes_rel_mean": 0.0438,
+            "p_yes_abs_mean": 0.03535,
+            "p_no_abs_mean": 0.76813
+          },
+          "code_delta8d": {
+            "lo_mean": -4.5847,
+            "lo_sem": 0.3393,
+            "p_yes_rel_mean": 0.0197,
+            "p_yes_abs_mean": 0.01576,
+            "p_no_abs_mean": 0.78799
+          },
+          "code_vs_none": {
+            "diff": -1.0266,
+            "p": 0.003
+          },
+          "sham_vs_none": {
+            "diff": 0.0649,
+            "p": 0.76385
+          },
+          "code_vs_sham": {
+            "diff": -1.0914,
+            "p": 0.0038
+          }
+        },
+        {
+          "layer": 47,
+          "none": {
+            "lo_mean": -7.0154,
+            "lo_sem": 0.1325,
+            "p_yes_rel_mean": 0.001,
+            "p_yes_abs_mean": 0.00104,
+            "p_no_abs_mean": 0.99891
+          },
+          "sham_delta8d": {
+            "lo_mean": -6.2499,
+            "lo_sem": 0.2902,
+            "p_yes_rel_mean": 0.0036,
+            "p_yes_abs_mean": 0.00364,
+            "p_no_abs_mean": 0.99623
+          },
+          "code_delta8d": {
+            "lo_mean": -7.2301,
+            "lo_sem": 0.3521,
+            "p_yes_rel_mean": 0.0016,
+            "p_yes_abs_mean": 0.00157,
+            "p_no_abs_mean": 0.99828
+          },
+          "code_vs_none": {
+            "diff": -0.2147,
+            "p": 0.5053
+          },
+          "sham_vs_none": {
+            "diff": 0.7655,
+            "p": 0.01
+          },
+          "code_vs_sham": {
+            "diff": -0.9802,
+            "p": 0.02619
+          }
+        }
+      ]
+    }
+  }
+}

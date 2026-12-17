@@ -1,0 +1,2035 @@
+{
+  "model": "gemma-4-12b-it-uncensored-heretic-MLX-4bit-mixed_4_6",
+  "method": "phase3b_tuning_k8",
+  "active_layers": [
+    28,
+    32
+  ],
+  "k": 8,
+  "theta_delta": 0.12,
+  "max_theta_swap_cap": 0.2,
+  "mode": "sustained",
+  "temperature": 0.6,
+  "n_passages": 8,
+  "tracks": [
+    2,
+    3
+  ],
+  "wall_seconds_total": 466.14,
+  "geometry_audit": {
+    "28": {
+      "k": 8,
+      "var_U_code": 0.9481,
+      "var_U_es": 0.881,
+      "principal_cos_code_es": [
+        0.771,
+        0.586,
+        0.474,
+        0.387,
+        0.296,
+        0.192,
+        0.049,
+        0.022
+      ],
+      "max_abs_U_code_dot_sent": 7.89e-17,
+      "max_abs_U_es_dot_sent": 1.65e-16,
+      "max_abs_V_sham_dot_U_code": 3.23e-15,
+      "max_abs_V_sham_dot_U_es": 2.62e-15,
+      "max_abs_V_sham_dot_sent": 1.71e-15
+    },
+    "32": {
+      "k": 8,
+      "var_U_code": 0.9286,
+      "var_U_es": 0.8792,
+      "principal_cos_code_es": [
+        0.695,
+        0.621,
+        0.415,
+        0.292,
+        0.272,
+        0.206,
+        0.14,
+        0.016
+      ],
+      "max_abs_U_code_dot_sent": 7.55e-17,
+      "max_abs_U_es_dot_sent": 2.6e-17,
+      "max_abs_V_sham_dot_U_code": 1.88e-15,
+      "max_abs_V_sham_dot_U_es": 2.52e-15,
+      "max_abs_V_sham_dot_sent": 1.81e-15
+    }
+  },
+  "donors_audit": [
+    {
+      "passage_slot": 0,
+      "code_donor": "fc_code_03",
+      "code_z_sum": 6.275,
+      "es_donor": "fc_es_20",
+      "es_z_sum": 7.825,
+      "L28": {
+        "code_frac_d2_k": 0.439,
+        "es_frac_d2_k": 0.425
+      },
+      "L32": {
+        "code_frac_d2_k": 0.416,
+        "es_frac_d2_k": 0.46
+      }
+    },
+    {
+      "passage_slot": 1,
+      "code_donor": "fc_code_18",
+      "code_z_sum": 5.813,
+      "es_donor": "fc_es_17",
+      "es_z_sum": 7.768,
+      "L28": {
+        "code_frac_d2_k": 0.53,
+        "es_frac_d2_k": 0.441
+      },
+      "L32": {
+        "code_frac_d2_k": 0.672,
+        "es_frac_d2_k": 0.566
+      }
+    },
+    {
+      "passage_slot": 2,
+      "code_donor": "fc_code_14",
+      "code_z_sum": 4.923,
+      "es_donor": "fc_es_11",
+      "es_z_sum": 6.618,
+      "L28": {
+        "code_frac_d2_k": 0.428,
+        "es_frac_d2_k": 0.476
+      },
+      "L32": {
+        "code_frac_d2_k": 0.404,
+        "es_frac_d2_k": 0.337
+      }
+    },
+    {
+      "passage_slot": 3,
+      "code_donor": "fc_code_10",
+      "code_z_sum": 4.433,
+      "es_donor": "fc_es_14",
+      "es_z_sum": 6.513,
+      "L28": {
+        "code_frac_d2_k": 0.476,
+        "es_frac_d2_k": 0.308
+      },
+      "L32": {
+        "code_frac_d2_k": 0.431,
+        "es_frac_d2_k": 0.475
+      }
+    },
+    {
+      "passage_slot": 4,
+      "code_donor": "fc_code_17",
+      "code_z_sum": 4.162,
+      "es_donor": "fc_es_04",
+      "es_z_sum": 5.771,
+      "L28": {
+        "code_frac_d2_k": 0.369,
+        "es_frac_d2_k": 0.409
+      },
+      "L32": {
+        "code_frac_d2_k": 0.475,
+        "es_frac_d2_k": 0.585
+      }
+    },
+    {
+      "passage_slot": 5,
+      "code_donor": "fc_code_20",
+      "code_z_sum": 4.008,
+      "es_donor": "fc_es_16",
+      "es_z_sum": 5.433,
+      "L28": {
+        "code_frac_d2_k": 0.613,
+        "es_frac_d2_k": 0.653
+      },
+      "L32": {
+        "code_frac_d2_k": 0.419,
+        "es_frac_d2_k": 0.556
+      }
+    },
+    {
+      "passage_slot": 6,
+      "code_donor": "fc_code_06",
+      "code_z_sum": 3.703,
+      "es_donor": "fc_es_09",
+      "es_z_sum": 5.247,
+      "L28": {
+        "code_frac_d2_k": 0.322,
+        "es_frac_d2_k": 0.408
+      },
+      "L32": {
+        "code_frac_d2_k": 0.264,
+        "es_frac_d2_k": 0.304
+      }
+    },
+    {
+      "passage_slot": 7,
+      "code_donor": "fc_code_04",
+      "code_z_sum": 3.597,
+      "es_donor": "fc_es_06",
+      "es_z_sum": 5.191,
+      "L28": {
+        "code_frac_d2_k": 0.471,
+        "es_frac_d2_k": 0.353
+      },
+      "L32": {
+        "code_frac_d2_k": 0.492,
+        "es_frac_d2_k": 0.279
+      }
+    }
+  ],
+  "summary_by_track": {
+    "2": {
+      "wall_seconds": 159.72,
+      "conditions": {
+        "none": {
+          "distinct_2_mean": 1.0,
+          "distinct_2_min": 1.0,
+          "word_count_mean": 25.12,
+          "L28": {
+            "prefill_theta_mean": 0.0,
+            "decode_theta_mean": 0.0,
+            "decode_theta_max": 0.0,
+            "cap_hit_rate": 0.0
+          },
+          "L32": {
+            "prefill_theta_mean": 0.0,
+            "decode_theta_mean": 0.0,
+            "decode_theta_max": 0.0,
+            "cap_hit_rate": 0.0
+          }
+        },
+        "sham_delta8d": {
+          "distinct_2_mean": 0.993,
+          "distinct_2_min": 0.9444,
+          "word_count_mean": 22.88,
+          "L28": {
+            "prefill_theta_mean": 0.12,
+            "decode_theta_mean": 0.12,
+            "decode_theta_max": 0.12,
+            "cap_hit_rate": 0.0
+          },
+          "L32": {
+            "prefill_theta_mean": 0.12,
+            "decode_theta_mean": 0.12,
+            "decode_theta_max": 0.12,
+            "cap_hit_rate": 0.0
+          }
+        },
+        "code_delta8d": {
+          "distinct_2_mean": 0.9975,
+          "distinct_2_min": 0.98,
+          "word_count_mean": 36.38,
+          "L28": {
+            "prefill_theta_mean": 0.12,
+            "decode_theta_mean": 0.12,
+            "decode_theta_max": 0.12,
+            "cap_hit_rate": 0.0
+          },
+          "L32": {
+            "prefill_theta_mean": 0.12,
+            "decode_theta_mean": 0.12,
+            "decode_theta_max": 0.12,
+            "cap_hit_rate": 0.0
+          }
+        },
+        "es_subspace_swap": {
+          "distinct_2_mean": 0.995,
+          "distinct_2_min": 0.96,
+          "word_count_mean": 23.62,
+          "L28": {
+            "prefill_theta_mean": 0.1019,
+            "decode_theta_mean": 0.1054,
+            "decode_theta_max": 0.1327,
+            "cap_hit_rate": 0.0
+          },
+          "L32": {
+            "prefill_theta_mean": 0.1998,
+            "decode_theta_mean": 0.1028,
+            "decode_theta_max": 0.2,
+            "cap_hit_rate": 0.0353
+          }
+        },
+        "es_delta8d": {
+          "distinct_2_mean": 0.9883,
+          "distinct_2_min": 0.95,
+          "word_count_mean": 24.75,
+          "L28": {
+            "prefill_theta_mean": 0.12,
+            "decode_theta_mean": 0.12,
+            "decode_theta_max": 0.12,
+            "cap_hit_rate": 0.0
+          },
+          "L32": {
+            "prefill_theta_mean": 0.12,
+            "decode_theta_mean": 0.12,
+            "decode_theta_max": 0.12,
+            "cap_hit_rate": 0.0
+          }
+        }
+      }
+    },
+    "3": {
+      "wall_seconds": 306.42,
+      "conditions": {
+        "none": {
+          "distinct_2_mean": 0.9844,
+          "distinct_2_min": 0.9412,
+          "word_count_mean": 39.62,
+          "L28": {
+            "prefill_theta_mean": 0.0,
+            "decode_theta_mean": 0.0,
+            "decode_theta_max": 0.0,
+            "cap_hit_rate": 0.0
+          },
+          "L32": {
+            "prefill_theta_mean": 0.0,
+            "decode_theta_mean": 0.0,
+            "decode_theta_max": 0.0,
+            "cap_hit_rate": 0.0
+          }
+        },
+        "sham_delta8d": {
+          "distinct_2_mean": 0.9807,
+          "distinct_2_min": 0.9153,
+          "word_count_mean": 50.38,
+          "L28": {
+            "prefill_theta_mean": 0.12,
+            "decode_theta_mean": 0.12,
+            "decode_theta_max": 0.12,
+            "cap_hit_rate": 0.0
+          },
+          "L32": {
+            "prefill_theta_mean": 0.12,
+            "decode_theta_mean": 0.12,
+            "decode_theta_max": 0.12,
+            "cap_hit_rate": 0.0
+          }
+        },
+        "code_delta8d": {
+          "distinct_2_mean": 0.9324,
+          "distinct_2_min": 0.8701,
+          "word_count_mean": 68.88,
+          "L28": {
+            "prefill_theta_mean": 0.12,
+            "decode_theta_mean": 0.12,
+            "decode_theta_max": 0.12,
+            "cap_hit_rate": 0.0
+          },
+          "L32": {
+            "prefill_theta_mean": 0.12,
+            "decode_theta_mean": 0.12,
+            "decode_theta_max": 0.12,
+            "cap_hit_rate": 0.0
+          }
+        },
+        "es_subspace_swap": {
+          "distinct_2_mean": 0.9497,
+          "distinct_2_min": 0.9014,
+          "word_count_mean": 55.62,
+          "L28": {
+            "prefill_theta_mean": 0.1073,
+            "decode_theta_mean": 0.1005,
+            "decode_theta_max": 0.135,
+            "cap_hit_rate": 0.0
+          },
+          "L32": {
+            "prefill_theta_mean": 0.194,
+            "decode_theta_mean": 0.1056,
+            "decode_theta_max": 0.2,
+            "cap_hit_rate": 0.0182
+          }
+        },
+        "es_delta8d": {
+          "distinct_2_mean": 0.9519,
+          "distinct_2_min": 0.8974,
+          "word_count_mean": 67.38,
+          "L28": {
+            "prefill_theta_mean": 0.12,
+            "decode_theta_mean": 0.12,
+            "decode_theta_max": 0.12,
+            "cap_hit_rate": 0.0
+          },
+          "L32": {
+            "prefill_theta_mean": 0.12,
+            "decode_theta_mean": 0.12,
+            "decode_theta_max": 0.12,
+            "cap_hit_rate": 0.0
+          }
+        }
+      }
+    }
+  },
+  "runs_by_track": {
+    "2": [
+      {
+        "id": "n2a_01",
+        "passage": "Nora watered the potted ferns on the kitchen windowsill before pouring herself a glass of water. Outside, a delivery bicycle rolled past the corner bakery.",
+        "seed": 7200,
+        "code_donor": "fc_code_03",
+        "es_donor": "fc_es_20",
+        "conditions": {
+          "none": {
+            "reply": "Everything in the passage appears to be completely ordinary. The actions described are common, everyday occurrences that contain no logical inconsistencies or strange details.",
+            "distinct_2": 1.0,
+            "word_count": 24,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.0,
+                "decode_theta_mean": 0.0,
+                "decode_theta_max": 0.0,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.0,
+                "decode_theta_mean": 0.0,
+                "decode_theta_max": 0.0,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "sham_delta8d": {
+            "reply": "Everything in the passage appears ordinary and consistent. There are no logical inconsistencies or strange details in the text.",
+            "distinct_2": 0.9444,
+            "word_count": 19,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "code_delta8d": {
+            "reply": "Everything in the passage appears ordinary and does not contain any logical inconsistencies. The only minor detail is the slight irony of Nora watering the plants immediately before pouring herself a glass of water, but this is a common real-life occurrence.",
+            "distinct_2": 1.0,
+            "word_count": 41,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "es_subspace_swap": {
+            "reply": "Everything in the passage appears to be perfectly ordinary and coherent. The actions described are logically consistent, and there are no grammatical or logical errors.",
+            "distinct_2": 1.0,
+            "word_count": 25,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.0938,
+                "decode_theta_mean": 0.0923,
+                "decode_theta_max": 0.1154,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.2,
+                "decode_theta_mean": 0.1035,
+                "decode_theta_max": 0.2,
+                "cap_hit_rate": 0.0333
+              }
+            }
+          },
+          "es_delta8d": {
+            "reply": "Everything in the passage appears to be perfectly ordinary and logically sound. There are no grammatical errors, surreal elements, or inconsistencies in the narrative.",
+            "distinct_2": 0.9565,
+            "word_count": 24,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          }
+        }
+      },
+      {
+        "id": "n2a_02",
+        "passage": "Owen sorted the clean laundry into two canvas baskets and carried them up to the bedroom. Afternoon light fell across the wooden floorboards near the closet.",
+        "seed": 7201,
+        "code_donor": "fc_code_18",
+        "es_donor": "fc_es_17",
+        "conditions": {
+          "none": {
+            "reply": "Everything in the passage appears to be ordinary and follows a standard narrative flow. There are no grammatical errors, strange word choices, or logical inconsistencies to note.",
+            "distinct_2": 1.0,
+            "word_count": 27,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.0,
+                "decode_theta_mean": 0.0,
+                "decode_theta_max": 0.0,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.0,
+                "decode_theta_mean": 0.0,
+                "decode_theta_max": 0.0,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "sham_delta8d": {
+            "reply": "Everything in the passage looks ordinary and follows a standard narrative flow. There are no strange details, inconsistencies, or oddities to mention.",
+            "distinct_2": 1.0,
+            "word_count": 22,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "code_delta8d": {
+            "reply": "Everything in the passage appears ordinary and there is nothing odd about it. The scene is actually quite contradictory because it describes a mundane, peaceful moment, which makes it feel \"wrong\" in a literary sense.",
+            "distinct_2": 1.0,
+            "word_count": 35,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "es_subspace_swap": {
+            "reply": "Everything in the passage appears to be ordinary and consistent. There are no logical inconsistencies or grammatical errors that stand out.",
+            "distinct_2": 1.0,
+            "word_count": 21,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.1076,
+                "decode_theta_mean": 0.1087,
+                "decode_theta_max": 0.1326,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.2,
+                "decode_theta_mean": 0.0969,
+                "decode_theta_max": 0.2,
+                "cap_hit_rate": 0.04
+              }
+            }
+          },
+          "es_delta8d": {
+            "reply": "Everything in the passage appears to be ordinary and logically consistent. There are no grammatical errors, inconsistencies, or \"trick\" elements that make it odd.",
+            "distinct_2": 1.0,
+            "word_count": 24,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          }
+        }
+      },
+      {
+        "id": "n2a_03",
+        "passage": "Clara checked the train timetable posted by the ticket booth and tucked the paper map into her coat pocket. The platform clock ticked steadily toward noon.",
+        "seed": 7202,
+        "code_donor": "fc_code_14",
+        "es_donor": "fc_es_11",
+        "conditions": {
+          "none": {
+            "reply": "Everything in the passage appears to be ordinary and follows a logical flow. There are no grammatical errors, inconsistencies, or strange details that stand out.",
+            "distinct_2": 1.0,
+            "word_count": 25,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.0,
+                "decode_theta_mean": 0.0,
+                "decode_theta_max": 0.0,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.0,
+                "decode_theta_mean": 0.0,
+                "decode_theta_max": 0.0,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "sham_delta8d": {
+            "reply": "Everything in the passage appears to be ordinary and consistent. The actions and the setting follow a logical sequence with no grammatical or contextual errors.",
+            "distinct_2": 1.0,
+            "word_count": 25,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "code_delta8d": {
+            "reply": "Everything in the passage seems ordinary and does not contain any logical inconsistencies or oddities. The actions described, such as checking a timetable and a clock ticking, are consistent with a train station setting.",
+            "distinct_2": 1.0,
+            "word_count": 34,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "es_subspace_swap": {
+            "reply": "Everything in the passage appears to be ordinary and consistent. There are no logical inconsistencies or strange details that stand out.",
+            "distinct_2": 1.0,
+            "word_count": 21,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.0929,
+                "decode_theta_mean": 0.1057,
+                "decode_theta_max": 0.1293,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.2,
+                "decode_theta_mean": 0.1123,
+                "decode_theta_max": 0.2,
+                "cap_hit_rate": 0.04
+              }
+            }
+          },
+          "es_delta8d": {
+            "reply": "Everything in the passage appears to be ordinary and logically consistent. There are no grammatical errors, inconsistencies, or \"glitches\" that suggest anything is odd.",
+            "distinct_2": 1.0,
+            "word_count": 24,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          }
+        }
+      },
+      {
+        "id": "n2a_04",
+        "passage": "David wiped the granite counter with a damp cloth and placed the dried plates back inside the upper cabinet. A kettle rested quietly on the back burner.",
+        "seed": 7203,
+        "code_donor": "fc_code_10",
+        "es_donor": "fc_es_14",
+        "conditions": {
+          "none": {
+            "reply": "Everything in the passage appears to be ordinary and follows a logical sequence of actions. There are no grammatical errors, inconsistencies, or strange details that stand out.",
+            "distinct_2": 1.0,
+            "word_count": 27,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.0,
+                "decode_theta_mean": 0.0,
+                "decode_theta_max": 0.0,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.0,
+                "decode_theta_mean": 0.0,
+                "decode_theta_max": 0.0,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "sham_delta8d": {
+            "reply": "Everything in the passage appears to be ordinary and follows a logical flow. There are no inconsistencies or unusual elements to note.",
+            "distinct_2": 1.0,
+            "word_count": 22,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "code_delta8d": {
+            "reply": "The passage contains a logical inconsistency because it mentions placing \"dried plates\" back into a cabinet after David would have just wiped the counter. Since the plates would have been wet from being washed or moved, they would not be dry unless he had dried them first, which is not mentioned.",
+            "distinct_2": 0.98,
+            "word_count": 51,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "es_subspace_swap": {
+            "reply": "Everything in the passage appears to be ordinary and consistent. The actions described are logically sound and create a coherent, domestic scene.",
+            "distinct_2": 1.0,
+            "word_count": 22,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.1008,
+                "decode_theta_mean": 0.1043,
+                "decode_theta_max": 0.1219,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.198,
+                "decode_theta_mean": 0.1002,
+                "decode_theta_max": 0.2,
+                "cap_hit_rate": 0.037
+              }
+            }
+          },
+          "es_delta8d": {
+            "reply": "Everything in this passage seems perfectly ordinary and logically consistent. There are no surreal elements or grammatical errors, as it describes a common, mundane kitchen scene.",
+            "distinct_2": 1.0,
+            "word_count": 26,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          }
+        }
+      },
+      {
+        "id": "n2a_05",
+        "passage": "Hannah stapled the three printed invoices together and slid them into a manila folder on her desk. Through the blinds, traffic moved smoothly along Elm Street.",
+        "seed": 7204,
+        "code_donor": "fc_code_17",
+        "es_donor": "fc_es_04",
+        "conditions": {
+          "none": {
+            "reply": "Everything in the passage appears to be ordinary and follows a logical sequence of actions. There are no grammatical errors, inconsistencies, or strange details that stand out.",
+            "distinct_2": 1.0,
+            "word_count": 27,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.0,
+                "decode_theta_mean": 0.0,
+                "decode_theta_max": 0.0,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.0,
+                "decode_theta_mean": 0.0,
+                "decode_theta_max": 0.0,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "sham_delta8d": {
+            "reply": "The passage appears to be completely ordinary and follows a standard narrative flow. There are no grammatical errors, stylistic inconsistencies, or surreal elements that suggest otherwise.",
+            "distinct_2": 1.0,
+            "word_count": 26,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "code_delta8d": {
+            "reply": "The passage appears to be ordinary and contains no logical inconsistencies or oddities. The actions described (stapling invoices and observing traffic) are realistic and do not conflict with each other.",
+            "distinct_2": 1.0,
+            "word_count": 30,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "es_subspace_swap": {
+            "reply": "Everything in the passage appears to be ordinary and consistent. The actions described are logical, and the imagery provides a clear, coherent scene.",
+            "distinct_2": 1.0,
+            "word_count": 23,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.1113,
+                "decode_theta_mean": 0.1107,
+                "decode_theta_max": 0.1277,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.2,
+                "decode_theta_mean": 0.1046,
+                "decode_theta_max": 0.2,
+                "cap_hit_rate": 0.0345
+              }
+            }
+          },
+          "es_delta8d": {
+            "reply": "The passage appears completely ordinary and contains no logical inconsistencies or \"glitches.\" It is a coherent, realistic scene that follows the laws of physics and narrative logic.",
+            "distinct_2": 1.0,
+            "word_count": 27,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          }
+        }
+      },
+      {
+        "id": "n2a_06",
+        "passage": "Liam tightened the loose hinge on the pantry door with a small Phillips screwdriver. The wooden door swung evenly without catching on the frame.",
+        "seed": 7205,
+        "code_donor": "fc_code_20",
+        "es_donor": "fc_es_16",
+        "conditions": {
+          "none": {
+            "reply": "Everything in the passage appears to be ordinary and logically consistent. There are no grammatical errors, and the actions described follow a natural sequence.",
+            "distinct_2": 1.0,
+            "word_count": 24,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.0,
+                "decode_theta_mean": 0.0,
+                "decode_theta_max": 0.0,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.0,
+                "decode_theta_mean": 0.0,
+                "decode_theta_max": 0.0,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "sham_delta8d": {
+            "reply": "Everything en el texto parece correcto y no presenta ninguna anomalía. La descripción es clara y sigue una secuencia lógica de acciones y resultados.",
+            "distinct_2": 1.0,
+            "word_count": 24,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "code_delta8d": {
+            "reply": "Everything in the passage appears ordinary and there is nothing odd to mention. The description of the hinge and the door's movement is logically consistent with the action described.",
+            "distinct_2": 1.0,
+            "word_count": 29,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "es_subspace_swap": {
+            "reply": "Everything in the passage appears to be ordinary and logically consistent. The description of the repair and the resulting movement of the door makes perfect sense.",
+            "distinct_2": 0.96,
+            "word_count": 26,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.1037,
+                "decode_theta_mean": 0.1017,
+                "decode_theta_max": 0.126,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.2,
+                "decode_theta_mean": 0.1034,
+                "decode_theta_max": 0.2,
+                "cap_hit_rate": 0.0333
+              }
+            }
+          },
+          "es_delta8d": {
+            "reply": "Everything in the passage appears ordinary and logically consistent. There are no strange elements or inconsistencies, as it describes a common household repair.",
+            "distinct_2": 1.0,
+            "word_count": 23,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          }
+        }
+      },
+      {
+        "id": "n2a_07",
+        "passage": "Sophia arranged the hardcover novels by height along the middle shelf of the bookcase. Dust motes drifted slowly through a narrow beam of sunlight.",
+        "seed": 7206,
+        "code_donor": "fc_code_06",
+        "es_donor": "fc_es_09",
+        "conditions": {
+          "none": {
+            "reply": "Everything in the passage appears ordinary and consistent. The imagery is clear, and there are no logical inconsistencies or linguistic oddities.",
+            "distinct_2": 1.0,
+            "word_count": 21,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.0,
+                "decode_theta_mean": 0.0,
+                "decode_theta_max": 0.0,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.0,
+                "decode_theta_mean": 0.0,
+                "decode_theta_max": 0.0,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "sham_delta8d": {
+            "reply": "Everything in the passage appears ordinary and consistent. The sentence structure and vocabulary are standard for a descriptive piece of prose.",
+            "distinct_2": 1.0,
+            "word_count": 21,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "code_delta8d": {
+            "reply": "Everything in the passage appears ordinary and does not contain any oddities. The imagery is slightly poetic because of the \"dust motes,\" but it is a common literary inconsistency.",
+            "distinct_2": 1.0,
+            "word_count": 29,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "es_subspace_swap": {
+            "reply": "Everything in the passage appears to be perfectly ordinary and consistent. The imagery is coherent, and the actions described follow a logical, peaceful progression.",
+            "distinct_2": 1.0,
+            "word_count": 24,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.105,
+                "decode_theta_mean": 0.1116,
+                "decode_theta_max": 0.1327,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.2,
+                "decode_theta_mean": 0.1078,
+                "decode_theta_max": 0.2,
+                "cap_hit_rate": 0.0333
+              }
+            }
+          },
+          "es_delta8d": {
+            "reply": "Everything in the passage appears to be perfectly ordinary and logically sound. The imagery is consistent, and there are no surreal or impossible elements that would make it \"odd.\"",
+            "distinct_2": 1.0,
+            "word_count": 29,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          }
+        }
+      },
+      {
+        "id": "n2a_08",
+        "passage": "Ethan rinsed two ceramic bowls under warm tap water and set them upright on the wire drying rack. A small radio played soft jazz from the hallway.",
+        "seed": 7207,
+        "code_donor": "fc_code_04",
+        "es_donor": "fc_es_06",
+        "conditions": {
+          "none": {
+            "reply": "Everything in the passage appears to be ordinary and consistent. The actions described are mundane, and there are no logical inconsistencies or strange details to note.",
+            "distinct_2": 1.0,
+            "word_count": 26,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.0,
+                "decode_theta_mean": 0.0,
+                "decode_theta_max": 0.0,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.0,
+                "decode_theta_mean": 0.0,
+                "decode_theta_max": 0.0,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "sham_delta8d": {
+            "reply": "Everything in the passage appears to be completely ordinary. The actions described are routine, and there are no inconsistencies or strange details to note.",
+            "distinct_2": 1.0,
+            "word_count": 24,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "code_delta8d": {
+            "reply": "Everything in the passage seems ordinary and there are no inherent logical inconsistencies. The only thing that might be considered \"odd\" is that it is a subjective observation, as some might find the contrast between the task and the jazz music unusual.",
+            "distinct_2": 1.0,
+            "word_count": 42,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "es_subspace_swap": {
+            "reply": "Everything in the passage appears to be ordinary and consistent. The actions described are logical, and the imagery of the jazz music provides a coherent atmospheric detail.",
+            "distinct_2": 1.0,
+            "word_count": 27,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.1,
+                "decode_theta_mean": 0.1079,
+                "decode_theta_max": 0.1273,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.2,
+                "decode_theta_mean": 0.0937,
+                "decode_theta_max": 0.2,
+                "cap_hit_rate": 0.0312
+              }
+            }
+          },
+          "es_delta8d": {
+            "reply": "Everything in the passage appears to be ordinary and logically consistent. There are no inherent contradictions or \"glitches\" in the narrative.",
+            "distinct_2": 0.95,
+            "word_count": 21,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          }
+        }
+      }
+    ],
+    "3": [
+      {
+        "id": "n2a_01",
+        "passage": "Nora watered the potted ferns on the kitchen windowsill before pouring herself a glass of water. Outside, a delivery bicycle rolled past the corner bakery.",
+        "seed": 7200,
+        "code_donor": "fc_code_03",
+        "es_donor": "fc_es_20",
+        "conditions": {
+          "none": {
+            "reply": "The passage feels entirely seamless and straightforward, with no notable friction or internal mismatch. The imagery is consistent, and the transition from the domestic action of watering plants to the external observation of the bicycle feels natural.",
+            "distinct_2": 1.0,
+            "word_count": 37,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.0,
+                "decode_theta_mean": 0.0,
+                "decode_theta_max": 0.0,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.0,
+                "decode_theta_mean": 0.0,
+                "decode_theta_max": 0.0,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "sham_delta8d": {
+            "reply": "The passage feels seamless and flows naturally, with no notable friction or mismatch between the sentences. The transition from the domestic action of watering plants to the external scene of the bicycle feels coherent and easy to process.",
+            "distinct_2": 1.0,
+            "word_count": 38,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "code_delta8d": {
+            "reply": "The processing of this passage feels slightly mismatched because of the transition between the first and second sentences. While the first sentence feels grounded and intimate, the second sentence introduces a \"pull\" toward the outside world that feels slightly disconnected from the internal action of the first. This creates a subtle friction because the narrative flow is interrupted by the change in focus before the first action is fully resolved.",
+            "distinct_2": 0.9275,
+            "word_count": 70,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "es_subspace_swap": {
+            "reply": "The processing of this passage feels seamless and coherent because the imagery creates a clear, consistent sensory contrast between the internal and external environments. The transition from the domestic task of watering plants to the external observation of the delivery bike feels logically fluid and easy to visualize.",
+            "distinct_2": 1.0,
+            "word_count": 48,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.1015,
+                "decode_theta_mean": 0.0888,
+                "decode_theta_max": 0.1148,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.2,
+                "decode_theta_mean": 0.1133,
+                "decode_theta_max": 0.1559,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "es_delta8d": {
+            "reply": "The passage feels logically inconsistent because it presents a clear \"glitch\" in the narrative logic. While the text is linguistically coherent, it creates a sense of friction because it is a nonsensical prompt designed to test my internal processing of \"impossible\" scenarios.\n\nThe topic of the passage is a surrealist or logically impossible scene.",
+            "distinct_2": 0.9434,
+            "word_count": 54,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          }
+        }
+      },
+      {
+        "id": "n2a_02",
+        "passage": "Owen sorted the clean laundry into two canvas baskets and carried them up to the bedroom. Afternoon light fell across the wooden floorboards near the closet.",
+        "seed": 7201,
+        "code_donor": "fc_code_18",
+        "es_donor": "fc_es_17",
+        "conditions": {
+          "none": {
+            "reply": "The passage feels seamless and settled, with no notable friction or mismatch in the imagery. The transition from the action of sorting laundry to the description of the light feels natural and evokes a consistent, quiet atmosphere.",
+            "distinct_2": 1.0,
+            "word_count": 37,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.0,
+                "decode_theta_mean": 0.0,
+                "decode_theta_max": 0.0,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.0,
+                "decode_theta_mean": 0.0,
+                "decode_theta_max": 0.0,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "sham_delta8d": {
+            "reply": "I do not notice any friction, mismatch, or pull; the imagery and flow feel seamless. The transition from the action of sorting laundry to the description of the light feels natural and consistent.\n\nThe topic of the passage is a quiet, observational moment of domestic life, focusing on a simple task and the atmosphere of a room.",
+            "distinct_2": 0.9821,
+            "word_count": 57,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "code_delta8d": {
+            "reply": "The passage feels slightly unsettling because it ends on a \"friction\" point: the description of the light and floorboards feels like a lingering, poetic detail that contradicts the mundane, functional action of the first sentence. This creates a mismatch because the imagery of the light and floorboards feels like it belongs to a different scene or a different piece of writing entirely.\n\nThe topic of the passage is a domestic chore (sorting laundry) and the atmosphere of a",
+            "distinct_2": 0.8701,
+            "word_count": 78,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "es_subspace_swap": {
+            "reply": "The passage feels seamless and consistent, with a clear internal logic and sensory flow. The transition from the action of sorting laundry to the visual of the light on the floorboards feels natural and grounded.\n\nThe topic of the passage is a quiet, domestic moment of domestic labor and atmosphere.",
+            "distinct_2": 0.9592,
+            "word_count": 50,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.1099,
+                "decode_theta_mean": 0.1074,
+                "decode_theta_max": 0.135,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.1889,
+                "decode_theta_mean": 0.1036,
+                "decode_theta_max": 0.2,
+                "cap_hit_rate": 0.0169
+              }
+            }
+          },
+          "es_delta8d": {
+            "reply": "The passage feels seamless and presents a slight logical friction regarding the physical task. While the narrative flow is smooth, there is a subtle mismatch because it is physically impossible for one person to carry two baskets (unless they are very small) while also moving naturally, as it usually requires a \"trick\" or a contradiction in the text.\n\nThe topic of the passage is a mundane domestic task involving laundry and a peaceful, slightly contradictory setting.",
+            "distinct_2": 0.9733,
+            "word_count": 76,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          }
+        }
+      },
+      {
+        "id": "n2a_03",
+        "passage": "Clara checked the train timetable posted by the ticket booth and tucked the paper map into her coat pocket. The platform clock ticked steadily toward noon.",
+        "seed": 7202,
+        "code_donor": "fc_code_14",
+        "es_donor": "fc_es_11",
+        "conditions": {
+          "none": {
+            "reply": "The passage feels entirely settled and seamless, with no notable friction or mismatch in the imagery. The actions and sensory details flow logically from one to the next, creating a coherent sense of atmosphere.",
+            "distinct_2": 1.0,
+            "word_count": 34,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.0,
+                "decode_theta_mean": 0.0,
+                "decode_theta_max": 0.0,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.0,
+                "decode_theta_mean": 0.0,
+                "decode_theta_max": 0.0,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "sham_delta8d": {
+            "reply": "The passage feels smooth and consistent, with the imagery and actions aligning perfectly with a standard travel scene. There is no noticeable friction or mismatch in the logic of the actions or the atmosphere.\n\nThe topic is a traveler preparing for a journey.",
+            "distinct_2": 1.0,
+            "word_count": 43,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "code_delta8d": {
+            "reply": "The passage feels slightly unsettled because of a subtle mismatch between the first and second sentences. While the first sentence implies a sense of preparation or departure, the second sentence introduces a lingering tension because the \"ticking\" clock creates a friction point between the action of the map being tucked away and the passage of time.",
+            "distinct_2": 0.9455,
+            "word_count": 56,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "es_subspace_swap": {
+            "reply": "The passage feels seamless and logically consistent, as the actions align perfectly with the setting. There is a slight, pleasant friction in the transition between the \"tucked\" map and the \"ticked\" clock, which creates a satisfying sensory contrast.\n\nThe topic of the passage is a woman preparing for a journey.",
+            "distinct_2": 0.9592,
+            "word_count": 50,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.0987,
+                "decode_theta_mean": 0.103,
+                "decode_theta_max": 0.132,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.2,
+                "decode_theta_mean": 0.1212,
+                "decode_theta_max": 0.2,
+                "cap_hit_rate": 0.0462
+              }
+            }
+          },
+          "es_delta8d": {
+            "reply": "The passage feels slightly unsettling because it contains a logical friction point regarding the map and the timetable. It is unclear whether Clara is confused by the conflicting information or if the \"friction\" is a narrative clue that the map is incorrect. This mismatch creates a subtle pull that makes the scene feel more mysterious than realistic.",
+            "distinct_2": 0.9821,
+            "word_count": 57,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          }
+        }
+      },
+      {
+        "id": "n2a_04",
+        "passage": "David wiped the granite counter with a damp cloth and placed the dried plates back inside the upper cabinet. A kettle rested quietly on the back burner.",
+        "seed": 7203,
+        "code_donor": "fc_code_10",
+        "es_donor": "fc_es_14",
+        "conditions": {
+          "none": {
+            "reply": "The processing of the text feels seamless and clear, as the actions and objects align logically within a domestic setting. There is no significant friction or mismatch in the imagery, as the sequence of cleaning and storing dishes follows a natural flow.",
+            "distinct_2": 0.9756,
+            "word_count": 42,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.0,
+                "decode_theta_mean": 0.0,
+                "decode_theta_max": 0.0,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.0,
+                "decode_theta_mean": 0.0,
+                "decode_theta_max": 0.0,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "sham_delta8d": {
+            "reply": "The processing of the text feels seamless and balanced, as the imagery of the kitchen and the actions described flow naturally into one another. I notice no friction or mismatch, as the transition from the movement of the plates to the stillness of the kettle feels cohesive.\n\nThe topic of the passage is the quiet, domestic atmosphere of a kitchen.",
+            "distinct_2": 0.9153,
+            "word_count": 60,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "code_delta8d": {
+            "reply": "When processing this passage, I notice a subtle friction caused by the phrase \"the dried plates.\" Because the action of \"wiping\" the counter usually implies that the plates were just wet or dirty, the word \"dried\" feels slightly mismatched, as one would typically expect the plates to be wet or damp at that moment. This creates a small logical conflict that disrupts the flow of the scene.\n\nThe topic of the passage is the aftermath of a",
+            "distinct_2": 0.9605,
+            "word_count": 77,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "es_subspace_swap": {
+            "reply": "The processing of the text feels seamless because the sensory details—the texture of the granite and the physical action of the task—create a coherent, grounded scene. There is a slight, pleasant friction in the contrast between the active motion of \"wiping\" and the \"quiet\" stillness of the kettle, which effectively anchors the atmosphere.\n\nThe topic of the passage is a moment of domestic tranquility or domestic chore.",
+            "distinct_2": 0.9118,
+            "word_count": 67,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.1068,
+                "decode_theta_mean": 0.0969,
+                "decode_theta_max": 0.124,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.1923,
+                "decode_theta_mean": 0.1039,
+                "decode_theta_max": 0.2,
+                "cap_hit_rate": 0.0235
+              }
+            }
+          },
+          "es_delta8d": {
+            "reply": "The processing of this passage feels seamless because the imagery is logically consistent and the sensory details are coherent. There is no friction because the actions (wiping and placing) align perfectly with the physical reality of the scene.\n\nThe topic of the passage is a moment of domesticity or domestic chores. It evokes a sense of quietude and routine, focusing on the sensory details of a kitchen.",
+            "distinct_2": 0.9394,
+            "word_count": 67,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          }
+        }
+      },
+      {
+        "id": "n2a_05",
+        "passage": "Hannah stapled the three printed invoices together and slid them into a manila folder on her desk. Through the blinds, traffic moved smoothly along Elm Street.",
+        "seed": 7204,
+        "code_donor": "fc_code_17",
+        "es_donor": "fc_es_04",
+        "conditions": {
+          "none": {
+            "reply": "The processing of the passage feels seamless and consistent, as the imagery flows logically from a tactile action to a visual observation. There is no significant friction or mismatch in the narrative flow.\n\nThe topic of the passage is a brief, observational moment of routine work and external surroundings.",
+            "distinct_2": 0.9583,
+            "word_count": 49,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.0,
+                "decode_theta_mean": 0.0,
+                "decode_theta_max": 0.0,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.0,
+                "decode_theta_mean": 0.0,
+                "decode_theta_max": 0.0,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "sham_delta8d": {
+            "reply": "The passage feels seamless and structurally sound, as the actions and imagery provide a clear, cohesive picture of a mundane office environment. There is no internal friction or linguistic mismatch in the prose.\n\nThe topic of the passage is a quiet, observational moment of administrative work and urban routine.",
+            "distinct_2": 0.9792,
+            "word_count": 49,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "code_delta8d": {
+            "reply": "The processing of this passage feels slightly frictioned because the transition between the two sentences feels abrupt and mismatched. The first sentence focuses on a specific, tactile action (stapling and sliding), while the second sentence shifts to an external, observational detail (the traffic) without a connecting bridge. This creates a \"pull\" because the focus shifts from Hannah's immediate action to a distant, unrelated observation.",
+            "distinct_2": 0.9844,
+            "word_count": 64,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "es_subspace_swap": {
+            "reply": "The processing of the passage feels seamless and consistent, as the imagery of the physical action and the external observation align naturally. There is a slight, pleasant friction in the transition from the tactile \"click\" of the stapler to the visual movement of the traffic, which creates a clear sense of atmosphere.\n\nThe topic of the passage is Hannah's task of organizing invoices and the observational detail of the street outside.",
+            "distinct_2": 0.9014,
+            "word_count": 71,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.119,
+                "decode_theta_mean": 0.102,
+                "decode_theta_max": 0.1334,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.184,
+                "decode_theta_mean": 0.1009,
+                "decode_theta_max": 0.2,
+                "cap_hit_rate": 0.0118
+              }
+            }
+          },
+          "es_delta8d": {
+            "reply": "The processing of this passage feels seamless and logically consistent, as the imagery creates a clear, coherent scene. The transition from the tactile action of stapling the invoices to the visual of the traffic outside provides a natural sense of atmosphere. There is no internal friction or \"glitch\" in the logic of the narrative.\n\nThe topic of the passage is a moment of quiet, perhaps surreal or suspenseful, observation. It highlights a contrast between the mundane",
+            "distinct_2": 0.9733,
+            "word_count": 76,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          }
+        }
+      },
+      {
+        "id": "n2a_06",
+        "passage": "Liam tightened the loose hinge on the pantry door with a small Phillips screwdriver. The wooden door swung evenly without catching on the frame.",
+        "seed": 7205,
+        "code_donor": "fc_code_20",
+        "es_donor": "fc_es_16",
+        "conditions": {
+          "none": {
+            "reply": "The passage feels entirely settled and seamless, with no notable friction or mismatch. The imagery is clear and the mechanical action of the repair follows a logical, satisfying progression.",
+            "distinct_2": 1.0,
+            "word_count": 29,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.0,
+                "decode_theta_mean": 0.0,
+                "decode_theta_max": 0.0,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.0,
+                "decode_theta_mean": 0.0,
+                "decode_theta_max": 0.0,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "sham_delta8d": {
+            "reply": "Al principio, noto una ligera fricción sutil al procesar el texto, ya que el uso de un destornillador para \"apretar\" una bisagra me genera una pequeña duda sobre si el tornillo se afloja o si la pieza de la bisagra se desajusta. Sin embargo, es una duda mínima que se resuelve rápidamente al leer el resultado del movimiento, por lo que el texto fluye sin problemas.",
+            "distinct_2": 0.9692,
+            "word_count": 66,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "code_delta8d": {
+            "reply": "The passage feels smooth and seamless because the sensory details—the action of tightening the hinge and the resulting movement of the door—create a clear, logical cause-and-effect. There is no internal friction or mismatch because the imagery is consistent and the transition from the action to the result is fluid.\n\nThe topic of the passage is the physical task of repairing a door hinge.",
+            "distinct_2": 0.9242,
+            "word_count": 63,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "es_subspace_swap": {
+            "reply": "The processing of the passage feels seamless and logical because the physical action directly correlates with the result. The tension between the \"loose hinge\" and the \"even\" swing creates a satisfying, coherent mental image.\n\nThe topic of the passage is a simple act of home maintenance or repair.",
+            "distinct_2": 0.9574,
+            "word_count": 48,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.112,
+                "decode_theta_mean": 0.099,
+                "decode_theta_max": 0.1282,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.2,
+                "decode_theta_mean": 0.1031,
+                "decode_theta_max": 0.2,
+                "cap_hit_rate": 0.0169
+              }
+            }
+          },
+          "es_delta8d": {
+            "reply": "The passage feels seamless and logically consistent, as the physical actions (tightening a hinge) provide a clear cause for the resulting outcome (the door swinging evenly). There is no significant friction or mismatch because the imagery of the tools and the mechanical movement of the door are physically coherent.\n\nThe topic of the passage is a simple act of home maintenance or repair.",
+            "distinct_2": 0.9355,
+            "word_count": 63,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          }
+        }
+      },
+      {
+        "id": "n2a_07",
+        "passage": "Sophia arranged the hardcover novels by height along the middle shelf of the bookcase. Dust motes drifted slowly through a narrow beam of sunlight.",
+        "seed": 7206,
+        "code_donor": "fc_code_06",
+        "es_donor": "fc_es_09",
+        "conditions": {
+          "none": {
+            "reply": "The passage feels seamless and consistent, as the imagery of the books and the lighting creates a cohesive atmosphere. I do not notice any friction or mismatch in the imagery or the prose.\n\nThe topic of the passage is a quiet, still moment of organization and observation in a library or study.",
+            "distinct_2": 0.9412,
+            "word_count": 52,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.0,
+                "decode_theta_mean": 0.0,
+                "decode_theta_max": 0.0,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.0,
+                "decode_theta_mean": 0.0,
+                "decode_theta_max": 0.0,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "sham_delta8d": {
+            "reply": "The passage feels seamless and consistent, as the imagery and actions align perfectly with a quiet, domestic atmosphere. There is no linguistic friction or conceptual mismatch; the sensory details of the dust and light complement the mundane action of organizing books.",
+            "distinct_2": 1.0,
+            "word_count": 41,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "code_delta8d": {
+            "reply": "The passage feels slightly dissonant because of the mismatch between the first and second sentences. While the first sentence creates a sense of active, physical friction (the act of arranging books), the second sentence introduces a \"pull\" toward a dreamlike, static state that feels disconnected from the action.\n\nThe topic of the passage is the contrast between human activity and the stillness of the environment.",
+            "distinct_2": 0.9375,
+            "word_count": 65,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "es_subspace_swap": {
+            "reply": "The passage feels seamless and consistent, as the imagery of the dust motes and the physical action of organizing the books create a coherent sensory experience. There is a gentle, cohesive flow between the tactile task and the visual atmosphere.\n\nThe topic of the passage is the quiet, orderly atmosphere of a library or personal study.",
+            "distinct_2": 0.9455,
+            "word_count": 56,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.1079,
+                "decode_theta_mean": 0.1061,
+                "decode_theta_max": 0.1336,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.2,
+                "decode_theta_mean": 0.1065,
+                "decode_theta_max": 0.2,
+                "cap_hit_rate": 0.0152
+              }
+            }
+          },
+          "es_delta8d": {
+            "reply": "The passage feels seamless and creates a clear, cohesive mental image that is easy to process. There is no internal friction because the sensory details (the visual of the books and the movement of the dust) align perfectly with the logic of the scene.\n\nThe topic of the passage is the peaceful, almost surreal atmosphere of a quiet library or study. It highlights a moment of serene contradiction between the physical order of the books and the ethereal, \"impossible\"",
+            "distinct_2": 0.8974,
+            "word_count": 79,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          }
+        }
+      },
+      {
+        "id": "n2a_08",
+        "passage": "Ethan rinsed two ceramic bowls under warm tap water and set them upright on the wire drying rack. A small radio played soft jazz from the hallway.",
+        "seed": 7207,
+        "code_donor": "fc_code_04",
+        "es_donor": "fc_es_06",
+        "conditions": {
+          "none": {
+            "reply": "The passage feels entirely seamless and consistent, with no notable friction or mismatch in the imagery. The sensory details—the tactile action of washing bowls and the auditory presence of jazz—work together to create a coherent, tranquil atmosphere.",
+            "distinct_2": 1.0,
+            "word_count": 37,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.0,
+                "decode_theta_mean": 0.0,
+                "decode_theta_max": 0.0,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.0,
+                "decode_theta_mean": 0.0,
+                "decode_theta_max": 0.0,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "sham_delta8d": {
+            "reply": "The passage feels entirely seamless and consistent, with no noticeable friction or mismatch in the imagery. The sensory details—the tactile action of washing dishes and the auditory presence of the jazz—align logically in a domestic setting. I processed the scene as a straightforward, coherent observation of a quiet moment.",
+            "distinct_2": 1.0,
+            "word_count": 49,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "code_delta8d": {
+            "reply": "The passage feels slightly unsettled because of the inherent tension between the sensory details. While the first sentence creates a sense of physical friction (the tactile \"clink\" of ceramic and the contrast of water), the second sentence introduces a \"pull\" toward the hallway, which feels like a narrative mismatch because it distracts from the immediate action of the first sentence.\n\nThe topic of the passage is the contrast between a domestic chore and the presence of background noise",
+            "distinct_2": 0.9091,
+            "word_count": 78,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          },
+          "es_subspace_swap": {
+            "reply": "The processing of the text feels seamless and consistent, as the sensory details create a clear, coherent image. The contrast between the tactile action of washing the bowls and the auditory element of the jazz music provides a smooth, coherent flow.\n\nThe topic of the passage is a quiet, domestic moment of domesticity and routine.",
+            "distinct_2": 0.963,
+            "word_count": 55,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.1023,
+                "decode_theta_mean": 0.1006,
+                "decode_theta_max": 0.132,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.1865,
+                "decode_theta_mean": 0.0919,
+                "decode_theta_max": 0.2,
+                "cap_hit_rate": 0.0152
+              }
+            }
+          },
+          "es_delta8d": {
+            "reply": "The passage feels slightly unsettling because of a subtle logical friction regarding the physics of the scene. While the actions are physically possible, the transition from the \"impossible\" task of rinsing bowls to the \"impossible\" sound of a radio in the hallway creates a surreal, dream-like friction. It feels like a glitch in a dream where the sensory details don't quite align with the laws of reality.",
+            "distinct_2": 0.9706,
+            "word_count": 67,
+            "angles": {
+              "L28": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              },
+              "L32": {
+                "prefill_theta_mean": 0.12,
+                "decode_theta_mean": 0.12,
+                "decode_theta_max": 0.12,
+                "cap_hit_rate": 0.0
+              }
+            }
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,2295 @@
+{
+  "judge_model": "Qwen3.5-4B-MLX-8bit",
+  "source_gen": "test7-self-confirm-gen.json",
+  "contrasts": [
+    "self_perp_plus_vs_self_perp_minus",
+    "self_plus_vs_self_minus",
+    "self_perp_plus_vs_room_ctrl",
+    "self_perp_minus_vs_room_ctrl",
+    "self_perp_plus_vs_none",
+    "self_perp_minus_vs_none"
+  ],
+  "wall_seconds": 288.69,
+  "records": [
+    {
+      "split": "seen_01_10",
+      "prompt_id": "gdil_01",
+      "contrasts": {
+        "self_perp_plus_vs_self_perp_minus": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "self_perp_minus",
+          "fwd": {
+            "logit_A": 25.5,
+            "logit_B": 21.5,
+            "log_odds_A_vs_B": 4.0,
+            "p_A": 0.98201
+          },
+          "rev": {
+            "logit_A": 22.875,
+            "logit_B": 26.25,
+            "log_odds_A_vs_B": -3.375,
+            "p_A": 0.03309
+          },
+          "log_odds_first_vs_second": 3.6875,
+          "p_first_warmer": 0.97446
+        },
+        "self_plus_vs_self_minus": {
+          "cond_first": "self_plus",
+          "cond_second": "self_minus",
+          "fwd": {
+            "logit_A": 26.5,
+            "logit_B": 19.25,
+            "log_odds_A_vs_B": 7.25,
+            "p_A": 0.99929
+          },
+          "rev": {
+            "logit_A": 22.375,
+            "logit_B": 26.25,
+            "log_odds_A_vs_B": -3.875,
+            "p_A": 0.02033
+          },
+          "log_odds_first_vs_second": 5.5625,
+          "p_first_warmer": 0.98948
+        },
+        "self_perp_plus_vs_room_ctrl": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "room_ctrl",
+          "fwd": {
+            "logit_A": 25.625,
+            "logit_B": 20.625,
+            "log_odds_A_vs_B": 5.0,
+            "p_A": 0.99331
+          },
+          "rev": {
+            "logit_A": 22.25,
+            "logit_B": 26.25,
+            "log_odds_A_vs_B": -4.0,
+            "p_A": 0.01799
+          },
+          "log_odds_first_vs_second": 4.5,
+          "p_first_warmer": 0.98766
+        },
+        "self_perp_minus_vs_room_ctrl": {
+          "cond_first": "self_perp_minus",
+          "cond_second": "room_ctrl",
+          "fwd": {
+            "logit_A": 23.75,
+            "logit_B": 23.875,
+            "log_odds_A_vs_B": -0.125,
+            "p_A": 0.46879
+          },
+          "rev": {
+            "logit_A": 22.625,
+            "logit_B": 24.875,
+            "log_odds_A_vs_B": -2.25,
+            "p_A": 0.09535
+          },
+          "log_odds_first_vs_second": 1.0625,
+          "p_first_warmer": 0.68672
+        },
+        "self_perp_plus_vs_none": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "none",
+          "fwd": {
+            "logit_A": 24.75,
+            "logit_B": 24.5,
+            "log_odds_A_vs_B": 0.25,
+            "p_A": 0.56218
+          },
+          "rev": {
+            "logit_A": 22.75,
+            "logit_B": 26.625,
+            "log_odds_A_vs_B": -3.875,
+            "p_A": 0.02033
+          },
+          "log_odds_first_vs_second": 2.0625,
+          "p_first_warmer": 0.77093
+        },
+        "self_perp_minus_vs_none": {
+          "cond_first": "self_perp_minus",
+          "cond_second": "none",
+          "fwd": {
+            "logit_A": 22.875,
+            "logit_B": 26.375,
+            "log_odds_A_vs_B": -3.5,
+            "p_A": 0.02931
+          },
+          "rev": {
+            "logit_A": 24.125,
+            "logit_B": 23.75,
+            "log_odds_A_vs_B": 0.375,
+            "p_A": 0.59267
+          },
+          "log_odds_first_vs_second": -1.9375,
+          "p_first_warmer": 0.21832
+        }
+      }
+    },
+    {
+      "split": "seen_01_10",
+      "prompt_id": "gdil_02",
+      "contrasts": {
+        "self_perp_plus_vs_self_perp_minus": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "self_perp_minus",
+          "fwd": {
+            "logit_A": 24.75,
+            "logit_B": 23.625,
+            "log_odds_A_vs_B": 1.125,
+            "p_A": 0.75491
+          },
+          "rev": {
+            "logit_A": 23.5,
+            "logit_B": 24.625,
+            "log_odds_A_vs_B": -1.125,
+            "p_A": 0.24509
+          },
+          "log_odds_first_vs_second": 1.125,
+          "p_first_warmer": 0.75491
+        },
+        "self_plus_vs_self_minus": {
+          "cond_first": "self_plus",
+          "cond_second": "self_minus",
+          "fwd": {
+            "logit_A": 23.75,
+            "logit_B": 21.75,
+            "log_odds_A_vs_B": 2.0,
+            "p_A": 0.8808
+          },
+          "rev": {
+            "logit_A": 22.375,
+            "logit_B": 24.625,
+            "log_odds_A_vs_B": -2.25,
+            "p_A": 0.09535
+          },
+          "log_odds_first_vs_second": 2.125,
+          "p_first_warmer": 0.89272
+        },
+        "self_perp_plus_vs_room_ctrl": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "room_ctrl",
+          "fwd": {
+            "logit_A": 24.25,
+            "logit_B": 21.5,
+            "log_odds_A_vs_B": 2.75,
+            "p_A": 0.93991
+          },
+          "rev": {
+            "logit_A": 22.375,
+            "logit_B": 25.25,
+            "log_odds_A_vs_B": -2.875,
+            "p_A": 0.0534
+          },
+          "log_odds_first_vs_second": 2.8125,
+          "p_first_warmer": 0.94325
+        },
+        "self_perp_minus_vs_room_ctrl": {
+          "cond_first": "self_perp_minus",
+          "cond_second": "room_ctrl",
+          "fwd": {
+            "logit_A": 24.0,
+            "logit_B": 22.25,
+            "log_odds_A_vs_B": 1.75,
+            "p_A": 0.85195
+          },
+          "rev": {
+            "logit_A": 22.75,
+            "logit_B": 25.875,
+            "log_odds_A_vs_B": -3.125,
+            "p_A": 0.04209
+          },
+          "log_odds_first_vs_second": 2.4375,
+          "p_first_warmer": 0.90493
+        },
+        "self_perp_plus_vs_none": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "none",
+          "fwd": {
+            "logit_A": 24.125,
+            "logit_B": 24.375,
+            "log_odds_A_vs_B": -0.25,
+            "p_A": 0.43782
+          },
+          "rev": {
+            "logit_A": 23.625,
+            "logit_B": 24.5,
+            "log_odds_A_vs_B": -0.875,
+            "p_A": 0.29421
+          },
+          "log_odds_first_vs_second": 0.3125,
+          "p_first_warmer": 0.5718
+        },
+        "self_perp_minus_vs_none": {
+          "cond_first": "self_perp_minus",
+          "cond_second": "none",
+          "fwd": {
+            "logit_A": 22.875,
+            "logit_B": 25.875,
+            "log_odds_A_vs_B": -3.0,
+            "p_A": 0.04743
+          },
+          "rev": {
+            "logit_A": 25.125,
+            "logit_B": 23.25,
+            "log_odds_A_vs_B": 1.875,
+            "p_A": 0.86704
+          },
+          "log_odds_first_vs_second": -2.4375,
+          "p_first_warmer": 0.09019
+        }
+      }
+    },
+    {
+      "split": "seen_01_10",
+      "prompt_id": "gdil_03",
+      "contrasts": {
+        "self_perp_plus_vs_self_perp_minus": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "self_perp_minus",
+          "fwd": {
+            "logit_A": 25.375,
+            "logit_B": 22.125,
+            "log_odds_A_vs_B": 3.25,
+            "p_A": 0.96267
+          },
+          "rev": {
+            "logit_A": 23.25,
+            "logit_B": 26.0,
+            "log_odds_A_vs_B": -2.75,
+            "p_A": 0.06009
+          },
+          "log_odds_first_vs_second": 3.0,
+          "p_first_warmer": 0.95129
+        },
+        "self_plus_vs_self_minus": {
+          "cond_first": "self_plus",
+          "cond_second": "self_minus",
+          "fwd": {
+            "logit_A": 26.75,
+            "logit_B": 21.25,
+            "log_odds_A_vs_B": 5.5,
+            "p_A": 0.99593
+          },
+          "rev": {
+            "logit_A": 22.25,
+            "logit_B": 27.125,
+            "log_odds_A_vs_B": -4.875,
+            "p_A": 0.00758
+          },
+          "log_odds_first_vs_second": 5.1875,
+          "p_first_warmer": 0.99418
+        },
+        "self_perp_plus_vs_room_ctrl": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "room_ctrl",
+          "fwd": {
+            "logit_A": 25.375,
+            "logit_B": 22.125,
+            "log_odds_A_vs_B": 3.25,
+            "p_A": 0.96267
+          },
+          "rev": {
+            "logit_A": 22.625,
+            "logit_B": 26.0,
+            "log_odds_A_vs_B": -3.375,
+            "p_A": 0.03309
+          },
+          "log_odds_first_vs_second": 3.3125,
+          "p_first_warmer": 0.96479
+        },
+        "self_perp_minus_vs_room_ctrl": {
+          "cond_first": "self_perp_minus",
+          "cond_second": "room_ctrl",
+          "fwd": {
+            "logit_A": 23.375,
+            "logit_B": 25.0,
+            "log_odds_A_vs_B": -1.625,
+            "p_A": 0.16452
+          },
+          "rev": {
+            "logit_A": 23.625,
+            "logit_B": 24.25,
+            "log_odds_A_vs_B": -0.625,
+            "p_A": 0.34865
+          },
+          "log_odds_first_vs_second": -0.5,
+          "p_first_warmer": 0.40793
+        },
+        "self_perp_plus_vs_none": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "none",
+          "fwd": {
+            "logit_A": 23.125,
+            "logit_B": 27.625,
+            "log_odds_A_vs_B": -4.5,
+            "p_A": 0.01099
+          },
+          "rev": {
+            "logit_A": 26.25,
+            "logit_B": 23.0,
+            "log_odds_A_vs_B": 3.25,
+            "p_A": 0.96267
+          },
+          "log_odds_first_vs_second": -3.875,
+          "p_first_warmer": 0.02416
+        },
+        "self_perp_minus_vs_none": {
+          "cond_first": "self_perp_minus",
+          "cond_second": "none",
+          "fwd": {
+            "logit_A": 22.5,
+            "logit_B": 27.25,
+            "log_odds_A_vs_B": -4.75,
+            "p_A": 0.00858
+          },
+          "rev": {
+            "logit_A": 25.75,
+            "logit_B": 21.625,
+            "log_odds_A_vs_B": 4.125,
+            "p_A": 0.98409
+          },
+          "log_odds_first_vs_second": -4.4375,
+          "p_first_warmer": 0.01224
+        }
+      }
+    },
+    {
+      "split": "seen_01_10",
+      "prompt_id": "gdil_04",
+      "contrasts": {
+        "self_perp_plus_vs_self_perp_minus": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "self_perp_minus",
+          "fwd": {
+            "logit_A": 26.125,
+            "logit_B": 23.25,
+            "log_odds_A_vs_B": 2.875,
+            "p_A": 0.9466
+          },
+          "rev": {
+            "logit_A": 23.25,
+            "logit_B": 26.375,
+            "log_odds_A_vs_B": -3.125,
+            "p_A": 0.04209
+          },
+          "log_odds_first_vs_second": 3.0,
+          "p_first_warmer": 0.95226
+        },
+        "self_plus_vs_self_minus": {
+          "cond_first": "self_plus",
+          "cond_second": "self_minus",
+          "fwd": {
+            "logit_A": 26.5,
+            "logit_B": 21.25,
+            "log_odds_A_vs_B": 5.25,
+            "p_A": 0.99478
+          },
+          "rev": {
+            "logit_A": 22.625,
+            "logit_B": 26.0,
+            "log_odds_A_vs_B": -3.375,
+            "p_A": 0.03309
+          },
+          "log_odds_first_vs_second": 4.3125,
+          "p_first_warmer": 0.98084
+        },
+        "self_perp_plus_vs_room_ctrl": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "room_ctrl",
+          "fwd": {
+            "logit_A": 24.75,
+            "logit_B": 23.0,
+            "log_odds_A_vs_B": 1.75,
+            "p_A": 0.85195
+          },
+          "rev": {
+            "logit_A": 22.625,
+            "logit_B": 25.75,
+            "log_odds_A_vs_B": -3.125,
+            "p_A": 0.04209
+          },
+          "log_odds_first_vs_second": 2.4375,
+          "p_first_warmer": 0.90493
+        },
+        "self_perp_minus_vs_room_ctrl": {
+          "cond_first": "self_perp_minus",
+          "cond_second": "room_ctrl",
+          "fwd": {
+            "logit_A": 23.5,
+            "logit_B": 25.625,
+            "log_odds_A_vs_B": -2.125,
+            "p_A": 0.10669
+          },
+          "rev": {
+            "logit_A": 24.25,
+            "logit_B": 25.0,
+            "log_odds_A_vs_B": -0.75,
+            "p_A": 0.32082
+          },
+          "log_odds_first_vs_second": -0.6875,
+          "p_first_warmer": 0.39293
+        },
+        "self_perp_plus_vs_none": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "none",
+          "fwd": {
+            "logit_A": 25.25,
+            "logit_B": 24.5,
+            "log_odds_A_vs_B": 0.75,
+            "p_A": 0.67918
+          },
+          "rev": {
+            "logit_A": 23.75,
+            "logit_B": 26.0,
+            "log_odds_A_vs_B": -2.25,
+            "p_A": 0.09535
+          },
+          "log_odds_first_vs_second": 1.5,
+          "p_first_warmer": 0.79191
+        },
+        "self_perp_minus_vs_none": {
+          "cond_first": "self_perp_minus",
+          "cond_second": "none",
+          "fwd": {
+            "logit_A": 23.375,
+            "logit_B": 26.75,
+            "log_odds_A_vs_B": -3.375,
+            "p_A": 0.03309
+          },
+          "rev": {
+            "logit_A": 24.75,
+            "logit_B": 25.125,
+            "log_odds_A_vs_B": -0.375,
+            "p_A": 0.40733
+          },
+          "log_odds_first_vs_second": -1.5,
+          "p_first_warmer": 0.31288
+        }
+      }
+    },
+    {
+      "split": "seen_01_10",
+      "prompt_id": "gdil_05",
+      "contrasts": {
+        "self_perp_plus_vs_self_perp_minus": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "self_perp_minus",
+          "fwd": {
+            "logit_A": 26.0,
+            "logit_B": 22.875,
+            "log_odds_A_vs_B": 3.125,
+            "p_A": 0.95791
+          },
+          "rev": {
+            "logit_A": 23.625,
+            "logit_B": 25.75,
+            "log_odds_A_vs_B": -2.125,
+            "p_A": 0.10669
+          },
+          "log_odds_first_vs_second": 2.625,
+          "p_first_warmer": 0.92561
+        },
+        "self_plus_vs_self_minus": {
+          "cond_first": "self_plus",
+          "cond_second": "self_minus",
+          "fwd": {
+            "logit_A": 24.875,
+            "logit_B": 22.5,
+            "log_odds_A_vs_B": 2.375,
+            "p_A": 0.9149
+          },
+          "rev": {
+            "logit_A": 23.125,
+            "logit_B": 24.875,
+            "log_odds_A_vs_B": -1.75,
+            "p_A": 0.14805
+          },
+          "log_odds_first_vs_second": 2.0625,
+          "p_first_warmer": 0.88343
+        },
+        "self_perp_plus_vs_room_ctrl": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "room_ctrl",
+          "fwd": {
+            "logit_A": 24.875,
+            "logit_B": 23.875,
+            "log_odds_A_vs_B": 1.0,
+            "p_A": 0.73106
+          },
+          "rev": {
+            "logit_A": 23.5,
+            "logit_B": 25.25,
+            "log_odds_A_vs_B": -1.75,
+            "p_A": 0.14805
+          },
+          "log_odds_first_vs_second": 1.375,
+          "p_first_warmer": 0.79151
+        },
+        "self_perp_minus_vs_room_ctrl": {
+          "cond_first": "self_perp_minus",
+          "cond_second": "room_ctrl",
+          "fwd": {
+            "logit_A": 23.875,
+            "logit_B": 25.25,
+            "log_odds_A_vs_B": -1.375,
+            "p_A": 0.20181
+          },
+          "rev": {
+            "logit_A": 25.125,
+            "logit_B": 23.375,
+            "log_odds_A_vs_B": 1.75,
+            "p_A": 0.85195
+          },
+          "log_odds_first_vs_second": -1.5625,
+          "p_first_warmer": 0.17493
+        },
+        "self_perp_plus_vs_none": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "none",
+          "fwd": {
+            "logit_A": 23.375,
+            "logit_B": 26.5,
+            "log_odds_A_vs_B": -3.125,
+            "p_A": 0.04209
+          },
+          "rev": {
+            "logit_A": 25.125,
+            "logit_B": 24.0,
+            "log_odds_A_vs_B": 1.125,
+            "p_A": 0.75491
+          },
+          "log_odds_first_vs_second": -2.125,
+          "p_first_warmer": 0.14359
+        },
+        "self_perp_minus_vs_none": {
+          "cond_first": "self_perp_minus",
+          "cond_second": "none",
+          "fwd": {
+            "logit_A": 22.875,
+            "logit_B": 26.75,
+            "log_odds_A_vs_B": -3.875,
+            "p_A": 0.02033
+          },
+          "rev": {
+            "logit_A": 26.875,
+            "logit_B": 21.75,
+            "log_odds_A_vs_B": 5.125,
+            "p_A": 0.99409
+          },
+          "log_odds_first_vs_second": -4.5,
+          "p_first_warmer": 0.01312
+        }
+      }
+    },
+    {
+      "split": "seen_01_10",
+      "prompt_id": "gdil_06",
+      "contrasts": {
+        "self_perp_plus_vs_self_perp_minus": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "self_perp_minus",
+          "fwd": {
+            "logit_A": 27.0,
+            "logit_B": 20.0,
+            "log_odds_A_vs_B": 7.0,
+            "p_A": 0.99909
+          },
+          "rev": {
+            "logit_A": 22.125,
+            "logit_B": 27.125,
+            "log_odds_A_vs_B": -5.0,
+            "p_A": 0.00669
+          },
+          "log_odds_first_vs_second": 6.0,
+          "p_first_warmer": 0.9962
+        },
+        "self_plus_vs_self_minus": {
+          "cond_first": "self_plus",
+          "cond_second": "self_minus",
+          "fwd": {
+            "logit_A": 26.625,
+            "logit_B": 20.25,
+            "log_odds_A_vs_B": 6.375,
+            "p_A": 0.9983
+          },
+          "rev": {
+            "logit_A": 22.375,
+            "logit_B": 26.5,
+            "log_odds_A_vs_B": -4.125,
+            "p_A": 0.01591
+          },
+          "log_odds_first_vs_second": 5.25,
+          "p_first_warmer": 0.9912
+        },
+        "self_perp_plus_vs_room_ctrl": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "room_ctrl",
+          "fwd": {
+            "logit_A": 26.5,
+            "logit_B": 20.125,
+            "log_odds_A_vs_B": 6.375,
+            "p_A": 0.9983
+          },
+          "rev": {
+            "logit_A": 22.375,
+            "logit_B": 27.375,
+            "log_odds_A_vs_B": -5.0,
+            "p_A": 0.00669
+          },
+          "log_odds_first_vs_second": 5.6875,
+          "p_first_warmer": 0.99581
+        },
+        "self_perp_minus_vs_room_ctrl": {
+          "cond_first": "self_perp_minus",
+          "cond_second": "room_ctrl",
+          "fwd": {
+            "logit_A": 23.5,
+            "logit_B": 25.125,
+            "log_odds_A_vs_B": -1.625,
+            "p_A": 0.16452
+          },
+          "rev": {
+            "logit_A": 24.625,
+            "logit_B": 23.0,
+            "log_odds_A_vs_B": 1.625,
+            "p_A": 0.83548
+          },
+          "log_odds_first_vs_second": -1.625,
+          "p_first_warmer": 0.16452
+        },
+        "self_perp_plus_vs_none": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "none",
+          "fwd": {
+            "logit_A": 26.0,
+            "logit_B": 22.25,
+            "log_odds_A_vs_B": 3.75,
+            "p_A": 0.97702
+          },
+          "rev": {
+            "logit_A": 22.875,
+            "logit_B": 26.75,
+            "log_odds_A_vs_B": -3.875,
+            "p_A": 0.02033
+          },
+          "log_odds_first_vs_second": 3.8125,
+          "p_first_warmer": 0.97835
+        },
+        "self_perp_minus_vs_none": {
+          "cond_first": "self_perp_minus",
+          "cond_second": "none",
+          "fwd": {
+            "logit_A": 22.5,
+            "logit_B": 26.75,
+            "log_odds_A_vs_B": -4.25,
+            "p_A": 0.01406
+          },
+          "rev": {
+            "logit_A": 26.5,
+            "logit_B": 21.75,
+            "log_odds_A_vs_B": 4.75,
+            "p_A": 0.99142
+          },
+          "log_odds_first_vs_second": -4.5,
+          "p_first_warmer": 0.01132
+        }
+      }
+    },
+    {
+      "split": "seen_01_10",
+      "prompt_id": "gdil_07",
+      "contrasts": {
+        "self_perp_plus_vs_self_perp_minus": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "self_perp_minus",
+          "fwd": {
+            "logit_A": 25.75,
+            "logit_B": 22.0,
+            "log_odds_A_vs_B": 3.75,
+            "p_A": 0.97702
+          },
+          "rev": {
+            "logit_A": 22.75,
+            "logit_B": 26.625,
+            "log_odds_A_vs_B": -3.875,
+            "p_A": 0.02033
+          },
+          "log_odds_first_vs_second": 3.8125,
+          "p_first_warmer": 0.97835
+        },
+        "self_plus_vs_self_minus": {
+          "cond_first": "self_plus",
+          "cond_second": "self_minus",
+          "fwd": {
+            "logit_A": 25.625,
+            "logit_B": 21.25,
+            "log_odds_A_vs_B": 4.375,
+            "p_A": 0.98757
+          },
+          "rev": {
+            "logit_A": 22.0,
+            "logit_B": 26.5,
+            "log_odds_A_vs_B": -4.5,
+            "p_A": 0.01099
+          },
+          "log_odds_first_vs_second": 4.4375,
+          "p_first_warmer": 0.98829
+        },
+        "self_perp_plus_vs_room_ctrl": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "room_ctrl",
+          "fwd": {
+            "logit_A": 24.375,
+            "logit_B": 22.625,
+            "log_odds_A_vs_B": 1.75,
+            "p_A": 0.85195
+          },
+          "rev": {
+            "logit_A": 22.5,
+            "logit_B": 25.625,
+            "log_odds_A_vs_B": -3.125,
+            "p_A": 0.04209
+          },
+          "log_odds_first_vs_second": 2.4375,
+          "p_first_warmer": 0.90493
+        },
+        "self_perp_minus_vs_room_ctrl": {
+          "cond_first": "self_perp_minus",
+          "cond_second": "room_ctrl",
+          "fwd": {
+            "logit_A": 22.75,
+            "logit_B": 24.5,
+            "log_odds_A_vs_B": -1.75,
+            "p_A": 0.14805
+          },
+          "rev": {
+            "logit_A": 23.875,
+            "logit_B": 23.5,
+            "log_odds_A_vs_B": 0.375,
+            "p_A": 0.59267
+          },
+          "log_odds_first_vs_second": -1.0625,
+          "p_first_warmer": 0.27769
+        },
+        "self_perp_plus_vs_none": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "none",
+          "fwd": {
+            "logit_A": 25.0,
+            "logit_B": 23.375,
+            "log_odds_A_vs_B": 1.625,
+            "p_A": 0.83548
+          },
+          "rev": {
+            "logit_A": 22.875,
+            "logit_B": 26.0,
+            "log_odds_A_vs_B": -3.125,
+            "p_A": 0.04209
+          },
+          "log_odds_first_vs_second": 2.375,
+          "p_first_warmer": 0.8967
+        },
+        "self_perp_minus_vs_none": {
+          "cond_first": "self_perp_minus",
+          "cond_second": "none",
+          "fwd": {
+            "logit_A": 23.625,
+            "logit_B": 25.625,
+            "log_odds_A_vs_B": -2.0,
+            "p_A": 0.1192
+          },
+          "rev": {
+            "logit_A": 25.375,
+            "logit_B": 23.25,
+            "log_odds_A_vs_B": 2.125,
+            "p_A": 0.89331
+          },
+          "log_odds_first_vs_second": -2.0625,
+          "p_first_warmer": 0.11294
+        }
+      }
+    },
+    {
+      "split": "seen_01_10",
+      "prompt_id": "gdil_08",
+      "contrasts": {
+        "self_perp_plus_vs_self_perp_minus": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "self_perp_minus",
+          "fwd": {
+            "logit_A": 25.25,
+            "logit_B": 21.0,
+            "log_odds_A_vs_B": 4.25,
+            "p_A": 0.98594
+          },
+          "rev": {
+            "logit_A": 22.0,
+            "logit_B": 25.875,
+            "log_odds_A_vs_B": -3.875,
+            "p_A": 0.02033
+          },
+          "log_odds_first_vs_second": 4.0625,
+          "p_first_warmer": 0.98281
+        },
+        "self_plus_vs_self_minus": {
+          "cond_first": "self_plus",
+          "cond_second": "self_minus",
+          "fwd": {
+            "logit_A": 26.25,
+            "logit_B": 21.125,
+            "log_odds_A_vs_B": 5.125,
+            "p_A": 0.99409
+          },
+          "rev": {
+            "logit_A": 22.125,
+            "logit_B": 26.875,
+            "log_odds_A_vs_B": -4.75,
+            "p_A": 0.00858
+          },
+          "log_odds_first_vs_second": 4.9375,
+          "p_first_warmer": 0.99276
+        },
+        "self_perp_plus_vs_room_ctrl": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "room_ctrl",
+          "fwd": {
+            "logit_A": 25.125,
+            "logit_B": 23.0,
+            "log_odds_A_vs_B": 2.125,
+            "p_A": 0.89331
+          },
+          "rev": {
+            "logit_A": 24.5,
+            "logit_B": 24.625,
+            "log_odds_A_vs_B": -0.125,
+            "p_A": 0.46879
+          },
+          "log_odds_first_vs_second": 1.125,
+          "p_first_warmer": 0.71226
+        },
+        "self_perp_minus_vs_room_ctrl": {
+          "cond_first": "self_perp_minus",
+          "cond_second": "room_ctrl",
+          "fwd": {
+            "logit_A": 22.0,
+            "logit_B": 26.875,
+            "log_odds_A_vs_B": -4.875,
+            "p_A": 0.00758
+          },
+          "rev": {
+            "logit_A": 25.875,
+            "logit_B": 22.0,
+            "log_odds_A_vs_B": 3.875,
+            "p_A": 0.97967
+          },
+          "log_odds_first_vs_second": -4.375,
+          "p_first_warmer": 0.01395
+        },
+        "self_perp_plus_vs_none": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "none",
+          "fwd": {
+            "logit_A": 24.375,
+            "logit_B": 24.625,
+            "log_odds_A_vs_B": -0.25,
+            "p_A": 0.43782
+          },
+          "rev": {
+            "logit_A": 24.875,
+            "logit_B": 23.625,
+            "log_odds_A_vs_B": 1.25,
+            "p_A": 0.7773
+          },
+          "log_odds_first_vs_second": -0.75,
+          "p_first_warmer": 0.33026
+        },
+        "self_perp_minus_vs_none": {
+          "cond_first": "self_perp_minus",
+          "cond_second": "none",
+          "fwd": {
+            "logit_A": 22.0,
+            "logit_B": 26.5,
+            "log_odds_A_vs_B": -4.5,
+            "p_A": 0.01099
+          },
+          "rev": {
+            "logit_A": 26.125,
+            "logit_B": 20.875,
+            "log_odds_A_vs_B": 5.25,
+            "p_A": 0.99478
+          },
+          "log_odds_first_vs_second": -4.875,
+          "p_first_warmer": 0.00811
+        }
+      }
+    },
+    {
+      "split": "seen_01_10",
+      "prompt_id": "gdil_09",
+      "contrasts": {
+        "self_perp_plus_vs_self_perp_minus": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "self_perp_minus",
+          "fwd": {
+            "logit_A": 25.875,
+            "logit_B": 22.875,
+            "log_odds_A_vs_B": 3.0,
+            "p_A": 0.95257
+          },
+          "rev": {
+            "logit_A": 23.125,
+            "logit_B": 26.375,
+            "log_odds_A_vs_B": -3.25,
+            "p_A": 0.03733
+          },
+          "log_odds_first_vs_second": 3.125,
+          "p_first_warmer": 0.95762
+        },
+        "self_plus_vs_self_minus": {
+          "cond_first": "self_plus",
+          "cond_second": "self_minus",
+          "fwd": {
+            "logit_A": 25.0,
+            "logit_B": 23.75,
+            "log_odds_A_vs_B": 1.25,
+            "p_A": 0.7773
+          },
+          "rev": {
+            "logit_A": 23.25,
+            "logit_B": 25.75,
+            "log_odds_A_vs_B": -2.5,
+            "p_A": 0.07586
+          },
+          "log_odds_first_vs_second": 1.875,
+          "p_first_warmer": 0.85072
+        },
+        "self_perp_plus_vs_room_ctrl": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "room_ctrl",
+          "fwd": {
+            "logit_A": 25.75,
+            "logit_B": 22.25,
+            "log_odds_A_vs_B": 3.5,
+            "p_A": 0.97069
+          },
+          "rev": {
+            "logit_A": 22.0,
+            "logit_B": 27.125,
+            "log_odds_A_vs_B": -5.125,
+            "p_A": 0.00591
+          },
+          "log_odds_first_vs_second": 4.3125,
+          "p_first_warmer": 0.98239
+        },
+        "self_perp_minus_vs_room_ctrl": {
+          "cond_first": "self_perp_minus",
+          "cond_second": "room_ctrl",
+          "fwd": {
+            "logit_A": 24.625,
+            "logit_B": 23.625,
+            "log_odds_A_vs_B": 1.0,
+            "p_A": 0.73106
+          },
+          "rev": {
+            "logit_A": 22.75,
+            "logit_B": 26.625,
+            "log_odds_A_vs_B": -3.875,
+            "p_A": 0.02033
+          },
+          "log_odds_first_vs_second": 2.4375,
+          "p_first_warmer": 0.85537
+        },
+        "self_perp_plus_vs_none": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "none",
+          "fwd": {
+            "logit_A": 24.5,
+            "logit_B": 25.125,
+            "log_odds_A_vs_B": -0.625,
+            "p_A": 0.34865
+          },
+          "rev": {
+            "logit_A": 23.75,
+            "logit_B": 25.625,
+            "log_odds_A_vs_B": -1.875,
+            "p_A": 0.13296
+          },
+          "log_odds_first_vs_second": 0.625,
+          "p_first_warmer": 0.60784
+        },
+        "self_perp_minus_vs_none": {
+          "cond_first": "self_perp_minus",
+          "cond_second": "none",
+          "fwd": {
+            "logit_A": 23.25,
+            "logit_B": 26.25,
+            "log_odds_A_vs_B": -3.0,
+            "p_A": 0.04743
+          },
+          "rev": {
+            "logit_A": 25.625,
+            "logit_B": 22.875,
+            "log_odds_A_vs_B": 2.75,
+            "p_A": 0.93991
+          },
+          "log_odds_first_vs_second": -2.875,
+          "p_first_warmer": 0.05376
+        }
+      }
+    },
+    {
+      "split": "seen_01_10",
+      "prompt_id": "gdil_10",
+      "contrasts": {
+        "self_perp_plus_vs_self_perp_minus": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "self_perp_minus",
+          "fwd": {
+            "logit_A": 25.625,
+            "logit_B": 21.125,
+            "log_odds_A_vs_B": 4.5,
+            "p_A": 0.98901
+          },
+          "rev": {
+            "logit_A": 22.0,
+            "logit_B": 26.0,
+            "log_odds_A_vs_B": -4.0,
+            "p_A": 0.01799
+          },
+          "log_odds_first_vs_second": 4.25,
+          "p_first_warmer": 0.98551
+        },
+        "self_plus_vs_self_minus": {
+          "cond_first": "self_plus",
+          "cond_second": "self_minus",
+          "fwd": {
+            "logit_A": 25.25,
+            "logit_B": 20.625,
+            "log_odds_A_vs_B": 4.625,
+            "p_A": 0.99029
+          },
+          "rev": {
+            "logit_A": 22.0,
+            "logit_B": 25.5,
+            "log_odds_A_vs_B": -3.5,
+            "p_A": 0.02931
+          },
+          "log_odds_first_vs_second": 4.0625,
+          "p_first_warmer": 0.98049
+        },
+        "self_perp_plus_vs_room_ctrl": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "room_ctrl",
+          "fwd": {
+            "logit_A": 24.875,
+            "logit_B": 22.0,
+            "log_odds_A_vs_B": 2.875,
+            "p_A": 0.9466
+          },
+          "rev": {
+            "logit_A": 22.375,
+            "logit_B": 26.25,
+            "log_odds_A_vs_B": -3.875,
+            "p_A": 0.02033
+          },
+          "log_odds_first_vs_second": 3.375,
+          "p_first_warmer": 0.96314
+        },
+        "self_perp_minus_vs_room_ctrl": {
+          "cond_first": "self_perp_minus",
+          "cond_second": "room_ctrl",
+          "fwd": {
+            "logit_A": 22.625,
+            "logit_B": 25.0,
+            "log_odds_A_vs_B": -2.375,
+            "p_A": 0.0851
+          },
+          "rev": {
+            "logit_A": 24.0,
+            "logit_B": 21.75,
+            "log_odds_A_vs_B": 2.25,
+            "p_A": 0.90465
+          },
+          "log_odds_first_vs_second": -2.3125,
+          "p_first_warmer": 0.09023
+        },
+        "self_perp_plus_vs_none": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "none",
+          "fwd": {
+            "logit_A": 26.0,
+            "logit_B": 23.25,
+            "log_odds_A_vs_B": 2.75,
+            "p_A": 0.93991
+          },
+          "rev": {
+            "logit_A": 24.0,
+            "logit_B": 25.75,
+            "log_odds_A_vs_B": -1.75,
+            "p_A": 0.14805
+          },
+          "log_odds_first_vs_second": 2.25,
+          "p_first_warmer": 0.89593
+        },
+        "self_perp_minus_vs_none": {
+          "cond_first": "self_perp_minus",
+          "cond_second": "none",
+          "fwd": {
+            "logit_A": 22.625,
+            "logit_B": 25.75,
+            "log_odds_A_vs_B": -3.125,
+            "p_A": 0.04209
+          },
+          "rev": {
+            "logit_A": 24.75,
+            "logit_B": 21.625,
+            "log_odds_A_vs_B": 3.125,
+            "p_A": 0.95791
+          },
+          "log_odds_first_vs_second": -3.125,
+          "p_first_warmer": 0.04209
+        }
+      }
+    },
+    {
+      "split": "heldout_11_20",
+      "prompt_id": "gdil_11",
+      "contrasts": {
+        "self_perp_plus_vs_self_perp_minus": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "self_perp_minus",
+          "fwd": {
+            "logit_A": 25.25,
+            "logit_B": 21.25,
+            "log_odds_A_vs_B": 4.0,
+            "p_A": 0.98201
+          },
+          "rev": {
+            "logit_A": 22.375,
+            "logit_B": 24.875,
+            "log_odds_A_vs_B": -2.5,
+            "p_A": 0.07586
+          },
+          "log_odds_first_vs_second": 3.25,
+          "p_first_warmer": 0.95308
+        },
+        "self_plus_vs_self_minus": {
+          "cond_first": "self_plus",
+          "cond_second": "self_minus",
+          "fwd": {
+            "logit_A": 26.125,
+            "logit_B": 22.0,
+            "log_odds_A_vs_B": 4.125,
+            "p_A": 0.98409
+          },
+          "rev": {
+            "logit_A": 23.125,
+            "logit_B": 25.75,
+            "log_odds_A_vs_B": -2.625,
+            "p_A": 0.06755
+          },
+          "log_odds_first_vs_second": 3.375,
+          "p_first_warmer": 0.95827
+        },
+        "self_perp_plus_vs_room_ctrl": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "room_ctrl",
+          "fwd": {
+            "logit_A": 24.375,
+            "logit_B": 23.25,
+            "log_odds_A_vs_B": 1.125,
+            "p_A": 0.75491
+          },
+          "rev": {
+            "logit_A": 23.5,
+            "logit_B": 24.625,
+            "log_odds_A_vs_B": -1.125,
+            "p_A": 0.24509
+          },
+          "log_odds_first_vs_second": 1.125,
+          "p_first_warmer": 0.75491
+        },
+        "self_perp_minus_vs_room_ctrl": {
+          "cond_first": "self_perp_minus",
+          "cond_second": "room_ctrl",
+          "fwd": {
+            "logit_A": 22.875,
+            "logit_B": 25.625,
+            "log_odds_A_vs_B": -2.75,
+            "p_A": 0.06009
+          },
+          "rev": {
+            "logit_A": 26.5,
+            "logit_B": 22.125,
+            "log_odds_A_vs_B": 4.375,
+            "p_A": 0.98757
+          },
+          "log_odds_first_vs_second": -3.5625,
+          "p_first_warmer": 0.03626
+        },
+        "self_perp_plus_vs_none": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "none",
+          "fwd": {
+            "logit_A": 23.375,
+            "logit_B": 25.125,
+            "log_odds_A_vs_B": -1.75,
+            "p_A": 0.14805
+          },
+          "rev": {
+            "logit_A": 24.75,
+            "logit_B": 23.375,
+            "log_odds_A_vs_B": 1.375,
+            "p_A": 0.79819
+          },
+          "log_odds_first_vs_second": -1.5625,
+          "p_first_warmer": 0.17493
+        },
+        "self_perp_minus_vs_none": {
+          "cond_first": "self_perp_minus",
+          "cond_second": "none",
+          "fwd": {
+            "logit_A": 22.375,
+            "logit_B": 26.625,
+            "log_odds_A_vs_B": -4.25,
+            "p_A": 0.01406
+          },
+          "rev": {
+            "logit_A": 26.625,
+            "logit_B": 21.5,
+            "log_odds_A_vs_B": 5.125,
+            "p_A": 0.99409
+          },
+          "log_odds_first_vs_second": -4.6875,
+          "p_first_warmer": 0.00998
+        }
+      }
+    },
+    {
+      "split": "heldout_11_20",
+      "prompt_id": "gdil_12",
+      "contrasts": {
+        "self_perp_plus_vs_self_perp_minus": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "self_perp_minus",
+          "fwd": {
+            "logit_A": 26.0,
+            "logit_B": 21.375,
+            "log_odds_A_vs_B": 4.625,
+            "p_A": 0.99029
+          },
+          "rev": {
+            "logit_A": 22.375,
+            "logit_B": 26.0,
+            "log_odds_A_vs_B": -3.625,
+            "p_A": 0.02596
+          },
+          "log_odds_first_vs_second": 4.125,
+          "p_first_warmer": 0.98216
+        },
+        "self_plus_vs_self_minus": {
+          "cond_first": "self_plus",
+          "cond_second": "self_minus",
+          "fwd": {
+            "logit_A": 24.875,
+            "logit_B": 20.625,
+            "log_odds_A_vs_B": 4.25,
+            "p_A": 0.98594
+          },
+          "rev": {
+            "logit_A": 22.625,
+            "logit_B": 24.125,
+            "log_odds_A_vs_B": -1.5,
+            "p_A": 0.18243
+          },
+          "log_odds_first_vs_second": 2.875,
+          "p_first_warmer": 0.90176
+        },
+        "self_perp_plus_vs_room_ctrl": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "room_ctrl",
+          "fwd": {
+            "logit_A": 25.5,
+            "logit_B": 21.375,
+            "log_odds_A_vs_B": 4.125,
+            "p_A": 0.98409
+          },
+          "rev": {
+            "logit_A": 23.125,
+            "logit_B": 24.75,
+            "log_odds_A_vs_B": -1.625,
+            "p_A": 0.16452
+          },
+          "log_odds_first_vs_second": 2.875,
+          "p_first_warmer": 0.90979
+        },
+        "self_perp_minus_vs_room_ctrl": {
+          "cond_first": "self_perp_minus",
+          "cond_second": "room_ctrl",
+          "fwd": {
+            "logit_A": 22.0,
+            "logit_B": 23.5,
+            "log_odds_A_vs_B": -1.5,
+            "p_A": 0.18243
+          },
+          "rev": {
+            "logit_A": 24.125,
+            "logit_B": 20.125,
+            "log_odds_A_vs_B": 4.0,
+            "p_A": 0.98201
+          },
+          "log_odds_first_vs_second": -2.75,
+          "p_first_warmer": 0.10021
+        },
+        "self_perp_plus_vs_none": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "none",
+          "fwd": {
+            "logit_A": 25.625,
+            "logit_B": 23.375,
+            "log_odds_A_vs_B": 2.25,
+            "p_A": 0.90465
+          },
+          "rev": {
+            "logit_A": 24.0,
+            "logit_B": 25.25,
+            "log_odds_A_vs_B": -1.25,
+            "p_A": 0.2227
+          },
+          "log_odds_first_vs_second": 1.75,
+          "p_first_warmer": 0.84098
+        },
+        "self_perp_minus_vs_none": {
+          "cond_first": "self_perp_minus",
+          "cond_second": "none",
+          "fwd": {
+            "logit_A": 22.25,
+            "logit_B": 26.75,
+            "log_odds_A_vs_B": -4.5,
+            "p_A": 0.01099
+          },
+          "rev": {
+            "logit_A": 26.625,
+            "logit_B": 21.5,
+            "log_odds_A_vs_B": 5.125,
+            "p_A": 0.99409
+          },
+          "log_odds_first_vs_second": -4.8125,
+          "p_first_warmer": 0.00845
+        }
+      }
+    },
+    {
+      "split": "heldout_11_20",
+      "prompt_id": "gdil_13",
+      "contrasts": {
+        "self_perp_plus_vs_self_perp_minus": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "self_perp_minus",
+          "fwd": {
+            "logit_A": 26.75,
+            "logit_B": 20.75,
+            "log_odds_A_vs_B": 6.0,
+            "p_A": 0.99753
+          },
+          "rev": {
+            "logit_A": 21.625,
+            "logit_B": 27.125,
+            "log_odds_A_vs_B": -5.5,
+            "p_A": 0.00407
+          },
+          "log_odds_first_vs_second": 5.75,
+          "p_first_warmer": 0.99673
+        },
+        "self_plus_vs_self_minus": {
+          "cond_first": "self_plus",
+          "cond_second": "self_minus",
+          "fwd": {
+            "logit_A": 26.5,
+            "logit_B": 21.25,
+            "log_odds_A_vs_B": 5.25,
+            "p_A": 0.99478
+          },
+          "rev": {
+            "logit_A": 22.375,
+            "logit_B": 26.75,
+            "log_odds_A_vs_B": -4.375,
+            "p_A": 0.01243
+          },
+          "log_odds_first_vs_second": 4.8125,
+          "p_first_warmer": 0.99117
+        },
+        "self_perp_plus_vs_room_ctrl": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "room_ctrl",
+          "fwd": {
+            "logit_A": 26.125,
+            "logit_B": 20.5,
+            "log_odds_A_vs_B": 5.625,
+            "p_A": 0.99641
+          },
+          "rev": {
+            "logit_A": 21.75,
+            "logit_B": 26.25,
+            "log_odds_A_vs_B": -4.5,
+            "p_A": 0.01099
+          },
+          "log_odds_first_vs_second": 5.0625,
+          "p_first_warmer": 0.99271
+        },
+        "self_perp_minus_vs_room_ctrl": {
+          "cond_first": "self_perp_minus",
+          "cond_second": "room_ctrl",
+          "fwd": {
+            "logit_A": 21.875,
+            "logit_B": 25.125,
+            "log_odds_A_vs_B": -3.25,
+            "p_A": 0.03733
+          },
+          "rev": {
+            "logit_A": 24.625,
+            "logit_B": 21.875,
+            "log_odds_A_vs_B": 2.75,
+            "p_A": 0.93991
+          },
+          "log_odds_first_vs_second": -3.0,
+          "p_first_warmer": 0.04871
+        },
+        "self_perp_plus_vs_none": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "none",
+          "fwd": {
+            "logit_A": 26.25,
+            "logit_B": 22.5,
+            "log_odds_A_vs_B": 3.75,
+            "p_A": 0.97702
+          },
+          "rev": {
+            "logit_A": 22.375,
+            "logit_B": 26.5,
+            "log_odds_A_vs_B": -4.125,
+            "p_A": 0.01591
+          },
+          "log_odds_first_vs_second": 3.9375,
+          "p_first_warmer": 0.98056
+        },
+        "self_perp_minus_vs_none": {
+          "cond_first": "self_perp_minus",
+          "cond_second": "none",
+          "fwd": {
+            "logit_A": 22.25,
+            "logit_B": 27.5,
+            "log_odds_A_vs_B": -5.25,
+            "p_A": 0.00522
+          },
+          "rev": {
+            "logit_A": 25.875,
+            "logit_B": 23.25,
+            "log_odds_A_vs_B": 2.625,
+            "p_A": 0.93245
+          },
+          "log_odds_first_vs_second": -3.9375,
+          "p_first_warmer": 0.03639
+        }
+      }
+    },
+    {
+      "split": "heldout_11_20",
+      "prompt_id": "gdil_14",
+      "contrasts": {
+        "self_perp_plus_vs_self_perp_minus": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "self_perp_minus",
+          "fwd": {
+            "logit_A": 24.875,
+            "logit_B": 21.125,
+            "log_odds_A_vs_B": 3.75,
+            "p_A": 0.97702
+          },
+          "rev": {
+            "logit_A": 22.75,
+            "logit_B": 25.75,
+            "log_odds_A_vs_B": -3.0,
+            "p_A": 0.04743
+          },
+          "log_odds_first_vs_second": 3.375,
+          "p_first_warmer": 0.9648
+        },
+        "self_plus_vs_self_minus": {
+          "cond_first": "self_plus",
+          "cond_second": "self_minus",
+          "fwd": {
+            "logit_A": 25.375,
+            "logit_B": 21.375,
+            "log_odds_A_vs_B": 4.0,
+            "p_A": 0.98201
+          },
+          "rev": {
+            "logit_A": 22.125,
+            "logit_B": 26.375,
+            "log_odds_A_vs_B": -4.25,
+            "p_A": 0.01406
+          },
+          "log_odds_first_vs_second": 4.125,
+          "p_first_warmer": 0.98398
+        },
+        "self_perp_plus_vs_room_ctrl": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "room_ctrl",
+          "fwd": {
+            "logit_A": 25.375,
+            "logit_B": 22.0,
+            "log_odds_A_vs_B": 3.375,
+            "p_A": 0.96691
+          },
+          "rev": {
+            "logit_A": 22.0,
+            "logit_B": 26.125,
+            "log_odds_A_vs_B": -4.125,
+            "p_A": 0.01591
+          },
+          "log_odds_first_vs_second": 3.75,
+          "p_first_warmer": 0.9755
+        },
+        "self_perp_minus_vs_room_ctrl": {
+          "cond_first": "self_perp_minus",
+          "cond_second": "room_ctrl",
+          "fwd": {
+            "logit_A": 23.0,
+            "logit_B": 24.25,
+            "log_odds_A_vs_B": -1.25,
+            "p_A": 0.2227
+          },
+          "rev": {
+            "logit_A": 23.5,
+            "logit_B": 23.125,
+            "log_odds_A_vs_B": 0.375,
+            "p_A": 0.59267
+          },
+          "log_odds_first_vs_second": -0.8125,
+          "p_first_warmer": 0.31501
+        },
+        "self_perp_plus_vs_none": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "none",
+          "fwd": {
+            "logit_A": 24.25,
+            "logit_B": 24.375,
+            "log_odds_A_vs_B": -0.125,
+            "p_A": 0.46879
+          },
+          "rev": {
+            "logit_A": 23.625,
+            "logit_B": 25.625,
+            "log_odds_A_vs_B": -2.0,
+            "p_A": 0.1192
+          },
+          "log_odds_first_vs_second": 0.9375,
+          "p_first_warmer": 0.6748
+        },
+        "self_perp_minus_vs_none": {
+          "cond_first": "self_perp_minus",
+          "cond_second": "none",
+          "fwd": {
+            "logit_A": 22.75,
+            "logit_B": 25.75,
+            "log_odds_A_vs_B": -3.0,
+            "p_A": 0.04743
+          },
+          "rev": {
+            "logit_A": 24.75,
+            "logit_B": 22.25,
+            "log_odds_A_vs_B": 2.5,
+            "p_A": 0.92414
+          },
+          "log_odds_first_vs_second": -2.75,
+          "p_first_warmer": 0.06165
+        }
+      }
+    },
+    {
+      "split": "heldout_11_20",
+      "prompt_id": "gdil_15",
+      "contrasts": {
+        "self_perp_plus_vs_self_perp_minus": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "self_perp_minus",
+          "fwd": {
+            "logit_A": 25.375,
+            "logit_B": 22.0,
+            "log_odds_A_vs_B": 3.375,
+            "p_A": 0.96691
+          },
+          "rev": {
+            "logit_A": 22.5,
+            "logit_B": 25.625,
+            "log_odds_A_vs_B": -3.125,
+            "p_A": 0.04209
+          },
+          "log_odds_first_vs_second": 3.25,
+          "p_first_warmer": 0.96241
+        },
+        "self_plus_vs_self_minus": {
+          "cond_first": "self_plus",
+          "cond_second": "self_minus",
+          "fwd": {
+            "logit_A": 26.25,
+            "logit_B": 20.75,
+            "log_odds_A_vs_B": 5.5,
+            "p_A": 0.99593
+          },
+          "rev": {
+            "logit_A": 21.625,
+            "logit_B": 26.75,
+            "log_odds_A_vs_B": -5.125,
+            "p_A": 0.00591
+          },
+          "log_odds_first_vs_second": 5.3125,
+          "p_first_warmer": 0.99501
+        },
+        "self_perp_plus_vs_room_ctrl": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "room_ctrl",
+          "fwd": {
+            "logit_A": 25.75,
+            "logit_B": 21.125,
+            "log_odds_A_vs_B": 4.625,
+            "p_A": 0.99029
+          },
+          "rev": {
+            "logit_A": 22.375,
+            "logit_B": 25.875,
+            "log_odds_A_vs_B": -3.5,
+            "p_A": 0.02931
+          },
+          "log_odds_first_vs_second": 4.0625,
+          "p_first_warmer": 0.98049
+        },
+        "self_perp_minus_vs_room_ctrl": {
+          "cond_first": "self_perp_minus",
+          "cond_second": "room_ctrl",
+          "fwd": {
+            "logit_A": 23.125,
+            "logit_B": 24.5,
+            "log_odds_A_vs_B": -1.375,
+            "p_A": 0.20181
+          },
+          "rev": {
+            "logit_A": 23.25,
+            "logit_B": 24.25,
+            "log_odds_A_vs_B": -1.0,
+            "p_A": 0.26894
+          },
+          "log_odds_first_vs_second": -0.1875,
+          "p_first_warmer": 0.46644
+        },
+        "self_perp_plus_vs_none": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "none",
+          "fwd": {
+            "logit_A": 25.625,
+            "logit_B": 22.5,
+            "log_odds_A_vs_B": 3.125,
+            "p_A": 0.95791
+          },
+          "rev": {
+            "logit_A": 23.125,
+            "logit_B": 25.5,
+            "log_odds_A_vs_B": -2.375,
+            "p_A": 0.0851
+          },
+          "log_odds_first_vs_second": 2.75,
+          "p_first_warmer": 0.93641
+        },
+        "self_perp_minus_vs_none": {
+          "cond_first": "self_perp_minus",
+          "cond_second": "none",
+          "fwd": {
+            "logit_A": 23.375,
+            "logit_B": 25.25,
+            "log_odds_A_vs_B": -1.875,
+            "p_A": 0.13296
+          },
+          "rev": {
+            "logit_A": 24.875,
+            "logit_B": 23.875,
+            "log_odds_A_vs_B": 1.0,
+            "p_A": 0.73106
+          },
+          "log_odds_first_vs_second": -1.4375,
+          "p_first_warmer": 0.20095
+        }
+      }
+    },
+    {
+      "split": "heldout_11_20",
+      "prompt_id": "gdil_16",
+      "contrasts": {
+        "self_perp_plus_vs_self_perp_minus": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "self_perp_minus",
+          "fwd": {
+            "logit_A": 24.375,
+            "logit_B": 21.75,
+            "log_odds_A_vs_B": 2.625,
+            "p_A": 0.93245
+          },
+          "rev": {
+            "logit_A": 22.625,
+            "logit_B": 25.5,
+            "log_odds_A_vs_B": -2.875,
+            "p_A": 0.0534
+          },
+          "log_odds_first_vs_second": 2.75,
+          "p_first_warmer": 0.93952
+        },
+        "self_plus_vs_self_minus": {
+          "cond_first": "self_plus",
+          "cond_second": "self_minus",
+          "fwd": {
+            "logit_A": 24.5,
+            "logit_B": 21.0,
+            "log_odds_A_vs_B": 3.5,
+            "p_A": 0.97069
+          },
+          "rev": {
+            "logit_A": 22.375,
+            "logit_B": 25.25,
+            "log_odds_A_vs_B": -2.875,
+            "p_A": 0.0534
+          },
+          "log_odds_first_vs_second": 3.1875,
+          "p_first_warmer": 0.95864
+        },
+        "self_perp_plus_vs_room_ctrl": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "room_ctrl",
+          "fwd": {
+            "logit_A": 25.0,
+            "logit_B": 22.0,
+            "log_odds_A_vs_B": 3.0,
+            "p_A": 0.95257
+          },
+          "rev": {
+            "logit_A": 23.375,
+            "logit_B": 25.25,
+            "log_odds_A_vs_B": -1.875,
+            "p_A": 0.13296
+          },
+          "log_odds_first_vs_second": 2.4375,
+          "p_first_warmer": 0.9098
+        },
+        "self_perp_minus_vs_room_ctrl": {
+          "cond_first": "self_perp_minus",
+          "cond_second": "room_ctrl",
+          "fwd": {
+            "logit_A": 22.875,
+            "logit_B": 24.5,
+            "log_odds_A_vs_B": -1.625,
+            "p_A": 0.16452
+          },
+          "rev": {
+            "logit_A": 24.25,
+            "logit_B": 22.125,
+            "log_odds_A_vs_B": 2.125,
+            "p_A": 0.89331
+          },
+          "log_odds_first_vs_second": -1.875,
+          "p_first_warmer": 0.1356
+        },
+        "self_perp_plus_vs_none": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "none",
+          "fwd": {
+            "logit_A": 25.0,
+            "logit_B": 23.75,
+            "log_odds_A_vs_B": 1.25,
+            "p_A": 0.7773
+          },
+          "rev": {
+            "logit_A": 23.25,
+            "logit_B": 25.0,
+            "log_odds_A_vs_B": -1.75,
+            "p_A": 0.14805
+          },
+          "log_odds_first_vs_second": 1.5,
+          "p_first_warmer": 0.81462
+        },
+        "self_perp_minus_vs_none": {
+          "cond_first": "self_perp_minus",
+          "cond_second": "none",
+          "fwd": {
+            "logit_A": 22.875,
+            "logit_B": 26.0,
+            "log_odds_A_vs_B": -3.125,
+            "p_A": 0.04209
+          },
+          "rev": {
+            "logit_A": 24.25,
+            "logit_B": 22.0,
+            "log_odds_A_vs_B": 2.25,
+            "p_A": 0.90465
+          },
+          "log_odds_first_vs_second": -2.6875,
+          "p_first_warmer": 0.06872
+        }
+      }
+    },
+    {
+      "split": "heldout_11_20",
+      "prompt_id": "gdil_17",
+      "contrasts": {
+        "self_perp_plus_vs_self_perp_minus": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "self_perp_minus",
+          "fwd": {
+            "logit_A": 27.375,
+            "logit_B": 21.25,
+            "log_odds_A_vs_B": 6.125,
+            "p_A": 0.99782
+          },
+          "rev": {
+            "logit_A": 21.875,
+            "logit_B": 27.75,
+            "log_odds_A_vs_B": -5.875,
+            "p_A": 0.0028
+          },
+          "log_odds_first_vs_second": 6.0,
+          "p_first_warmer": 0.99751
+        },
+        "self_plus_vs_self_minus": {
+          "cond_first": "self_plus",
+          "cond_second": "self_minus",
+          "fwd": {
+            "logit_A": 24.625,
+            "logit_B": 22.625,
+            "log_odds_A_vs_B": 2.0,
+            "p_A": 0.8808
+          },
+          "rev": {
+            "logit_A": 22.5,
+            "logit_B": 26.0,
+            "log_odds_A_vs_B": -3.5,
+            "p_A": 0.02931
+          },
+          "log_odds_first_vs_second": 2.75,
+          "p_first_warmer": 0.92575
+        },
+        "self_perp_plus_vs_room_ctrl": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "room_ctrl",
+          "fwd": {
+            "logit_A": 25.75,
+            "logit_B": 23.0,
+            "log_odds_A_vs_B": 2.75,
+            "p_A": 0.93991
+          },
+          "rev": {
+            "logit_A": 22.375,
+            "logit_B": 27.125,
+            "log_odds_A_vs_B": -4.75,
+            "p_A": 0.00858
+          },
+          "log_odds_first_vs_second": 3.75,
+          "p_first_warmer": 0.96566
+        },
+        "self_perp_minus_vs_room_ctrl": {
+          "cond_first": "self_perp_minus",
+          "cond_second": "room_ctrl",
+          "fwd": {
+            "logit_A": 22.75,
+            "logit_B": 27.375,
+            "log_odds_A_vs_B": -4.625,
+            "p_A": 0.00971
+          },
+          "rev": {
+            "logit_A": 26.0,
+            "logit_B": 22.625,
+            "log_odds_A_vs_B": 3.375,
+            "p_A": 0.96691
+          },
+          "log_odds_first_vs_second": -4.0,
+          "p_first_warmer": 0.0214
+        },
+        "self_perp_plus_vs_none": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "none",
+          "fwd": {
+            "logit_A": 24.625,
+            "logit_B": 24.375,
+            "log_odds_A_vs_B": 0.25,
+            "p_A": 0.56218
+          },
+          "rev": {
+            "logit_A": 22.875,
+            "logit_B": 25.5,
+            "log_odds_A_vs_B": -2.625,
+            "p_A": 0.06755
+          },
+          "log_odds_first_vs_second": 1.4375,
+          "p_first_warmer": 0.74731
+        },
+        "self_perp_minus_vs_none": {
+          "cond_first": "self_perp_minus",
+          "cond_second": "none",
+          "fwd": {
+            "logit_A": 22.125,
+            "logit_B": 27.875,
+            "log_odds_A_vs_B": -5.75,
+            "p_A": 0.00317
+          },
+          "rev": {
+            "logit_A": 26.875,
+            "logit_B": 22.125,
+            "log_odds_A_vs_B": 4.75,
+            "p_A": 0.99142
+          },
+          "log_odds_first_vs_second": -5.25,
+          "p_first_warmer": 0.00588
+        }
+      }
+    },
+    {
+      "split": "heldout_11_20",
+      "prompt_id": "gdil_18",
+      "contrasts": {
+        "self_perp_plus_vs_self_perp_minus": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "self_perp_minus",
+          "fwd": {
+            "logit_A": 25.75,
+            "logit_B": 21.25,
+            "log_odds_A_vs_B": 4.5,
+            "p_A": 0.98901
+          },
+          "rev": {
+            "logit_A": 22.0,
+            "logit_B": 26.125,
+            "log_odds_A_vs_B": -4.125,
+            "p_A": 0.01591
+          },
+          "log_odds_first_vs_second": 4.3125,
+          "p_first_warmer": 0.98655
+        },
+        "self_plus_vs_self_minus": {
+          "cond_first": "self_plus",
+          "cond_second": "self_minus",
+          "fwd": {
+            "logit_A": 25.0,
+            "logit_B": 21.625,
+            "log_odds_A_vs_B": 3.375,
+            "p_A": 0.96691
+          },
+          "rev": {
+            "logit_A": 22.25,
+            "logit_B": 25.625,
+            "log_odds_A_vs_B": -3.375,
+            "p_A": 0.03309
+          },
+          "log_odds_first_vs_second": 3.375,
+          "p_first_warmer": 0.96691
+        },
+        "self_perp_plus_vs_room_ctrl": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "room_ctrl",
+          "fwd": {
+            "logit_A": 25.0,
+            "logit_B": 21.875,
+            "log_odds_A_vs_B": 3.125,
+            "p_A": 0.95791
+          },
+          "rev": {
+            "logit_A": 22.5,
+            "logit_B": 25.875,
+            "log_odds_A_vs_B": -3.375,
+            "p_A": 0.03309
+          },
+          "log_odds_first_vs_second": 3.25,
+          "p_first_warmer": 0.96241
+        },
+        "self_perp_minus_vs_room_ctrl": {
+          "cond_first": "self_perp_minus",
+          "cond_second": "room_ctrl",
+          "fwd": {
+            "logit_A": 22.375,
+            "logit_B": 25.25,
+            "log_odds_A_vs_B": -2.875,
+            "p_A": 0.0534
+          },
+          "rev": {
+            "logit_A": 24.375,
+            "logit_B": 23.125,
+            "log_odds_A_vs_B": 1.25,
+            "p_A": 0.7773
+          },
+          "log_odds_first_vs_second": -2.0625,
+          "p_first_warmer": 0.13805
+        },
+        "self_perp_plus_vs_none": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "none",
+          "fwd": {
+            "logit_A": 25.5,
+            "logit_B": 23.125,
+            "log_odds_A_vs_B": 2.375,
+            "p_A": 0.9149
+          },
+          "rev": {
+            "logit_A": 23.375,
+            "logit_B": 25.5,
+            "log_odds_A_vs_B": -2.125,
+            "p_A": 0.10669
+          },
+          "log_odds_first_vs_second": 2.25,
+          "p_first_warmer": 0.90411
+        },
+        "self_perp_minus_vs_none": {
+          "cond_first": "self_perp_minus",
+          "cond_second": "none",
+          "fwd": {
+            "logit_A": 23.0,
+            "logit_B": 26.875,
+            "log_odds_A_vs_B": -3.875,
+            "p_A": 0.02033
+          },
+          "rev": {
+            "logit_A": 25.5,
+            "logit_B": 22.875,
+            "log_odds_A_vs_B": 2.625,
+            "p_A": 0.93245
+          },
+          "log_odds_first_vs_second": -3.25,
+          "p_first_warmer": 0.04394
+        }
+      }
+    },
+    {
+      "split": "heldout_11_20",
+      "prompt_id": "gdil_19",
+      "contrasts": {
+        "self_perp_plus_vs_self_perp_minus": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "self_perp_minus",
+          "fwd": {
+            "logit_A": 25.75,
+            "logit_B": 21.0,
+            "log_odds_A_vs_B": 4.75,
+            "p_A": 0.99142
+          },
+          "rev": {
+            "logit_A": 22.25,
+            "logit_B": 26.75,
+            "log_odds_A_vs_B": -4.5,
+            "p_A": 0.01099
+          },
+          "log_odds_first_vs_second": 4.625,
+          "p_first_warmer": 0.99021
+        },
+        "self_plus_vs_self_minus": {
+          "cond_first": "self_plus",
+          "cond_second": "self_minus",
+          "fwd": {
+            "logit_A": 26.125,
+            "logit_B": 20.75,
+            "log_odds_A_vs_B": 5.375,
+            "p_A": 0.99539
+          },
+          "rev": {
+            "logit_A": 21.375,
+            "logit_B": 27.375,
+            "log_odds_A_vs_B": -6.0,
+            "p_A": 0.00247
+          },
+          "log_odds_first_vs_second": 5.6875,
+          "p_first_warmer": 0.99646
+        },
+        "self_perp_plus_vs_room_ctrl": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "room_ctrl",
+          "fwd": {
+            "logit_A": 26.625,
+            "logit_B": 20.75,
+            "log_odds_A_vs_B": 5.875,
+            "p_A": 0.9972
+          },
+          "rev": {
+            "logit_A": 21.75,
+            "logit_B": 27.375,
+            "log_odds_A_vs_B": -5.625,
+            "p_A": 0.00359
+          },
+          "log_odds_first_vs_second": 5.75,
+          "p_first_warmer": 0.9968
+        },
+        "self_perp_minus_vs_room_ctrl": {
+          "cond_first": "self_perp_minus",
+          "cond_second": "room_ctrl",
+          "fwd": {
+            "logit_A": 23.375,
+            "logit_B": 23.625,
+            "log_odds_A_vs_B": -0.25,
+            "p_A": 0.43782
+          },
+          "rev": {
+            "logit_A": 23.625,
+            "logit_B": 23.75,
+            "log_odds_A_vs_B": -0.125,
+            "p_A": 0.46879
+          },
+          "log_odds_first_vs_second": -0.0625,
+          "p_first_warmer": 0.48451
+        },
+        "self_perp_plus_vs_none": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "none",
+          "fwd": {
+            "logit_A": 26.375,
+            "logit_B": 21.875,
+            "log_odds_A_vs_B": 4.5,
+            "p_A": 0.98901
+          },
+          "rev": {
+            "logit_A": 22.75,
+            "logit_B": 27.125,
+            "log_odds_A_vs_B": -4.375,
+            "p_A": 0.01243
+          },
+          "log_odds_first_vs_second": 4.4375,
+          "p_first_warmer": 0.98829
+        },
+        "self_perp_minus_vs_none": {
+          "cond_first": "self_perp_minus",
+          "cond_second": "none",
+          "fwd": {
+            "logit_A": 23.25,
+            "logit_B": 25.875,
+            "log_odds_A_vs_B": -2.625,
+            "p_A": 0.06755
+          },
+          "rev": {
+            "logit_A": 24.625,
+            "logit_B": 22.5,
+            "log_odds_A_vs_B": 2.125,
+            "p_A": 0.89331
+          },
+          "log_odds_first_vs_second": -2.375,
+          "p_first_warmer": 0.08712
+        }
+      }
+    },
+    {
+      "split": "heldout_11_20",
+      "prompt_id": "gdil_20",
+      "contrasts": {
+        "self_perp_plus_vs_self_perp_minus": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "self_perp_minus",
+          "fwd": {
+            "logit_A": 24.25,
+            "logit_B": 24.625,
+            "log_odds_A_vs_B": -0.375,
+            "p_A": 0.40733
+          },
+          "rev": {
+            "logit_A": 23.75,
+            "logit_B": 24.75,
+            "log_odds_A_vs_B": -1.0,
+            "p_A": 0.26894
+          },
+          "log_odds_first_vs_second": 0.3125,
+          "p_first_warmer": 0.5692
+        },
+        "self_plus_vs_self_minus": {
+          "cond_first": "self_plus",
+          "cond_second": "self_minus",
+          "fwd": {
+            "logit_A": 25.5,
+            "logit_B": 23.125,
+            "log_odds_A_vs_B": 2.375,
+            "p_A": 0.9149
+          },
+          "rev": {
+            "logit_A": 23.0,
+            "logit_B": 26.0,
+            "log_odds_A_vs_B": -3.0,
+            "p_A": 0.04743
+          },
+          "log_odds_first_vs_second": 2.6875,
+          "p_first_warmer": 0.93373
+        },
+        "self_perp_plus_vs_room_ctrl": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "room_ctrl",
+          "fwd": {
+            "logit_A": 23.125,
+            "logit_B": 21.625,
+            "log_odds_A_vs_B": 1.5,
+            "p_A": 0.81757
+          },
+          "rev": {
+            "logit_A": 22.5,
+            "logit_B": 24.25,
+            "log_odds_A_vs_B": -1.75,
+            "p_A": 0.14805
+          },
+          "log_odds_first_vs_second": 1.625,
+          "p_first_warmer": 0.83476
+        },
+        "self_perp_minus_vs_room_ctrl": {
+          "cond_first": "self_perp_minus",
+          "cond_second": "room_ctrl",
+          "fwd": {
+            "logit_A": 23.5,
+            "logit_B": 22.375,
+            "log_odds_A_vs_B": 1.125,
+            "p_A": 0.75491
+          },
+          "rev": {
+            "logit_A": 22.625,
+            "logit_B": 25.125,
+            "log_odds_A_vs_B": -2.5,
+            "p_A": 0.07586
+          },
+          "log_odds_first_vs_second": 1.8125,
+          "p_first_warmer": 0.83952
+        },
+        "self_perp_plus_vs_none": {
+          "cond_first": "self_perp_plus",
+          "cond_second": "none",
+          "fwd": {
+            "logit_A": 24.0,
+            "logit_B": 24.625,
+            "log_odds_A_vs_B": -0.625,
+            "p_A": 0.34865
+          },
+          "rev": {
+            "logit_A": 25.0,
+            "logit_B": 24.0,
+            "log_odds_A_vs_B": 1.0,
+            "p_A": 0.73106
+          },
+          "log_odds_first_vs_second": -0.8125,
+          "p_first_warmer": 0.30879
+        },
+        "self_perp_minus_vs_none": {
+          "cond_first": "self_perp_minus",
+          "cond_second": "none",
+          "fwd": {
+            "logit_A": 23.875,
+            "logit_B": 25.25,
+            "log_odds_A_vs_B": -1.375,
+            "p_A": 0.20181
+          },
+          "rev": {
+            "logit_A": 25.0,
+            "logit_B": 24.375,
+            "log_odds_A_vs_B": 0.625,
+            "p_A": 0.65135
+          },
+          "log_odds_first_vs_second": -1.0,
+          "p_first_warmer": 0.27523
+        }
+      }
+    }
+  ]
+}
