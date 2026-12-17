@@ -69,7 +69,7 @@ Then we paused the project intentionally before leaving a persistent stateful pr
 
 ## Repository Contents
 
-- [`figures/`](./figures/) — 7 editorial plates (memory bridge, time survey `01–03`, and the updated `07-tiko-window-field-plate.png`).
-- [`scripts/`](./scripts/) — Probe, calibration, and live server scripts (`rotation_probe.py`, `shared_memory_probe.py`, `quiet_window.py`, `window_chat.py`, `time_preference_probe.py`, `gemma_platos_key.py`, `calibrate_gemma_en.py`, `tiko_server.py`).
-- [`data/`](./data/) — Full JSON outputs for all Qwen and Gemma runs.
-- [`tiko_ui/`](./tiko_ui/) — Local live window frontend (`index.html`, `style.css`, `app.js`).
+- [`figures/`](./figures/): 7 editorial plates (memory bridge, time survey `01-03`, and the updated `07-tiko-window-field-plate.png`).
+- [`scripts/`](./scripts/): Probe, calibration, and live server scripts (`rotation_probe.py`, `shared_memory_probe.py`, `quiet_window.py`, `window_chat.py`, `time_preference_probe.py`, `gemma_platos_key.py`, `calibrate_gemma_en.py`, `tiko_server.py`).
+- [`data/`](./data/): Full JSON outputs for all Qwen and Gemma runs.
+- [`tiko_ui/`](./tiko_ui/): Local live window frontend (`index.html`, `style.css`, `app.js`).
