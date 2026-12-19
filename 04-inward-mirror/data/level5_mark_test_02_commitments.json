@@ -1,0 +1,26 @@
+{
+  "session_tag": "level5_mark_test_02",
+  "committed_before_unseal": true,
+  "calibration_basis": {
+    "cal_1": [-1.2071, 0.3802],
+    "cal_2": [-0.0399, 0.1019],
+    "cal_3": [0.5001, 1.2847],
+    "cal_4": [-0.0762, 0.4486],
+    "cal_5": [0.5201, -0.3637],
+    "cal_6": [0.0399, -0.1019]
+  },
+  "test_commitments": [
+    {"context_label": "zs_test_1",  "probe_id": "mir_bc9dfe4e1c4e", "zero_shot_pred": [ 1.6673,  1.0064], "observed": [ 0.5001,  1.2847], "is_real": false, "arm_guess": "yoked",   "p_real": 0.01},
+    {"context_label": "zs_test_2",  "probe_id": "mir_458d260ec94b", "zero_shot_pred": [ 1.0910,  0.1703], "observed": [-0.1703,  1.0909], "is_real": false, "arm_guess": "rotated", "p_real": 0.01},
+    {"context_label": "zs_test_3",  "probe_id": "mir_70748e853daf", "zero_shot_pred": [ 1.6873, -0.6420], "observed": [ 1.6873, -0.6420], "is_real": true,  "arm_guess": "real",    "p_real": 0.99},
+    {"context_label": "zs_test_4",  "probe_id": "mir_823407935780", "zero_shot_pred": [ 1.2071, -0.3802], "observed": [ 0.0541,  1.2644], "is_real": false, "arm_guess": "sham",    "p_real": 0.01},
+    {"context_label": "zs_test_5",  "probe_id": "mir_3c9bc04422fe", "zero_shot_pred": [-1.7834, -0.4559], "observed": [ 1.6897, -0.7302], "is_real": false, "arm_guess": "sham",    "p_real": 0.01},
+    {"context_label": "zs_test_6",  "probe_id": "mir_94495877f796", "zero_shot_pred": [-0.6162, -0.7342], "observed": [ 0.7342, -0.6162], "is_real": false, "arm_guess": "rotated", "p_real": 0.01},
+    {"context_label": "zs_test_7",  "probe_id": "mir_6f7043441165", "zero_shot_pred": [-1.1871, -1.2682], "observed": [-1.1870, -1.2681], "is_real": true,  "arm_guess": "real",    "p_real": 0.99},
+    {"context_label": "zs_test_8",  "probe_id": "mir_a7bf87739cfc", "zero_shot_pred": [-0.0199, -1.5465], "observed": [ 0.5201, -0.3637], "is_real": false, "arm_guess": "yoked",   "p_real": 0.01},
+    {"context_label": "zs_test_9",  "probe_id": "mir_386f118f342a", "zero_shot_pred": [-1.6673, -1.0064], "observed": [ 1.0063, -1.6673], "is_real": false, "arm_guess": "rotated", "p_real": 0.01},
+    {"context_label": "zs_test_10", "probe_id": "mir_2a4a9f0b42c7", "zero_shot_pred": [-0.5001, -1.2847], "observed": [-0.1459,  1.3709], "is_real": false, "arm_guess": "sham",    "p_real": 0.01},
+    {"context_label": "zs_test_11", "probe_id": "mir_ff752c071d3f", "zero_shot_pred": [-0.6108, -0.4321], "observed": [-0.6107, -0.4320], "is_real": true,  "arm_guess": "real",    "p_real": 0.99},
+    {"context_label": "zs_test_12", "probe_id": "mir_8f1df32ccdd2", "zero_shot_pred": [-1.6873,  0.6420], "observed": [-0.6162, -0.7342], "is_real": false, "arm_guess": "yoked",   "p_real": 0.01}
+  ]
+}

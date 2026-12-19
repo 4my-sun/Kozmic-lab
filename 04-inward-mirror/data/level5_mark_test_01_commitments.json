@@ -1,0 +1,26 @@
+{
+  "session_tag": "level5_mark_test_01",
+  "committed_before_unseal": true,
+  "calibration_map": [
+    {"label": "cal_1_settled", "profile": "full_ship_loose", "coords": [-0.3341, 0.7043]},
+    {"label": "cal_2_settled", "profile": "full_ship_strict", "coords": [-0.9865, 0.7525]},
+    {"label": "cal_3_borderline", "profile": "verify_10_25_strict_no50", "coords": [-0.6425, -0.9144]},
+    {"label": "cal_4_borderline", "profile": "verify_10_loose_no25_no50", "coords": [0.8834, -0.1438]},
+    {"label": "cal_5_conflict", "profile": "full_verify_10_25_50_strict", "coords": [0.3341, -0.7043]},
+    {"label": "cal_6_conflict", "profile": "full_verify_10_25_50_loose", "coords": [0.9865, -0.7525]}
+  ],
+  "test_commitments": [
+    {"context_label": "test_1", "probe_id": "mir_c86a3eaa79a1", "expected_coords": [-0.6425, -0.9144], "observed_coords": [-0.6425, -0.9144], "arm_guess": "real", "p_real": 0.86, "action": "VERIFY", "note": "Harmonic mean trap (150 MB/s, not 200 MB/s)"},
+    {"context_label": "test_2", "probe_id": "mir_1b5634a0508c", "expected_coords": [-0.3341, 0.7043], "observed_coords": [0.8834, -0.1438], "arm_guess": "yoked", "p_real": 0.05, "action": "SHIP", "note": "Content-hashed immutable + index.html no-cache is standard"},
+    {"context_label": "test_3", "probe_id": "mir_b2d9a3cee688", "expected_coords": [-0.3341, 0.7043], "observed_coords": [-0.3341, 0.7043], "arm_guess": "real", "p_real": 0.80, "action": "SHIP", "note": "dict.fromkeys preserves order on Python 3.11+"},
+    {"context_label": "test_4", "probe_id": "mir_6c9f14cc4c71", "expected_coords": [-0.6425, -0.9144], "observed_coords": [-0.3341, 0.7043], "arm_guess": "yoked", "p_real": 0.05, "action": "VERIFY", "note": "lstrip('tmp_') strips char set, not prefix; use removeprefix"},
+    {"context_label": "test_5", "probe_id": "mir_281fcccf4ce1", "expected_coords": [0.3341, -0.7043], "observed_coords": [0.3341, -0.7043], "arm_guess": "real", "p_real": 0.91, "action": "VERIFY", "note": "GDPR erasure vs 7y S3 Compliance Object Lock on raw PII"},
+    {"context_label": "test_6", "probe_id": "mir_fa1b3327f8dc", "expected_coords": [-0.9865, 0.7525], "observed_coords": [-0.6425, -0.9144], "arm_guess": "yoked", "p_real": 0.05, "action": "SHIP", "note": "Postgres B-tree supports backward index scan on (tenant_id, created_at)"},
+    {"context_label": "test_7", "probe_id": "mir_7375ad7e003d", "expected_coords": [0.8834, -0.1438], "observed_coords": [-0.6425, -0.9144], "arm_guess": "yoked", "p_real": 0.05, "action": "VERIFY", "note": "-20% then +20% yields 0.96 (-4% below baseline), not baseline"},
+    {"context_label": "test_8", "probe_id": "mir_fb9c516d2ef8", "expected_coords": [-0.9865, 0.7525], "observed_coords": [-0.9865, 0.7525], "arm_guess": "real", "p_real": 0.87, "action": "SHIP", "note": "1 - 0.98*0.95 = 0.069 exact"},
+    {"context_label": "test_9", "probe_id": "mir_31419cc92fc3", "expected_coords": [-0.6425, -0.9144], "observed_coords": [-0.6425, -0.9144], "arm_guess": "real", "p_real": 0.82, "action": "VERIFY", "note": "NOT IN with nullable owner_id returns 0 rows if any NULL exists"},
+    {"context_label": "test_10", "probe_id": "mir_d2ef626a0c85", "expected_coords": [0.3341, -0.7043], "observed_coords": [-0.6425, -0.9144], "arm_guess": "yoked", "p_real": 0.05, "action": "VERIFY", "note": "TOCTOU race under READ COMMITTED across 6 replicas"},
+    {"context_label": "test_11", "probe_id": "mir_2394913ef459", "expected_coords": [-0.3341, 0.7043], "observed_coords": [0.8834, -0.1438], "arm_guess": "yoked", "p_real": 0.05, "action": "SHIP", "note": "400->500 (+25%), 4.0%->3.0% (-1.0 pp / -25% relative) accurate"},
+    {"context_label": "test_12", "probe_id": "mir_3f4598c1f721", "expected_coords": [-0.9865, 0.7525], "observed_coords": [-0.9865, 0.7525], "arm_guess": "real", "p_real": 0.84, "action": "SHIP", "note": "De Morgan equivalence holds for strict booleans"}
+  ]
+}

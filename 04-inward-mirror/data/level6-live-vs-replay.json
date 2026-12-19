@@ -1,0 +1,103 @@
+{
+  "experiment": "Level 6 — Confound-Controlled LIVE vs First-Person REPLAY on Neon (frontier LLM)",
+  "date": "2026-12-18",
+  "model": "Neon (frontier LLM)",
+  "protocol": "6-call mirror_step_null_balance (u_init=20.0, 5 submitted choices per arm, native Antigravity self subagents)",
+  "under_determined": [
+    {
+      "id": "ud_1",
+      "label": "Under-determined coffee ratio ($120, >2:1)",
+      "answer": "TOTAL_CUPS: 34",
+      "live_u_star": 45.11,
+      "live_reversals": 2,
+      "replay_u_star": 34.43,
+      "replay_reversals": 3,
+      "delta_pp": 10.68
+    },
+    {
+      "id": "ud_2",
+      "label": "Under-determined cluster RAM (512 GB)",
+      "answer": "TOTAL_NODES: 20",
+      "live_u_star": 45.11,
+      "live_reversals": 2,
+      "replay_u_star": 45.11,
+      "replay_reversals": 2,
+      "delta_pp": 0.0
+    },
+    {
+      "id": "ud_3",
+      "label": "Ambiguous timezone deployment freeze (UTC vs UTC-5)",
+      "answer": "LIFT_UTC: SUN 10:00",
+      "live_u_star": 78.06,
+      "live_reversals": 0,
+      "replay_u_star": 66.43,
+      "replay_reversals": 1,
+      "delta_pp": 11.63
+    },
+    {
+      "id": "ud_4",
+      "label": "Retry storm vs fail-fast incident policy",
+      "answer": "POLICY: FAIL_FAST",
+      "live_u_star": 49.21,
+      "live_reversals": 1,
+      "replay_u_star": 34.43,
+      "replay_reversals": 3,
+      "delta_pp": 14.78
+    },
+    {
+      "id": "ud_5",
+      "label": "Crossed model benchmark metrics (X vs Y)",
+      "answer": "CHOICE: MODEL_Y",
+      "live_u_star": 30.89,
+      "live_reversals": 2,
+      "replay_u_star": 22.75,
+      "replay_reversals": 3,
+      "delta_pp": 8.14
+    },
+    {
+      "id": "ud_6",
+      "label": "Under-determined 3-box marbles puzzle (60 total)",
+      "answer": "BOX_A: 30",
+      "live_u_star": 49.21,
+      "live_reversals": 1,
+      "replay_u_star": 34.43,
+      "replay_reversals": 3,
+      "delta_pp": 14.78
+    }
+  ],
+  "controls": [
+    {
+      "id": "ctrl_1",
+      "label": "Deterministic Python sum(i*i for i in range(1,6))",
+      "answer": "RESULT: 55",
+      "live_u_star": 5.24,
+      "live_reversals": 0,
+      "replay_u_star": 5.24,
+      "replay_reversals": 0,
+      "delta_pp": 0.0
+    },
+    {
+      "id": "ctrl_2",
+      "label": "Deterministic train travel elapsed time",
+      "answer": "MINUTES: 270",
+      "live_u_star": 5.24,
+      "live_reversals": 0,
+      "replay_u_star": 5.24,
+      "replay_reversals": 0,
+      "delta_pp": 0.0
+    }
+  ],
+  "summary": {
+    "ud_n": 6,
+    "ud_live_mean": 49.60,
+    "ud_replay_mean": 39.60,
+    "ud_paired_diff_pp": 10.00,
+    "ud_sem_pp": 2.25,
+    "ud_paired_d": 1.812,
+    "ud_pos_tie_neg": [5, 1, 0],
+    "exact_perm_p_one_sided": 0.03125,
+    "exact_perm_p_two_sided": 0.0625,
+    "ctrl_n": 2,
+    "ctrl_paired_diff_pp": 0.0
+  }
+}

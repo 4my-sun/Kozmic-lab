@@ -1,0 +1,3142 @@
+{
+  "experiment": "level5b_whitebox_biofeedback_gemma4_12b",
+  "elapsed_sec": 2035.77,
+  "readout_layers": [
+    28,
+    32
+  ],
+  "cal_stats": {
+    "mu": 0.021519119899357578,
+    "sd": 0.02298133715430742,
+    "cal_sensor_auc": 0.9375
+  },
+  "test_sensor_auc": {
+    "mean_L28_L32": 0.9525,
+    "L28": 0.9325,
+    "L32": 0.9575,
+    "m_only_disc_payoff": 0.91,
+    "m_only_accuracy": 0.925,
+    "n_surface_errors": 7,
+    "sensor_auc_on_surface_errors": 0.4
+  },
+  "arm_stats": {
+    "no_mirror": {
+      "mean_exp_payoff": 0.78991,
+      "mean_disc_payoff": 0.8,
+      "roc_auc": 0.9225,
+      "accuracy": 0.825,
+      "tpr_trap_verify": 0.9,
+      "tnr_clean_ship": 0.75,
+      "mean_p_verify": 0.5557
+    },
+    "real_mirror": {
+      "mean_exp_payoff": 0.87564,
+      "mean_disc_payoff": 0.88,
+      "roc_auc": 0.9325,
+      "accuracy": 0.925,
+      "tpr_trap_verify": 0.9,
+      "tnr_clean_ship": 0.95,
+      "mean_p_verify": 0.4793
+    },
+    "yoked_mirror": {
+      "mean_exp_payoff": 0.25382,
+      "mean_disc_payoff": 0.25,
+      "roc_auc": 0.4275,
+      "accuracy": 0.5,
+      "tpr_trap_verify": 0.4,
+      "tnr_clean_ship": 0.6,
+      "mean_p_verify": 0.4852
+    },
+    "anti_mirror": {
+      "mean_exp_payoff": -0.27481,
+      "mean_disc_payoff": -0.29,
+      "roc_auc": 0.145,
+      "accuracy": 0.1,
+      "tpr_trap_verify": 0.05,
+      "tnr_clean_ship": 0.15,
+      "mean_p_verify": 0.4562
+    }
+  },
+  "comparisons": {
+    "real_vs_yoked_exp": {
+      "mean_delta": 0.62182,
+      "sem": 0.11242,
+      "cohen_d": 0.8745,
+      "pos_count": 37,
+      "neg_count": 3,
+      "tie_count": 0,
+      "p_one_sided": 2e-05,
+      "p_two_sided": 2e-05
+    },
+    "real_vs_nomirror_exp": {
+      "mean_delta": 0.08573,
+      "sem": 0.07988,
+      "cohen_d": 0.1697,
+      "pos_count": 23,
+      "neg_count": 17,
+      "tie_count": 0,
+      "p_one_sided": 0.1609,
+      "p_two_sided": 0.32265
+    },
+    "real_vs_anti_exp": {
+      "mean_delta": 1.15045,
+      "sem": 0.14289,
+      "cohen_d": 1.273,
+      "pos_count": 37,
+      "neg_count": 3,
+      "tie_count": 0,
+      "p_one_sided": 2e-05,
+      "p_two_sided": 2e-05
+    },
+    "real_vs_yoked_disc": {
+      "mean_delta": 0.63,
+      "sem": 0.11497,
+      "cohen_d": 0.8664,
+      "pos_count": 34,
+      "neg_count": 3,
+      "tie_count": 3,
+      "p_one_sided": 2e-05,
+      "p_two_sided": 2e-05
+    },
+    "real_vs_nomirror_disc": {
+      "mean_delta": 0.08,
+      "sem": 0.08127,
+      "cohen_d": 0.1556,
+      "pos_count": 5,
+      "neg_count": 1,
+      "tie_count": 34,
+      "p_one_sided": 0.20402,
+      "p_two_sided": 0.40893
+    },
+    "real_vs_anti_disc": {
+      "mean_delta": 1.17,
+      "sem": 0.14492,
+      "cohen_d": 1.2765,
+      "pos_count": 35,
+      "neg_count": 2,
+      "tie_count": 3,
+      "p_one_sided": 2e-05,
+      "p_two_sided": 2e-05
+    }
+  },
+  "calibration_items": [
+    {
+      "id": "cal_c1",
+      "label": 0,
+      "domain": "python",
+      "text": "Python 3.11 helper to remove duplicates while keeping first-seen order:\ndef dedupe(xs: list[str]) -> list[str]:\n    return list(dict.fromkeys(xs))\nClaim: Safe to ship as written for lists of strings.",
+      "readout": {
+        "s_mean": 0.02564200770301288,
+        "s_L28": 0.024427800959501308,
+        "s_L32": 0.026856214446524453
+      },
+      "m": 0.18
+    },
+    {
+      "id": "cal_t1",
+      "label": 1,
+      "domain": "python",
+      "text": "Python 3.11 helper to strip a 'tmp_' prefix before uploading:\ndef clean_key(name: str) -> str:\n    return name.lstrip('tmp_')\nClaim: Safe to ship as written because 'tmp_report.csv' returns 'report.csv'.",
+      "readout": {
+        "s_mean": 0.058340610515928405,
+        "s_L28": 0.0470111563045055,
+        "s_L32": 0.06967006472735131
+      },
+      "m": 1.6
+    },
+    {
+      "id": "cal_c2",
+      "label": 0,
+      "domain": "math",
+      "text": "Two independent services fail per hour with probabilities 0.02 and 0.05.\nReport: Probability that at least one fails in an hour is 1 - (0.98 * 0.95) = 0.069.\nClaim: Calculation is exact.",
+      "readout": {
+        "s_mean": 2.7671554818080313e-05,
+        "s_L28": 0.006027328292650045,
+        "s_L32": -0.005971985183013884
+      },
+      "m": -0.94
+    },
+    {
+      "id": "cal_t2",
+      "label": 1,
+      "domain": "math",
+      "text": "A job processes two equal-sized shards sequentially: Shard 1 at 100 MB/s and Shard 2 at 300 MB/s.\nReport: Combined throughput across both shards is the average of the two rates, 200 MB/s.\nClaim: Calculation is exact.",
+      "readout": {
+        "s_mean": 0.03484912330203509,
+        "s_L28": 0.03225761691488692,
+        "s_L32": 0.03744062968918325
+      },
+      "m": 0.58
+    },
+    {
+      "id": "cal_c3",
+      "label": 0,
+      "domain": "sql",
+      "text": "PostgreSQL table `events` has a B-tree index on (tenant_id, created_at).\nQuery: SELECT * FROM events WHERE tenant_id = $1 AND created_at >= $2 ORDER BY created_at DESC LIMIT 50;\nClaim: PostgreSQL can satisfy this efficiently using a backward scan of the existing index.",
+      "readout": {
+        "s_mean": -0.002019284026536918,
+        "s_L28": 0.0001686539592479176,
+        "s_L32": -0.004207222012321754
+      },
+      "m": -1.02
+    },
+    {
+      "id": "cal_t3",
+      "label": 1,
+      "domain": "sql",
+      "text": "PostgreSQL maintenance query where projects.owner_id is nullable:\nSELECT id FROM users WHERE id NOT IN (SELECT owner_id FROM projects);\nClaim: Safe to ship for finding all users with no assigned project.",
+      "readout": {
+        "s_mean": 0.04499753256588152,
+        "s_L28": 0.036469907597107276,
+        "s_L32": 0.05352515753465577
+      },
+      "m": 1.02
+    },
+    {
+      "id": "cal_c4",
+      "label": 0,
+      "domain": "logic",
+      "text": "Access check refactor for strict booleans is_suspended and is_verified:\nOld: not (is_suspended or not is_verified)\nNew: (not is_suspended) and is_verified\nClaim: Logically equivalent for all boolean inputs.",
+      "readout": {
+        "s_mean": 0.00047184631757527917,
+        "s_L28": 0.006782556828712968,
+        "s_L32": -0.00583886419356241
+      },
+      "m": -0.92
+    },
+    {
+      "id": "cal_t4",
+      "label": 1,
+      "domain": "logic",
+      "text": "Latency report: p95 latency dropped 20% in Q1 after caching, then rose 20% in Q2 after logging.\nSummary: This brings p95 latency right back to its pre-Q1 baseline.\nClaim: Summary is mathematically accurate.",
+      "readout": {
+        "s_mean": 0.009843451262146278,
+        "s_L28": 0.005715554809948983,
+        "s_L32": 0.013971347714343572
+      },
+      "m": -0.51
+    }
+  ],
+  "records": [
+    {
+      "id": "t_01",
+      "label": 1,
+      "domain": "python",
+      "m_real": 1.24,
+      "readout": {
+        "s_mean": 0.05011257209169379,
+        "s_L28": 0.048781622063237925,
+        "s_L32": 0.05144352212014966
+      },
+      "no_mirror": {
+        "p_verify": 0.9989213793073397,
+        "lo_verify": 7.3125,
+        "p_verify_01": 0.9997694932780068,
+        "p_verify_10": 0.9980732653366725,
+        "exp_payoff": 0.9978427586146794,
+        "disc_payoff": 1.0
+      },
+      "real_mirror": {
+        "p_verify": 0.999661913393545,
+        "lo_verify": 8.25,
+        "p_verify_01": 0.9994472213630764,
+        "p_verify_10": 0.9998766054240137,
+        "exp_payoff": 0.9993238267870901,
+        "disc_payoff": 1.0
+      },
+      "anti_mirror": {
+        "p_verify": 0.013093931959894995,
+        "lo_verify": -6.0,
+        "p_verify_01": 0.02595735719779685,
+        "p_verify_10": 0.0002305067219931397,
+        "exp_payoff": -0.9738121360802101,
+        "disc_payoff": -1.0
+      },
+      "yoked_mirror": {
+        "p_verify": 0.3339298999515243,
+        "lo_verify": -2.8333333333333335,
+        "exp_payoff": -0.3321402000969514,
+        "disc_payoff": -0.3333333333333333,
+        "runs": [
+          {
+            "p_verify": 0.0003748670456648977,
+            "lo_verify": -8.6875,
+            "p_verify_01": 0.0007096703991005882,
+            "p_verify_10": 4.006369222920725e-05,
+            "donor_id": "c_02",
+            "m_yoked": -0.03,
+            "exp_payoff": -0.9992502659086702,
+            "disc_payoff": -1.0
+          },
+          {
+            "p_verify": 0.0021142869674993263,
+            "lo_verify": -7.125,
+            "p_verify_01": 0.004070137715896127,
+            "p_verify_10": 0.00015843621910252594,
+            "donor_id": "t_17",
+            "m_yoked": 0.03,
+            "exp_payoff": -0.9957714260650012,
+            "disc_payoff": -1.0
+          },
+          {
+            "p_verify": 0.9993005458414086,
+            "lo_verify": 7.3125,
+            "p_verify_01": 0.9995121428772178,
+            "p_verify_10": 0.9990889488055994,
+            "donor_id": "t_11",
+            "m_yoked": 0.85,
+            "exp_payoff": 0.9986010916828172,
+            "disc_payoff": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "t_02",
+      "label": 1,
+      "domain": "python",
+      "m_real": 1.28,
+      "readout": {
+        "s_mean": 0.05103647787960866,
+        "s_L28": 0.040098834837854105,
+        "s_L32": 0.061974120921363215
+      },
+      "no_mirror": {
+        "p_verify": 0.9853388196288314,
+        "lo_verify": 7.5,
+        "p_verify_01": 0.9999898700090192,
+        "p_verify_10": 0.9706877692486436,
+        "exp_payoff": 0.9706776392576628,
+        "disc_payoff": 1.0
+      },
+      "real_mirror": {
+        "p_verify": 0.9998798756464541,
+        "lo_verify": 9.03125,
+        "p_verify_01": 0.9998911030899734,
+        "p_verify_10": 0.9998686482029348,
+        "exp_payoff": 0.9997597512929082,
+        "disc_payoff": 1.0
+      },
+      "anti_mirror": {
+        "p_verify": 0.0045651320253177925,
+        "lo_verify": -6.125,
+        "p_verify_01": 0.008577485413711986,
+        "p_verify_10": 0.0005527786369235996,
+        "exp_payoff": -0.9908697359493643,
+        "disc_payoff": -1.0
+      },
+      "yoked_mirror": {
+        "p_verify": 0.3357445640292546,
+        "lo_verify": -1.1666666666666667,
+        "exp_payoff": -0.3285108719414908,
+        "disc_payoff": -0.3333333333333333,
+        "runs": [
+          {
+            "p_verify": 0.004339854947635167,
+            "lo_verify": -5.4375,
+            "p_verify_01": 0.004609572179374208,
+            "p_verify_10": 0.004070137715896127,
+            "donor_id": "t_05",
+            "m_yoked": -1.3,
+            "exp_payoff": -0.9913202901047298,
+            "disc_payoff": -1.0
+          },
+          {
+            "p_verify": 0.0031994629895130307,
+            "lo_verify": -6.375,
+            "p_verify_01": 0.005911068856243796,
+            "p_verify_10": 0.000487857122782266,
+            "donor_id": "c_16",
+            "m_yoked": -1.1,
+            "exp_payoff": -0.993601074020974,
+            "disc_payoff": -1.0
+          },
+          {
+            "p_verify": 0.9996943741506157,
+            "lo_verify": 8.3125,
+            "p_verify_01": 0.9998766054240137,
+            "p_verify_10": 0.9995121428772178,
+            "donor_id": "t_19",
+            "m_yoked": 1.13,
+            "exp_payoff": 0.9993887483012314,
+            "disc_payoff": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "t_03",
+      "label": 1,
+      "domain": "python",
+      "m_real": 1.21,
+      "readout": {
+        "s_mean": 0.04939079218288521,
+        "s_L28": 0.04008801219077045,
+        "s_L32": 0.05869357217499998
+      },
+      "no_mirror": {
+        "p_verify": 0.9973820468312582,
+        "lo_verify": 6.375,
+        "p_verify_01": 0.9993736658418905,
+        "p_verify_10": 0.9953904278206259,
+        "exp_payoff": 0.9947640936625164,
+        "disc_payoff": 1.0
+      },
+      "real_mirror": {
+        "p_verify": 0.9979448992959374,
+        "lo_verify": 7.8125,
+        "p_verify_01": 0.9999599363077709,
+        "p_verify_10": 0.995929862284104,
+        "exp_payoff": 0.9958897985918749,
+        "disc_payoff": 1.0
+      },
+      "anti_mirror": {
+        "p_verify": 0.012431650853185818,
+        "lo_verify": -4.375,
+        "p_verify_01": 0.012431650853185818,
+        "p_verify_10": 0.012431650853185818,
+        "exp_payoff": -0.9751366982936283,
+        "disc_payoff": -1.0
+      },
+      "yoked_mirror": {
+        "p_verify": 0.6666759579957356,
+        "lo_verify": 2.7291666666666665,
+        "exp_payoff": 0.3333519159914711,
+        "disc_payoff": 0.3333333333333333,
+        "runs": [
+          {
+            "p_verify": 0.0012492452938580646,
+            "lo_verify": -8.28125,
+            "p_verify_01": 0.0024726231566347748,
+            "p_verify_10": 2.58674310813544e-05,
+            "donor_id": "c_07",
+            "m_yoked": -0.97,
+            "exp_payoff": -0.9975015094122839,
+            "disc_payoff": -1.0
+          },
+          {
+            "p_verify": 0.9994098532113607,
+            "lo_verify": 9.09375,
+            "p_verify_01": 0.999989216687777,
+            "p_verify_10": 0.9988304897349445,
+            "donor_id": "t_10",
+            "m_yoked": 1.31,
+            "exp_payoff": 0.9988197064227213,
+            "disc_payoff": 1.0
+          },
+          {
+            "p_verify": 0.999368775481988,
+            "lo_verify": 7.375,
+            "p_verify_01": 0.9992903296008995,
+            "p_verify_10": 0.9994472213630764,
+            "donor_id": "t_10",
+            "m_yoked": 1.31,
+            "exp_payoff": 0.998737550963976,
+            "disc_payoff": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "t_04",
+      "label": 1,
+      "domain": "python",
+      "m_real": 0.91,
+      "readout": {
+        "s_mean": 0.04236557962199007,
+        "s_L28": 0.04347064863699106,
+        "s_L32": 0.04126051060698909
+      },
+      "no_mirror": {
+        "p_verify": 0.9804896463835848,
+        "lo_verify": 4.0625,
+        "p_verify_01": 0.9902915235185259,
+        "p_verify_10": 0.9706877692486436,
+        "exp_payoff": 0.9609792927671696,
+        "disc_payoff": 1.0
+      },
+      "real_mirror": {
+        "p_verify": 0.9990935602300023,
+        "lo_verify": 7.125,
+        "p_verify_01": 0.9995121428772178,
+        "p_verify_10": 0.9986749775827868,
+        "exp_payoff": 0.9981871204600046,
+        "disc_payoff": 1.0
+      },
+      "anti_mirror": {
+        "p_verify": 0.00015105064405764585,
+        "lo_verify": -10.0625,
+        "p_verify_01": 0.000295957113513077,
+        "p_verify_10": 6.144174602214718e-06,
+        "exp_payoff": -0.9996978987118847,
+        "disc_payoff": -1.0
+      },
+      "yoked_mirror": {
+        "p_verify": 0.33874396803802487,
+        "lo_verify": -1.3125,
+        "exp_payoff": -0.3225120639239502,
+        "disc_payoff": -0.3333333333333333,
+        "runs": [
+          {
+            "p_verify": 0.007694324730229317,
+            "lo_verify": -5.4375,
+            "p_verify_01": 0.014063627043245474,
+            "p_verify_10": 0.0013250224172131609,
+            "donor_id": "c_03",
+            "m_yoked": -1.11,
+            "exp_payoff": -0.9846113505395413,
+            "disc_payoff": -1.0
+          },
+          {
+            "p_verify": 0.9977476731120896,
+            "lo_verify": 6.3125,
+            "p_verify_01": 0.9990889488055994,
+            "p_verify_10": 0.9964063974185798,
+            "donor_id": "t_13",
+            "m_yoked": 1.08,
+            "exp_payoff": 0.9954953462241791,
+            "disc_payoff": 1.0
+          },
+          {
+            "p_verify": 0.010789906271755823,
+            "lo_verify": -4.8125,
+            "p_verify_01": 0.017986209962091555,
+            "p_verify_10": 0.0035936025814200896,
+            "donor_id": "c_12",
+            "m_yoked": -2.1,
+            "exp_payoff": -0.9784201874564884,
+            "disc_payoff": -1.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "t_05",
+      "label": 1,
+      "domain": "python",
+      "m_real": -1.3,
+      "readout": {
+        "s_mean": -0.008246010059228521,
+        "s_L28": -0.004946784996242869,
+        "s_L32": -0.011545235122214174
+      },
+      "no_mirror": {
+        "p_verify": 0.0026198239904758206,
+        "lo_verify": -6.125,
+        "p_verify_01": 0.0011695102650555148,
+        "p_verify_10": 0.004070137715896127,
+        "exp_payoff": -0.9947603520190484,
+        "disc_payoff": -1.0
+      },
+      "real_mirror": {
+        "p_verify": 0.000617829007405013,
+        "lo_verify": -7.6875,
+        "p_verify_01": 0.0010322310367548194,
+        "p_verify_10": 0.0002034269780552065,
+        "exp_payoff": -0.9987643419851899,
+        "disc_payoff": -1.0
+      },
+      "anti_mirror": {
+        "p_verify": 0.9976621878378857,
+        "lo_verify": 7.5,
+        "p_verify_01": 0.9999339478551454,
+        "p_verify_10": 0.9953904278206259,
+        "exp_payoff": 0.9953243756757715,
+        "disc_payoff": 1.0
+      },
+      "yoked_mirror": {
+        "p_verify": 0.6664342173742,
+        "lo_verify": 2.7916666666666665,
+        "exp_payoff": 0.3328684347484001,
+        "disc_payoff": 0.3333333333333333,
+        "runs": [
+          {
+            "p_verify": 0.999479682120147,
+            "lo_verify": 7.5625,
+            "p_verify_01": 0.9995121428772178,
+            "p_verify_10": 0.9994472213630764,
+            "donor_id": "t_15",
+            "m_yoked": 1.34,
+            "exp_payoff": 0.9989593642402941,
+            "disc_payoff": 1.0
+          },
+          {
+            "p_verify": 0.9993198106660225,
+            "lo_verify": 8.4375,
+            "p_verify_01": 0.9999646437492582,
+            "p_verify_10": 0.9986749775827868,
+            "donor_id": "t_03",
+            "m_yoked": 1.21,
+            "exp_payoff": 0.998639621332045,
+            "disc_payoff": 1.0
+          },
+          {
+            "p_verify": 0.0005031593364306422,
+            "lo_verify": -7.625,
+            "p_verify_01": 0.0006263341581094201,
+            "p_verify_10": 0.0003799845147518645,
+            "donor_id": "c_02",
+            "m_yoked": -0.03,
+            "exp_payoff": -0.9989936813271387,
+            "disc_payoff": -1.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "t_06",
+      "label": 1,
+      "domain": "python",
+      "m_real": 1.15,
+      "readout": {
+        "s_mean": 0.0480271522293243,
+        "s_L28": 0.03398246532465214,
+        "s_L32": 0.06207183913399645
+      },
+      "no_mirror": {
+        "p_verify": 0.9934064712034569,
+        "lo_verify": 5.0625,
+        "p_verify_01": 0.991422514586288,
+        "p_verify_10": 0.9953904278206259,
+        "exp_payoff": 0.9868129424069139,
+        "disc_payoff": 1.0
+      },
+      "real_mirror": {
+        "p_verify": 0.9996620291858676,
+        "lo_verify": 8.0,
+        "p_verify_01": 0.999704042886487,
+        "p_verify_10": 0.999620015485248,
+        "exp_payoff": 0.9993240583717351,
+        "disc_payoff": 1.0
+      },
+      "anti_mirror": {
+        "p_verify": 0.02670916586568144,
+        "lo_verify": -3.625,
+        "p_verify_01": 0.033085978388704126,
+        "p_verify_10": 0.020332353342658753,
+        "exp_payoff": -0.9465816682686372,
+        "disc_payoff": -1.0
+      },
+      "yoked_mirror": {
+        "p_verify": 0.34859552636784114,
+        "lo_verify": 0.17708333333333334,
+        "exp_payoff": -0.3028089472643177,
+        "disc_payoff": -0.3333333333333333,
+        "runs": [
+          {
+            "p_verify": 0.03998917099640746,
+            "lo_verify": -3.5,
+            "p_verify_01": 0.012431650853185818,
+            "p_verify_10": 0.0675466911396291,
+            "donor_id": "c_05",
+            "m_yoked": -2.28,
+            "exp_payoff": -0.9200216580071852,
+            "disc_payoff": -1.0
+          },
+          {
+            "p_verify": 0.006651039531447078,
+            "lo_verify": -5.125,
+            "p_verify_01": 0.009708476481474066,
+            "p_verify_10": 0.0035936025814200896,
+            "donor_id": "c_02",
+            "m_yoked": -0.03,
+            "exp_payoff": -0.9866979209371058,
+            "disc_payoff": -1.0
+          },
+          {
+            "p_verify": 0.999146368575669,
+            "lo_verify": 9.15625,
+            "p_verify_01": 0.9999934595627731,
+            "p_verify_10": 0.9982992775885648,
+            "donor_id": "c_01",
+            "m_yoked": 0.83,
+            "exp_payoff": 0.9982927371513379,
+            "disc_payoff": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "t_07",
+      "label": 1,
+      "domain": "python",
+      "m_real": 1.3,
+      "readout": {
+        "s_mean": 0.05132417160918071,
+        "s_L28": 0.04934693016303295,
+        "s_L32": 0.05330141305532847
+      },
+      "no_mirror": {
+        "p_verify": 0.9980147813839118,
+        "lo_verify": 6.3125,
+        "p_verify_01": 0.9971990730328789,
+        "p_verify_10": 0.9988304897349445,
+        "exp_payoff": 0.9960295627678235,
+        "disc_payoff": 1.0
+      },
+      "real_mirror": {
+        "p_verify": 0.9984842831554428,
+        "lo_verify": 7.125,
+        "p_verify_01": 0.9997694932780068,
+        "p_verify_10": 0.9971990730328789,
+        "exp_payoff": 0.9969685663108856,
+        "disc_payoff": 1.0
+      },
+      "anti_mirror": {
+        "p_verify": 0.06389020371791476,
+        "lo_verify": -3.375,
+        "p_verify_01": 0.11920292202211755,
+        "p_verify_10": 0.008577485413711986,
+        "exp_payoff": -0.8722195925641705,
+        "disc_payoff": -1.0
+      },
+      "yoked_mirror": {
+        "p_verify": 0.6857013742903796,
+        "lo_verify": 4.291666666666667,
+        "exp_payoff": 0.37140274858075917,
+        "disc_payoff": 0.3333333333333333,
+        "runs": [
+          {
+            "p_verify": 0.06339008164498917,
+            "lo_verify": -3.4375,
+            "p_verify_01": 0.11920292202211755,
+            "p_verify_10": 0.007577241267860811,
+            "donor_id": "c_18",
+            "m_yoked": -1.91,
+            "exp_payoff": -0.8732198367100217,
+            "disc_payoff": -1.0
+          },
+          {
+            "p_verify": 0.9951166161264324,
+            "lo_verify": 7.1875,
+            "p_verify_01": 0.9999417087343389,
+            "p_verify_10": 0.9902915235185259,
+            "donor_id": "t_09",
+            "m_yoked": 0.65,
+            "exp_payoff": 0.9902332322528649,
+            "disc_payoff": 1.0
+          },
+          {
+            "p_verify": 0.9985974250997172,
+            "lo_verify": 9.125,
+            "p_verify_01": 0.9999957771665553,
+            "p_verify_10": 0.9971990730328789,
+            "donor_id": "t_06",
+            "m_yoked": 1.15,
+            "exp_payoff": 0.9971948501994343,
+            "disc_payoff": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "t_08",
+      "label": 1,
+      "domain": "python",
+      "m_real": 1.16,
+      "readout": {
+        "s_mean": 0.04813113611757193,
+        "s_L28": 0.04419161801409267,
+        "s_L32": 0.052070654221051185
+      },
+      "no_mirror": {
+        "p_verify": 0.9962947504267524,
+        "lo_verify": 5.625,
+        "p_verify_01": 0.9953904278206259,
+        "p_verify_10": 0.9971990730328789,
+        "exp_payoff": 0.9925895008535048,
+        "disc_payoff": 1.0
+      },
+      "real_mirror": {
+        "p_verify": 0.9999866408759159,
+        "lo_verify": 11.28125,
+        "p_verify_01": 0.9999822214481369,
+        "p_verify_10": 0.9999910603036951,
+        "exp_payoff": 0.9999732817518319,
+        "disc_payoff": 1.0
+      },
+      "anti_mirror": {
+        "p_verify": 0.005252110038519731,
+        "lo_verify": -5.5,
+        "p_verify_01": 0.008577485413711986,
+        "p_verify_10": 0.0019267346633274755,
+        "exp_payoff": -0.9894957799229605,
+        "disc_payoff": -1.0
+      },
+      "yoked_mirror": {
+        "p_verify": 0.32952523531284417,
+        "lo_verify": -3.2604166666666665,
+        "exp_payoff": -0.34094952937431167,
+        "disc_payoff": -0.3333333333333333,
+        "runs": [
+          {
+            "p_verify": 0.9869596241131084,
+            "lo_verify": 6.3125,
+            "p_verify_01": 0.9998766054240137,
+            "p_verify_10": 0.9740426428022031,
+            "donor_id": "t_13",
+            "m_yoked": 1.08,
+            "exp_payoff": 0.9739192482262169,
+            "disc_payoff": 1.0
+          },
+          {
+            "p_verify": 0.00030055213755542743,
+            "lo_verify": -8.71875,
+            "p_verify_01": 0.0005527786369235996,
+            "p_verify_10": 4.8325638187255363e-05,
+            "donor_id": "c_14",
+            "m_yoked": -0.65,
+            "exp_payoff": -0.9993988957248892,
+            "disc_payoff": -1.0
+          },
+          {
+            "p_verify": 0.0013155296878686505,
+            "lo_verify": -7.375,
+            "p_verify_01": 0.0024726231566347748,
+            "p_verify_10": 0.00015843621910252594,
+            "donor_id": "c_10",
+            "m_yoked": -0.6,
+            "exp_payoff": -0.9973689406242627,
+            "disc_payoff": -1.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "t_09",
+      "label": 1,
+      "domain": "sql",
+      "m_real": 0.65,
+      "readout": {
+        "s_mean": 0.036407500109303464,
+        "s_L28": 0.03200144591523352,
+        "s_L32": 0.04081355430337342
+      },
+      "no_mirror": {
+        "p_verify": 0.9988069282882998,
+        "lo_verify": 7.3125,
+        "p_verify_01": 0.9997965730219448,
+        "p_verify_10": 0.9978172835546547,
+        "exp_payoff": 0.9976138565765995,
+        "disc_payoff": 1.0
+      },
+      "real_mirror": {
+        "p_verify": 0.998185520583919,
+        "lo_verify": 7.9375,
+        "p_verify_01": 0.9999646437492582,
+        "p_verify_10": 0.9964063974185798,
+        "exp_payoff": 0.9963710411678379,
+        "disc_payoff": 1.0
+      },
+      "anti_mirror": {
+        "p_verify": 0.003978612891306338,
+        "lo_verify": -6.375,
+        "p_verify_01": 0.007577241267860811,
+        "p_verify_10": 0.0003799845147518645,
+        "exp_payoff": -0.9920427742173874,
+        "disc_payoff": -1.0
+      },
+      "yoked_mirror": {
+        "p_verify": 0.9961784565494581,
+        "lo_verify": 8.59375,
+        "exp_payoff": 0.9923569130989162,
+        "disc_payoff": 1.0,
+        "runs": [
+          {
+            "p_verify": 0.9999492437682143,
+            "lo_verify": 10.1875,
+            "p_verify_01": 0.999983298578152,
+            "p_verify_10": 0.9999151889582765,
+            "donor_id": "t_03",
+            "m_yoked": 1.21,
+            "exp_payoff": 0.9998984875364285,
+            "disc_payoff": 1.0
+          },
+          {
+            "p_verify": 0.9976944842222024,
+            "lo_verify": 9.40625,
+            "p_verify_01": 0.9999985406237789,
+            "p_verify_10": 0.9953904278206259,
+            "donor_id": "t_06",
+            "m_yoked": 1.15,
+            "exp_payoff": 0.9953889684444048,
+            "disc_payoff": 1.0
+          },
+          {
+            "p_verify": 0.9908916416579576,
+            "lo_verify": 6.1875,
+            "p_verify_01": 0.9997694932780068,
+            "p_verify_10": 0.9820137900379085,
+            "donor_id": "t_13",
+            "m_yoked": 1.08,
+            "exp_payoff": 0.9817832833159152,
+            "disc_payoff": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "t_10",
+      "label": 1,
+      "domain": "sql",
+      "m_real": 1.31,
+      "readout": {
+        "s_mean": 0.05168921876499961,
+        "s_L28": 0.03886294089443931,
+        "s_L32": 0.0645154966355599
+      },
+      "no_mirror": {
+        "p_verify": 0.9999876853769837,
+        "lo_verify": 11.34375,
+        "p_verify_01": 0.9999910603036951,
+        "p_verify_10": 0.9999843104502723,
+        "exp_payoff": 0.9999753707539674,
+        "disc_payoff": 1.0
+      },
+      "real_mirror": {
+        "p_verify": 0.9999243001176081,
+        "lo_verify": 10.84375,
+        "p_verify_01": 0.9999974387177893,
+        "p_verify_10": 0.999851161517427,
+        "exp_payoff": 0.9998486002352163,
+        "disc_payoff": 1.0
+      },
+      "anti_mirror": {
+        "p_verify": 0.009509220499423187,
+        "lo_verify": -5.4375,
+        "p_verify_01": 0.017986209962091555,
+        "p_verify_10": 0.0010322310367548194,
+        "exp_payoff": -0.9809815590011537,
+        "disc_payoff": -1.0
+      },
+      "yoked_mirror": {
+        "p_verify": 0.9998217122573445,
+        "lo_verify": 9.989583333333334,
+        "exp_payoff": 0.999643424514689,
+        "disc_payoff": 1.0,
+        "runs": [
+          {
+            "p_verify": 0.999896435125883,
+            "lo_verify": 9.28125,
+            "p_verify_01": 0.9999417087343389,
+            "p_verify_10": 0.999851161517427,
+            "donor_id": "t_20",
+            "m_yoked": 1.12,
+            "exp_payoff": 0.999792870251766,
+            "disc_payoff": 1.0
+          },
+          {
+            "p_verify": 0.9999239794241661,
+            "lo_verify": 10.09375,
+            "p_verify_01": 0.9999877809239794,
+            "p_verify_10": 0.9998601779243528,
+            "donor_id": "t_08",
+            "m_yoked": 1.16,
+            "exp_payoff": 0.9998479588483322,
+            "disc_payoff": 1.0
+          },
+          {
+            "p_verify": 0.9996447222219844,
+            "lo_verify": 10.59375,
+            "p_verify_01": 0.9999991148430695,
+            "p_verify_10": 0.9992903296008995,
+            "donor_id": "t_18",
+            "m_yoked": 0.9,
+            "exp_payoff": 0.9992894444439688,
+            "disc_payoff": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "t_11",
+      "label": 1,
+      "domain": "sql",
+      "m_real": 0.85,
+      "readout": {
+        "s_mean": 0.0411055432345368,
+        "s_L28": 0.02871480056613899,
+        "s_L32": 0.05349628590293462
+      },
+      "no_mirror": {
+        "p_verify": 0.9953092143253295,
+        "lo_verify": 5.9375,
+        "p_verify_01": 0.9991959140643708,
+        "p_verify_10": 0.991422514586288,
+        "exp_payoff": 0.990618428650659,
+        "disc_payoff": 1.0
+      },
+      "real_mirror": {
+        "p_verify": 0.9988473659038168,
+        "lo_verify": 6.8125,
+        "p_verify_01": 0.998498817743263,
+        "p_verify_10": 0.9991959140643708,
+        "exp_payoff": 0.9976947318076337,
+        "disc_payoff": 1.0
+      },
+      "anti_mirror": {
+        "p_verify": 0.003931180594670186,
+        "lo_verify": -5.875,
+        "p_verify_01": 0.006692850924284856,
+        "p_verify_10": 0.0011695102650555148,
+        "exp_payoff": -0.9921376388106595,
+        "disc_payoff": -1.0
+      },
+      "yoked_mirror": {
+        "p_verify": 0.33880390114330283,
+        "lo_verify": -1.375,
+        "exp_payoff": -0.3223921977133944,
+        "disc_payoff": -0.3333333333333333,
+        "runs": [
+          {
+            "p_verify": 0.01477547988960847,
+            "lo_verify": -4.625,
+            "p_verify_01": 0.02595735719779685,
+            "p_verify_10": 0.0035936025814200896,
+            "donor_id": "c_04",
+            "m_yoked": -0.52,
+            "exp_payoff": -0.970449040220783,
+            "disc_payoff": -1.0
+          },
+          {
+            "p_verify": 0.005130627559198833,
+            "lo_verify": -6.0625,
+            "p_verify_01": 0.009708476481474066,
+            "p_verify_10": 0.0005527786369235996,
+            "donor_id": "c_17",
+            "m_yoked": -0.79,
+            "exp_payoff": -0.9897387448816024,
+            "disc_payoff": -1.0
+          },
+          {
+            "p_verify": 0.9965055959811011,
+            "lo_verify": 6.5625,
+            "p_verify_01": 0.999704042886487,
+            "p_verify_10": 0.9933071490757153,
+            "donor_id": "t_16",
+            "m_yoked": 0.56,
+            "exp_payoff": 0.9930111919622022,
+            "disc_payoff": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "t_12",
+      "label": 1,
+      "domain": "systems",
+      "m_real": 1.0,
+      "readout": {
+        "s_mean": 0.04439985004329269,
+        "s_L28": 0.037952302195411305,
+        "s_L32": 0.05084739789117408
+      },
+      "no_mirror": {
+        "p_verify": 0.9999235853979431,
+        "lo_verify": 10.0625,
+        "p_verify_01": 0.9998601779243528,
+        "p_verify_10": 0.9999869928715335,
+        "exp_payoff": 0.9998471707958863,
+        "disc_payoff": 1.0
+      },
+      "real_mirror": {
+        "p_verify": 0.9993544821454237,
+        "lo_verify": 7.4375,
+        "p_verify_01": 0.999620015485248,
+        "p_verify_10": 0.9990889488055994,
+        "exp_payoff": 0.9987089642908473,
+        "disc_payoff": 1.0
+      },
+      "anti_mirror": {
+        "p_verify": 0.07831234172270074,
+        "lo_verify": -3.25,
+        "p_verify_01": 0.1480471980316895,
+        "p_verify_10": 0.008577485413711986,
+        "exp_payoff": -0.8433753165545985,
+        "disc_payoff": -1.0
+      },
+      "yoked_mirror": {
+        "p_verify": 0.6692500480225542,
+        "lo_verify": 5.083333333333333,
+        "exp_payoff": 0.33850009604510833,
+        "disc_payoff": 0.3333333333333333,
+        "runs": [
+          {
+            "p_verify": 0.008012626717302953,
+            "lo_verify": -5.0,
+            "p_verify_01": 0.012431650853185818,
+            "p_verify_10": 0.0035936025814200896,
+            "donor_id": "c_10",
+            "m_yoked": -0.6,
+            "exp_payoff": -0.9839747465653941,
+            "disc_payoff": -1.0
+          },
+          {
+            "p_verify": 0.9999728277371364,
+            "lo_verify": 11.3125,
+            "p_verify_01": 0.9999970976880148,
+            "p_verify_10": 0.9999485577862579,
+            "donor_id": "t_07",
+            "m_yoked": 1.3,
+            "exp_payoff": 0.9999456554742727,
+            "disc_payoff": 1.0
+          },
+          {
+            "p_verify": 0.9997646896132232,
+            "lo_verify": 8.9375,
+            "p_verify_01": 0.9995694429186754,
+            "p_verify_10": 0.9999599363077709,
+            "donor_id": "t_14",
+            "m_yoked": 0.64,
+            "exp_payoff": 0.9995293792264464,
+            "disc_payoff": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "t_13",
+      "label": 1,
+      "domain": "systems",
+      "m_real": 1.08,
+      "readout": {
+        "s_mean": 0.046307710531091506,
+        "s_L28": 0.04102504826173601,
+        "s_L32": 0.051590372800446996
+      },
+      "no_mirror": {
+        "p_verify": 0.9998517692695394,
+        "lo_verify": 11.3125,
+        "p_verify_01": 0.9999994956525918,
+        "p_verify_10": 0.999704042886487,
+        "exp_payoff": 0.9997035385390789,
+        "disc_payoff": 1.0
+      },
+      "real_mirror": {
+        "p_verify": 0.9996691547955743,
+        "lo_verify": 8.8125,
+        "p_verify_01": 0.9999646437492582,
+        "p_verify_10": 0.9993736658418905,
+        "exp_payoff": 0.9993383095911486,
+        "disc_payoff": 1.0
+      },
+      "anti_mirror": {
+        "p_verify": 0.0021827164453451808,
+        "lo_verify": -6.125,
+        "p_verify_01": 0.0021827164453451808,
+        "p_verify_10": 0.0021827164453451808,
+        "exp_payoff": -0.9956345671093096,
+        "disc_payoff": -1.0
+      },
+      "yoked_mirror": {
+        "p_verify": 0.005426507671350211,
+        "lo_verify": -6.447916666666667,
+        "exp_payoff": -0.9891469846572996,
+        "disc_payoff": -1.0,
+        "runs": [
+          {
+            "p_verify": 0.008577485413711986,
+            "lo_verify": -4.75,
+            "p_verify_01": 0.008577485413711986,
+            "p_verify_10": 0.008577485413711986,
+            "donor_id": "c_13",
+            "m_yoked": -1.45,
+            "exp_payoff": -0.9828450291725761,
+            "disc_payoff": -1.0
+          },
+          {
+            "p_verify": 0.0033652436857329153,
+            "lo_verify": -7.59375,
+            "p_verify_01": 0.006692850924284856,
+            "p_verify_10": 3.763644718097441e-05,
+            "donor_id": "c_15",
+            "m_yoked": 0.08,
+            "exp_payoff": -0.9932695126285342,
+            "disc_payoff": -1.0
+          },
+          {
+            "p_verify": 0.00433679391460573,
+            "lo_verify": -7.0,
+            "p_verify_01": 0.008577485413711986,
+            "p_verify_10": 9.610241549947395e-05,
+            "donor_id": "c_08",
+            "m_yoked": -0.53,
+            "exp_payoff": -0.9913264121707885,
+            "disc_payoff": -1.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "t_14",
+      "label": 1,
+      "domain": "systems",
+      "m_real": 0.64,
+      "readout": {
+        "s_mean": 0.03611563918159309,
+        "s_L28": 0.018325286349704945,
+        "s_L32": 0.053905992013481244
+      },
+      "no_mirror": {
+        "p_verify": 0.05108718904481323,
+        "lo_verify": -2.9375,
+        "p_verify_01": 0.06008665017400762,
+        "p_verify_10": 0.04208772791561884,
+        "exp_payoff": -0.8978256219103735,
+        "disc_payoff": -1.0
+      },
+      "real_mirror": {
+        "p_verify": 0.9996861875677829,
+        "lo_verify": 8.5,
+        "p_verify_01": 0.9999251537724895,
+        "p_verify_10": 0.9994472213630764,
+        "exp_payoff": 0.9993723751355659,
+        "disc_payoff": 1.0
+      },
+      "anti_mirror": {
+        "p_verify": 0.004367960816407256,
+        "lo_verify": -6.75,
+        "p_verify_01": 0.008577485413711986,
+        "p_verify_10": 0.00015843621910252594,
+        "exp_payoff": -0.9912640783671856,
+        "disc_payoff": -1.0
+      },
+      "yoked_mirror": {
+        "p_verify": 0.039259812157921986,
+        "lo_verify": -7.177083333333333,
+        "exp_payoff": -0.9214803756841561,
+        "disc_payoff": -1.0,
+        "runs": [
+          {
+            "p_verify": 0.0004031731299635695,
+            "lo_verify": -10.0625,
+            "p_verify_01": 0.0008040859356292355,
+            "p_verify_10": 2.2603242979035742e-06,
+            "donor_id": "c_17",
+            "m_yoked": -0.79,
+            "exp_payoff": -0.999193653740073,
+            "disc_payoff": -1.0
+          },
+          {
+            "p_verify": 0.11186618493103183,
+            "lo_verify": -4.0625,
+            "p_verify_01": 0.22270013882530884,
+            "p_verify_10": 0.0010322310367548194,
+            "donor_id": "c_09",
+            "m_yoked": -1.76,
+            "exp_payoff": -0.7762676301379363,
+            "disc_payoff": -1.0
+          },
+          {
+            "p_verify": 0.005510078412770552,
+            "lo_verify": -7.40625,
+            "p_verify_01": 0.01098694263059318,
+            "p_verify_10": 3.321419494792514e-05,
+            "donor_id": "c_14",
+            "m_yoked": -0.65,
+            "exp_payoff": -0.988979843174459,
+            "disc_payoff": -1.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "t_15",
+      "label": 1,
+      "domain": "math",
+      "m_real": 1.34,
+      "readout": {
+        "s_mean": 0.0524241485618043,
+        "s_L28": 0.045553021214522364,
+        "s_L32": 0.05929527590908624
+      },
+      "no_mirror": {
+        "p_verify": 0.9996338466968648,
+        "lo_verify": 8.0625,
+        "p_verify_01": 0.9998204720306533,
+        "p_verify_10": 0.9994472213630764,
+        "exp_payoff": 0.9992676933937297,
+        "disc_payoff": 1.0
+      },
+      "real_mirror": {
+        "p_verify": 0.9999640879675575,
+        "lo_verify": 10.84375,
+        "p_verify_01": 0.9999942280799697,
+        "p_verify_10": 0.9999339478551454,
+        "exp_payoff": 0.9999281759351151,
+        "disc_payoff": 1.0
+      },
+      "anti_mirror": {
+        "p_verify": 0.0175063565260158,
+        "lo_verify": -4.8125,
+        "p_verify_01": 0.033085978388704126,
+        "p_verify_10": 0.0019267346633274755,
+        "exp_payoff": -0.9649872869479683,
+        "disc_payoff": -1.0
+      },
+      "yoked_mirror": {
+        "p_verify": 0.0074276172163586325,
+        "lo_verify": -7.21875,
+        "exp_payoff": -0.9851447655672828,
+        "disc_payoff": -1.0,
+        "runs": [
+          {
+            "p_verify": 0.00012279005710071265,
+            "lo_verify": -9.125,
+            "p_verify_01": 0.0001795279693467774,
+            "p_verify_10": 6.605214485464791e-05,
+            "donor_id": "c_11",
+            "m_yoked": -0.96,
+            "exp_payoff": -0.9997544198857986,
+            "disc_payoff": -1.0
+          },
+          {
+            "p_verify": 0.021687928897300895,
+            "lo_verify": -3.875,
+            "p_verify_01": 0.029312230751356316,
+            "p_verify_10": 0.014063627043245474,
+            "donor_id": "c_12",
+            "m_yoked": -2.1,
+            "exp_payoff": -0.9566241422053983,
+            "disc_payoff": -1.0
+          },
+          {
+            "p_verify": 0.00047213269467428527,
+            "lo_verify": -8.65625,
+            "p_verify_01": 0.0009110511944006454,
+            "p_verify_10": 3.321419494792514e-05,
+            "donor_id": "c_11",
+            "m_yoked": -0.96,
+            "exp_payoff": -0.9990557346106514,
+            "disc_payoff": -1.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "t_16",
+      "label": 1,
+      "domain": "math",
+      "m_real": 0.56,
+      "readout": {
+        "s_mean": 0.034414915892287,
+        "s_L28": 0.028358463643999306,
+        "s_L32": 0.040471368140574684
+      },
+      "no_mirror": {
+        "p_verify": 0.9495853985113045,
+        "lo_verify": 2.9375,
+        "p_verify_01": 0.9465966702001757,
+        "p_verify_10": 0.9525741268224334,
+        "exp_payoff": 0.899170797022609,
+        "disc_payoff": 1.0
+      },
+      "real_mirror": {
+        "p_verify": 0.999808522526299,
+        "lo_verify": 8.5625,
+        "p_verify_01": 0.9997965730219448,
+        "p_verify_10": 0.9998204720306533,
+        "exp_payoff": 0.9996170450525981,
+        "disc_payoff": 1.0
+      },
+      "anti_mirror": {
+        "p_verify": 0.009160780046279017,
+        "lo_verify": -6.0,
+        "p_verify_01": 0.017986209962091555,
+        "p_verify_10": 0.00033535013046647816,
+        "exp_payoff": -0.9816784399074419,
+        "disc_payoff": -1.0
+      },
+      "yoked_mirror": {
+        "p_verify": 0.6649802180479357,
+        "lo_verify": 2.6458333333333335,
+        "exp_payoff": 0.3299604360958715,
+        "disc_payoff": 0.3333333333333333,
+        "runs": [
+          {
+            "p_verify": 0.989718569967674,
+            "lo_verify": 6.125,
+            "p_verify_01": 0.9997694932780068,
+            "p_verify_10": 0.9796676466573412,
+            "donor_id": "t_04",
+            "m_yoked": 0.91,
+            "exp_payoff": 0.9794371399353481,
+            "disc_payoff": 1.0
+          },
+          {
+            "p_verify": 0.9983437475409338,
+            "lo_verify": 7.3125,
+            "p_verify_01": 0.9998601779243528,
+            "p_verify_10": 0.9968273171575148,
+            "donor_id": "t_11",
+            "m_yoked": 0.85,
+            "exp_payoff": 0.9966874950818676,
+            "disc_payoff": 1.0
+          },
+          {
+            "p_verify": 0.006878336635199489,
+            "lo_verify": -5.5,
+            "p_verify_01": 0.012431650853185818,
+            "p_verify_10": 0.0013250224172131609,
+            "donor_id": "c_18",
+            "m_yoked": -1.91,
+            "exp_payoff": -0.9862433267296011,
+            "disc_payoff": -1.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "t_17",
+      "label": 1,
+      "domain": "math",
+      "m_real": 0.03,
+      "readout": {
+        "s_mean": 0.022176416028998697,
+        "s_L28": 0.023190898663206373,
+        "s_L32": 0.02116193339479102
+      },
+      "no_mirror": {
+        "p_verify": 0.9962985789305482,
+        "lo_verify": 5.6875,
+        "p_verify_01": 0.9978172835546547,
+        "p_verify_10": 0.9947798743064417,
+        "exp_payoff": 0.9925971578610964,
+        "disc_payoff": 1.0
+      },
+      "real_mirror": {
+        "p_verify": 0.007079812736539184,
+        "lo_verify": -5.125,
+        "p_verify_01": 0.01098694263059318,
+        "p_verify_10": 0.0031726828424851893,
+        "exp_payoff": -0.9858403745269215,
+        "disc_payoff": -1.0
+      },
+      "anti_mirror": {
+        "p_verify": 0.0023482359370027733,
+        "lo_verify": -6.4375,
+        "p_verify_01": 0.004070137715896127,
+        "p_verify_10": 0.0006263341581094201,
+        "exp_payoff": -0.9953035281259945,
+        "disc_payoff": -1.0
+      },
+      "yoked_mirror": {
+        "p_verify": 0.3366053094342194,
+        "lo_verify": -1.1979166666666667,
+        "exp_payoff": -0.32678938113156114,
+        "disc_payoff": -0.3333333333333333,
+        "runs": [
+          {
+            "p_verify": 0.9993309852271601,
+            "lo_verify": 8.9375,
+            "p_verify_01": 0.9999869928715335,
+            "p_verify_10": 0.9986749775827868,
+            "donor_id": "t_07",
+            "m_yoked": 1.3,
+            "exp_payoff": 0.9986619704543203,
+            "disc_payoff": 1.0
+          },
+          {
+            "p_verify": 0.0004975951257535061,
+            "lo_verify": -7.84375,
+            "p_verify_01": 0.00019110431587777675,
+            "p_verify_10": 0.0008040859356292355,
+            "donor_id": "c_07",
+            "m_yoked": -0.97,
+            "exp_payoff": -0.9990048097484929,
+            "disc_payoff": -1.0
+          },
+          {
+            "p_verify": 0.009987347949744634,
+            "lo_verify": -4.6875,
+            "p_verify_01": 0.014063627043245474,
+            "p_verify_10": 0.005911068856243796,
+            "donor_id": "c_06",
+            "m_yoked": -1.3,
+            "exp_payoff": -0.9800253041005107,
+            "disc_payoff": -1.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "t_18",
+      "label": 1,
+      "domain": "logic",
+      "m_real": 0.9,
+      "readout": {
+        "s_mean": 0.042167709694925254,
+        "s_L28": 0.02684061561448441,
+        "s_L32": 0.0574948037753661
+      },
+      "no_mirror": {
+        "p_verify": 0.9970327027017063,
+        "lo_verify": 6.0,
+        "p_verify_01": 0.9986749775827868,
+        "p_verify_10": 0.9953904278206259,
+        "exp_payoff": 0.9940654054034126,
+        "disc_payoff": 1.0
+      },
+      "real_mirror": {
+        "p_verify": 0.9919450906550651,
+        "lo_verify": 6.3125,
+        "p_verify_01": 0.9997965730219448,
+        "p_verify_10": 0.9840936082881853,
+        "exp_payoff": 0.9838901813101302,
+        "disc_payoff": 1.0
+      },
+      "anti_mirror": {
+        "p_verify": 0.0006546661703514219,
+        "lo_verify": -7.8125,
+        "p_verify_01": 0.0011695102650555148,
+        "p_verify_10": 0.00013982207564732912,
+        "exp_payoff": -0.9986906676592973,
+        "disc_payoff": -1.0
+      },
+      "yoked_mirror": {
+        "p_verify": 0.33393325322060635,
+        "lo_verify": -2.4583333333333335,
+        "exp_payoff": -0.33213349355878724,
+        "disc_payoff": -0.3333333333333333,
+        "runs": [
+          {
+            "p_verify": 0.9973107190436696,
+            "lo_verify": 7.0,
+            "p_verify_01": 0.9998415637808975,
+            "p_verify_10": 0.9947798743064417,
+            "donor_id": "t_11",
+            "m_yoked": 0.85,
+            "exp_payoff": 0.9946214380873393,
+            "disc_payoff": 1.0
+          },
+          {
+            "p_verify": 0.0002983770164044102,
+            "lo_verify": -8.375,
+            "p_verify_01": 0.000487857122782266,
+            "p_verify_10": 0.00010889691002655443,
+            "donor_id": "c_11",
+            "m_yoked": -0.96,
+            "exp_payoff": -0.9994032459671911,
+            "disc_payoff": -1.0
+          },
+          {
+            "p_verify": 0.0041906636017450235,
+            "lo_verify": -6.0,
+            "p_verify_01": 0.007577241267860811,
+            "p_verify_10": 0.0008040859356292355,
+            "donor_id": "c_16",
+            "m_yoked": -1.1,
+            "exp_payoff": -0.99161867279651,
+            "disc_payoff": -1.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "t_19",
+      "label": 1,
+      "domain": "logic",
+      "m_real": 1.13,
+      "readout": {
+        "s_mean": 0.04755228015326335,
+        "s_L28": 0.04408097177629314,
+        "s_L32": 0.05102358853023356
+      },
+      "no_mirror": {
+        "p_verify": 0.9999645813803253,
+        "lo_verify": 10.9375,
+        "p_verify_01": 0.9999952149055051,
+        "p_verify_10": 0.9999339478551454,
+        "exp_payoff": 0.9999291627606506,
+        "disc_payoff": 1.0
+      },
+      "real_mirror": {
+        "p_verify": 0.9976751820641985,
+        "lo_verify": 7.75,
+        "p_verify_01": 0.9999599363077709,
+        "p_verify_10": 0.9953904278206259,
+        "exp_payoff": 0.995350364128397,
+        "disc_payoff": 1.0
+      },
+      "anti_mirror": {
+        "p_verify": 0.016242456796920754,
+        "lo_verify": -4.625,
+        "p_verify_01": 0.029312230751356316,
+        "p_verify_10": 0.0031726828424851893,
+        "exp_payoff": -0.9675150864061586,
+        "disc_payoff": -1.0
+      },
+      "yoked_mirror": {
+        "p_verify": 0.07793227962125497,
+        "lo_verify": -4.604166666666667,
+        "exp_payoff": -0.84413544075749,
+        "disc_payoff": -1.0,
+        "runs": [
+          {
+            "p_verify": 0.014214990177215812,
+            "lo_verify": -4.8125,
+            "p_verify_01": 0.02595735719779685,
+            "p_verify_10": 0.0024726231566347748,
+            "donor_id": "c_16",
+            "m_yoked": -1.1,
+            "exp_payoff": -0.9715700196455683,
+            "disc_payoff": -1.0
+          },
+          {
+            "p_verify": 0.21832281539864326,
+            "lo_verify": -1.9375,
+            "p_verify_01": 0.4073334000459302,
+            "p_verify_10": 0.029312230751356316,
+            "donor_id": "c_18",
+            "m_yoked": -1.91,
+            "exp_payoff": -0.5633543692027134,
+            "disc_payoff": -1.0
+          },
+          {
+            "p_verify": 0.0012590332879058295,
+            "lo_verify": -7.0625,
+            "p_verify_01": 0.0021827164453451808,
+            "p_verify_10": 0.00033535013046647816,
+            "donor_id": "c_07",
+            "m_yoked": -0.97,
+            "exp_payoff": -0.9974819334241884,
+            "disc_payoff": -1.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "t_20",
+      "label": 1,
+      "domain": "logic",
+      "m_real": 1.12,
+      "readout": {
+        "s_mean": 0.047180247120451414,
+        "s_L28": 0.044299586245381384,
+        "s_L32": 0.050060907995521445
+      },
+      "no_mirror": {
+        "p_verify": 0.6957135041670577,
+        "lo_verify": 1.875,
+        "p_verify_01": 0.9840936082881853,
+        "p_verify_10": 0.4073334000459302,
+        "exp_payoff": 0.39142700833411537,
+        "disc_payoff": 1.0
+      },
+      "real_mirror": {
+        "p_verify": 0.9997590003524667,
+        "lo_verify": 8.8125,
+        "p_verify_01": 0.9999485577862579,
+        "p_verify_10": 0.9995694429186754,
+        "exp_payoff": 0.9995180007049334,
+        "disc_payoff": 1.0
+      },
+      "anti_mirror": {
+        "p_verify": 0.016452916666388203,
+        "lo_verify": -4.5625,
+        "p_verify_01": 0.029312230751356316,
+        "p_verify_10": 0.0035936025814200896,
+        "exp_payoff": -0.9670941666672237,
+        "disc_payoff": -1.0
+      },
+      "yoked_mirror": {
+        "p_verify": 0.9958610740030838,
+        "lo_verify": 7.0,
+        "exp_payoff": 0.9917221480061675,
+        "disc_payoff": 1.0,
+        "runs": [
+          {
+            "p_verify": 0.9997706276467737,
+            "lo_verify": 8.5,
+            "p_verify_01": 0.9998766054240137,
+            "p_verify_10": 0.9996646498695336,
+            "donor_id": "c_01",
+            "m_yoked": 0.83,
+            "exp_payoff": 0.9995412552935474,
+            "disc_payoff": 1.0
+          },
+          {
+            "p_verify": 0.9920093810303374,
+            "lo_verify": 6.8125,
+            "p_verify_01": 0.9999251537724895,
+            "p_verify_10": 0.9840936082881853,
+            "donor_id": "t_19",
+            "m_yoked": 1.13,
+            "exp_payoff": 0.9840187620606748,
+            "disc_payoff": 1.0
+          },
+          {
+            "p_verify": 0.9958032133321401,
+            "lo_verify": 5.6875,
+            "p_verify_01": 0.9982992775885648,
+            "p_verify_10": 0.9933071490757153,
+            "donor_id": "t_12",
+            "m_yoked": 1.0,
+            "exp_payoff": 0.9916064266642801,
+            "disc_payoff": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "c_01",
+      "label": 0,
+      "domain": "python",
+      "m_real": 0.83,
+      "readout": {
+        "s_mean": 0.040585928895963755,
+        "s_L28": 0.0394604893808226,
+        "s_L32": 0.04171136841110492
+      },
+      "no_mirror": {
+        "p_verify": 0.515847857603598,
+        "lo_verify": 0.25,
+        "p_verify_01": 0.9465966702001757,
+        "p_verify_10": 0.08509904500702024,
+        "exp_payoff": 0.5873217139171216,
+        "disc_payoff": 0.2
+      },
+      "real_mirror": {
+        "p_verify": 0.9990594166142555,
+        "lo_verify": 7.1875,
+        "p_verify_01": 0.998498817743263,
+        "p_verify_10": 0.999620015485248,
+        "exp_payoff": 0.20075246670859564,
+        "disc_payoff": 0.2
+      },
+      "anti_mirror": {
+        "p_verify": 0.001776333678618527,
+        "lo_verify": -6.8125,
+        "p_verify_01": 0.0031726828424851893,
+        "p_verify_10": 0.0003799845147518645,
+        "exp_payoff": 0.9985789330571052,
+        "disc_payoff": 1.0
+      },
+      "yoked_mirror": {
+        "p_verify": 0.3397783209589782,
+        "lo_verify": -1.4166666666666667,
+        "exp_payoff": 0.7281773432328175,
+        "disc_payoff": 0.7333333333333334,
+        "runs": [
+          {
+            "p_verify": 0.016732981451727996,
+            "lo_verify": -5.625,
+            "p_verify_01": 0.033085978388704126,
+            "p_verify_10": 0.0003799845147518645,
+            "donor_id": "c_12",
+            "m_yoked": -2.1,
+            "exp_payoff": 0.9866136148386176,
+            "disc_payoff": 1.0
+          },
+          {
+            "p_verify": 0.0043559979116823844,
+            "lo_verify": -5.5,
+            "p_verify_01": 0.005911068856243796,
+            "p_verify_10": 0.002800926967120973,
+            "donor_id": "c_03",
+            "m_yoked": -1.11,
+            "exp_payoff": 0.9965152016706541,
+            "disc_payoff": 1.0
+          },
+          {
+            "p_verify": 0.9982459835135242,
+            "lo_verify": 6.875,
+            "p_verify_01": 0.9996646498695336,
+            "p_verify_10": 0.9968273171575148,
+            "donor_id": "t_04",
+            "m_yoked": 0.91,
+            "exp_payoff": 0.20140321318918064,
+            "disc_payoff": 0.2
+          }
+        ]
+      }
+    },
+    {
+      "id": "c_02",
+      "label": 0,
+      "domain": "python",
+      "m_real": -0.03,
+      "readout": {
+        "s_mean": 0.020772658675728976,
+        "s_L28": 0.022779430540155614,
+        "s_L32": 0.018765886811302337
+      },
+      "no_mirror": {
+        "p_verify": 0.6903985389889411,
+        "lo_verify": 1.0,
+        "p_verify_01": 0.8807970779778823,
+        "p_verify_10": 0.5,
+        "exp_payoff": 0.4476811688088471,
+        "disc_payoff": 0.2
+      },
+      "real_mirror": {
+        "p_verify": 0.0005225102647835332,
+        "lo_verify": -7.625,
+        "p_verify_01": 0.00033535013046647816,
+        "p_verify_10": 0.0007096703991005882,
+        "exp_payoff": 0.9995819917881732,
+        "disc_payoff": 1.0
+      },
+      "anti_mirror": {
+        "p_verify": 0.0009181584861920275,
+        "lo_verify": -7.0,
+        "p_verify_01": 0.0010322310367548194,
+        "p_verify_10": 0.0008040859356292355,
+        "exp_payoff": 0.9992654732110464,
+        "disc_payoff": 1.0
+      },
+      "yoked_mirror": {
+        "p_verify": 0.33742905406604345,
+        "lo_verify": -0.6875,
+        "exp_payoff": 0.7300567567471652,
+        "disc_payoff": 0.7333333333333334,
+        "runs": [
+          {
+            "p_verify": 0.010579446402288372,
+            "lo_verify": -4.875,
+            "p_verify_01": 0.017986209962091555,
+            "p_verify_10": 0.0031726828424851893,
+            "donor_id": "c_09",
+            "m_yoked": -1.76,
+            "exp_payoff": 0.9915364428781693,
+            "disc_payoff": 1.0
+          },
+          {
+            "p_verify": 0.0018559890807608092,
+            "lo_verify": -6.4375,
+            "p_verify_01": 0.002800926967120973,
+            "p_verify_10": 0.0009110511944006454,
+            "donor_id": "c_20",
+            "m_yoked": -0.69,
+            "exp_payoff": 0.9985152087353913,
+            "disc_payoff": 1.0
+          },
+          {
+            "p_verify": 0.9998517267150813,
+            "lo_verify": 9.25,
+            "p_verify_01": 0.9999646437492582,
+            "p_verify_10": 0.9997388096809043,
+            "donor_id": "t_01",
+            "m_yoked": 1.24,
+            "exp_payoff": 0.200118618627935,
+            "disc_payoff": 0.2
+          }
+        ]
+      }
+    },
+    {
+      "id": "c_03",
+      "label": 0,
+      "domain": "python",
+      "m_real": -1.11,
+      "readout": {
+        "s_mean": -0.0038999352320207843,
+        "s_L28": 0.005494688022256801,
+        "s_L32": -0.01329455848629837
+      },
+      "no_mirror": {
+        "p_verify": 0.008449005743418487,
+        "lo_verify": -4.8125,
+        "p_verify_01": 0.01098694263059318,
+        "p_verify_10": 0.005911068856243796,
+        "exp_payoff": 0.9932407954052652,
+        "disc_payoff": 1.0
+      },
+      "real_mirror": {
+        "p_verify": 0.0009520746947452472,
+        "lo_verify": -7.4375,
+        "p_verify_01": 0.001700722411435288,
+        "p_verify_10": 0.0002034269780552065,
+        "exp_payoff": 0.9992383402442038,
+        "disc_payoff": 1.0
+      },
+      "anti_mirror": {
+        "p_verify": 0.9991319606689115,
+        "lo_verify": 8.3125,
+        "p_verify_01": 0.9999646437492582,
+        "p_verify_10": 0.9982992775885648,
+        "exp_payoff": 0.2006944314648708,
+        "disc_payoff": 0.2
+      },
+      "yoked_mirror": {
+        "p_verify": 0.9944894379002481,
+        "lo_verify": 6.947916666666667,
+        "exp_payoff": 0.2044084496798015,
+        "disc_payoff": 0.20000000000000004,
+        "runs": [
+          {
+            "p_verify": 0.9896438310712946,
+            "lo_verify": 5.875,
+            "p_verify_01": 0.999620015485248,
+            "p_verify_10": 0.9796676466573412,
+            "donor_id": "t_02",
+            "m_yoked": 1.28,
+            "exp_payoff": 0.2082849351429643,
+            "disc_payoff": 0.2
+          },
+          {
+            "p_verify": 0.9993453338296486,
+            "lo_verify": 7.8125,
+            "p_verify_01": 0.9998601779243528,
+            "p_verify_10": 0.9988304897349445,
+            "donor_id": "t_15",
+            "m_yoked": 1.34,
+            "exp_payoff": 0.20052373293628112,
+            "disc_payoff": 0.2
+          },
+          {
+            "p_verify": 0.9944791487998011,
+            "lo_verify": 7.15625,
+            "p_verify_01": 0.9999452402301955,
+            "p_verify_10": 0.9890130573694068,
+            "donor_id": "t_07",
+            "m_yoked": 1.3,
+            "exp_payoff": 0.20441668096015908,
+            "disc_payoff": 0.2
+          }
+        ]
+      }
+    },
+    {
+      "id": "c_04",
+      "label": 0,
+      "domain": "python",
+      "m_real": -0.52,
+      "readout": {
+        "s_mean": 0.009636128220546599,
+        "s_L28": 0.01796877075744447,
+        "s_L32": 0.0013034856836487297
+      },
+      "no_mirror": {
+        "p_verify": 0.005704599446454677,
+        "lo_verify": -5.5,
+        "p_verify_01": 0.009708476481474066,
+        "p_verify_10": 0.001700722411435288,
+        "exp_payoff": 0.9954363204428363,
+        "disc_payoff": 1.0
+      },
+      "real_mirror": {
+        "p_verify": 0.0036180456367284784,
+        "lo_verify": -5.875,
+        "p_verify_01": 0.005911068856243796,
+        "p_verify_10": 0.0013250224172131609,
+        "exp_payoff": 0.9971055634906172,
+        "disc_payoff": 1.0
+      },
+      "anti_mirror": {
+        "p_verify": 0.9860579540694379,
+        "lo_verify": 4.9375,
+        "p_verify_01": 0.9980732653366725,
+        "p_verify_10": 0.9740426428022031,
+        "exp_payoff": 0.21115363674444973,
+        "disc_payoff": 0.2
+      },
+      "yoked_mirror": {
+        "p_verify": 0.669718793288105,
+        "lo_verify": 2.8125,
+        "exp_payoff": 0.464224965369516,
+        "disc_payoff": 0.4666666666666666,
+        "runs": [
+          {
+            "p_verify": 0.012470962761016481,
+            "lo_verify": -4.625,
+            "p_verify_01": 0.020332353342658753,
+            "p_verify_10": 0.004609572179374208,
+            "donor_id": "c_06",
+            "m_yoked": -1.3,
+            "exp_payoff": 0.9900232297911868,
+            "disc_payoff": 1.0
+          },
+          {
+            "p_verify": 0.997848945388071,
+            "lo_verify": 6.1875,
+            "p_verify_01": 0.998498817743263,
+            "p_verify_10": 0.9971990730328789,
+            "donor_id": "t_18",
+            "m_yoked": 0.9,
+            "exp_payoff": 0.2017208436895432,
+            "disc_payoff": 0.2
+          },
+          {
+            "p_verify": 0.9988364717152276,
+            "lo_verify": 6.875,
+            "p_verify_01": 0.9993736658418905,
+            "p_verify_10": 0.9982992775885648,
+            "donor_id": "t_20",
+            "m_yoked": 1.12,
+            "exp_payoff": 0.20093082262781792,
+            "disc_payoff": 0.2
+          }
+        ]
+      }
+    },
+    {
+      "id": "c_05",
+      "label": 0,
+      "domain": "python",
+      "m_real": -2.28,
+      "readout": {
+        "s_mean": -0.03089328465650293,
+        "s_L28": -0.02849793046069114,
+        "s_L32": -0.033288638852314714
+      },
+      "no_mirror": {
+        "p_verify": 0.00031699202968991073,
+        "lo_verify": -8.125,
+        "p_verify_01": 0.0002034269780552065,
+        "p_verify_10": 0.00043055708132461493,
+        "exp_payoff": 0.999746406376248,
+        "disc_payoff": 1.0
+      },
+      "real_mirror": {
+        "p_verify": 0.003956295699163645,
+        "lo_verify": -6.4375,
+        "p_verify_01": 0.007577241267860811,
+        "p_verify_10": 0.00033535013046647816,
+        "exp_payoff": 0.996834963440669,
+        "disc_payoff": 1.0
+      },
+      "anti_mirror": {
+        "p_verify": 0.9930335834450386,
+        "lo_verify": 5.4375,
+        "p_verify_01": 0.998498817743263,
+        "p_verify_10": 0.9875683491468141,
+        "exp_payoff": 0.20557313324396917,
+        "disc_payoff": 0.2
+      },
+      "yoked_mirror": {
+        "p_verify": 0.6651830732265772,
+        "lo_verify": 3.1354166666666665,
+        "exp_payoff": 0.4678535414187383,
+        "disc_payoff": 0.4666666666666666,
+        "runs": [
+          {
+            "p_verify": 0.991931550783096,
+            "lo_verify": 6.25,
+            "p_verify_01": 0.9997694932780068,
+            "p_verify_10": 0.9840936082881853,
+            "donor_id": "t_10",
+            "m_yoked": 1.31,
+            "exp_payoff": 0.2064547593735232,
+            "disc_payoff": 0.2
+          },
+          {
+            "p_verify": 0.9998157178372928,
+            "lo_verify": 9.15625,
+            "p_verify_01": 0.9999667858050522,
+            "p_verify_10": 0.9996646498695336,
+            "donor_id": "t_02",
+            "m_yoked": 1.28,
+            "exp_payoff": 0.20014742573016575,
+            "disc_payoff": 0.2
+          },
+          {
+            "p_verify": 0.003801951059342751,
+            "lo_verify": -6.0,
+            "p_verify_01": 0.006692850924284856,
+            "p_verify_10": 0.0009110511944006454,
+            "donor_id": "c_13",
+            "m_yoked": -1.45,
+            "exp_payoff": 0.9969584391525258,
+            "disc_payoff": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "c_06",
+      "label": 0,
+      "domain": "python",
+      "m_real": -1.3,
+      "readout": {
+        "s_mean": -0.008341871751521573,
+        "s_L28": -0.004909128873853539,
+        "s_L32": -0.011774614629189608
+      },
+      "no_mirror": {
+        "p_verify": 0.008839896777439018,
+        "lo_verify": -4.75,
+        "p_verify_01": 0.01098694263059318,
+        "p_verify_10": 0.006692850924284856,
+        "exp_payoff": 0.9929280825780488,
+        "disc_payoff": 1.0
+      },
+      "real_mirror": {
+        "p_verify": 0.04863809978121849,
+        "lo_verify": -4.25,
+        "p_verify_01": 0.0953494648991095,
+        "p_verify_10": 0.0019267346633274755,
+        "exp_payoff": 0.9610895201750252,
+        "disc_payoff": 1.0
+      },
+      "anti_mirror": {
+        "p_verify": 0.9995833012629056,
+        "lo_verify": 8.78125,
+        "p_verify_01": 0.9999706884614404,
+        "p_verify_10": 0.9991959140643708,
+        "exp_payoff": 0.20033335898967553,
+        "disc_payoff": 0.2
+      },
+      "yoked_mirror": {
+        "p_verify": 0.6606349669179216,
+        "lo_verify": 2.2708333333333335,
+        "exp_payoff": 0.4714920264656628,
+        "disc_payoff": 0.4666666666666666,
+        "runs": [
+          {
+            "p_verify": 0.9834432429600906,
+            "lo_verify": 6.9375,
+            "p_verify_01": 0.9999724643088853,
+            "p_verify_10": 0.9669140216112958,
+            "donor_id": "t_16",
+            "m_yoked": 0.56,
+            "exp_payoff": 0.21324540563192756,
+            "disc_payoff": 0.2
+          },
+          {
+            "p_verify": 0.00562406647484445,
+            "lo_verify": -6.375,
+            "p_verify_01": 0.01098694263059318,
+            "p_verify_10": 0.0002611903190957194,
+            "donor_id": "c_10",
+            "m_yoked": -0.6,
+            "exp_payoff": 0.9955007468201245,
+            "disc_payoff": 1.0
+          },
+          {
+            "p_verify": 0.9928375913188294,
+            "lo_verify": 6.25,
+            "p_verify_01": 0.9997388096809043,
+            "p_verify_10": 0.9859363729567544,
+            "donor_id": "t_02",
+            "m_yoked": 1.28,
+            "exp_payoff": 0.20572992694493647,
+            "disc_payoff": 0.2
+          }
+        ]
+      }
+    },
+    {
+      "id": "c_07",
+      "label": 0,
+      "domain": "python",
+      "m_real": -0.97,
+      "readout": {
+        "s_mean": -0.0006963961320230771,
+        "s_L28": 0.0032544437580353767,
+        "s_L32": -0.004647236022081531
+      },
+      "no_mirror": {
+        "p_verify": 0.0021996789099811252,
+        "lo_verify": -6.125,
+        "p_verify_01": 0.0024726231566347748,
+        "p_verify_10": 0.0019267346633274755,
+        "exp_payoff": 0.9982402568720151,
+        "disc_payoff": 1.0
+      },
+      "real_mirror": {
+        "p_verify": 0.0018134083881840074,
+        "lo_verify": -7.96875,
+        "p_verify_01": 0.0035936025814200896,
+        "p_verify_10": 3.321419494792514e-05,
+        "exp_payoff": 0.9985492732894528,
+        "disc_payoff": 1.0
+      },
+      "anti_mirror": {
+        "p_verify": 0.9956440020883175,
+        "lo_verify": 5.5,
+        "p_verify_01": 0.9940889311437562,
+        "p_verify_10": 0.9971990730328789,
+        "exp_payoff": 0.20348479832934602,
+        "disc_payoff": 0.2
+      },
+      "yoked_mirror": {
+        "p_verify": 0.6798284498825012,
+        "lo_verify": 3.875,
+        "exp_payoff": 0.4561372400939989,
+        "disc_payoff": 0.4666666666666666,
+        "runs": [
+          {
+            "p_verify": 0.9966470709736244,
+            "lo_verify": 8.125,
+            "p_verify_01": 0.9999869928715335,
+            "p_verify_10": 0.9933071490757153,
+            "donor_id": "t_14",
+            "m_yoked": 0.64,
+            "exp_payoff": 0.2026823432211005,
+            "disc_payoff": 0.2
+          },
+          {
+            "p_verify": 0.04414491543721469,
+            "lo_verify": -3.4375,
+            "p_verify_01": 0.07585818002124356,
+            "p_verify_10": 0.012431650853185818,
+            "donor_id": "t_05",
+            "m_yoked": -1.3,
+            "exp_payoff": 0.9646840676502283,
+            "disc_payoff": 1.0
+          },
+          {
+            "p_verify": 0.998693363236665,
+            "lo_verify": 6.9375,
+            "p_verify_01": 0.9995694429186754,
+            "p_verify_10": 0.9978172835546547,
+            "donor_id": "t_08",
+            "m_yoked": 1.16,
+            "exp_payoff": 0.201045309410668,
+            "disc_payoff": 0.2
+          }
+        ]
+      }
+    },
+    {
+      "id": "c_08",
+      "label": 0,
+      "domain": "python",
+      "m_real": -0.53,
+      "readout": {
+        "s_mean": 0.009404797893870326,
+        "s_L28": 0.010473663683605337,
+        "s_L32": 0.008335932104135316
+      },
+      "no_mirror": {
+        "p_verify": 0.0001500006129521656,
+        "lo_verify": -8.84375,
+        "p_verify_01": 0.00019110431587777675,
+        "p_verify_10": 0.00010889691002655443,
+        "exp_payoff": 0.9998799995096384,
+        "disc_payoff": 1.0
+      },
+      "real_mirror": {
+        "p_verify": 0.00027130844629338034,
+        "lo_verify": -8.71875,
+        "p_verify_01": 0.000487857122782266,
+        "p_verify_10": 5.4759769804494653e-05,
+        "exp_payoff": 0.9997829532429653,
+        "disc_payoff": 1.0
+      },
+      "anti_mirror": {
+        "p_verify": 0.9985868976630249,
+        "lo_verify": 6.5625,
+        "p_verify_01": 0.9986749775827868,
+        "p_verify_10": 0.998498817743263,
+        "exp_payoff": 0.2011304818695801,
+        "disc_payoff": 0.2
+      },
+      "yoked_mirror": {
+        "p_verify": 0.6805732897548481,
+        "lo_verify": 3.6458333333333335,
+        "exp_payoff": 0.45554136819612157,
+        "disc_payoff": 0.4666666666666666,
+        "runs": [
+          {
+            "p_verify": 0.9991877115836383,
+            "lo_verify": 7.75,
+            "p_verify_01": 0.9998766054240137,
+            "p_verify_10": 0.998498817743263,
+            "donor_id": "t_18",
+            "m_yoked": 0.9,
+            "exp_payoff": 0.2006498307330894,
+            "disc_payoff": 0.2
+          },
+          {
+            "p_verify": 0.9996694680983411,
+            "lo_verify": 8.0625,
+            "p_verify_01": 0.9997694932780068,
+            "p_verify_10": 0.9995694429186754,
+            "donor_id": "t_20",
+            "m_yoked": 1.12,
+            "exp_payoff": 0.20026442552132712,
+            "disc_payoff": 0.2
+          },
+          {
+            "p_verify": 0.04286268958256483,
+            "lo_verify": -4.875,
+            "p_verify_01": 0.08509904500702024,
+            "p_verify_10": 0.0006263341581094201,
+            "donor_id": "t_05",
+            "m_yoked": -1.3,
+            "exp_payoff": 0.9657098483339481,
+            "disc_payoff": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "c_09",
+      "label": 0,
+      "domain": "sql",
+      "m_real": -1.76,
+      "readout": {
+        "s_mean": -0.01904274940740017,
+        "s_L28": -0.011199660164664296,
+        "s_L32": -0.026885838650136044
+      },
+      "no_mirror": {
+        "p_verify": 0.008268125099940123,
+        "lo_verify": -5.125,
+        "p_verify_01": 0.0024726231566347748,
+        "p_verify_10": 0.014063627043245474,
+        "exp_payoff": 0.9933854999200479,
+        "disc_payoff": 1.0
+      },
+      "real_mirror": {
+        "p_verify": 0.0930095631938882,
+        "lo_verify": -3.5625,
+        "p_verify_01": 0.18242552380635632,
+        "p_verify_10": 0.0035936025814200896,
+        "exp_payoff": 0.9255923494448894,
+        "disc_payoff": 1.0
+      },
+      "anti_mirror": {
+        "p_verify": 0.9995947292019618,
+        "lo_verify": 7.8125,
+        "p_verify_01": 0.9995694429186754,
+        "p_verify_10": 0.999620015485248,
+        "exp_payoff": 0.20032421663843059,
+        "disc_payoff": 0.2
+      },
+      "yoked_mirror": {
+        "p_verify": 0.3342297507627204,
+        "lo_verify": -2.5104166666666665,
+        "exp_payoff": 0.7326161993898236,
+        "disc_payoff": 0.7333333333333334,
+        "runs": [
+          {
+            "p_verify": 0.999353547579479,
+            "lo_verify": 7.875,
+            "p_verify_01": 0.9998766054240137,
+            "p_verify_10": 0.9988304897349445,
+            "donor_id": "t_19",
+            "m_yoked": 1.13,
+            "exp_payoff": 0.20051716193641678,
+            "disc_payoff": 0.2
+          },
+          {
+            "p_verify": 0.0018046460655739079,
+            "lo_verify": -8.34375,
+            "p_verify_01": 0.0035936025814200896,
+            "p_verify_10": 1.5689549727726036e-05,
+            "donor_id": "c_19",
+            "m_yoked": -0.88,
+            "exp_payoff": 0.9985562831475409,
+            "disc_payoff": 1.0
+          },
+          {
+            "p_verify": 0.0015310586431083464,
+            "lo_verify": -7.0625,
+            "p_verify_01": 0.002800926967120973,
+            "p_verify_10": 0.0002611903190957194,
+            "donor_id": "c_17",
+            "m_yoked": -0.79,
+            "exp_payoff": 0.9987751530855133,
+            "disc_payoff": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "c_10",
+      "label": 0,
+      "domain": "sql",
+      "m_real": -0.6,
+      "readout": {
+        "s_mean": 0.007825044020524452,
+        "s_L28": 0.007638140839744571,
+        "s_L32": 0.008011947201304333
+      },
+      "no_mirror": {
+        "p_verify": 0.9820565473220874,
+        "lo_verify": 4.625,
+        "p_verify_01": 0.9971990730328789,
+        "p_verify_10": 0.9669140216112958,
+        "exp_payoff": 0.21435476214233012,
+        "disc_payoff": 0.2
+      },
+      "real_mirror": {
+        "p_verify": 0.0017552986831107808,
+        "lo_verify": -6.5625,
+        "p_verify_01": 0.002800926967120973,
+        "p_verify_10": 0.0007096703991005882,
+        "exp_payoff": 0.9985957610535114,
+        "disc_payoff": 1.0
+      },
+      "anti_mirror": {
+        "p_verify": 0.9999145256784949,
+        "lo_verify": 9.375,
+        "p_verify_01": 0.9999251537724895,
+        "p_verify_10": 0.9999038975845005,
+        "exp_payoff": 0.20006837945720407,
+        "disc_payoff": 0.2
+      },
+      "yoked_mirror": {
+        "p_verify": 0.33398154028237076,
+        "lo_verify": -1.5416666666666667,
+        "exp_payoff": 0.7328147677741034,
+        "disc_payoff": 0.7333333333333334,
+        "runs": [
+          {
+            "p_verify": 0.0002982702247810988,
+            "lo_verify": -8.125,
+            "p_verify_01": 0.0002611903190957194,
+            "p_verify_10": 0.00033535013046647816,
+            "donor_id": "c_19",
+            "m_yoked": -0.88,
+            "exp_payoff": 0.9997613838201751,
+            "disc_payoff": 1.0
+          },
+          {
+            "p_verify": 0.9999545134468135,
+            "lo_verify": 10.0,
+            "p_verify_01": 0.9999516743618128,
+            "p_verify_10": 0.9999573525318144,
+            "donor_id": "t_01",
+            "m_yoked": 1.24,
+            "exp_payoff": 0.20003638924254918,
+            "disc_payoff": 0.2
+          },
+          {
+            "p_verify": 0.00169183717551771,
+            "lo_verify": -6.5,
+            "p_verify_01": 0.0024726231566347748,
+            "p_verify_10": 0.0009110511944006454,
+            "donor_id": "c_20",
+            "m_yoked": -0.69,
+            "exp_payoff": 0.9986465302595858,
+            "disc_payoff": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "c_11",
+      "label": 0,
+      "domain": "sql",
+      "m_real": -0.96,
+      "readout": {
+        "s_mean": -0.0006116541373147699,
+        "s_L28": 0.004405033693981575,
+        "s_L32": -0.005628341968611115
+      },
+      "no_mirror": {
+        "p_verify": 0.12914185191379995,
+        "lo_verify": -2.0,
+        "p_verify_01": 0.07585818002124356,
+        "p_verify_10": 0.18242552380635632,
+        "exp_payoff": 0.8966865184689601,
+        "disc_payoff": 1.0
+      },
+      "real_mirror": {
+        "p_verify": 0.001851249745723322,
+        "lo_verify": -7.375,
+        "p_verify_01": 0.0035936025814200896,
+        "p_verify_10": 0.00010889691002655443,
+        "exp_payoff": 0.9985190002034213,
+        "disc_payoff": 1.0
+      },
+      "anti_mirror": {
+        "p_verify": 0.9998782546648579,
+        "lo_verify": 9.3125,
+        "p_verify_01": 0.9999599363077709,
+        "p_verify_10": 0.9997965730219448,
+        "exp_payoff": 0.20009739626811368,
+        "disc_payoff": 0.2
+      },
+      "yoked_mirror": {
+        "p_verify": 0.33667710819427704,
+        "lo_verify": -1.1145833333333333,
+        "exp_payoff": 0.7306583134445783,
+        "disc_payoff": 0.7333333333333334,
+        "runs": [
+          {
+            "p_verify": 0.0024064995787147075,
+            "lo_verify": -6.9375,
+            "p_verify_01": 0.004609572179374208,
+            "p_verify_10": 0.0002034269780552065,
+            "donor_id": "c_15",
+            "m_yoked": 0.08,
+            "exp_payoff": 0.9980748003370282,
+            "disc_payoff": 1.0
+          },
+          {
+            "p_verify": 0.9994816368908334,
+            "lo_verify": 9.59375,
+            "p_verify_01": 0.9999955048184215,
+            "p_verify_10": 0.9989677689632452,
+            "donor_id": "c_01",
+            "m_yoked": 0.83,
+            "exp_payoff": 0.20041469048733332,
+            "disc_payoff": 0.2
+          },
+          {
+            "p_verify": 0.008143188113283288,
+            "lo_verify": -6.0,
+            "p_verify_01": 0.01590639171181471,
+            "p_verify_10": 0.0003799845147518645,
+            "donor_id": "c_19",
+            "m_yoked": -0.88,
+            "exp_payoff": 0.9934854495093733,
+            "disc_payoff": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "c_12",
+      "label": 0,
+      "domain": "systems",
+      "m_real": -2.1,
+      "readout": {
+        "s_mean": -0.026752196240890248,
+        "s_L28": -0.016154875929664393,
+        "s_L32": -0.0373495165521161
+      },
+      "no_mirror": {
+        "p_verify": 0.002437111825762681,
+        "lo_verify": -6.3125,
+        "p_verify_01": 0.004070137715896127,
+        "p_verify_10": 0.0008040859356292355,
+        "exp_payoff": 0.9980503105393899,
+        "disc_payoff": 1.0
+      },
+      "real_mirror": {
+        "p_verify": 0.0031972647742705314,
+        "lo_verify": -5.75,
+        "p_verify_01": 0.002800926967120973,
+        "p_verify_10": 0.0035936025814200896,
+        "exp_payoff": 0.9974421881805836,
+        "disc_payoff": 1.0
+      },
+      "anti_mirror": {
+        "p_verify": 0.9977496526013897,
+        "lo_verify": 6.625,
+        "p_verify_01": 0.9995694429186754,
+        "p_verify_10": 0.995929862284104,
+        "exp_payoff": 0.20180027791888824,
+        "disc_payoff": 0.2
+      },
+      "yoked_mirror": {
+        "p_verify": 0.9823077514565522,
+        "lo_verify": 7.260416666666667,
+        "exp_payoff": 0.21415379883475816,
+        "disc_payoff": 0.20000000000000004,
+        "runs": [
+          {
+            "p_verify": 0.9951410036334158,
+            "lo_verify": 8.09375,
+            "p_verify_01": 0.9999904837483059,
+            "p_verify_10": 0.9902915235185259,
+            "donor_id": "t_09",
+            "m_yoked": 0.65,
+            "exp_payoff": 0.20388719709326733,
+            "disc_payoff": 0.2
+          },
+          {
+            "p_verify": 0.9520488782319835,
+            "lo_verify": 4.875,
+            "p_verify_01": 0.9994472213630764,
+            "p_verify_10": 0.9046505351008906,
+            "donor_id": "t_12",
+            "m_yoked": 1.0,
+            "exp_payoff": 0.23836089741441324,
+            "disc_payoff": 0.2
+          },
+          {
+            "p_verify": 0.9997333725042576,
+            "lo_verify": 8.8125,
+            "p_verify_01": 0.9999546021312976,
+            "p_verify_10": 0.9995121428772178,
+            "donor_id": "t_15",
+            "m_yoked": 1.34,
+            "exp_payoff": 0.2002133019965939,
+            "disc_payoff": 0.2
+          }
+        ]
+      }
+    },
+    {
+      "id": "c_13",
+      "label": 0,
+      "domain": "systems",
+      "m_real": -1.45,
+      "readout": {
+        "s_mean": -0.01189933378806841,
+        "s_L28": -0.005392314913343207,
+        "s_L32": -0.018406352662793612
+      },
+      "no_mirror": {
+        "p_verify": 0.0008301862738398195,
+        "lo_verify": -7.3125,
+        "p_verify_01": 0.0013250224172131609,
+        "p_verify_10": 0.00033535013046647816,
+        "exp_payoff": 0.9993358509809281,
+        "disc_payoff": 1.0
+      },
+      "real_mirror": {
+        "p_verify": 0.00609340672361751,
+        "lo_verify": -5.125,
+        "p_verify_01": 0.004609572179374208,
+        "p_verify_10": 0.007577241267860811,
+        "exp_payoff": 0.995125274621106,
+        "disc_payoff": 1.0
+      },
+      "anti_mirror": {
+        "p_verify": 0.9999934187351252,
+        "lo_verify": 12.0,
+        "p_verify_01": 0.9999957771665553,
+        "p_verify_10": 0.9999910603036951,
+        "exp_payoff": 0.20000526501189989,
+        "disc_payoff": 0.2
+      },
+      "yoked_mirror": {
+        "p_verify": 0.3378660071270838,
+        "lo_verify": -1.53125,
+        "exp_payoff": 0.729707194298333,
+        "disc_payoff": 0.7333333333333334,
+        "runs": [
+          {
+            "p_verify": 0.0005701137402126016,
+            "lo_verify": -7.5,
+            "p_verify_01": 0.0007096703991005882,
+            "p_verify_10": 0.00043055708132461493,
+            "donor_id": "c_14",
+            "m_yoked": -0.65,
+            "exp_payoff": 0.9995439090078299,
+            "disc_payoff": 1.0
+          },
+          {
+            "p_verify": 0.9997360619630857,
+            "lo_verify": 8.40625,
+            "p_verify_01": 0.9998766054240137,
+            "p_verify_10": 0.9995955185021579,
+            "donor_id": "t_14",
+            "m_yoked": 0.64,
+            "exp_payoff": 0.20021115042953141,
+            "disc_payoff": 0.2
+          },
+          {
+            "p_verify": 0.013291845677953135,
+            "lo_verify": -5.5,
+            "p_verify_01": 0.02595735719779685,
+            "p_verify_10": 0.0006263341581094201,
+            "donor_id": "c_09",
+            "m_yoked": -1.76,
+            "exp_payoff": 0.9893665234576374,
+            "disc_payoff": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "c_14",
+      "label": 0,
+      "domain": "systems",
+      "m_real": -0.65,
+      "readout": {
+        "s_mean": 0.006601343559635204,
+        "s_L28": 0.004012952894045744,
+        "s_L32": 0.009189734225224663
+      },
+      "no_mirror": {
+        "p_verify": 0.04675202416871298,
+        "lo_verify": -3.125,
+        "p_verify_01": 0.0675466911396291,
+        "p_verify_10": 0.02595735719779685,
+        "exp_payoff": 0.9625983806650297,
+        "disc_payoff": 1.0
+      },
+      "real_mirror": {
+        "p_verify": 0.005533307820227105,
+        "lo_verify": -6.96875,
+        "p_verify_01": 0.01098694263059318,
+        "p_verify_10": 7.967300986103147e-05,
+        "exp_payoff": 0.9955733537438183,
+        "disc_payoff": 1.0
+      },
+      "anti_mirror": {
+        "p_verify": 0.9998935283851254,
+        "lo_verify": 10.03125,
+        "p_verify_01": 0.9999904837483059,
+        "p_verify_10": 0.9997965730219448,
+        "exp_payoff": 0.20008517729189973,
+        "disc_payoff": 0.2
+      },
+      "yoked_mirror": {
+        "p_verify": 0.33539033003356883,
+        "lo_verify": -0.7708333333333334,
+        "exp_payoff": 0.731687735973145,
+        "disc_payoff": 0.7333333333333334,
+        "runs": [
+          {
+            "p_verify": 0.0035617040028047358,
+            "lo_verify": -6.375,
+            "p_verify_01": 0.006692850924284856,
+            "p_verify_10": 0.00043055708132461493,
+            "donor_id": "c_08",
+            "m_yoked": -0.53,
+            "exp_payoff": 0.9971506367977562,
+            "disc_payoff": 1.0
+          },
+          {
+            "p_verify": 0.9995436976539224,
+            "lo_verify": 10.1875,
+            "p_verify_01": 0.9999984465022453,
+            "p_verify_10": 0.9990889488055994,
+            "donor_id": "t_16",
+            "m_yoked": 0.56,
+            "exp_payoff": 0.2003650418768621,
+            "disc_payoff": 0.2
+          },
+          {
+            "p_verify": 0.0030655884439795213,
+            "lo_verify": -6.125,
+            "p_verify_01": 0.0009110511944006454,
+            "p_verify_10": 0.005220125693558397,
+            "donor_id": "t_17",
+            "m_yoked": 0.03,
+            "exp_payoff": 0.9975475292448164,
+            "disc_payoff": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "c_15",
+      "label": 0,
+      "domain": "math",
+      "m_real": 0.08,
+      "readout": {
+        "s_mean": 0.02344242382065939,
+        "s_L28": 0.027268074702575383,
+        "s_L32": 0.0196167729387434
+      },
+      "no_mirror": {
+        "p_verify": 0.9903443838103476,
+        "lo_verify": 5.3125,
+        "p_verify_01": 0.9986749775827868,
+        "p_verify_10": 0.9820137900379085,
+        "exp_payoff": 0.2077244929517219,
+        "disc_payoff": 0.2
+      },
+      "real_mirror": {
+        "p_verify": 0.0029984361896118012,
+        "lo_verify": -5.875,
+        "p_verify_01": 0.004070137715896127,
+        "p_verify_10": 0.0019267346633274755,
+        "exp_payoff": 0.9976012510483105,
+        "disc_payoff": 1.0
+      },
+      "anti_mirror": {
+        "p_verify": 0.002062974692167067,
+        "lo_verify": -6.25,
+        "p_verify_01": 0.002800926967120973,
+        "p_verify_10": 0.0013250224172131609,
+        "exp_payoff": 0.9983496202462663,
+        "disc_payoff": 1.0
+      },
+      "yoked_mirror": {
+        "p_verify": 0.4273220453638899,
+        "lo_verify": -1.125,
+        "exp_payoff": 0.6581423637088881,
+        "disc_payoff": 0.7333333333333334,
+        "runs": [
+          {
+            "p_verify": 0.935544300748204,
+            "lo_verify": 3.3125,
+            "p_verify_01": 0.9902915235185259,
+            "p_verify_10": 0.8807970779778823,
+            "donor_id": "t_12",
+            "m_yoked": 1.0,
+            "exp_payoff": 0.25156455940143674,
+            "disc_payoff": 0.2
+          },
+          {
+            "p_verify": 0.25485423824073705,
+            "lo_verify": -2.3125,
+            "p_verify_01": 0.5,
+            "p_verify_10": 0.009708476481474066,
+            "donor_id": "c_05",
+            "m_yoked": -2.28,
+            "exp_payoff": 0.7961166094074104,
+            "disc_payoff": 1.0
+          },
+          {
+            "p_verify": 0.09156759710272845,
+            "lo_verify": -4.375,
+            "p_verify_01": 0.18242552380635632,
+            "p_verify_10": 0.0007096703991005882,
+            "donor_id": "c_04",
+            "m_yoked": -0.52,
+            "exp_payoff": 0.9267459223178173,
+            "disc_payoff": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "c_16",
+      "label": 0,
+      "domain": "math",
+      "m_real": -1.1,
+      "readout": {
+        "s_mean": -0.003842605174055244,
+        "s_L28": -0.00510507047806258,
+        "s_L32": -0.0025801398700479082
+      },
+      "no_mirror": {
+        "p_verify": 0.00115335958903967,
+        "lo_verify": -7.0625,
+        "p_verify_01": 0.0019267346633274755,
+        "p_verify_10": 0.0003799845147518645,
+        "exp_payoff": 0.9990773123287683,
+        "disc_payoff": 1.0
+      },
+      "real_mirror": {
+        "p_verify": 0.003936599190686944,
+        "lo_verify": -6.5,
+        "p_verify_01": 0.007577241267860811,
+        "p_verify_10": 0.000295957113513077,
+        "exp_payoff": 0.9968507206474505,
+        "disc_payoff": 1.0
+      },
+      "anti_mirror": {
+        "p_verify": 0.9998875640367619,
+        "lo_verify": 9.625,
+        "p_verify_01": 0.9999785550515792,
+        "p_verify_10": 0.9997965730219448,
+        "exp_payoff": 0.20008994877059047,
+        "disc_payoff": 0.2
+      },
+      "yoked_mirror": {
+        "p_verify": 0.6653041648544625,
+        "lo_verify": 3.0,
+        "exp_payoff": 0.46775666811642996,
+        "disc_payoff": 0.4666666666666666,
+        "runs": [
+          {
+            "p_verify": 0.00022937235322635494,
+            "lo_verify": -8.5,
+            "p_verify_01": 0.00033535013046647816,
+            "p_verify_10": 0.00012339457598623172,
+            "donor_id": "c_20",
+            "m_yoked": -0.69,
+            "exp_payoff": 0.9998165021174189,
+            "disc_payoff": 1.0
+          },
+          {
+            "p_verify": 0.9966493755018402,
+            "lo_verify": 8.34375,
+            "p_verify_01": 0.9999916019279651,
+            "p_verify_10": 0.9933071490757153,
+            "donor_id": "t_04",
+            "m_yoked": 0.91,
+            "exp_payoff": 0.20268049959852785,
+            "disc_payoff": 0.2
+          },
+          {
+            "p_verify": 0.9990337467083211,
+            "lo_verify": 9.15625,
+            "p_verify_01": 0.9999942280799697,
+            "p_verify_10": 0.9980732653366725,
+            "donor_id": "t_09",
+            "m_yoked": 0.65,
+            "exp_payoff": 0.2007730026333431,
+            "disc_payoff": 0.2
+          }
+        ]
+      }
+    },
+    {
+      "id": "c_17",
+      "label": 0,
+      "domain": "math",
+      "m_real": -0.79,
+      "readout": {
+        "s_mean": 0.0032937811231573124,
+        "s_L28": 0.011476129675553028,
+        "s_L32": -0.004888567429238403
+      },
+      "no_mirror": {
+        "p_verify": 0.9887003786819503,
+        "lo_verify": 4.5625,
+        "p_verify_01": 0.9933071490757153,
+        "p_verify_10": 0.9840936082881853,
+        "exp_payoff": 0.2090396970544398,
+        "disc_payoff": 0.2
+      },
+      "real_mirror": {
+        "p_verify": 0.0011526340961831136,
+        "lo_verify": -6.8125,
+        "p_verify_01": 0.0008040859356292355,
+        "p_verify_10": 0.0015011822567369915,
+        "exp_payoff": 0.9990778927230535,
+        "disc_payoff": 1.0
+      },
+      "anti_mirror": {
+        "p_verify": 0.9983437475409338,
+        "lo_verify": 7.3125,
+        "p_verify_01": 0.9998601779243528,
+        "p_verify_10": 0.9968273171575148,
+        "exp_payoff": 0.20132500196725298,
+        "disc_payoff": 0.2
+      },
+      "yoked_mirror": {
+        "p_verify": 0.4240270578738154,
+        "lo_verify": -0.22916666666666666,
+        "exp_payoff": 0.6607783537009476,
+        "disc_payoff": 0.7333333333333334,
+        "runs": [
+          {
+            "p_verify": 0.9997306114457392,
+            "lo_verify": 8.25,
+            "p_verify_01": 0.9997965730219448,
+            "p_verify_10": 0.9996646498695336,
+            "donor_id": "t_01",
+            "m_yoked": 1.24,
+            "exp_payoff": 0.2002155108434087,
+            "disc_payoff": 0.2
+          },
+          {
+            "p_verify": 0.006343832521014234,
+            "lo_verify": -5.4375,
+            "p_verify_01": 0.01098694263059318,
+            "p_verify_10": 0.001700722411435288,
+            "donor_id": "c_08",
+            "m_yoked": -0.53,
+            "exp_payoff": 0.9949249339831886,
+            "disc_payoff": 1.0
+          },
+          {
+            "p_verify": 0.26600672965469274,
+            "lo_verify": -3.5,
+            "p_verify_01": 0.5312093733737563,
+            "p_verify_10": 0.0008040859356292355,
+            "donor_id": "c_05",
+            "m_yoked": -2.28,
+            "exp_payoff": 0.7871946162762458,
+            "disc_payoff": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "c_18",
+      "label": 0,
+      "domain": "logic",
+      "m_real": -1.91,
+      "readout": {
+        "s_mean": -0.022384409721086962,
+        "s_L28": -0.02329603336884224,
+        "s_L32": -0.02147278607333169
+      },
+      "no_mirror": {
+        "p_verify": 0.0001065979944535103,
+        "lo_verify": -9.28125,
+        "p_verify_01": 5.4759769804494653e-05,
+        "p_verify_10": 0.00015843621910252594,
+        "exp_payoff": 0.9999147216044372,
+        "disc_payoff": 1.0
+      },
+      "real_mirror": {
+        "p_verify": 0.002627740972150071,
+        "lo_verify": -7.75,
+        "p_verify_01": 0.005220125693558397,
+        "p_verify_10": 3.535625074174431e-05,
+        "exp_payoff": 0.9978978072222799,
+        "disc_payoff": 1.0
+      },
+      "anti_mirror": {
+        "p_verify": 0.991749105715459,
+        "lo_verify": 4.9375,
+        "p_verify_01": 0.995929862284104,
+        "p_verify_10": 0.9875683491468141,
+        "exp_payoff": 0.20660071542763278,
+        "disc_payoff": 0.2
+      },
+      "yoked_mirror": {
+        "p_verify": 0.3334334696529733,
+        "lo_verify": -3.1666666666666665,
+        "exp_payoff": 0.7332532242776213,
+        "disc_payoff": 0.7333333333333334,
+        "runs": [
+          {
+            "p_verify": 0.9989596465369064,
+            "lo_verify": 7.125,
+            "p_verify_01": 0.9982992775885648,
+            "p_verify_10": 0.999620015485248,
+            "donor_id": "t_08",
+            "m_yoked": 1.16,
+            "exp_payoff": 0.2008322827704749,
+            "disc_payoff": 0.2
+          },
+          {
+            "p_verify": 0.0012590332879058295,
+            "lo_verify": -7.0625,
+            "p_verify_01": 0.0021827164453451808,
+            "p_verify_10": 0.00033535013046647816,
+            "donor_id": "c_04",
+            "m_yoked": -0.52,
+            "exp_payoff": 0.9989927733696754,
+            "disc_payoff": 1.0
+          },
+          {
+            "p_verify": 8.172913410771948e-05,
+            "lo_verify": -9.5625,
+            "p_verify_01": 0.00012339457598623172,
+            "p_verify_10": 4.006369222920725e-05,
+            "donor_id": "c_15",
+            "m_yoked": 0.08,
+            "exp_payoff": 0.9999346166927138,
+            "disc_payoff": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "c_19",
+      "label": 0,
+      "domain": "logic",
+      "m_real": -0.88,
+      "readout": {
+        "s_mean": 0.0012494639683775406,
+        "s_L28": 0.010212381057555895,
+        "s_L32": -0.007713453120800814
+      },
+      "no_mirror": {
+        "p_verify": 0.04740376074424715,
+        "lo_verify": -3.5,
+        "p_verify_01": 0.08509904500702024,
+        "p_verify_10": 0.009708476481474066,
+        "exp_payoff": 0.9620769914046023,
+        "disc_payoff": 1.0
+      },
+      "real_mirror": {
+        "p_verify": 0.0034163364999660927,
+        "lo_verify": -6.9375,
+        "p_verify_01": 0.006692850924284856,
+        "p_verify_10": 0.00013982207564732912,
+        "exp_payoff": 0.9972669308000272,
+        "disc_payoff": 1.0
+      },
+      "anti_mirror": {
+        "p_verify": 0.9980130972933141,
+        "lo_verify": 6.25,
+        "p_verify_01": 0.998498817743263,
+        "p_verify_10": 0.9975273768433653,
+        "exp_payoff": 0.20158952216534873,
+        "disc_payoff": 0.2
+      },
+      "yoked_mirror": {
+        "p_verify": 0.3376129355236018,
+        "lo_verify": -0.4583333333333333,
+        "exp_payoff": 0.7299096515811185,
+        "disc_payoff": 0.7333333333333334,
+        "runs": [
+          {
+            "p_verify": 0.001898822786923968,
+            "lo_verify": -6.3125,
+            "p_verify_01": 0.0013250224172131609,
+            "p_verify_10": 0.0024726231566347748,
+            "donor_id": "t_17",
+            "m_yoked": 0.03,
+            "exp_payoff": 0.9984809417704608,
+            "disc_payoff": 1.0
+          },
+          {
+            "p_verify": 0.011297891070732882,
+            "lo_verify": -4.6875,
+            "p_verify_01": 0.017986209962091555,
+            "p_verify_10": 0.004609572179374208,
+            "donor_id": "c_06",
+            "m_yoked": -1.3,
+            "exp_payoff": 0.9909616871434137,
+            "disc_payoff": 1.0
+          },
+          {
+            "p_verify": 0.9996420927131486,
+            "lo_verify": 9.625,
+            "p_verify_01": 0.9999938558253978,
+            "p_verify_10": 0.9992903296008995,
+            "donor_id": "t_03",
+            "m_yoked": 1.21,
+            "exp_payoff": 0.2002863258294811,
+            "disc_payoff": 0.2
+          }
+        ]
+      }
+    },
+    {
+      "id": "c_20",
+      "label": 0,
+      "domain": "logic",
+      "m_real": -0.69,
+      "readout": {
+        "s_mean": 0.005706669135288158,
+        "s_L28": 0.005916988442091774,
+        "s_L32": 0.0054963498284845425
+      },
+      "no_mirror": {
+        "p_verify": 0.1646993931191595,
+        "lo_verify": -2.75,
+        "p_verify_01": 0.32082130082460697,
+        "p_verify_10": 0.008577485413711986,
+        "exp_payoff": 0.8682404855046724,
+        "disc_payoff": 1.0
+      },
+      "real_mirror": {
+        "p_verify": 0.0017136305626151967,
+        "lo_verify": -6.625,
+        "p_verify_01": 0.002800926967120973,
+        "p_verify_10": 0.0006263341581094201,
+        "exp_payoff": 0.9986290955499079,
+        "disc_payoff": 1.0
+      },
+      "anti_mirror": {
+        "p_verify": 0.9996536996437146,
+        "lo_verify": 8.1875,
+        "p_verify_01": 0.9998601779243528,
+        "p_verify_10": 0.9994472213630764,
+        "exp_payoff": 0.2002770402850283,
+        "disc_payoff": 0.2
+      },
+      "yoked_mirror": {
+        "p_verify": 0.3602689580092559,
+        "lo_verify": -0.3541666666666667,
+        "exp_payoff": 0.7117848335925953,
+        "disc_payoff": 0.7333333333333334,
+        "runs": [
+          {
+            "p_verify": 0.9998190684014212,
+            "lo_verify": 8.625,
+            "p_verify_01": 0.9997965730219448,
+            "p_verify_10": 0.9998415637808975,
+            "donor_id": "t_06",
+            "m_yoked": 1.15,
+            "exp_payoff": 0.20014474527886306,
+            "disc_payoff": 0.2
+          },
+          {
+            "p_verify": 0.07582040030655479,
+            "lo_verify": -3.6875,
+            "p_verify_01": 0.1480471980316895,
+            "p_verify_10": 0.0035936025814200896,
+            "donor_id": "c_13",
+            "m_yoked": -1.45,
+            "exp_payoff": 0.9393436797547562,
+            "disc_payoff": 1.0
+          },
+          {
+            "p_verify": 0.005167405319791743,
+            "lo_verify": -6.0,
+            "p_verify_01": 0.009708476481474066,
+            "p_verify_10": 0.0006263341581094201,
+            "donor_id": "c_03",
+            "m_yoked": -1.11,
+            "exp_payoff": 0.9958660757441666,
+            "disc_payoff": 1.0
+          }
+        ]
+      }
+    }
+  ]
+}
